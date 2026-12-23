@@ -41,9 +41,9 @@ class Settings(BaseSettings):
     # Data & RAG index paths
     catalog_path: Path = PROJECT_ROOT / "data" / "processed" / "catalog.json"
     corpus_path: Path = PROJECT_ROOT / "data" / "processed" / "pyq_corpus.json"
+    chapter_embeddings_path: Path = PROJECT_ROOT / "data" / "processed" / "chapter_embeddings.json"
     chroma_dir: Path = PROJECT_ROOT / "data" / "chroma_data"
     chroma_collection: str = "gate_pyq_corpus"
-    embedding_model: str = "all-MiniLM-L6-v2"
 
     # MVP guardrails
     max_questions_per_set: int = 25

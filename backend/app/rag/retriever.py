@@ -3,11 +3,14 @@
 from __future__ import annotations
 
 import json
+import logging
 import math
 import re
 from collections import Counter, defaultdict
 from pathlib import Path
 from typing import Any
+
+logger = logging.getLogger("uvicorn.error")
 
 TOKEN_RE = re.compile(r"[a-z0-9][a-z0-9+#\-]*")
 RRF_K = 60
@@ -70,14 +73,14 @@ class HybridRetriever:
         *,
         corpus: list[dict[str, Any]],
         chroma_collection: Any,
-        embedding_model: Any,
+        chapter_embeddings: dict[str, list[float]] | None = None,
         semantic_top_k: int = 8,
         bm25_top_k: int = 8,
         max_references: int = 5,
         min_references: int = 2,
     ) -> None:
         self._collection = chroma_collection
-        self._model = embedding_model
+        self._chapter_embeddings = chapter_embeddings or {}
         self._semantic_top_k = semantic_top_k
         self._bm25_top_k = bm25_top_k
         self._max_references = max_references
@@ -115,33 +118,40 @@ class HybridRetriever:
         corpus_path: Path,
         chroma_dir: Path,
         collection_name: str,
-        embedding_model_name: str,
+        chapter_embeddings_path: Path,
         semantic_top_k: int = 8,
         bm25_top_k: int = 8,
         max_references: int = 5,
         min_references: int = 2,
     ) -> HybridRetriever:
-        """Load SentenceTransformer, ChromaDB collection, and corpus once at startup."""
+        """Load precomputed chapter embeddings, ChromaDB collection, and corpus once at startup."""
         import chromadb
-        from sentence_transformers import SentenceTransformer
 
         if not corpus_path.exists():
             raise FileNotFoundError(f"Corpus file not found: {corpus_path}")
         if not chroma_dir.exists():
             raise FileNotFoundError(f"ChromaDB directory not found: {chroma_dir}")
+        if not chapter_embeddings_path.exists():
+            raise FileNotFoundError(
+                f"Chapter embeddings file not found: {chapter_embeddings_path}"
+            )
 
         corpus = json.loads(corpus_path.read_text(encoding="utf-8"))
         if not isinstance(corpus, list):
             raise ValueError(f"Expected list in {corpus_path}")
 
-        model = SentenceTransformer(embedding_model_name)
+        chapter_embeddings = json.loads(chapter_embeddings_path.read_text(encoding="utf-8"))
+        if not isinstance(chapter_embeddings, dict):
+            raise ValueError(f"Expected JSON object in {chapter_embeddings_path}")
+
         client = chromadb.PersistentClient(path=str(chroma_dir))
+        # Load existing collection directly without passing an embedding function.
         collection = client.get_collection(name=collection_name)
 
         return cls(
             corpus=corpus,
             chroma_collection=collection,
-            embedding_model=model,
+            chapter_embeddings=chapter_embeddings,
             semantic_top_k=semantic_top_k,
             bm25_top_k=bm25_top_k,
             max_references=max_references,
@@ -166,13 +176,11 @@ class HybridRetriever:
         if query_hint.strip():
             query_text = f"{query_text} | {query_hint.strip()}"
 
-        # 1. Semantic search strictly filtered by subject, chapter/topic, non-visual.
+        # 1. Semantic search using precomputed chapter vector (zero runtime embedding model).
         semantic_ids: list[str] = []
         n_results = min(self._semantic_top_k, len(eligible))
-        if self._collection is not None and self._model is not None and n_results > 0:
-            query_embedding = self._model.encode(
-                [query_text], normalize_embeddings=True
-            ).tolist()
+        vector = self._chapter_embeddings.get(f"{subject}||{topic}")
+        if self._collection is not None and vector is not None and n_results > 0:
             where_filter = {
                 "$and": [
                     {"subject": {"$eq": subject}},
@@ -181,12 +189,18 @@ class HybridRetriever:
                 ]
             }
             res = self._collection.query(
-                query_embeddings=query_embedding,
+                query_embeddings=[vector],
                 n_results=n_results,
                 where=where_filter,
             )
             raw_ids = res.get("ids") or [[]]
             semantic_ids = [str(qid) for qid in raw_ids[0] if str(qid) in self._by_id]
+        elif vector is None:
+            logger.warning(
+                "No precomputed embedding for '%s||%s'; falling back to BM25 only.",
+                subject,
+                topic,
+            )
 
         # 2. BM25 keyword search over the same topic's eligible slice.
         doc_tokens = self._topic_tokens.get(key, [])

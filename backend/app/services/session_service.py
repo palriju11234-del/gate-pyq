@@ -1,14 +1,16 @@
-"""Transient in-memory session store with TTL cleanup and per-user fresh-set buffer."""
+"""Serverless-safe active session store backed by Supabase public.active_sessions."""
 
 from __future__ import annotations
 
 from collections import deque
 from dataclasses import dataclass, field
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
+from typing import Any
 from uuid import uuid4
 
 from fastapi import HTTPException, status
 
+from app.db.supabase import SupabaseStore
 from app.schemas.models import (
     ActiveSessionResponse,
     OptionKey,
@@ -24,6 +26,16 @@ def _utcnow() -> datetime:
     return datetime.now(timezone.utc)
 
 
+def _parse_iso_dt(value: Any) -> datetime:
+    if isinstance(value, datetime):
+        return value if value.tzinfo else value.replace(tzinfo=timezone.utc)
+    if isinstance(value, str):
+        normalized = value.replace("Z", "+00:00")
+        dt = datetime.fromisoformat(normalized)
+        return dt if dt.tzinfo else dt.replace(tzinfo=timezone.utc)
+    return _utcnow()
+
+
 def _to_public_question(q: StoredQuestion) -> PublicQuestion:
     return PublicQuestion(
         index=q.index,
@@ -36,7 +48,7 @@ def _to_public_question(q: StoredQuestion) -> PublicQuestion:
 
 @dataclass
 class ActiveSession:
-    """Transient active session held strictly in memory."""
+    """Transient active session hydrated from Supabase active_sessions."""
 
     session_id: str
     user_id: str
@@ -45,33 +57,60 @@ class ActiveSession:
     selected_topics: list[dict[str, object]]
     user_answers: dict[int, OptionKey] = field(default_factory=dict)
     created_at: datetime = field(default_factory=_utcnow)
+    expires_at: datetime = field(default_factory=lambda: _utcnow() + timedelta(hours=2))
+
+    def to_payload(self) -> dict[str, Any]:
+        return {
+            "mode": self.mode,
+            "questions": [q.model_dump() for q in self.questions],
+            "selected_topics": self.selected_topics,
+            "user_answers": {str(k): v for k, v in self.user_answers.items()},
+        }
+
+    @classmethod
+    def from_row(cls, row: dict[str, Any]) -> ActiveSession:
+        raw_payload = row.get("payload")
+        if not isinstance(raw_payload, dict):
+            raise HTTPException(
+                status_code=status.HTTP_502_BAD_GATEWAY,
+                detail="Corrupt active session payload in Supabase.",
+            )
+        questions = [
+            StoredQuestion.model_validate(item)
+            for item in raw_payload.get("questions", [])
+        ]
+        raw_answers = raw_payload.get("user_answers") or {}
+        user_answers: dict[int, OptionKey] = {
+            int(k): v for k, v in raw_answers.items() if v in ("A", "B", "C", "D")
+        }
+        selected_topics = raw_payload.get("selected_topics")
+        return cls(
+            session_id=str(row["id"]),
+            user_id=str(row["user_id"]),
+            mode=raw_payload["mode"],
+            questions=questions,
+            selected_topics=selected_topics if isinstance(selected_topics, list) else [],
+            user_answers=user_answers,
+            created_at=_parse_iso_dt(row.get("created_at")),
+            expires_at=_parse_iso_dt(row.get("expires_at")),
+        )
 
 
 class SessionStore:
-    """In-memory store for active practice/test sessions and per-user recent stems."""
+    """Stateless-safe session store persisting transient active sessions in Supabase."""
 
     def __init__(
         self,
         *,
+        supabase_store: SupabaseStore,
         ttl_seconds: int = 2 * 60 * 60,
         recent_stems_limit: int = 25,
     ) -> None:
+        self._supabase = supabase_store
         self._ttl_seconds = ttl_seconds
         self._recent_stems_limit = recent_stems_limit
-        self._sessions: dict[str, ActiveSession] = {}
+        # Best-effort per-instance ring buffer for fresh-set avoidance hints.
         self._recent_stems: dict[str, deque[str]] = {}
-
-    def cleanup_expired(self) -> int:
-        """Delete sessions older than ttl_seconds and return removed count."""
-        now = _utcnow()
-        expired = [
-            sid
-            for sid, session in self._sessions.items()
-            if (now - session.created_at).total_seconds() >= self._ttl_seconds
-        ]
-        for sid in expired:
-            del self._sessions[sid]
-        return len(expired)
 
     def get_avoid_stems(self, user_id: str) -> list[str]:
         """Return recent generated question stems for a user (transient ring buffer)."""
@@ -89,7 +128,7 @@ class SessionStore:
             if stem:
                 buf.append(stem)
 
-    def create_session(
+    async def create_session(
         self,
         *,
         user_id: str,
@@ -97,30 +136,50 @@ class SessionStore:
         questions: list[StoredQuestion],
         selected_topics: list[dict[str, object]],
     ) -> ActiveSession:
-        self.cleanup_expired()
+        now = _utcnow()
+        expires_at = now + timedelta(seconds=self._ttl_seconds)
+        await self._supabase.cleanup_expired_active_sessions(now_iso=now.isoformat())
+
         session = ActiveSession(
             session_id=str(uuid4()),
             user_id=user_id,
             mode=mode,
             questions=questions,
             selected_topics=selected_topics,
+            created_at=now,
+            expires_at=expires_at,
         )
-        self._sessions[session.session_id] = session
+        await self._supabase.create_active_session(
+            session_id=session.session_id,
+            user_id=user_id,
+            payload=session.to_payload(),
+            created_at_iso=now.isoformat(),
+            expires_at_iso=expires_at.isoformat(),
+        )
         self.record_stems(user_id, questions)
         return session
 
-    def get_owned_session(self, session_id: str, user_id: str) -> ActiveSession:
-        self.cleanup_expired()
-        session = self._sessions.get(session_id)
-        if session is None:
+    async def get_owned_session(self, session_id: str, user_id: str) -> ActiveSession:
+        row = await self._supabase.get_active_session(session_id)
+        if row is None:
             raise HTTPException(
                 status_code=status.HTTP_404_NOT_FOUND,
                 detail="Session not found or expired.",
             )
+        session = ActiveSession.from_row(row)
         if session.user_id != user_id:
             raise HTTPException(
                 status_code=status.HTTP_403_FORBIDDEN,
                 detail="You do not have access to this session.",
+            )
+        if _utcnow() >= session.expires_at:
+            await self._supabase.delete_active_session(
+                session_id=session_id,
+                user_id=user_id,
+            )
+            raise HTTPException(
+                status_code=status.HTTP_404_NOT_FOUND,
+                detail="Session not found or expired.",
             )
         return session
 
@@ -137,7 +196,7 @@ class SessionStore:
             questions=self.to_public_questions(session),
         )
 
-    def record_answer(
+    async def record_answer(
         self,
         *,
         session_id: str,
@@ -145,13 +204,18 @@ class SessionStore:
         question_index: int,
         selected_option: OptionKey,
     ) -> tuple[ActiveSession, StoredQuestion]:
-        session = self.get_owned_session(session_id, user_id)
+        session = await self.get_owned_session(session_id, user_id)
         if question_index < 0 or question_index >= len(session.questions):
             raise HTTPException(
                 status_code=status.HTTP_400_BAD_REQUEST,
                 detail=f"question_index must be between 0 and {len(session.questions) - 1}.",
             )
         session.user_answers[question_index] = selected_option
+        await self._supabase.update_active_session_payload(
+            session_id=session_id,
+            user_id=user_id,
+            payload=session.to_payload(),
+        )
         return session, session.questions[question_index]
 
     def score_session(
@@ -221,6 +285,9 @@ class SessionStore:
             reviewed,
         )
 
-    def delete_session(self, session_id: str, user_id: str) -> None:
-        self.get_owned_session(session_id, user_id)
-        del self._sessions[session_id]
+    async def delete_session(self, session_id: str, user_id: str) -> None:
+        await self.get_owned_session(session_id, user_id)
+        await self._supabase.delete_active_session(
+            session_id=session_id,
+            user_id=user_id,
+        )

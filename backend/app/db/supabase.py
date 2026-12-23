@@ -171,3 +171,117 @@ class SupabaseStore:
                 if raw_total.isdigit():
                     total = int(raw_total)
             return rows, total
+
+    async def create_active_session(
+        self,
+        *,
+        session_id: str,
+        user_id: str,
+        payload: dict[str, Any],
+        created_at_iso: str,
+        expires_at_iso: str,
+    ) -> None:
+        """Persist a transient active session in Supabase for stateless serverless requests."""
+        row = {
+            "id": session_id,
+            "user_id": user_id,
+            "payload": payload,
+            "created_at": created_at_iso,
+            "expires_at": expires_at_iso,
+        }
+        async with httpx.AsyncClient(timeout=self._timeout) as client:
+            resp = await client.post(
+                f"{self._base_url}/rest/v1/active_sessions",
+                headers=self._headers(prefer="return=minimal"),
+                json=row,
+            )
+            if resp.status_code not in (200, 201, 204):
+                self._log_error("POST /rest/v1/active_sessions", resp)
+                raise HTTPException(
+                    status_code=status.HTTP_502_BAD_GATEWAY,
+                    detail=f"Failed to create active session in Supabase ({resp.status_code}).",
+                )
+
+    async def get_active_session(self, session_id: str) -> dict[str, Any] | None:
+        """Fetch an active session row by ID, or None if not found."""
+        params = {
+            "select": "id,user_id,payload,created_at,expires_at",
+            "id": f"eq.{session_id}",
+            "limit": "1",
+        }
+        async with httpx.AsyncClient(timeout=self._timeout) as client:
+            resp = await client.get(
+                f"{self._base_url}/rest/v1/active_sessions",
+                headers=self._headers(),
+                params=params,
+            )
+            if resp.status_code != 200:
+                self._log_error("GET /rest/v1/active_sessions", resp)
+                raise HTTPException(
+                    status_code=status.HTTP_502_BAD_GATEWAY,
+                    detail=f"Failed to load active session from Supabase ({resp.status_code}).",
+                )
+            rows = resp.json()
+            if not isinstance(rows, list) or not rows:
+                return None
+            return rows[0]
+
+    async def update_active_session_payload(
+        self,
+        *,
+        session_id: str,
+        user_id: str,
+        payload: dict[str, Any],
+    ) -> None:
+        """Update an active session's JSONB payload (e.g., recorded answers)."""
+        params = {
+            "id": f"eq.{session_id}",
+            "user_id": f"eq.{user_id}",
+        }
+        async with httpx.AsyncClient(timeout=self._timeout) as client:
+            resp = await client.patch(
+                f"{self._base_url}/rest/v1/active_sessions",
+                headers=self._headers(prefer="return=minimal"),
+                params=params,
+                json={"payload": payload},
+            )
+            if resp.status_code not in (200, 204):
+                self._log_error("PATCH /rest/v1/active_sessions", resp)
+                raise HTTPException(
+                    status_code=status.HTTP_502_BAD_GATEWAY,
+                    detail=f"Failed to update active session in Supabase ({resp.status_code}).",
+                )
+
+    async def delete_active_session(self, *, session_id: str, user_id: str) -> None:
+        """Delete an active session row owned by user_id."""
+        params = {
+            "id": f"eq.{session_id}",
+            "user_id": f"eq.{user_id}",
+        }
+        async with httpx.AsyncClient(timeout=self._timeout) as client:
+            resp = await client.delete(
+                f"{self._base_url}/rest/v1/active_sessions",
+                headers=self._headers(prefer="return=minimal"),
+                params=params,
+            )
+            if resp.status_code not in (200, 204):
+                self._log_error("DELETE /rest/v1/active_sessions", resp)
+                raise HTTPException(
+                    status_code=status.HTTP_502_BAD_GATEWAY,
+                    detail=f"Failed to delete active session in Supabase ({resp.status_code}).",
+                )
+
+    async def cleanup_expired_active_sessions(self, *, now_iso: str) -> None:
+        """Best-effort cleanup of expired transient sessions."""
+        params = {"expires_at": f"lte.{now_iso}"}
+        try:
+            async with httpx.AsyncClient(timeout=self._timeout) as client:
+                resp = await client.delete(
+                    f"{self._base_url}/rest/v1/active_sessions",
+                    headers=self._headers(prefer="return=minimal"),
+                    params=params,
+                )
+                if resp.status_code not in (200, 204):
+                    self._log_error("DELETE expired /rest/v1/active_sessions", resp)
+        except Exception as exc:
+            logger.warning("Best-effort expired session cleanup failed: %s", exc)

@@ -118,7 +118,7 @@ async def generate_session(
         if alloc.allocated_count > 0
     ]
 
-    session = session_store.create_session(
+    session = await session_store.create_session(
         user_id=user.user_id,
         mode=body.mode,
         questions=questions,
@@ -141,7 +141,7 @@ async def get_session(
 ) -> ActiveSessionResponse:
     """Return active transient session state for its owner (no answers/explanations)."""
     session_store: SessionStore = request.app.state.session_store
-    session = session_store.get_owned_session(session_id, user.user_id)
+    session = await session_store.get_owned_session(session_id, user.user_id)
     return session_store.to_active_response(session)
 
 
@@ -157,7 +157,7 @@ async def submit_answer(
 ) -> PracticeAnswerResponse | TestAnswerResponse:
     """Record an answer. Only practice mode reveals correctness and explanation."""
     session_store: SessionStore = request.app.state.session_store
-    session, question = session_store.record_answer(
+    session, question = await session_store.record_answer(
         session_id=session_id,
         user_id=user.user_id,
         question_index=body.question_index,
@@ -190,7 +190,7 @@ async def complete_session(
     session_store: SessionStore = request.app.state.session_store
     supabase_store: SupabaseStore = request.app.state.supabase_store
 
-    session = session_store.get_owned_session(session_id, user.user_id)
+    session = await session_store.get_owned_session(session_id, user.user_id)
     (
         correct_count,
         incorrect_count,
@@ -215,7 +215,7 @@ async def complete_session(
     )
 
     # Delete transient session only after summary persistence succeeds.
-    session_store.delete_session(session_id, user.user_id)
+    await session_store.delete_session(session_id, user.user_id)
 
     return CompleteSessionResponse(
         session_id=session_id,
@@ -240,5 +240,5 @@ async def abandon_session(
 ) -> AbandonSessionResponse:
     """Delete an active transient session without saving anything to Supabase."""
     session_store: SessionStore = request.app.state.session_store
-    session_store.delete_session(session_id, user.user_id)
+    await session_store.delete_session(session_id, user.user_id)
     return AbandonSessionResponse(session_id=session_id, abandoned=True)
