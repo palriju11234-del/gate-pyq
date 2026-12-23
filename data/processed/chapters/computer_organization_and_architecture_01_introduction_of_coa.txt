@@ -1,0 +1,286 @@
+SUBJECT: COMPUTER ORGANIZATION AND ARCHITECTURE
+CHAPTER: 1 INTRODUCTION OF COA
+PAGE_RANGE: 451-453
+
+--- PAGE 451 ---
+1
+
+1
+
+` 
+INTRODUCTION OF COA
+
+(a) 
+0x6665 
+(b) 
+0x 0001 
+(c) 
+0x4243 
+(d) 
+0x 0100
+
+GATE CSE - 2023 MCQ (2-MARKS)
+
+Q1.  A 4 kilobyte (KB) byte-addressable memory is
+
+realized using four 1 KB memory blocks. Two 
+input address lines (IA4 and IA3) are connected 
+to the chip select (CS) port of these memory 
+blocks through a decoder as shown in the figure. 
+The remaining ten input address lines from IA11-
+IA0 are connected to the address port of these 
+blocks. The chip select (CS) is active high.
+
+Q3. The chip select logic for a certain DRAM chip in a
+
+(a) 
+C800 to CFFF 
+(b) 
+CA00 to CAFF 
+(c) 
+C800 to C8FF 
+(d) 
+DA00 to DFFF
+
+The input memory addresses (IA11-IA0), in 
+decimal, for the starting locations (Addr = 0 ) of 
+each block (indicated as X1, X2, X3, X4 in the 
+figure) are among the options given below. 
+Which one of the following options is 
+CORRECT?
+
+Q4.  A 32 －bit wide main memory unit with a capacity of
+
+(a) 
+(0,1,2,3) 
+(b) 
+(0,1024,2048,3072) 
+(c) 
+(0,8,16,24) 
+(d) 
+(0,0,0,0)
+
+GATE CSE - 2021 MSQ SET - 2 (2-MARKS)
+
+Q2. 
+If the numerical value of a 2-byte unsigned integer 
+on a little endian computer is 255 more than that 
+on a big endian computer, which of the following 
+choices represent(s) the unsigned integer on a little 
+endian computer?
+
+GATE CSE - 2019 MCQ (1-MARKS)
+
+memory system design is shown below. Assume that 
+the memory system has 16 address lines denoted by 
+A15 to A0. What is the range of address (in 
+hexadecimal) of the memory system that can get 
+enabled by the chip select (CS) signal?
+
+GATE CSE - 2018 NAT (1-MARKS)
+
+1 GB is built using 256M × 4－bit DRAM chips． 
+The number of rows of memory cells in the DRAM 
+chip is 214 ．The time taken to perform one refresh 
+operation is 50 nanoseconds．The refresh period is 2 
+milliseconds．The percentage（rounded to the 
+closest integer）of the time available for performing 
+the memory read/write operations in the main 
+memory unit is   ．
+
+--- PAGE 452 ---
+2. 
+ANSWER: (A, D) 
+1. Understanding Memory Layout
+
+GATE CSE - 2016 NAT (1-MARKS)
+
+Q5. A processor can support a maximum memory of 4
+
+GB, where the memory is word-addressable (a 
+word consists of two bytes). The size of address bus 
+of the processor is at least   bits.
+
+GATE CSE - 2009 MCQ (1-MARKS)
+
+Q6. How many 32k × 1 RAM chips are needed to
+
+provide a memory capacity of 256 K-bytes?
+
+(a) 
+8 
+(b) 
+32 
+(c) 
+64 
+(d) 
+128
+
+ANSWER KEY
+
+1.(c) 
+2. (a, d) 
+3. (a) 
+4. (59) 
+5. (31) 
+6.(c)
+
+HINTS & SOLUTIONS
+
+1. 
+ANSWER: (C) 
+Only IA4 and IA3 go to decoder → they select 
+block 
+Remaining IA11–IA5 and IA2–IA0 go to 
+memory ⇒ total = 10 bits 
+So internal address bits are NOT contiguous, but 
+still 10 bits → block size = 1 KB 
+So address format becomes: 
+[ IA11 … IA5 ][ IA4 IA3 ][ IA2 … IA0 ] 
+Compute base addresses (put IA2–IA0 = 000 
+and IA11–IA5 = 0000000): 
+IA4 IA3 = 00 → 0000000 00 000 → 0 
+IA4 IA3 = 01 → 0000000 01 000 → 8 
+IA4 IA3 = 10 → 0000000 10 000 → 16 
+IA4 IA3 = 11 → 0000000 11 000 → 24 
+Answer: C 
+(0, 8, 16, 24)
+
+Substitute the equations from step 1:
+
+Let the 2-byte unsigned integer be stored in memory 
+at consecutive addresses 𝐴 and 𝐴 + 1. 
+Let the byte at the lower address 𝐴 be 𝐵0 and the 
+byte at the higher address 𝐴 + 1 be 𝐵1.
+
+ Little Endian Computer: Stores the Least 
+Significant Byte (LSB) at the lower address.
+
+LSB = 𝐵0
+
+MSB = 𝐵1
+
+Value 𝐿𝐸 = (𝐵1 × 256) + 𝐵0
+
+ Big Endian Computer: Stores the Most 
+Significant Byte (MSB) at the lower address.
+
+MSB = 𝐵0
+
+LSB = 𝐵1
+
+Value 𝐵𝐸 = (𝐵0 × 256) + 𝐵1
+
+2. Applying the Given Condition
+
+The problem states that the numerical value on the 
+little endian computer is 255 more than on the big 
+endian computer.
+
+Value𝐿𝐸 = Value 𝐵𝐸 + 255
+
+(𝐵1 × 256) + 𝐵0 = (𝐵0 × 256) + 𝐵1 + 255
+
+Now, solve for the relationship between 𝐵1 and 𝐵0 :
+
+256𝐵1 − 𝐵1 − 256𝐵0 + 𝐵0 = 255 
+255𝐵1 − 255𝐵0 = 255 
+255(𝐵1 − 𝐵0) = 255 
+𝐵1 − 𝐵0 = 1
+
+A. 𝟎 × 𝟔𝟔𝟔𝟓
+
+𝐵1 = 6616 and 𝐵0 = 6516
+
+6616 − 6516 = 1 (Correct)
+
+B. 𝟎 × 𝟎𝟎𝟎𝟏
+
+𝐵1 = 0016 and 𝐵0 = 0116
+
+0016 − 0116 = −1 ≠ 1 (Incorrect)
+
+--- PAGE 453 ---
+C. 𝟎 × 𝟒𝟐𝟒𝟑 
+5. 
+ANSWER: (31)
+
+𝐵1 = 4216 and 𝐵0 = 4316
+
+4216 − 4316 = −1 ≠ 1 (Incorrect) 
+Max memory = 4 GB = 232bytes 
+Word size = 2 bytes = 21bytes 
+D. 𝟎 × 𝟎𝟏𝟎𝟎 
+Word-addressable ⇒ addresses count words, not
+
+𝐵1 = 0116 and 𝐵0 = 0016
+
+0116 − 0016 = 1 (Correct)
+
+3. 
+ANSWER: - (A)
+
+● Total address lines = 16 → full range = 0000 to 
+FFFF 
+● From chip select logic (implied), higher bits are 
+fixed and lower bits vary 
+● So fixed upper bits → 1100 1xxx xxxx xxxx → 
+corresponds to C800–CFFF
+
+6. 
+ANSWER:- (C) 
+Total number of RAM chips 
+= Total size / 1 RAM size 
+= 256 K-bytes / (32k × 1) 
+Convert to bits: 
+256 K-bytes = 2⁸ × 2¹⁰ × 2³ bits 
+32k × 1 = 2⁵ × 2¹⁰ bits 
+So, Number of chips
+
+Hence, the correct range is C800 to CFFF.
+
+4. 
+ANSWER: (59)
+
+Memory = 1 GB 
+Chip = 256M × 4-bit 
+Rows = 214 
+Refresh time per row = 50 ns 
+Refresh period = 2 ms 
+Number of rows to refresh:
+
+214 = 16384 
+Total refresh time: 
+16384 × 50 ns = 819200 ns = 0.8192 ms 
+Total time available: 2 ms 
+Time left for read/write:
+
+2 − 0.8192 = 1.1808 ms 
+Percentage available:
+
+1.1808
+
+2 
+× 100 ≈ 59%
+
+Alternate Approach:
+
+Refresh period = 2 msec 
+Percentage of time spent in refresh operation 
+= 0.8192 / 2 = 40.96% 
+Percentage of time available for read/write 
+operation = 100 − 40.96
+
+= 59.04%
+
+bytes 
+Number of addressable units = 
+232/21 = 231words
+
+Address bits needed:
+
+log2(231) = 31
+
+= (2⁸ × 2¹⁰ × 2³) / (2⁵ × 2¹⁰) 
+= 2⁶ 
+= 64

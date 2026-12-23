@@ -1,0 +1,768 @@
+SUBJECT: ALGORITHMS
+CHAPTER: 5 GRAPH TECHNIQUES
+PAGE_RANGE: 136-143
+
+--- PAGE 136 ---
+GRAPH TECHNIQUES
+
+5 5
+
+GATE CSE – 2026 SET-1 MSQ (2-MARKS) 
+GATE CSE – 2026 SET-1 MSQ (2-MARKS)
+
+Q2. 
+An undirected, unweighted, simple graph 𝐺(𝑉, 𝐸) is 
+said to be 2 -colorable if there exists a function 𝑐: 𝑉 → 
+{0,1} such that for every (𝑢, 𝑣) ∈ 𝐸, 𝑐(𝑢) ≠ 𝑐(𝑣).
+
+Q1. 
+Consider the following pseudocode for depth-first 
+search (DFS) algorithm which takes a directed 
+graph 𝐺(𝑉,𝐸) as input, where 𝑑[𝑣] and 𝑓[𝑣] are the 
+discovery time and finishing time, respectively, of 
+the vertex 𝑣 ∈𝑉.
+
+Which of the following statements about 2-
+colorable graphs is/are true?
+
+𝐷𝐹𝑆(𝐺) :
+
+Explore ( 𝐺, 𝑣, 𝑡 ):
+
+unmark all 𝑣 ∈ 𝑉 
+𝑡 ← 0 
+for each 𝑣 ∈ 𝑉
+
+mark 𝑣 
+𝑡 ← 𝑡 + 1 
+𝑑[𝑣] ← 𝑡 
+for each (𝑣, 𝑤) ∈ 𝐸
+
+if 𝑣 is unmarked
+
+𝑡 ← Explore 
+(𝐺, 𝑣, 𝑡 )
+
+if 𝑤 is unmarked
+
+𝑡 ← Explore (𝐺, 𝑤, 𝑡) 
+end if 
+end for 
+𝑡 ← 𝑡 + 1 
+𝑓[𝑣] ← 𝑡
+
+end if 
+end for
+
+return 𝑡
+
+Suppose that the input directed graph 𝐺(𝑉,𝐸) is a 
+directed acyclic graph (DAG). For an edge 
+(𝑢,𝑣)∈𝐸, which of the following options will 
+NEVER be correct?
+
+Q3. 
+Consider the following algorithm someAlgo that 
+takes an undirected graph G as input. 
+someAlgo(G) : 
+1. Let v be any vertex in G. Run BFS on G starting 
+at v. Let u be a vertex in G at maximum distance 
+from v as given by the BFS.
+
+a) 
+𝑑[𝑢]<𝑑[𝑣]<𝑓[𝑣]<𝑓[𝑢] 
+b) 
+𝑑[𝑣]<𝑑[𝑢]<𝑓[𝑢]<𝑓[𝑣] 
+c) 
+𝑑[𝑣]<𝑓[𝑣]<𝑑[𝑢]<𝑓[𝑢] 
+d) 
+𝑑[𝑢]<𝑑[𝑣]<𝑓[𝑢]<𝑓[𝑣]
+
+a) 
+If 𝐺 is 2-colorable, then 𝐺 may contain cycles 
+of odd length 
+b) 
+If 𝐺 is 2-colorable, then 𝐺 may contain cycles 
+of even length 
+c) 
+An optimal algorithm for testing whether 𝐺 is 
+2-colorable runs in time Θ(|𝑉|+|𝐸|), if 𝐺 is 
+represented as an adjacency list 
+d) 
+An optimal algorithm for testing whether 𝐺 is 
+2-colorable runs in time Θ(|𝐸|log|𝑉|), if 𝐺 is 
+represented as an adjacency list.
+
+GATE CSE – 2025 SET-2 NAT (2-MARKS)
+
+2. Run BFS on G again with u as the starting vertex. 
+Let z be the vertex at maximum distance from u as 
+given by the BFS. 
+3. Output the distance between u and z in G.
+
+The output of someAlgo(T) for the tree shown in the 
+given figure is  
+. (Answer in integer)
+
+--- PAGE 137 ---
+GATE CSE – 2025 SET-2 MSQ (1-MARKS) 
+GATE CSE – 2023 NAT (2-MARKS)
+
+Q4. 
+Which of the following statements regarding 
+Breadth First Search (BFS) and Depth First Search 
+(DFS) on an undirected simple graph G is/are 
+TRUE?
+
+Q7. Let U = {1, 2, 3}. Let 2U denote the powerset of U.
+
+Consider an undirected graph G whose vertex set is 
+2U. For any A, B in 2U, (A, B) is an edge in G if and 
+only if (i) A != B, and (ii) either A ⊆⁡B or B ⊆⁡A. 
+For any vertex A in G, the set of all possible orderings 
+in which the vertices of G can be visited in a Breadth 
+First Search (BFS) starting from A is denoted by 
+B(A). 
+If Φ denotes the empty set, then the cardinality of 
+B(Φ) is   .
+
+a) 
+A DFS tree of G is a Shortest Path tree of 
+G. 
+b) 
+Every non-tree edge of G with respect to a 
+DFS tree is a forward/back edge. 
+c) 
+If (u, v) is a non-tree edge of G with respect 
+to a BFS tree, then the distances from the 
+source vertex s to u and v in the BFS tree 
+are within ±1 of each other. 
+d) 
+Both BFS and DFS can be used to find the 
+connected components of G.
+
+Q8. 
+Let 𝐺 = (𝑉, 𝐸) be an undirected unweighted 
+connected graph. The diameter of 𝐺 is defined as: 
+diam(G)=max{" the length of shortest path 
+between " u" and " v} 
+Let 𝑀 be the adjacency matrix of 𝐺. Define graph 
+𝐺2 on the same set of vertices with adjacency 
+matrix 𝑁, where 
+v. Suppose T is also a breadth first search (BFS) 
+𝑁 
+1 
+if 𝑀𝑖𝑗 > 0 or 𝑃𝑖𝑗 > 0 
+tree in G, rooted at v. Which of the following 
+statements is/are TRUE for every such graph G and
+
+GATE CSE – 2024 SET-1 MCQ (2-MARKS)
+
+Q5. 
+Let G be a directed graph and T a depth first search 
+(DFS) spanning tree in G that is rooted at a vertex
+
+tree T?
+
+a) ⌈⁡diam (G) / 2⌉ < diam (G 2 ) < diam(G) 
+b) diam(G 2 ) = diam(G) 
+c) diam(G) = diam(G 2 ) <= 2 diam(G) 
+d) diam(G 2 ) <= ⌈⁡diam (G) / 2 ⌉
+
+a) 
+The only edges in G are the edges in T 
+b) 
+There are no cross-edges in G with 
+respect to the tree T 
+c) 
+There are no back-edges in G with 
+respect to the tree T 
+d) 
+There are no forward-edges in G with 
+respect to the tree T
+
+Q9. 
+Match Let G be a simple undirected graph. Let TD be 
+a depth first search tree of G. Let TB be a breadth 
+first search tree of G. Consider the following 
+statements. 
+(I) No edge of G is a cross edge with respect to TD. 
+(A cross edge in G is between two nodes neither of 
+which is an ancestor of the other in TD.) 
+(II) For every edge (u,v) of G, if u is at depth i and v 
+is at depth j in TB, then |i - j| = 1. 
+Which of the statements above must necessarily be 
+true? 
+a) 
+I only 
+b) 
+II only 
+c) 
+Both I and II 
+d) 
+Neither I nor II
+
+GATE CSE – 2024 SET-1 NAT (2-MARKS)
+
+Q6. 
+The number of edges present in the forest 
+generated by the DFS traversal of an undirected 
+graph G with 100 vertices is 40. The number of 
+connected components in G is
+
+GATE CSE – 2021 SET-1 MCQ (2-MARKS)
+
+𝑖𝑗 = {0 
+where 𝑃 = 𝑀2.
+
+otherwise
+
+Which one of the following statements is true?
+
+GATE CSE – 2018 MCQ (2-MARKS)
+
+--- PAGE 138 ---
+GATE CSE – 2016 SET-2 NAT (2-MARKS) 
+GATE IT – 2008 MCQ (2-MARKS)
+
+Q10. Breadth First Search (BFS) is started on a binary
+
+Q14. Consider the following sequence of nodes for the
+
+tree beginning from the root vertex. There is a 
+vertex t at a distance four from the root. If t is the 
+n-th vertex in this BFS traversal, then the 
+maximum possible value of n is  .
+
+GATE CSE – 2016 SET-2 MCQ (2-MARKS)
+
+Q11. In an adjacency list representation of an
+
+undirected simple graph G = (V,E), each edge 
+(u,v) has two adjacency list entries: [v] in the 
+adjacency list of u, and [u] in the adjacency list of 
+v. These are called twins of each other. A twin 
+pointer is a pointer from an adjacency list entry to 
+its twin. If |E|=m and |V|=n, and the memory size 
+is not a constraint, what is the Time Complexity 
+of the most efficient algorithm to set the twin 
+pointer in each entry in each adjacency list?
+
+a) 
+θ (n2) 
+b) 
+θ (n+m) 
+c) 
+θ (m2) 
+d) 
+θ (n4)
+
+GATE CSE – 2015 SET-1 MCQ (1-MARKS)
+
+Q12. Let G= (V,E) be a simple undirected graph, and s
+
+be a particular vertex in it called the source. For x 
+∈ V, let d (x) denote the shortest distance in G 
+from s to x. A breadth first search (BFS) is 
+performed starting at s. Let T be the resultant BFS 
+tree. If (u, v) is an edge of G that is not in T, then 
+which one of the following CANNOT be the 
+value of d (u) - d (v)? 
+a) 
+-1 
+b) 0 
+c) 
+1 
+d) 2
+
+Q15. A depth-first search is performed on a directed
+
+GATE CSE – 2014 SET-3 NAT (1-MARKS)
+
+Q13. Suppose depth first search is executed on the graph
+
+below starting at some unknown vertex. Assume 
+that a recursive call to visit a vertex is made only 
+after first checking that the vertex has not been 
+visited earlier. Then the maximum possible 
+recursion depth (including the initial call) is  
+.
+
+undirected graph given below: 
+1.a b e f d g c 
+2.a b e f c g d 
+3.a d g e b c f 
+4.a d b c g e f 
+A Depth First Search (DFS) is started at node a. The 
+nodes are listed in the order they are first visited. 
+Which of the above is/are possible output(s)?
+
+a) 
+1 and 3 only 
+b) 
+2 and 3 only 
+c) 
+2,3 and 4 only 
+d) 
+1,2 and 3 only
+
+GATE IT – 2007 MCQ (1-MARKS)
+
+acyclic graph. Let d[u] denote the time at which 
+vertex u is visited for the first time and f[u] the time 
+at which the DFS call to the vertex u terminates. 
+Which of the following statements is always TRUE 
+for all edges (u, v) in the graph ?
+
+a) d[u] < d[v] 
+b) d[u] < f[v] 
+c) f[u] < f[v] 
+d) f[u] > f[v]
+
+--- PAGE 139 ---
+GATE CSE – 2007 MCQ (1-MARKS) 
+GATE CSE – 2006 MCQ (1-MARKS)
+
+Q18. 
+Let T be a depth first search tree in a undirected 
+graph G. Vertices u and v are leaves of this tree T. 
+The degrees of both u and v in G are at least 2. 
+Which one of the following statements is true?
+
+Q16. Consider the DAG with V = {1,2,3,4,5,6}, shown
+
+below
+
+Which of the following is NOT a topological 
+ordering?
+
+all its neighbours in G
+
+a) 
+1 2 3 4 5 6 
+b) 
+1 3 2 4 5 6 
+c) 
+1 3 2 4 6 5 
+d) 
+3 2 4 1 6 5
+
+GATE IT – 2006 MCQ (1-MARKS)
+
+ANSWER KEY
+
+Q17. Consider the depth-first-search of an undirected
+
+graph with 3 vertices P, Q, and R. Let discovery 
+time d(u) represent the time instant when the 
+vertex u is first visited, and finish time f(u) 
+represent the time instant when the vertex u is last 
+visited. Given that 
+d(P)=5 units f(P)=12 units 
+d(Q)=6 units f(Q)=10 units 
+d(R)=14 unitf(R)=18 units 
+Which one of the following statements is TRUE 
+about the graph?
+
+a) 
+There is only one connected component 
+b) 
+   There are two connected components, and    
+    P and R are connected 
+c) 
+There are two connected components, and Q 
+and R are connected 
+d) 
+There are two connected components, and P 
+and Q are connected
+
+a) 
+There must exist a vertex w adjacent to both u 
+and v in G 
+b) There must exist a vertex w whose removal
+
+disconnects u and v in G 
+c) 
+There must be exist a cycle in G containing u 
+and v 
+d) There must exist a cycle in G containing u and
+
+1.(b,d) 
+2.(b,c) 
+3.(6)
+
+4.(b,c,d) 
+5.(d) 
+6.(60)
+
+7.(5040) 
+8.(d) 
+9.(a)
+
+10.(31) 
+11.(b) 
+12.(d)
+
+13.(19) 
+14.(b) 
+15.(d)
+
+16.(d) 
+17.(d) 
+18.(d)
+
+--- PAGE 140 ---
+HINTS & SOLUTIONS 
+1. 
+Answer : B,D 
+A. This means:
+
+v is discovered after u 
+v finishes before u 
+So v is inside u’s DFS subtree. 
+This corresponds to a tree edge or forward 
+edge. 
+B. This means:
+
+The problem does not require log factor. 
+Linear time is sufficient and optimal. 
+So (D) is FALSE.
+
+u is discovered after v 
+u finishes before v 
+So u is inside v’s DFS subtree.If edge (u, v) 
+exists, then it is a back edge (from 
+descendant to ancestor).Back edges create 
+cycles. 
+Since graph is a DAG → back edges cannot 
+exist. 
+C. v finishes before u is discovered.
+
+3. 
+Answer : 6 
+The someAlgo (G) is simply calculating the 
+diameter of the tree. 
+"Diameter of a graph is the longest of all the 
+shortest paths between any two vertices"
+
+This is a cross edge. 
+Cross edges are allowed in DAG. 
+D. This 
+represents 
+interlapping 
+intervals. 
+According to the Parenthesis Theorem of 
+DFS, for any two vertices u and v, their 
+discovery/finishing intervals [d[u], f[u]] and 
+[d[v], f[v]] must either be entirely disjoint or 
+one must be entirely contained within the 
+other. 
+Intervals can never overlap in the manner 
+shown in Option (D) in any graph, whether it 
+is a DAG or not.
+
+4. 
+Answer : B,C,D 
+A. False: A DFS tree does not necessarily represent 
+the shortest paths from the source vertex. DFS 
+explores as far as possible along each branch before 
+backtracking, which means it does not guarantee the 
+shortest path in terms of the number of edges. 
+B. True: In an undirected graph, every non-tree edge 
+with respect to a DFS tree is either a back edge or a 
+forward edge because in an undirected graph, there 
+are no cross edges in the context of DFS. 
+C. True: In a BFS tree, the levels of the vertices 
+represent their distances from the source vertex. If 
+(u,v) is a non-tree edge, then u and v must be at the 
+same level or at levels that differ by one because 
+BFS explores all vertices at the current level before 
+moving to the next level. 
+D. True: Both BFS and DFS can traverse the graph 
+and identify all vertices in a connected component. 
+By repeating the traversal for unvisited vertices, 
+both algorithms can find all connected components 
+of the graph.
+
+2. 
+Answer : B,C 
+A graph is 2-colorable if and only if it is 
+bipartite. 
+Key fact:
+
+A graph is bipartite ⇔ it contains no odd-length 
+cycles. 
+Only an even length cycle is allowed. 
+We can test bipartiteness using:
+
+ 
+BFS, or 
+ 
+DFS 
+During traversal, assign alternate colors level by 
+level.
+
+If we ever find an edge connecting two same-
+colored vertices → not bipartite. 
+Time complexity using adjacency list:
+
+ 
+Each vertex visited once → O(|V|)
+
+ 
+Each edge checked once → O(|E|) 
+Total time: 
+Θ(|V| + |E|) 
+This is optimal because we must examine all 
+vertices and edges.
+
+So (C) is TRUE. 
+(D) An optimal algorithm runs in Θ(|E| log |V|) 
+False. 
+No sorting or priority queue is needed.
+
+--- PAGE 141 ---
+5. 
+Answer : (D) If a tree T is both a depth first 
+search (DFS) and breadth first search (BFS) 
+spanning tree rooted at the same vertex in a 
+directed graph G, then: 
+• In a BFS tree, all nodes at depth d+1 are 
+discovered from nodes at depth d, which means 
+there can't be edges from a node to any 
+descendant beyond the next level. 
+• In DFS, a forward edge goes from a node to a 
+descendant that is not its child. 
+• If T satisfies both DFS and BFS properties, 
+forward edges cannot exist since any descendant 
+in DFS is either a child (covered in BFS) or 
+unreachable (in which case, not a forward edge). 
+• Back-edges and cross-edges may still exist, 
+depending on the structure of G. 
+Hence, the only universally true statement is: 
+There are no forward-edges in G with respect to 
+the tree T.
+
+8. 
+Answer : (D)
+
+We have the following adj. matrix for this
+
+6. 
+Answer : 60 
+• Number of vertices, n = 100 
+• Number of edges in DFS forest, E = 40 
+• For a graph, E = n − (number of connected 
+components) 
+• Let the number of connected components = c 
+• Therefore, c = n − E = 100 − 40 = 60 
+Hence, the graph has 60 connected components.
+
+9. 
+Answer : A 
+Statement (I) is TRUE: 
+In an undirected graph, DFS tree edges can only be 
+tree edges or back edges. A back edge connects a 
+node to one of its ancestors. Cross edges (edges 
+between nodes where neither is an ancestor of the 
+other) are impossible in an undirected DFS 
+because if there were an edge between two such 
+nodes, the DFS would have traversed that edge to 
+visit the other node before finishing the current 
+branch. 
+Statement (II) is FALSE: 
+In a BFS tree of an undirected graph, an edge (u, 
+v) can exist between nodes at the same level 
+(depth) or between nodes at adjacent levels. 
+ 
+If u is at depth i and v is at depth j, it is possible 
+that |i - j| = 0 (they are on the same level). 
+ 
+The property for BFS is |i - j| <= 1, not strictly 
+equal to 1. 
+10. 
+Answer : 31 
+No of nodes at level 0(root) of tree ⇒ 1
+
+7. 
+Answer : 5040 
+Given that U = {1,2,3} → |U| = 3 → Vertex set 
+= {∅,{1},{2},{3},{1,2},{1,3},{2,3},{1,2,3}} 
+and cardinality is 8.
+
+There is an edge between A and B vertices iff 
+either of vertex set is proper subset to other 
+vertex.
+
+As we know ∅ is proper subset to every other set 
+in the vertex set except itself. 
+That implies, ∅⁡is connected with 7 vertices 
+directly, these 7 vertices can be visited in any 
+order in BFS.
+
+Therefore No.of BFS orders = 7! = 120x6x7 = 
+5040.
+
+0 1 
+0 
+𝑀 = [1 0 1]
+
+0 1 
+0 
+1 0 
+1 
+𝑀2 = [0 2 0]
+
+1 0 
+1 
+P = M2 
+By looking at this we can say that we have Diameter 
+(G2)=1. We have Diameter(G)=2. Now by looking 
+at these values we can eliminate options A, B, C and 
+option D is satisfied only.
+
+No of nodes at level 1 of tree ⇒⁡2
+
+No of nodes at level 2 of tree ⇒4
+
+No of nodes at level 3 of tree ⇒8
+
+No of nodes at level 4 of tree ⇒16
+
+Last node in level 4th is the node we are looking 
+for ⇒⁡1+2+4+8+16⇒31
+
+--- PAGE 142 ---
+11    Answer : B 
+We can take extra array of size V² as memory is 
+not a constraint. 
+Do the BFS traversal and for each edge u - v in 
+advance list in graph store the v node address in 
+a[i][j]. 
+For e.g., if we find 1 -> 2 as an edge, then store 
+node 2 node address in location a[i][j]. 
+Now once we have stored all the edge (u - v) 
+addresses, then do BFS again. 
+Now when we encounter 1 -> 2, then goto 
+a[2][1] which is having twin address and set this 
+twin pointer for node 2 in list 1. 
+Do for all edges similarly.
+
+15. 
+Answer : D
+
+A. d[u]<d[v], Counter Example ⟹ Well if we 
+directly start DFS on V first, then I call DFS on X 
+which visits U. 
+B. d[u]<f[v], Counter example ⟹ Same as A 
+C. f[u]<f[v], Counter example ⟹ Same as A again 
+So, answer is D.
+
+12. 
+Answer (D) 
+The given graph is undirected, so an edge (u, v) 
+also means (v, u) is also an edge. Since a shorter 
+path can always be obtained by using edge (u, v) 
+or (v, u), the difference between d(u) and d(v) 
+cannot be more than 1.
+
+16. 
+Answer : D 
+Go with vertex with indegree 0. Remove the vertex 
+with all edges going from it. Repeat the procedure. 
+We see that 3 cannot come at first because indegree 
+is not 0. So, D is the answer here. 
+ALL other options are in Topological order. 
+Only 1 and 4 order matter for this question.
+
+17. 
+Answer : D
+
+13. 
+Answer:(19)
+
+Total 21 nodes are there. 22 nodes require back 
+track here in this question.
+
+So, max recursion depth is 21−2=19 
+(Do DFSDFS from extreme ends such that max 
+recursion depth will occur. i.e., take leftmost top 
+node as initial node for DFSDFS as shown in 
+below image)
+
+14. 
+Answer : B 
+Answer: B After f is visited, c or g should be 
+visited next. So, the traversal is incorrect. After c 
+is visited, e or f should be visited next. So, the 
+traversal is incorrect. 2 and 3 are correct.
+
+After knowing the statement of Parenthesis 
+Theorem, the solution is straightforward. 
+Given that discovery time and finish time of the 
+vertices are as follows: 
+P = [5, 12] 
+Q= [6, 10] 
+R= [14, 18] 
+Here, 
+the interval of Q is contained entirely within the 
+interval of P
+
+⇒ Q is a descendant of P in a DFS tree (i.e. P and 
+Q belong to the same DFS tree) 
+Again, 
+the interval of R and P are entirely disjoint
+
+⇒ Neither R nor P is a descendant of the other 
+⇒ R and P are in different DFS trees (i.e. R and P 
+belong to different DFS trees) 
+Hence, option D is correct. (Refer the image 
+attached) 
+Further, all other similar questions can also be 
+easily solved with this Theorem.
+
+--- PAGE 143 ---
+18. 
+Answer : D 
+DFS Tree Property (Undirected Graph): 
+In an undirected graph, every edge (x, y) of the 
+graph G that is not in the DFS tree T must be a 
+back edge. This means x must be an ancestor of 
+y, or vice versa. There are no cross edges. 
+2. Analyzing the Leaves: 
+ 
+Vertices u and v are leaves in the DFS tree T. 
+ 
+By definition, a leaf has no children in the tree. 
+ 
+Since the degree of u in G is >= 2, and it only 
+has one edge in the tree (connecting it to its 
+parent), its other edge(s) in G must be back 
+edges. 
+ 
+These back edges must connect uto one of its 
+ancestors in the tree. 
+In a DFS tree, u and v are in different branches or 
+different positions. Since they are both leaves, there 
+is a Least Common Ancestor (LCA) of u and v, 
+let's call it w. 
+ 
+Every path in G from u to v must pass through 
+an ancestor that is common to both. 
+ 
+In a structure like this, the parent of a leaf or a 
+common ancestor on the path to the root often 
+acts as an articulation point for those specific 
+leaves. Specifically, in any path from u to v, you 
+must go "up" the tree from u via its ancestors 
+and "down" to v 
+ 
+A: u and v could be in completely different 
+branches with no shared neighbors. 
+ 
+C: There is no guarantee that u and v lie on the 
+same cycle; they could be part of two separate 
+cycles that only meet at an ancestor. 
+ 
+D: A vertex and all its neighbors don't 
+necessarily have to form a single cycle.

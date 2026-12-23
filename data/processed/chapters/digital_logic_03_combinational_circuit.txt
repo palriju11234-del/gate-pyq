@@ -1,0 +1,1135 @@
+SUBJECT: DIGITAL LOGIC
+CHAPTER: 3 COMBINATIONAL CIRCUIT
+PAGE_RANGE: 174-183
+
+--- PAGE 174 ---
+COMBINATIONAL CIRCUIT 
+3
+
+Q3. A Boolean digital circuit is composed using two 4-
+
+Q1.  Consider the digital circuit shown below with two
+
+GATE CSE – 2026 SET-2 NAT (2-MARKS)
+
+input lines A and B, two select lines S0 and S1, and 
+an output line Y. The blocks Q and M represent an 
+active-high 2:4 decoder and a 4-to-1 multiplexer, 
+respectively. 
+Out 
+of 
+16 
+possible 
+input 
+combinations, the number of combinations that 
+produce Y = 1 is __________. (Answer in integer).
+
+Q2. Consider the following logic circuit diagram.
+
+GATE CSE – 2025 SET-2 MSQ (2-MARKS)
+
+Which one of the following set of values of (X0, X1, 
+X2, X3, X4, X5, X6, X7) will realise the Boolean 
+function A'+ A'⋅C' + A⋅ B'⋅C?
+
+(a) 
+(1, 1, 0, 0, 1, 1, 1, 0) 
+(b) 
+(1, 1, 0, 0, 1, 1, 0, 1) 
+(c) 
+(1, 1, 0, 1, 1, 1, 0, 0) 
+(d) 
+(0, 0, 1, 1, 0, 1, 1, 1) 
+ 
+ 
+ 
+ 
+Q4. Consider a digital display system (DDS) shown in the
+
+Which is/are the CORRECT option(s) for the output
+
+function F?  
+ 
+(a) 
+(XY)' 
+(b) 
+X' + Y' + XY' 
+(c) 
+(XY)' + X' + XY' 
+(d) 
+X + Y'
+
+GATE CSE – 2023 MCQ (2-MARKS)
+
+input multiplexers (M1 and M2) and one 2-input 
+multiplexer (M3) as shown in the figure. X0-X7 are 
+the inputs of the multiplexers M1 and M2 and could 
+be connected to either 0 or 1. The select lines of the 
+multiplexers are connected to Boolean variables A, B 
+and C as shown.
+
+GATE CSE – 2022 MCQ (2-MARKS)
+
+figure that displays the contents of register X. A 16-
+bit code word is used to load a word in X, either from 
+S or from R. S is a 1024-word memory segment and 
+R is a 32-word register file. Based on the value of 
+mode bit M, T selects an input word to load in X. P 
+and Q interface with the corresponding bits in the 
+code word to choose the addressed word. Which one 
+of the following represents the functionality of P, Q, 
+and T?
+
+--- PAGE 175 ---
+(d) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Q6. If there are m input lines and n output lines for a
+
+(a) 
+P is 10:1 multiplexer;Q is 5: 1 multiplexer;  
+T is 2: 1 multiplexer   
+ 
+(b) 
+P is 10: 210 decoder; Q is 5: 25 decoder;T is 
+2: 1 encoder   
+ 
+(c) 
+P is 10:210 decoder; Q is 5: 25 decoder; T is 
+2: 1 multiplexer   
+ 
+(d) 
+P is 1: 10 de-multiplexers; Q is 1: 5 de-
+multiplexers; T is 2: 1 multiplexer 
+ 
+ 
+ 
+ 
+Q5. Which one of the following circuits implements the
+
+decoder that is used to uniquely address a byte 
+addressable 1 KB RAM, then the minimum value of 
+m + n is ____. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Q7. A multiplexer is placed between a group of 32
+
+GATE CSE – 2021 SET-2 MCQ (1-MARKS)
+
+Boolean function given below? f (x, y, z) = m0 + 
+m1 + m3 + m4 + m5 + m6, where mi is the ith min-
+term. 
+ 
+(a)
+
+registers and an accumulator to regulate data 
+movement such that at any given point in time the 
+content of only one register will move to the 
+accumulator. The minimum number of select lines 
+needed for the multiplexer is _____.  
+ 
+ 
+ 
+ 
+ 
+Q8. Consider an eight-bit ripple-carry adder for
+
+computing the sum of A and B, where A and B are 
+integers represented in 2’s complement form. If the 
+decimal value of A is one, the decimal value of B that 
+leads to the longest latency for the sum to stabilize is 
+______. 
+ 
+ 
+ 
+ 
+ 
+Q9.  Consider a carry look ahead adder for adding two n-
+
+(b)
+
+bit integers, built using gates of fan-in at most two. 
+The time to perform addition using this adder is: 
+ 
+ 
+(a) 
+Θ(1)                                                          
+ 
+(b) 
+Θ(log(n)) 
+ 
+(c) 
+Θ(√n) 
+ 
+(d) 
+Θ(n)
+
+(c)
+
+GATE CSE – 2020 NAT (2-MARKS)
+
+GATE CSE – 2020 NAT (1-MARKS)
+
+GATE CSE – 2016 SET-2 NAT (1-MARKS)
+
+GATE CSE – 2016 SET-1 MCQ (1-MARKS)
+
+--- PAGE 176 ---
+Q10. A half adder is implemented with XOR and AND
+
+(a) 
+Full adder 
+(b) 
+Priority encoder 
+(c) 
+Multiplexer 
+(d) 
+Flip-flop 
+ 
+ 
+ 
+ 
+ 
+Q13. In the following truth table, V = 1 if and only if the
+
+GATE CSE – 2015 SET-2 NAT (1-MARKS)
+
+gates. A full adder is implemented with two half 
+adders and one OR gate. The propagation delay of 
+an XOR gate is twice that of an AND/OR gate. The 
+propagation delay of an AND/OR gate is 1.2 
+microseconds. A 4-bit ripple-carry binary adder is 
+implemented by using four full adders. The total 
+propagation time of this 4-bit binary adder in 
+microseconds is ______. 
+ 
+ 
+ 
+ 
+ 
+Q11. Consider the 4-to-1 multiplexer with two select
+
+input is valid. In the following truth table,    V = 1 if 
+and only if the input is valid. 
+ 
+ 
+ 
+Inputs
+
+GATE CSE – 2014 SET-1 MCQ (2-MARKS)
+
+lines 𝑆1 and 𝑆0 given below
+
+Output
+
+1 
+1 
+1 
+ 
+ 
+What function does the truth table represent?   
+ 
+ 
+(a) 
+Priority encoder  
+(b) 
+Decoder 
+(c) 
+Multiplexer 
+(d) 
+Demultiplexer 
+ 
+ 
+ 
+ 
+Q14. The amount of ROM needed to implement a 4 bit
+
+The minimal sum of products form of the output X 
+is  
+ 
+(a) 
+P‾Q + QR‾ + PQ‾R 
+(b) 
+P‾Q + P‾QR‾ + PQR‾ + PQ‾R 
+(c) 
+PQR + P‾QR‾ + QR‾ + PQ‾R 
+(d) 
+PQR 
+ 
+ 
+ 
+ 
+ 
+Q12. Consider the following combinational function
+
+GATE CSE – 2014 SET-3 MCQ (1-MARKS)
+
+multiplier is? 
+ 
+ 
+(a) 
+64 bits 
+(b) 
+128 bits 
+(c) 
+1 Kbits 
+(d) 
+2 Kbits
+
+block involving four Boolean variables x, y, a, b 
+where x, a, b are inputs and y is the output.    
+ 
+f(x,y,a,b) 
+ 
+{ 
+     
+if(x is 1)y =a; 
+     
+else y=b; 
+ 
+} 
+ 
+Which one of the following digital logic blocks is 
+the most suitable for implementing this function?
+
+GATE CSE – 2013 MCQ (1-MARKS)
+
+𝐷0 
+𝐷1 
+𝐷2 
+𝐷3 
+0 
+0 
+0 
+0 
+1 
+0 
+0 
+0
+
+𝐱 
+1 
+0 
+0 
+𝐱 
+𝐱 
+1 
+0
+
+𝐱 
+𝐱 
+𝐱 
+1
+
+𝑋0 
+𝑋1 
+𝑉
+
+x 
+x 
+0
+
+0 
+0 
+1
+
+0 
+1 
+1
+
+1 
+0 
+1
+
+GATE CSE – 2012 MCQ (1-MARKS)
+
+--- PAGE 177 ---
+Q15.  The Boolean expression of the output of the
+
+Q18. In a look-ahead carry generator, the carry generates
+
+GATE CSE – 2010 MCQ (1-MARKS)
+
+multiplexer shown below is
+
+function Gi and the carry propagate function Pi for 
+inputs Ai and Bi are given by: 
+ 
+Pi = Ai ⊕ Bi and Gi = AiBi 
+ 
+The expressions for the sum bit Si and the carry bit 
+Ci+1 of the look ahead carry adder are given by: 
+ 
+Si = Pi ⊕ Ci and Ci+1 = Gi + PiCi, where C0 is the input 
+carry. 
+ 
+Consider a two-level logic implementation of the 
+look-ahead carry generator. Assume that all Pi are 
+available for the carry generator circuit and that the 
+AND and OR gates can have any number of inputs. 
+The number of AND gates and OR gates needed to 
+implement the look-ahead carry generator for a 4-bit 
+adder with S3, S2, S1, S0 and C4 as its outputs are 
+respectively: 
+ 
+ 
+ 
+(a) 
+6,3  
+ 
+ 
+ 
+ 
+(b) 
+10,4   
+ 
+(c) 
+6,4  
+ 
+ 
+ 
+ 
+(d) 
+10,5 
+ 
+ 
+ 
+ 
+Q19. Consider the circuit below. Which one of the
+
+(a) 
+(𝑃 ⊕ 𝑄 ⊕ 𝑅)̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅   
+ 
+(b) 
+𝑃 ⊕ 𝑄 ⊕ 𝑅   
+ 
+(c) 
+𝑃 + 𝑄̅ + 𝑅   
+ 
+(d) 
+(𝑃 + 𝑄 + 𝑅)̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅ 
+ 
+ 
+ 
+ 
+ 
+Q16.  Which one of the following adders reduces carry
+
+GATE CSE – 2009 MCQ (1-MARKS)
+
+propagation delay by generating carries in 
+advance?  
+ 
+ 
+ 
+ 
+(a) 
+Ripple Carry Adder 
+(b) 
+Carry Lookahead Adder 
+(c) 
+Serial Adder 
+(d) 
+Half Adder 
+ 
+ 
+ 
+ 
+Q17. The line in the following figure is permanently
+
+following options correctly represents f(x,y,z)
+
+GATE CSE – 2007 MCQ (1-MARKS)
+
+connected to the ground.
+
+(a) 
+xz̅ + xy + y̅z   
+ 
+(b) 
+xz̅ + xy +y̅z̅ 
+ 
+(c) 
+xz + xy + y̅z̅  
+ 
+(d)  
+xz + xȳ + y̅z   
+ 
+ 
+ 
+ 
+ 
+Q20. The majority function is a Boolean function
+
+Which of the following inputs (X1 X2 X3 X4) 
+will detect the fault?
+
+(a) 
+0000   
+(b) 
+0111 
+(c) 
+1111   
+(d) 
+None of these
+
+GATE CSE – 2007 MCQ (1-MARKS)
+
+GATE CSE – 2006 MCQ (1-MARKS)
+
+GATE CSE – 2006 MCQ (1-MARKS)
+
+f(x,y,z)that takes the value 1 whenever a majority of 
+the variables x, y, z are 1. In the circuit diagram for
+
+--- PAGE 178 ---
+the majority function shown below, the logic gates 
+for the boxes  labeled P and Q are, respectively.
+
+HINTS & SOLUTIONS 
+ 
+1. 
+ Answer:(6)  
+Solution: 
+Block Q is an active-high 2:4 decoder with inputs A, 
+B. Hence its outputs are: 
+[D0 = A'B’, D1 = A'B, D2 = AB', D3 = AB] 
+These outputs are connected to the 4:1 multiplexer 
+(M) as follows: 
+ 
+Input 0 → D0 
+ 
+Input 1 → 0 
+ 
+Input 2 → 1 
+ 
+Input 3 → D3 
+The select lines of the multiplexer are S1 S0. 
+Case 1: (S1S0 = 00) 
+MUX selects input 0 
+[Y = D0 = A'B'] 
+This becomes 1 only when 
+[A=0,; B=0] Number of combinations = 1 
+Case 2: (S1S0 = 01) 
+MUX selects input 1 
+[Y = 0] 
+Output is always 0 
+Number of combinations = 0 
+Case 3: (S1S0 = 10) 
+MUX selects input 2 
+[Y = 1] 
+Output is always 1 
+Possible values of (A,B): 
+[00,01,10,11] 
+Number of combinations = 4 
+Case 4: (S1S0 = 11) 
+MUX selects input 3 
+[Y = D3 = AB] 
+This becomes 1 only when 
+[A=1,; B=1] 
+Number of combinations = 1 
+Total combinations producing (Y=1) [1 + 0 + 4 + 1 = 
+6] 
+ 
+2. 
+Answer : (A,B,C) 
+Solution: 
+Using diagram, we can say 
+F = (XY)' + X' + XY' 
+here Apply Demorgan's law on (XY)' = X' + Y' 
+F= X' + Y' + X' + XY' 
+ X' + Y' + XY'  
+  𝑋′ + 𝑌′ + 𝑋𝑌′→ simplifies to 𝑋′ + 𝑌′ 
+ (𝑋𝑌)′+𝑋′+𝑋𝑌′→ same expression   
+  𝑋+ 𝑌′(incorrect)
+
+(a) 
+XOR, AND   
+ 
+(b) 
+XOR, XOR   
+ 
+(c) 
+OR, OR   
+ 
+(d) 
+OR, AND 
+ 
+ 
+ 
+ 
+ 
+Q21. Given two three-bit numbers a2 a1 a0 and b2 b1 b0
+
+GATE CSE – 2006 MCQ (1-MARKS)
+
+and c the carry in, the function that represents the 
+carry generate function when these two numbers 
+are added is:  
+ 
+ 
+(a) 
+a2b2 + a2a1b1 + a2a1a0b0 + a2a0b1b0 + a1b2b1 + 
+a1a0b2b0 + a0b2b1b0 
+ 
+(b) 
+a2b2 + a2b1b0 + a2a1b1b0 + a1a0b2b1 + a1a0b2 + 
+a1a0b2b0 + a2a0b1b0 
+ 
+(c) 
+a2 + b2 + (a2 ⊕ b2) (a1 + b1 + (a1 ⊕ b1)(a0 + b0)) 
+ 
+(d) 
+a2b2 + a̅2a1b1 + a̅2a1a0b0 + a̅2a0b1b0 + a1b2b1 + 
+a̅1a0b2b0 + a0b2b1b0
+
+ANSWER KEY
+
+𝟏. (𝟔) 
+𝟐. (𝐚, 𝐛, 𝐜) 
+𝟑. (𝐜)
+
+𝟒. (𝐜) 
+𝟓. (𝐚) 
+𝟔. (𝟏𝟎𝟑𝟒)
+
+𝟕. (𝟓) 
+𝟖. (−𝟏) 
+𝟗. (𝐛)
+
+𝟏𝟎. (𝟏𝟐) 
+𝟏𝟏. (𝐚) 
+𝟏𝟐. (𝐜)
+
+𝟏𝟑. (𝐚) 
+𝟏𝟒(𝐝) 
+𝟏𝟓. (𝐛)
+
+𝟏𝟔. (𝐛) 
+𝟏𝟕. (𝐝) 
+𝟏𝟖. (𝐛)
+
+𝟏𝟗. (𝐚) 
+𝟐𝟎. (𝐝) 
+𝟐𝟏. (𝐚)
+
+--- PAGE 179 ---
+Using 4×1 MUX with select lines: 
+S1 = y, S0 = z 
+Evaluate inputs: 
+yz = 00 → m0, m4 → both present → I0 = 1   
+yz = 01 → m1, m5 → both present → I1 = 1   
+yz = 10 → m2 (0), m6 (1) → depends on x → I2 = x   
+yz = 11 → m3 (1), m7 (0) → depends on x' → I3 = x' 
+Final inputs: 
+[I0, I1, I2, I3] = [1, 1, x, x'] 
+ 
+6. 
+Answer : 1034 
+Solution:  
+The size of the decoder required is 10 x 210  
+i.e 10 X 1024. 
+Each output line of the decoder is connected to one of 
+the 1K(= 1024) rows of RAM. 
+Each row stores 1 Byte. 
+m=10 and n=1024 
+m + n = 1034. 
+ 
+7. 
+Answer : 5 
+Solution: 
+There are 32 registers in all. At any given time, just 
+one register must be selected. A 25x1 Multiplexer 
+with 5 select lines selects one of the 32(= 25 )registers 
+at a time depending on the selection input. The 
+content of the selected register will be sent to the 
+Accumulator through the output line. 
+ 
+8. 
+Answer :  -1 
+Solution: 
+Given A = 1 In decimal form, 
+In 2's complement form, binary representation 
+of A in binary form = 00000001. 
+In case of ripple carry adder, for sum we need 2 
+XOR gates. 
+For the longest latency, we must have Cin = 1 
+at every stage of the ripple carry adder.
+
+3. 
+Answer : (C) 
+Solution: 
+f = A̅ + A̅C̅ + AB̅C 
+Since, final output is given by a 2 × 1 MUX i.e. 
+M3, so we have to write 
+f as  f = B̅(.) + B(.) 
+f = A̅(1 + C̅) + AB̅C 
+f = A̅ + AB̅C 
+f = A̅(B + B̅)(C + C̅) + AB̅C 
+f = A̅BC + A̅BC̅ + A̅B̅C + A̅B̅C̅ + B̅AC 
+f = B̅(A̅C + A̅C̅ + AC) + B(A̅C + A̅C̅) 
+Now, our job is completed to write f as  f = B̅(.) + 
+B(.) 
+Now, for (A̅C + A̅C̅ + AC) we have to go upper 
+left side MUX i.e. M1 and we get: 
+1) A̅C i.e. S̅1S0 i.e. X1 = 1   
+2) A̅C̅ i.e. S̅1S̅0 i.e. X0 = 1   
+3) AC i.e. S1S0 i.e. X3 = 1   
+Now, from left below MUX i.e. M2, we get: 
+4) A̅C i.e. S̅1S0 i.e. X5 = 1   
+5) A̅C̅ i.e. S̅1S̅0 i.e. X4 = 1    
+Hence, X0 = X1 = X3 = X4 = X5 = 1 and X2 = 
+X6 = X7 = 0 
+So, order is: 11011100 
+Therefore, (C) 
+ 
+4. 
+Answer : (C) 
+Solution: 
+Given: 
+S = 1024 words (210) → needs 10-bit address → 
+use 10 → 210 decoder (P) 
+R = 32 words   → needs 5-bit address  → use 5 → 
+25 decoder (Q) 
+M selects between S and R → use 2:1 multiplexer 
+(T) 
+Final: 
+P = 10 : 210 decoder 
+Q = 5 : 25 decoder 
+T = 2 : 1 multiplexer 
+ 
+5. 
+Answer:(A) 
+ 
+ Solution :
+
+Given: 
+f(x,y,z) = Σm(0,1,3,4,5,6)
+
+Here, we have to find the value of 𝐵 such that 
+we get 𝐶in = 1 at every stage and 𝐶out  = 1 at the 
+last stage.
+
+Maximum delay is when we take 𝐵= −1 in 
+decimal ( 111111111 − In binary) 
+On adding A + B, we get a carry up to the carry 
+flag I e. longest latency
+
+--- PAGE 180 ---
+9. 
+Answer : (B) 
+Solution: 
+ 
+In a Ripple Carry Adder (RCA), each stage must 
+wait for the carry 
+from the previous stage. Therefore, carry 
+propagates sequentially 
+through all n stages. 
+ 
+Time complexity of RCA = Θ(n) 
+ 
+Carry Look Ahead Adder (CLA): 
+ 
+A CLA removes sequential carry propagation by 
+computing carries 
+in parallel using Generate and Propagate signals. 
+ 
+For each bit i: 
+ 
+Generate:   Gi = AiBi 
+Propagate:  Pi = Ai ⊕ Bi 
+Carry equation: 
+Ci+1 = Gi + PiCi 
+ 
+Using expansion: 
+ 
+C1 = G0 + P0C0 
+C2 = G1 + P1G0 + P1P0C0 
+C3 = G2 + P2G1 + P2P1G0 + P2P1P0C0 
+... 
+Cn can be expressed directly using logic 
+expressions. 
+ 
+Fan-in restriction: 
+The question states gates have fan-in ≤ 2. 
+ 
+So large AND/OR operations cannot be done in 
+one step. 
+They must be built as a tree of 2-input gates. 
+ 
+A tree structure computing n inputs has depth: 
+ 
+Depth = log2(n) 
+ 
+Hence carry computation delay grows 
+logarithmically. 
+ 
+Therefore, 
+Total addition time ∝ depth of carry computation 
+tree 
+= Θ(log n)
+
+10. 
+Answer :(12) 
+Solution: 
+  
+In Ripple carry adder, a stage doesn’t wait for 
+the “full output” of the previous stage. It only waits 
+for the previous stage’s carry to reach to itself. 
+ 
+Delay of ExOR = 2 × (delay of AND/OR) 
+               = 2 × 1.2 
+               = 2.4 μs 
+ 
+Now, Full Adder is implemented using 2 Half 
+Adders (HA) and one OR gate. 
+So, 
+Delay of Sum (S) = 2 × delay of ExOR 
+  (since sum output in FA uses two XOR gates) 
+                 = 2 × 2.4 
+                 = 4.8 μs 
+Delay of Carry (C) = 1 XOR + 1 AND + 1 OR 
+          (critical path for carry output in FA) 
+                   = 2.4 + 1.2 + 1.2 
+                   = 4.8 μs 
+Now, Ripple Carry Adder is implemented using 4 
+Full Adders. 
+At t = 4.8 μs, 
+both S0 and C1 are valid. 
+To get S1, C1 must be valid (previous stage carry is 
+needed). 
+Delay of S1 = 4.8 + 2.4 
+             = 7.2 μs 
+Therefore, S1 is valid at 7.2 μs. 
+Now, C2 is valid after 7.2 μs because C2 needs only 
+AND and OR gates after C1. 
+Delay of C2 = 4.8 + 2.4 
+             = 7.2 μs 
+Therefore, C2 is valid after 7.2 μs. 
+To find S2, we need C2: 
+Delay of S2 = Delay of C2 + delay of XOR 
+= 7.2 + 2.4 
+= 9.6 μs 
+Therefore, S2 is valid after 9.6 μs. 
+Delay of C3 = Delay of C2 + delay of AND and OR 
+             = 7.2 + 2.4 
+             = 9.6 μs 
+Therefore, C3 is valid after 9.6 μs. 
+Similarly, to find S3 we need C3: 
+Delay of S3 = Delay of C3 + delay of XOR 
+             = 9.6 + 2.4 
+             = 12 μs 
+Therefore, S3 is valid after 12 μs. 
+Final propagation delay of the 4-bit Ripple Carry 
+Adder = 12 μs
+
+--- PAGE 181 ---
+11. 
+Answer:(A) 
+Solution: 
+𝑆1 and 𝑆0 are used to select the input given to be 
+given as output.
+
+13.  
+Answer:(A) 
+Solution: 
+It is a 22 × 2 encoder. The inputs have priorities. So, it 
+is a priority encoder 
+ 
+14. 
+Answer : (D) 
+Solution:  
+A ROM cannot be written. So, to implement a 4-bit 
+multiplier we must store all the possible combinations 
+of 24×24 inputs and their corresponding 8 output bits 
+giving a total of 24×24×8 bits = 2048 bits. So, (D) is 
+the answer. 
+PS: We are not storing the input bits explicitly -- those 
+are considered in order while accessing the output 8 
+bits. In this way, by storing all the possible outputs in 
+order we can avoid storing the input combinations. 
+ 
+15. 
+Answer: (B) 
+Solution: 
+f = 𝑆1̅𝑆0̅̅̅𝑅+ 𝑆1̅𝑆0𝑅̅ + 𝑆1𝑆0̅̅̅𝑅 ̅ + 𝑆1𝑆0𝑅 
+  = Q'P'R + Q'PR' + QP'R' + QPR 
+  = Q'(P ⊕ R) + Q(P ⊕ R)' 
+  = Q ⊕ P ⊕ R = P ⊕ Q ⊕ R
+
+𝐒1 
+𝐒0 
+Output
+
+0 
+0 
+0
+
+0 
+1 
+1
+
+1 
+0 
+R
+
+1 
+1 
+R′
+
+So, output becomes 1 for
+
+′𝑆0 + 𝑆1𝑆0
+
+′𝑅+ 𝑆1𝑆0𝑅′
+
+𝑆1
+
+= 𝑃′𝑄+ 𝑃𝑄′𝑅+ 𝑃𝑄𝑅′
+
+= 𝑃′𝑄+ 𝑃𝑄𝑅′ + 𝑃𝑄′𝑅
+ = 𝑄(𝑃′ + 𝑃𝑅′) + 𝑃𝑄′𝑅
+ = 𝑄(𝑃′ + 𝑅′) + 𝑃𝑄′𝑅(∵𝐴+ 𝐴′𝐵= 𝐴+ 𝐵)
+ = 𝑃′𝑄+ 𝑄𝑅′ + 𝑃𝑄′𝑅
+
+12. 
+Answer:(C) 
+Solution:   
+The given function block acts as a switch that 
+selects between two different inputs based on a 
+condition: 
+ When x = 1, the output y takes the value of input 
+a. 
+ When x = 0 (the else condition), the output y 
+takes the value of input b. 
+This is the exact definition of a 2-to-1 
+Multiplexer (MUX). 
+ x acts as the select line. 
+ a and b act as the data inputs. 
+ y is the output. 
+The Boolean expression for this logic is: 
+y = xa + x’b 
+Why the other options are incorrect: 
+ (a) Full adder: This is an arithmetic circuit that 
+adds three bits (two significant bits and a carry-in) 
+to produce a sum and a carry-out. It does not 
+select or route data. 
+ (b) Priority encoder: This circuit compresses 
+multiple binary inputs into a smaller number of 
+outputs, outputting the binary code of the highest-
+priority active input. 
+ (d) Flip-flop: The problem explicitly states this 
+is a combinational function block. A flip-flop is a 
+sequential logic element used to store 
+memory/state, which depends on a clock signal.
+
+16. 
+Answer: (B) 
+Solution: 
+The Carry Lookahead Adder (CLA) is specifically 
+designed to overcome the carry propagation 
+delay found in traditional adders. It does this by using 
+a 
+logic 
+circuit 
+that generates 
+carries 
+in 
+advance simultaneously for all stages, rather than 
+waiting for a carry to "ripple" through each preceding 
+bit 
+Gi = AiBi 
+Propagate: 
+Pi = Ai ⊕ Bi 
+Carry equation: 
+Ci+1 = Gi + PiCi 
+Because carries are generated in parallel, delay is 
+significantly reduced.
+
+--- PAGE 182 ---
+17. 
+Answer: (D) 
+Solution: 
+To detect the faull, we should get an 
+unexpected output. The final gate here is a 
+NOR gate which produces output 0 if either of 
+its input is 1 and else 1 , ie, the output will be 
+0 for inputs (0,1), (1,0) and (1,1) and output 
+will be 1 for (0,0).
+
+18. 
+Answer: B 
+           Solution:  
+ 
+          𝐶1 = 𝐺0 + 𝐶0 ⋅𝑃0
+
+𝑃1 ⋅𝑃2 ⋅𝑃3 + 𝐶0 ⋅𝑃0 ⋅𝑃1 ⋅𝑃2 ⋅𝑃3 
+Carry is generated in 3rd  stage OR 
+Carry is generated in 2sd  stage AND propagated 
+through 3rd  stage OR 
+Carry is generated in 1st  stage AND propagated 
+through 2st , 3rd  stage OR 
+Carry is generated in 0th  stage AND propagated 
+through 1∗, 2nd , 3rd  stage OR 
+Initial carry 𝐶0 is propagated through 
+0th , 1nt , 2nd , 3rd  stage. 
+ 
+1 AND & 1 OR gate for 𝐶1 
+ 
+2 AND & 1 OR gate for C2 
+ 
+3 AND & 1 OR gate for C3 
+ 
+4 AND & 1 OR gale for 𝐶4 
+To implement the look-ahead carry generator, 10 
+AND & 4 OR gates are required. 
+ 
+Alternate Solution:
+
+By grounding 𝑇 is at 0 . So, we can ignore the 
+inputs (1,0) and (0,0) to the final NOR gate 
+as they won't be detecting faults. Now, 
+expected (1,1) input will become (1,0) due to 
+grounding of 𝑇 but produces same output 0 as 
+for (1,1). Hence this also cannot detect the 
+defect. So, to detect the defect, the input to the 
+final gate must be (0,1) which is expected to 
+produce a 0 but will produce a 1 due to 
+grounding of 𝑇.
+
+Now, for (0,1) input for the final gate, we 
+must have,
+
+𝑋3 = 𝑋4 = 1
+
+Number of AND Gate required is given by = n(n+1)/2 
+ 
+= 4*5/2 
+ 
+=10 
+      Number of OR Gate is given by = n 
+ 
+n=4 
+ 
+19. 
+Answer: B 
+             Solution:
+
+But if 𝑋4 = 1,the OR gate makes 1 output 
+and we won't get ( 0,1 ) input for the final 
+gate. This means, no input sequence can 
+detect the fault of the circuit.
+
+Alternatively, we can write equation for the 
+circuit as
+
+′
+
+(((𝑥1 ⋅𝑥2 ⋅𝑥3)′ + 𝑥4) + 𝑥3 ⋅𝑥4)
+
+= ((𝑥1 ⋅𝑥2 ⋅𝑥3)′ + 𝑥4)′ ⋅(𝑥3 ⋅𝑥4)′
+
+′ ⋅(𝑥3
+
+′ + 𝑥4
+
+′)
+ = 𝑥1 ⋅𝑥2 ⋅𝑥3 ⋅𝑥4
+
+= 𝑥1 ⋅𝑥2 ⋅𝑥3 ⋅𝑥4
+
+′
+
+For the faulty circuit output will be
+
+((𝑥1 ⋅𝑥2 ⋅𝑥3)′ + 𝑥4)′ = 𝑥1 ⋅𝑥2 ⋅𝑥3 ⋅𝑥4
+
+′
+
+So, there is no effect of 𝑇 being grounded 
+here. Answer is D option.
+
+Using the Consensus Theorem (𝐴𝐵+ 𝐵𝐶+ 𝐴𝐶=
+𝐴𝐵+ 𝐵𝐶), we can expand our result:
+
+𝐶2 = 𝐺1 + 𝐺0 ⋅𝑃1 + 𝐶0 ⋅𝑃0 ⋅𝑃1
+𝐶3 = 𝐺2 + 𝐺1 ⋅𝑃2 + 𝐺0 ⋅𝑃1 ⋅𝑃2 + 𝐶0 ⋅𝑃0 ⋅𝑃1 ⋅𝑃2
+𝐶4 = 𝐺3 + 𝐺2 ⋅𝑃3 + 𝐺1 ⋅𝑃2 ⋅𝑃3 + 𝐺0 ⋅
+
+First MUX (left): 𝑓1 = 𝑧̄‾𝑥+ 𝑧̄𝑦 
+Second MUX (right): 𝑓= 𝑦‾𝑓1 + 𝑦𝑥
+
+𝑓= 𝑦‾(𝑥𝑧̄‾ + 𝑧̄𝑦) + 𝑥𝑦
+
+𝑓= 𝑥𝑦‾𝑧̄‾ + 0 + 𝑥𝑦
+
+𝑓= 𝑥(𝑦‾𝑧̄‾ + 𝑦)
+
+𝑓= 𝑥(𝑦+ 𝑧̄‾) = 𝐱𝐲+ 𝐱𝑧̄‾
+
+ Add the redundant consensus term between 𝑥𝑦
+
+and 𝑥𝑧̄‾ using 𝑦‾ :
+
+𝐱𝐲+ 𝐱𝐳+ 𝐲𝐳
+
+--- PAGE 183 ---
+20. 
+Answer: D 
+Solution: 
+ 
+xP + x̅Q = f 
+Or  x(y op1 z) + x̅(y op2 z) = f   → (1)
+
+f ⇒ xz + xy + yz 
+⇒ xz + xy + (x + x̅)yz 
+⇒ xz + xy + xyz + x̅yz 
+⇒ x(z + y + yz) + x̅yz 
+⇒ x[z + y(1 + z)] + x̅(y • z) 
+⇒ x(z + y) + x̅(y • z)   → (2) 
+Comparing (1) and (2) we get, 
+OP1 = + (OR) 
+OP2 = • (AND) 
+ 
+21. 
+Answer: (A) 
+Solution: 
+For any bit position 'i', the intermediate signals are: 
+Carry Generate (Gi) = ai · bi
+
+Carry Propagate (Pi) = ai + bi 
+For a 3-bit block (bits 0, 1, and 2), a carry is 
+generated outwards if the most significant bit 
+generates one, or if a lower bit generates one and it 
+propagates all the way through. 
+Gout = G2 + P2·G1 + P2·P1·G0 
+Gout = a2b2 + (a2 + b2)(a1b1) + (a2 + b2)(a1 + b1)(a0b0) 
+Expanding: (a2 + b2)(a1b1) 
+= a2a1b1 + b2a1b1 
+Expanding: (a2 + b2)(a1 + b1)(a0b0) 
+First, multiply the binomials: 
+(a2a1 + a2b1 + b2a1 + b2b1) 
+Next, multiply by a0b0: 
+a2a1a0b0 + a2b1a0b0 + b2a1a0b0 + b2b1a0b0 
+Putting all the expanded terms together: 
+Gout = a2b2 + a2a1b1 + b2a1b1 + a2a1a0b0 + a2b1a0b0 + 
+b2a1a0b0 + b2b1a0b0

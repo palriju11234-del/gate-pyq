@@ -1,0 +1,4795 @@
+SUBJECT: GENERAL APTITUDE
+CHAPTER: 1 QUANTITATIVE APTITUDE
+PAGE_RANGE: 687-720
+
+--- PAGE 687 ---
+QUANTITATIVE APTITUDE 
+1
+
+Q1. Consider a knock-out women’s badminton singles
+
+Q3. For positive real numbers S and K, the function HK(S)
+
+GATE CSE - 2026 MCQ SET – 1 (1-MARKS)
+
+tournament where there are no ties. The loser in 
+each game is eliminated from the tournament. 
+Every player plays until she is defeated or remains 
+the last undefeated player. The last undefeated 
+player is declared the winner of the tournament. If 
+there are 64 players in the beginning of the 
+tournament, how many games should be played in 
+total to declare the winner of the tournament?  
+ 
+ 
+(a) 
+127 
+ 
+(b) 
+64 
+ 
+(c) 
+63 
+ 
+(d) 
+32 
+ 
+ 
+ 
+ 
+Q2. A student needs to enroll for a minimum of 60
+
+The graph below shows the plot of a function N(S) 
+versus S. 
+N(S) can be expressed as ____
+
+GATE CSE - 2026 MCQ SET – 1 (1-MARKS)
+
+credits. A student cannot enroll for more than 70 
+credits. The credits are divided amongst project and 
+three distinct sets of courses namely, core courses, 
+specialization courses, and elective courses. It is 
+compulsory for a student to enroll for exactly 15 
+credits of core courses and exactly 20 credits of 
+project. In addition, a student has to enroll for a 
+minimum of 10 credits of specialization courses. 
+The maximum credits of elective courses that a 
+student can enroll for is ______  
+ 
+ 
+ 
+(a) 
+10 
+ 
+(b) 
+15 
+ 
+(c) 
+20 
+ 
+(d) 
+25
+
+(a) 
+𝐻10(𝑆)−𝐻20(𝑆)  
+ 
+(b) 
+𝐻10(𝑆)−2𝐻20(𝑆)  
+ 
+(c) 
+−𝐻10(𝑆)+𝐻20(𝑆)  
+ 
+(d) 
+𝐻15(𝑆)−𝐻20(𝑆)  
+ 
+ 
+ 
+ 
+Q4. An unbiased six-faced dice whose faces are marked
+
+with numbers 1, 2, 3, 4, 5, and 6 is rolled twice in 
+succession and the number on the top face is recorded 
+each time. The probability that the number appearing 
+in the second roll is an integer multiple of the number 
+appearing in the first roll is __________  
+ 
+ 
+(a) 
+1/6 
+ 
+(b) 
+5/18 
+ 
+(c) 
+7/18 
+ 
+(d) 
+5/6
+
+GATE CSE - 2026 MCQ SET – 1 (2-MARKS)
+
+is defined as: HK(S) = max(S −K, 0). The max 
+function is defined as:
+
+max(a, b) = {a,
+ when a > b
+b,
+ when a ≤b
+
+.
+
+GATE CSE - 2026 MCQ SET – 1 (2-MARKS)
+
+--- PAGE 688 ---
+GATE CSE - 2026 MCQ SET – 2 (1-MARKS)
+
+Q5. A day can only be cloudy or sunny. The probability
+
+Q8. An unbiased six-faced dice whose faces are marked
+
+with numbers 1, 2, 3, 4, 5, and 6 is rolled twice in 
+succession and the number on the top face is recorded 
+each time. The probability that the sum of the two 
+recorded numbers is a prime number is ________  
+ 
+ 
+ 
+(a) 
+3/36 
+ 
+(b) 
+13/36 
+ 
+(c) 
+15/36 
+ 
+(d) 
+19/36 
+ 
+ 
+ 
+ 
+Q9. The average marks obtained by a class in an
+
+of a day being cloudy is 0.5, independent of the 
+condition on other days. What is the probability that 
+in any given four days, there will be three cloudy 
+days and one sunny day?    
+ 
+ 
+ 
+(a) 
+1/4 
+ 
+(b) 
+3/4 
+ 
+(c) 
+2/3 
+ 
+(d) 
+3/8 
+ 
+ 
+ 
+Q6. The values of Stock A and Stock B on a particular
+
+GATE CSE - 2026 MCQ SET – 2 (1-MARKS)
+
+day are Rs. 50 and Rs. 80, respectively. An investor 
+invests Rs. 100 in Stock A and Rs. 80 in Stock B. 
+He sells all the stocks the next day when the value 
+of Stock A is Rs. 55 and Stock B is Rs. 70. The 
+profit made by the investor is Rs. ________   
+ 
+ 
+ 
+(a) 
+0 
+ 
+(b) 
+5 
+ 
+(c) 
+10 
+ 
+(d) 
+20 
+ 
+ 
+ 
+ 
+Q7. Figures (i) and (ii) represent intercity highway
+
+examination were calculated as 30.8. However, while 
+checking the marks entered, the teacher found that the 
+marks of one student were entered incorrectly as 24 
+instead of 42. After correcting the marks, the average 
+becomes 31.4. How many students does the class 
+have?
+
+(a) 
+25 
+(b) 
+28 
+(c) 
+30 
+(d) 
+32
+
+GATE CSE - 2026 MCQ SET – 2 (2-MARKS)
+
+systems. The black dots represent cities and the line 
+segments 
+between 
+them 
+represent 
+intercity 
+highways. A salesperson needs to make a trip. She 
+needs to start from a city, visit each of the 
+remaining cities exactly once, and finally return to 
+the same city from which she started.
+
+Q10. In the diagram, the lines QR and ST are parallel to
+
+Note: The figure shown is representative.
+
+Which one of the following options is then true?  
+ 
+(a) 
+Such a trip is possible for (i), but not for (ii).  
+ 
+(b) 
+Such a trip is possible for (ii), but not for (i). 
+ 
+(c) 
+Such a trip is possible for both (i) and (ii).   
+ 
+(d) 
+Such a trip is possible neither for (i) nor for (ii)
+
+GATE CSE - 2026 MCQ SET – 2 (2-MARKS)
+
+GATE CSE - 2025 MCQ SET – 1 (1-MARKS)
+
+GATE CSE - 2025 MCQ SET – 1 (2-MARKS)
+
+each other. The shortest distance between these two 
+lines is half the shortest distance between the point P 
+and line QR. What is the ratio of the area of the 
+triangle PST to the area of the trapezium SQRT?
+
+--- PAGE 689 ---
+(a) 
+1/3 
+ 
+(b) 
+1/4 
+ 
+(c) 
+2/5 
+ 
+(d) 
+1/2 
+ 
+ 
+ 
+ 
+Q11. A fair six-faced dice, with the faces labelled ‘1’,
+
+(a) 
+𝑝1 + 𝑝2 is not a prime number 
+ 
+(b) 
+𝑝1𝑝2 is not a prime number 
+ 
+(c) 
+𝑝1 + 𝑝2 + 1 is a prime number 
+ 
+(d) 
+𝑝1𝑝2 + 1 is a prime number
+
+GATE CSE - 2025 MCQ SET – 1 (2-MARKS)
+
+Q15. In the given figure, PQRS is a square of side 2 cm and
+
+‘2’, ‘3’, ‘4’, ‘5’, and ‘6’, is rolled thrice. What is the 
+probability of rolling ‘6’ exactly once?  
+ 
+ 
+ 
+(a) 
+75/216 
+ 
+(b) 
+1/6 
+ 
+(c) 
+1/18 
+ 
+(d) 
+25/216 
+ 
+ 
+ 
+ 
+Q12. A shop has 4 distinct flavors of ice-cream. One can
+
+GATE CSE - 2025 MCQ SET – 1 (2-MARKS)
+
+purchase any number of scoops of any flavor. The 
+order in which the scoops are purchased is 
+inconsequential. If one wants to purchase 3 scoops 
+of ice-cream, in how many ways can one make that 
+purchase?  
+ 
+ 
+ 
+(a) 
+4 
+ 
+(b) 
+20 
+ 
+(c) 
+24 
+ 
+(d) 
+48 
+ 
+ 
+ 
+ 
+Q13. If 𝑃𝑒 𝑥 = 𝑄𝑒 −𝑥 for all real values of 𝑥, which one of
+
+(a) 
+2√2 
+(b) 
+2 
+(c) 
+8  
+(d) 
+4 
+ 
+ 
+ 
+ 
+Q16. If two distinct non-zero real variables x and y such
+
+GATE CSE - 2025 MCQ SET – 2 (1-MARKS)
+
+that x + y is proportional to (x-y) then the value of x/y 
+? 
+ 
+(a) 
+depends on xy  
+ 
+(b) 
+depends only on x and not on y 
+ 
+(c) 
+depends only on y and not on x  
+ 
+(d) 
+is a constant 
+ 
+ 
+ 
+ 
+Q17. Consider the following sample of numbers
+
+the following statements is true? 
+ 
+ 
+(a) 
+𝑃 = 𝑄 = 0  
+ 
+(b) 
+𝑃 = 𝑄 = 1  
+ 
+(c) 
+𝑃 = 1; 𝑄 = −1  
+ 
+(d) 
+𝑃/𝑄 = 0 
+ 
+ 
+ 
+ 
+Q14. Let 𝑝1 and 𝑝2 denote two arbitrary prime numbers.
+
+GATE CSE - 2025 MCQ SET – 2 (1-MARKS)
+
+Which one of the following statements is correct for 
+all values of 𝑝1 and 𝑝2?
+
+9, 18, 11, 14, 15, 17, 10, 69, 11, 13
+
+The median of the sample is
+
+GATE CSE - 2025 MCQ SET – 2 (2-MARKS)
+
+PLMN is a rectangle. The corner L of the rectangle is 
+on the side QR. Side MN of the rectangle passes 
+through the corner S of the square. What is the area 
+(in cm2 ) of the rectangle PLMN? Note: The figure 
+shown is representative.
+
+.
+
+GATE CSE - 2024 MCQ SET – 1 (1-MARKS)
+
+GATE CSE - 2024 MCQ SET – 1 (1-MARKS)
+
+--- PAGE 690 ---
+(a) 
+13.5 
+ 
+(b) 
+14 
+ 
+(c) 
+11  
+ 
+(d) 
+18.7 
+ 
+ 
+ 
+ 
+Q18. The number of coins of ₹1, ₹5, and ₹10
+
+Q21. The pie chart presents the percentage contribution of
+
+GATE CSE - 2024 MCQ SET – 1 (1-MARKS)
+
+denominations that a person has are in the ratio 
+5:3:13. Of the total amount, the percentage of 
+money in ₹5 coins is 
+ 
+ 
+(a) 
+21% 
+ 
+(b) 
+14
+2
+7 % 
+ 
+(c) 
+10%  
+ 
+(d) 
+30% 
+ 
+ 
+ 
+ 
+ 
+ 
+Q19. For positive non-zero real variables p and q, if
+
+The typical energy density (kcal/g) of these 
+macronutrients is given in the table.
+
+GATE CSE - 2024 MCQ SET – 1 (1-MARKS)
+
+log(p2+q2)=log p + log q + 2log3
+
+then, the value of (p4+q4)/p2q2 is
+
+(a) 
+9 
+ 
+(b) 
+79 
+ 
+(c) 
+81  
+ 
+(d) 
+83 
+ 
+ 
+ 
+ 
+Q20. A rectangular paper sheet of dimensions 54 cm × 4
+
+The total fat (all three types), in grams, this person 
+consumes is 
+ 
+ 
+(a) 
+44.9 
+ 
+(b) 
+77.8 
+ 
+(c) 
+100 
+ 
+(d) 
+3600 
+ 
+ 
+ 
+ 
+Q22. Two wizards try to create a spell using all the four
+
+GATE CSE - 2024 MCQ SET – 1 (2-MARKS)
+
+cm is taken. The two longer edges of the sheet are 
+joined together to create a cylindrical tube. A cube 
+whose surface area is equal to the area of the sheet 
+is also taken. Then, the ratio of the volume of the 
+cylindrical tube to the volume of the cube is 
+ 
+ 
+(a) 
+1/π 
+ 
+(b) 
+2/π 
+ 
+(c) 
+3/π 
+ 
+(d) 
+4/π
+
+GATE CSE - 2024 MCQ SET – 1 (2-MARKS)
+
+different macronutrients to a typical 2,000 kcal diet of 
+a person.
+
+Macronutrient Energy  
+density (kcal/g)
+
+Carbohydrates 
+4
+
+Proteins 
+4
+
+Unsaturated fat 
+9
+
+Saturated fat 
+9
+
+Trans fat  
+9
+
+GATE CSE - 2024 MCQ SET – 2 (1-MARKS)
+
+elements, water, air, fire, and earth. For this, they 
+decide to mix all these elements in all possible orders. 
+They also decide to work independently. After trying 
+all possible combination of elements, they conclude 
+that the spell does not work. How many attempts does
+
+--- PAGE 691 ---
+each wizard make before coming to this 
+conclusion, independently?  
+ 
+ 
+(a) 
+24 
+ 
+(b) 
+48 
+ 
+(c) 
+16 
+ 
+(d) 
+12 
+ 
+ 
+ 
+ 
+Q23. In an engineering college of 10,000 students, 1,500
+
+Q26. The pie charts depict the shares of various power
+
+GATE CSE - 2024 MCQ SET – 2 (1-MARKS)
+
+like neither their core branches nor other branches. 
+The number of students who like their core 
+branches is 1/4th of the number of students who 
+like other branches. The number of students who 
+like both their core and other branches is 500. The 
+number of students who like their core branches is    
+ 
+ 
+(a) 
+1800 
+ 
+(b) 
+3500 
+ 
+(c) 
+1600 
+ 
+(d) 
+1500 
+ 
+ 
+ 
+ 
+Q24. For positive non-zero real variables x and y, if
+
+(a) 
+25%  
+ 
+(b) 
+50%  
+ 
+(c) 
+77.5%  
+ 
+(d) 
+62.5%  
+ 
+ 
+ 
+ 
+Q27. Consider the following
+
+GATE CSE - 2024 MCQ SET – 2 (1-MARKS)
+
+ln((x+y)/2) = 1/2[ln(x) + ln(y)]
+
+then, the value of x/y + y/x
+
+f(t)=0.01t2
+
+(a) 
+1 
+ 
+(b) 
+1/2 
+ 
+(c) 
+2 
+ 
+(d) 
+4 
+ 
+ 
+ 
+ 
+Q25. A person sold two different items at the same price.
+
+g(t)=4t
+
+where 0<t<INFINITY
+
+GATE CSE - 2024 MCQ SET – 2 (2-MARKS)
+
+Now, consider the following two statements
+
+(i)For some t>0,g(t)>f(t)
+
+He made 10% profit in one item, and 10% loss in 
+the other item. In selling these two items, the person 
+made a total of   
+ 
+ 
+ 
+(a) 
+1% profit 
+ 
+(b) 
+2% profit 
+ 
+(c) 
+1% loss 
+ 
+(d) 
+2% loss
+
+(ii)There exists a T, such that f(t)>g(t) for all t>T?
+
+Which one of the following options is TRUE?  
+ 
+ 
+ 
+(a) 
+Only (i) is correct 
+ 
+(b) 
+Only (ii) is correct 
+ 
+(c) 
+Both (i) and (ii) are correct  
+ 
+(d) 
+Neither (i) nor (ii) is correct
+
+GATE CSE - 2024 MCQ SET – 2 (2-MARKS)
+
+generation technologies in the total electricity 
+generation of a country for the years 2007 and 2023.
+
+The renewable sources of electricity generation 
+consist of Hydro, Solar and Wind. Assuming that the 
+total electricity generation of a country for the years 
+2007 and 2023. what is the percentage increase in the 
+share of the renewable sources of electricity 
+generation over this period?
+
+GATE CSE - 2023 MCQ (2-MARKS)
+
+--- PAGE 692 ---
+GATE CSE - 2023 MCQ (2-MARKS)
+
+Q32. We have 2 rectangular sheets of paper, M and N, of
+
+Q28. f(x) and g(y) are functions of x and y, respectively,
+
+and f (x) = g (y) for all real values of x and y. Which 
+of the following option is necessarily TRUE for all 
+conditions? 
+ 
+ 
+ 
+(a) 
+f(x)=0 and g(y)=0 
+ 
+(b) 
+f(x)=g(y)=constant 
+ 
+(c) 
+f(x)=constant and g(y) not constant 
+ 
+(d) 
+f(x)+g(y)=f(x)-g(y) 
+ 
+ 
+ 
+ 
+Q29. A function y(x) is defined in the interval [0, 1] on
+
+dimensions 6 cm × 1 cm each. Sheet M is rolled to 
+form an open cylinder by bringing the short edges of 
+the sheet together. Sheet N is cut into equal square 
+patches and assembled to form the largest possible 
+closed cube. Assuming the ends of the cylinder are 
+closed, the ratio of the volume of the cylinder to that 
+of the cube is _________. 
+ 
+ 
+ 
+(a) 
+π/2 
+ 
+(b) 
+3/π 
+ 
+(c) 
+9/π 
+ 
+(d) 
+3π 
+ 
+ 
+ 
+ 
+Q33.
+
+GATE CSE - 2022 MCQ (1-MARKS)
+
+the 𝑥-axis as :
+
+2
+if 
+0 ≤x <
+1
+3
+
+1
+3 ≤x <
+3
+4
+
+y(x) =
+
+3
+if
+
+{
+
+3
+4 ≤x ≤1
+
+Items  
+Cost 
+Profit % 
+Marked price  
+P 
+5,400 
+…. 
+5,860 
+Q 
+….. 
+25 
+10000
+
+1
+if
+
+Which one of the following is the area under the 
+curve for the interval [0, 1] on the 𝑥-axis? 
+ 
+ 
+(a) 
+5/6 
+ 
+(b) 
+6/5 
+ 
+(c) 
+13/6 
+ 
+(d) 
+6/13 
+ 
+ 
+ 
+ 
+Q30. Let r be a root of the equation x2 + 2x + 6 = 0. Then
+
+GATE CSE - 2022 MCQ (1-MARKS)
+
+the value of the expression (r+2) (r+3)(r+4)(r+5) is   
+ 
+ 
+ 
+(a) 
+51 
+ 
+(b) 
+-51 
+ 
+(c) 
+126 
+ 
+(d) 
+-126 
+ 
+ 
+ 
+Q31. The ratio of boys to girls in a class is 7 to 3. Among
+
+(a) 
+25 
+ 
+(b) 
+12.5 
+ 
+(c) 
+10 
+ 
+(d) 
+5
+
+GATE CSE - 2021 MCQ SET – 1 (1-MARKS)
+
+the options below, an acceptable value for the total 
+number of students in the class is:  
+ 
+ 
+ 
+(a) 
+21 
+ 
+(b) 
+37  
+ 
+(c) 
+50 
+ 
+(d) 
+73
+
+Q34. There are five bags each containing identical sets of
+
+GATE CSE - 2021 MCQ SET – 1 (2-MARKS)
+
+GATE CSE - 2021 MCQ SET – 1 (2-MARKS)
+
+Details of prices of two items P and Q are presented 
+in the above table. The ratio of cost of item P to cost 
+of item Q is 3:4. Discount is calculated as the 
+difference between the marked price and the selling 
+price. The profit percentage is calculated as the ratio 
+of the difference between selling price and cost, to 
+the cost
+
+(Profit % = Selling price-Cost
+
+Cost 
+× 100).
+
+The discount on item Q, as a percentage of its 
+marked price, is ____
+
+GATE CSE - 2021 MCQ SET – 1 (2-MARKS)
+
+ten distinct chocolates. One chocolate is picked from 
+each bag. The probability that at least two chocolates 
+are identical is __________ .
+
+--- PAGE 693 ---
+(a) 
+0.3024 
+ 
+(b) 
+0.4235 
+ 
+(c) 
+0.6976 
+ 
+(d) 
+0.8125 
+ 
+ 
+ 
+ 
+Q35. If θ is the angle, in degrees, between the longest
+
+Q38.
+
+GATE CSE - 2021 MCQ SET – 2 (1-MARKS)
+
+diagonal of the cube and any one of the edges of the 
+cube, then, cosθ =  
+ 
+ 
+ 
+(a) 
+1/2 
+ 
+(b) 
+1/√3 
+ 
+(c) 
+1/√2 
+ 
+(d) 
+√3/2
+
+The number of units of a product sold in three 
+different years and the respective net profits are 
+presented in the figure above. The cost/unit in Year 3 
+was Re. 1, which was half the cost/unit in Year 2. The 
+cost/unit in Year 3 was one-third of the cost/unit in 
+Year 1. Taxes were paid on the selling price at 10%, 
+13%, and 15% respectively for the three years. Net 
+profit is calculated as the difference between the 
+selling price and the sum of cost and taxes paid in that 
+year. The ratio of the selling price in Year 2 to the 
+selling price in Year 3 is _________.  
+ 
+ 
+ 
+(a) 
+4:3 
+ 
+(b) 
+1:1 
+ 
+(c) 
+3:4 
+ 
+(d) 
+1:2 
+ 
+ 
+ 
+ 
+Q39. The total revenue of a company during 2014–2018 is
+
+GATE CSE - 2021 MCQ SET – 2 (1-MARKS)
+
+3
+2)
+2
+= x + 2, then the value of x 
+is  
+ 
+ 
+ 
+(a) 
+2 
+ 
+(b) 
+4 
+ 
+(c) 
+6 
+ 
+(d) 
+8 
+ 
+ 
+ 
+ 
+Q37. The number of students in three classes is in the
+
+1
+2)
+2
+−(x −
+
+Q36. If (x −
+
+GATE CSE - 2021 MCQ SET – 2 (2-MARKS)
+
+ratio 3:13:6. If 18 students are added to each class, 
+the ratio changes to 15:35:21. The total number of 
+students in all the three classes in the beginning 
+was: 
+ 
+ 
+ 
+(a) 
+22 
+ 
+(b) 
+66 
+ 
+(c) 
+88 
+ 
+(d) 
+110
+
+GATE CSE - 2021 MCQ SET – 2 (2-MARKS)
+
+GATE CSE - 2020 MCQ (-MARKS)
+
+shown in the bar graph. If the total expenditure of the 
+company in each year is 500 million rupees, then the 
+aggregate profit or loss (in percentage) on the total 
+expenditure of the company during 2014–2018 is
+
+--- PAGE 694 ---
+(a) 
+16.67% profit 
+(b) 
+16.67% loss 
+(c) 
+20% profit 
+(d) 
+20% loss
+
+Q43. The area of a square is d. What is the area of the circle
+
+which has the diagonal of the square as its diameter?  
+ 
+ 
+(a) 
+πd   
+ 
+(b) 
+πd²   
+ 
+(c) 
+(1/4)πd²   
+ 
+(d) 
+(1/2)πd   
+ 
+ 
+ 
+ 
+Q44. What would be the smallest natural number which
+
+Q40. Two cars start at the same time from the same
+
+GATE CSE - 2019 MCQ (1-MARKS)
+
+location and go in the same direction. The speed of 
+the first car is 50 km/h and the speed of the second 
+car is 60 km/h. The number of hours it takes for the 
+distance between the two cars to be 20 km is 
+______.  
+ 
+ 
+(a) 
+ 1   
+ 
+(b) 
+ 2   
+ 
+(c) 
+ 3   
+ 
+(d) 
+ 6   
+ 
+ 
+ 
+Q41. Ten friends planned to share equally the cost of
+
+when divided either by 20 or by 42 or by 76 leaves a 
+remainder of 7 in each case?   
+ 
+ 
+(a) 
+3047   
+ 
+(b) 
+6047   
+ 
+(c) 
+7987   
+ 
+(d) 
+63847   
+ 
+ 
+ 
+ 
+Q45. What is the missing number in the following
+
+GATE CSE - 2019 MCQ (1-MARKS)
+
+buying a gift for their teacher. When two of them 
+decided not to contribute, each of the other friends 
+had to pay Rs 150 more. The cost of the gift was Rs  
+ 
+ 
+(a) 
+666   
+ 
+(b) 
+3000   
+ 
+(c) 
+6000   
+ 
+(d) 
+12000   
+ 
+ 
+ 
+Q42. In a college, there are three student clubs. Sixty
+
+sequence? 
+ 
+ 
+2, 12, 60, 240, 720, 1440, __, 0.    
+ 
+(a) 
+2880   
+ 
+(b) 
+1440   
+ 
+(c) 
+720   
+ 
+(d) 
+0   
+ 
+ 
+ 
+ 
+Q46. A six-sided unbiased die with four green faces and
+
+GATE CSE - 2019 MCQ  (2-MARKS)
+
+students are only in the Drama club, 80 students are 
+only in the Dance club, 30 students are only in the 
+Maths club, 40 students are in both Drama and 
+Dance clubs, 12 students are in both Dance and 
+Maths clubs, 7 students are in both Drama and 
+Maths clubs, and 2 students are in all the clubs. If 
+75% of the students in the college are not in any of 
+these clubs, the total number of students in the 
+college is ______. 
+ 
+(a) 
+1000   
+ 
+(b) 
+975   
+ 
+(c) 
+900   
+ 
+(d) 
+225
+
+two red faces is rolled seven times. Which of the 
+following combinations is the most likely outcome of 
+the experiment?  
+ 
+ 
+(a) 
+Three green faces and four red faces   
+ 
+(b) 
+Four green faces and three red faces   
+ 
+(c) 
+Five green faces and two red faces   
+ 
+(d) 
+Six green faces and one red face
+
+GATE CSE - 2018 MCQ (1-MARKS)
+
+GATE CSE - 2018 MCQ  (1-MARKS)
+
+GATE CSE - 2018 MCQ  (1-MARKS)
+
+GATE CSE - 2018 MCQ  (2-MARKS)
+
+--- PAGE 695 ---
+GATE CSE - 2017 MCQ  SET -1 (1-MARKS)
+
+Q47. Find the smallest number y such that y×162 is a
+
+Q51. A cube is built using 64 cubic blocks of side one unit.
+
+perfect cube.
+
+After it is built, one cubic block is removed from 
+every corner of the cube. The resulting surface area 
+of the body (in square units) after the removal is 
+______ 
+ 
+ 
+(a) 
+56   
+ 
+(b) 
+64   
+ 
+(c) 
+72   
+ 
+(d) 
+96   
+ 
+ 
+ 
+Q52. A shaving set company sells 4 different types of
+
+(a) 
+24 
+(b) 
+27 
+(c) 
+32 
+(d) 
+36
+
+GATE CSE - 2017 MCQ  SET -1 (1-MARKS)
+
+Q48. The probability that a k-digit number does NOT
+
+contain the digits 0, 5, or 9 is
+
+(a) 
+0.3k 
+(b) 
+0.6k 
+(c) 
+0.7k 
+(d) 
+0.9k
+
+razors, Elegance, Smooth, Soft and Executive. 
+Elegance sells at Rs. 48, Smooth at Rs. 63, Soft at Rs. 
+78, and Executive at Rs. 173 per piece. The numbers 
+of each razor sold in each quarter of a year are given.
+
+GATE CSE - 2017 MCQ  SET -2 (1-MARKS)
+
+Q49. A test has twenty questions worth 100 marks in total.
+
+There are two types of questions. Multiple choice 
+questions are worth 3 marks each and essay 
+questions are worth 11 marks each. How many 
+multiple choice questions does the exam have?
+
+Which product contributes the greatest fraction to the 
+revenue of the company in that year?  
+ 
+ 
+ 
+(a) 
+Elegance   
+ 
+(b) 
+Executive   
+ 
+(c) 
+Smooth   
+ 
+(d) 
+Soft   
+ 
+ 
+ 
+ 
+Q53. If f(x) = 2x² + 3x − 5, which of the following is a
+
+(a) 
+12 
+(b) 
+15 
+(c) 
+18 
+(d) 
+19
+
+GATE CSE - 2017 MCQ  SET 2 (1-MARKS)
+
+Q50. There are 3 red socks, 4 green socks and 3 blue
+
+socks. You choose 2 socks. The probability that 
+they are of the same colour is
+
+(a) 
+1/5 
+(b) 
+7/30 
+(c) 
+1/4 
+(d) 
+4/15
+
+factor? 
+ 
+ 
+(a) 
+(x² + 8)   
+ 
+(b) 
+(x − 1)   
+ 
+(c) 
+(2x − 5)   
+ 
+(d) 
+(x + 1)
+
+GATE CSE - 2016 MCQ SET -1 (1-MARKS)
+
+GATE CSE - 2016 MCQ  SET – 1 (2-MARKS)
+
+Quarter 
+\Product
+
+Elegance 
+Smooth 
+Soft 
+Executive
+
+Q1 
+27300 
+20009 
+17602 
+9999
+
+Q2 
+25222 
+19392 
+18445 
+8942
+
+Q3 
+28976 
+22429 
+19544 
+10234
+
+Q4 
+21012 
+18229 
+16595 
+10109
+
+GATE CSE - 2016 MCQ  SET – 1 (2-MARKS)
+
+--- PAGE 696 ---
+GATE CSE - 2017 MCQ SET – 2 (2-MARKS) 
+GATE CSE - 2016 MCQ SET – 2 (2-MARKS)
+
+Q57. The number of roots of ex + 0.5x2 − 2 = 0 in the range
+
+Q54. Choose the correct expression for f(x) given in the
+
+graph.
+
+[−5, 5] is 
+ 
+ 
+(a) 
+0   
+ 
+(b) 
+1   
+ 
+(c) 
+2   
+ 
+(d) 
+3   
+ 
+ 
+ 
+Q58. In a process, the number of cycles to failure decreases
+
+exponentially with increase in load. At load 80 units, 
+it takes 100 cycles for failure. When load is halved, it 
+takes 10000 cycles. 
+ 
+Find load for failure at 5000 cycles.  
+ 
+ 
+(a) 
+40.00   
+ 
+(b) 
+46.02   
+ 
+(c) 
+60.01   
+ 
+(d) 
+92.02  
+ 
+ 
+ 
+Q59. In a quadratic function, the value of the product of
+
+(a) 
+f(x) = 1 − |x − 1|   
+ 
+(b) 
+f(x) = 1 + |x − 1|   
+ 
+(c) 
+f(x) = 2 − |x − 1|   
+ 
+(d) 
+f(x) = 2 + |x − 1|   
+ 
+ 
+ 
+ 
+Q55. Arun, Gulab, Neel and Shweta must choose one
+
+GATE CSE – 2017  MCQ SET – 1 (1-MARKS)
+
+shirt each from a pile of four shirts coloured red, 
+pink, blue and white respectively. Arun dislikes the 
+colour red and Shweta dislikes the colour white. 
+Gulab and Neel like all the colours. In how many 
+different ways can they choose the shirts so that no 
+one has a shirt with a colour he or she dislikes?
+
+(a) 
+21 
+(b) 
+18 
+(c) 
+16 
+(d) 
+14 
+ 
+ 
+ 
+ 
+Q56. X is a 30 digit number starting with the digit 4
+
+Q60. Among 150 faculty members in an institute, 55 are
+
+GATE CSE - 2017 MCQ SET – 2 (2-MARKS)
+
+connected with each other through Facebook and 85 
+are connected through WhatsApp. 30 faculty 
+members do not have Facebook or WhatsApp 
+accounts. The number of faculty members connected 
+only through Facebook accounts is ______.  
+ 
+ 
+ 
+(a) 
+35   
+ 
+(b) 
+45   
+ 
+(c) 
+65   
+ 
+(d) 
+90
+
+followed by the digit 7. Then the number X³ will 
+have  
+ 
+ 
+(a) 
+90 digits   
+ 
+(b) 
+91 digits   
+ 
+(c) 
+92 digits  
+ 
+(d) 
+93 digits
+
+GATE CSE - 2016 MCQ  SET – 1 (2-MARKS)
+
+GATE CSE - 2016 MCQ  SET – 2  (2-MARKS)
+
+the roots (α, β) is 4 . Find the value of
+
+αn + βn
+
+α−n + β−n
+
+(a) n4 
+(b) 4n 
+(c) 22n−1 
+(d) 4n−1
+
+GATE CSE - 2016 MCQ  SET – 2 (1-MARKS)
+
+--- PAGE 697 ---
+GATE CSE - 2016 MCQ  SET – 2 (1-MARKS)
+
+Q61. In a 2 × 4 rectangle grid shown, each cell is a
+
+Q64. If the list of letters P, R, S, T, U is an arithmetic
+
+rectangle. How many rectangles can be observed in 
+the grid?
+
+(a) 
+21   
+ 
+(b) 
+27   
+ 
+(c) 
+30   
+ 
+(d) 
+36   
+ 
+ 
+ 
+ 
+Q62. A function f(x) is linear and has a value of 29 at x=
+
+(a) 
+I only 
+ 
+(b) 
+I and II 
+ 
+(c) 
+II and III 
+ 
+(d) 
+I and III 
+ 
+ 
+ 
+Q65. Four branches of a company are located at M, N, O
+
+GATE CSE - 2015 MCQ  SET – 3 (1-MARKS)
+
+and P. M is north of N at a distance of 4km; P is south 
+of O at a distance of 2 km; N is southeast of O by 
+1km. What is the distance between M and P in km?
+ 
+ 
+ 
+ 
+(a) 
+5.34 
+ 
+(b) 
+6.74 
+ 
+(c) 
+28.5 
+ 
+(d) 
+45.49
+
+-2 and 39 at x=3. Find its value at x=5.
+
+(a) 
+59 
+ 
+(b) 
+45 
+ 
+(c) 
+43 
+ 
+(d) 
+35 
+ 
+ 
+ 
+ 
+Q63. The exports and imports (in crores of Rs.) of a
+
+GATE CSE - 2015 NAT  SET – 3 (2-MARKS)
+
+Q66. In a triangle  PQR,PS PQR,PS is the angle bisector of
+
+country from the year 2000 to 2007 are given in the 
+following bar chart. In which year is the combined 
+percentage increase in imports and exports the 
+highest?
+
+(a) 
+(q  + r)/qr 
+ 
+(b) 
+ qr/(q + r) 
+ 
+(c) 
+√(q2  + r2  ) 
+ 
+(d) 
+(q + r)2/qr
+
+GATE CSE - 2015 MCQ  SET – 2 (2-MARKS)
+
+sequence, which of the following are also in 
+arithmetic sequence? 
+I. 2P, 2R, 2S, 2T, 2U 
+II. P −3, R −3, S −3, T −3, U −3 
+III. P2, R2, S2, T2, U2
+
+GATE CSE - 2015 MCQ  SET – 2 (2-MARKS)
+
+GATE CSE - 2015 MCQ  SET – 2 (2-MARKS)
+
+∠QPR and ∠QPS=60∘ ∠QPR and ∠QPS=60  What is 
+the length of PS ?
+
+--- PAGE 698 ---
+GATE CSE - 2015 NAT  SET – 2 (2-MARKS)
+
+Q67. If p, q, r, s are distinct integers such that:
+
+Q70. The number of students who answered correctly,  
+ 
+wrongly or not attempted each question in an exam:
+
+f(p, q, r, s) = max(p, q, r, s)
+
+g(p, q, r, s) = min(p, q, r, s)
+
+h(p, q, r, s) = remainder of (p × q)
+
+(r × s) if (p × q) > (r × s)
+
+(r×s)
+(p×q) if (r × s) > (p × q)
+
+or remainder of
+
+Also a function fgh(p, q, r, s) = f(p, q, r, s) ×
+g(p, q, r, s) × h(p, q, r, s) 
+Also the same operations are valid with two 
+variable functions of the form
+
+What is the average of the marks obtained by the class 
+in the examination?
+
+f(p, q)
+
+(a) 
+2.29  
+ 
+(b) 
+2.97  
+ 
+(c) 
+6.795  
+ 
+(d) 
+8.795
+
+What is the value of fg(h(2,5,7,3),4,6,8)?
+
+GATE CSE - 2015 MCQ  SET – 2 (1-MARKS)
+
+Q68. Consider a function f(x) = 1 − |x| on −1 ≤ x ≤ 1. The
+
+value of x at which the function attains a maximum, 
+and the maximum value of the function are:
+
+Q71. The 
+probabilities 
+that 
+a 
+student 
+passes 
+in 
+mathematics, physics and chemistry are m, p and c 
+respectively. The student has 75% chance of passing 
+in at least one, 50% chance of passing in at least two 
+and 40% chance of passing in exactly two. Following 
+relations are drawn in m, p, c:
+
+(a) 
+0, -1  
+ 
+(b) 
+-1, 0  
+ 
+(c) 
+0, 1  
+ 
+(d) 
+-1, 2
+
+GATE CSE - 2015 MCQ  SET – 2 (2-MARKS)
+
+I. p+m+c = 27/20
+
+Q69. Based on the given statements, select the most
+
+II. p+m+c = 13/20
+
+appropriate option to solve the given question.What 
+will be the total weight of 10 poles each of the same 
+weight?
+
+III. (p)(m)(c) = 1/10
+
+(a) 
+Only relation I is true.  
+ 
+(b) 
+Only relation II is true.  
+ 
+(c) 
+Relations II and III are true.  
+ 
+(d) 
+Relations I and III are true.
+
+Statements: I. One fourth of the weight of the pole 
+is 5 Kg.
+
+Statement II. The total weight of these poles is 160 
+Kg more than the total weight of two poles.
+
+(a) 
+Statement I alone is not sufficient.  
+ 
+(b) 
+Statement II alone is not sufficient. 
+ 
+(c) 
+Either I or II alone is sufficient.  
+ 
+(d) 
+Both statements I and II together are not 
+sufficient.
+
+Q72. Given 
+Set 
+A 
+= 
+{2,3,4,5} 
+and 
+Set 
+B 
+= 
+{11,12,13,14,15}, two numbers are randomly 
+selected, one from each set. What is the probability 
+that the sum of the two numbers equals 16?
+
+GATE CSE - 2015 MCQ  SET – 1 (2-MARKS)
+
+GATE CSE - 2015 MCQ  SET – 1 (2-MARKS)
+
+GATE CSE - 2015 MCQ  SET – 1 (1-MARKS)
+
+--- PAGE 699 ---
+(a) 
+0.20  
+ 
+(b) 
+0.25  
+ 
+(c) 
+0.3  
+ 
+(d) 
+0.33
+
+Q75. Consider the equation: (7526)₈ − (Y)₈ = (4364)₈,
+
+where (X)ₙ stands for X to the base N. Find Y. 
+ 
+ 
+ 
+(a) 
+1634  
+ 
+(b) 
+1737  
+ 
+(c) 
+3142  
+ 
+(d) 
+3162
+
+GATE CSE - 2014 MCQ  SET – 3 (2-MARKS)
+
+Q73. The Gross Domestic Product (GDP) in Rupees
+
+grew at 7% during 2012-2013. For international 
+comparison, the GDP is compared in US Dollars 
+(USD) after conversion based on the market 
+exchange rate. During the period 2012-2013 the 
+exchange rate for the USD increased from Rs. 50/ 
+USD to Rs. 60/ USD. India's GDP in USD during 
+the period 2012-2013
+
+Q76. Which number does not belong in the series below?
+
+(a) 
+17  
+ 
+(b) 
+37  
+ 
+(c) 
+64  
+ 
+(d) 
+26  
+ 
+ 
+ 
+Q77. The table below has question-wise data on the
+
+(a) 
+increased by 5%  
+ 
+(b) 
+decreased by 13%  
+ 
+(c) 
+decreased by 20% 
+ 
+(d) 
+decreased by 11%
+
+performance of students in an examination. There is 
+no negative or partial marking. 
+ 
+ 
+ 
+Q 
+No.
+
+GATE CSE - 2014 MCQ  SET – 3 (2-MARKS)
+
+Q74. The ratio of male to female students in a college for
+
+five years is plotted in a line graph. If the number 
+of female students in 2011 and 2012 is equal, what 
+is the ratio of male students in 2012 to male 
+students in 2011?
+
+What is the average of the marks obtained by the class 
+in the examination?
+
+(a) 
+1.34 
+ 
+(b) 
+1.74 
+ 
+(c) 
+3.02 
+ 
+(d) 
+3.91
+
+Q78. If x is real and |x² - 2x + 3| = 11, then possible values
+
+(a) 
+1:1 
+ 
+(b) 
+2:1 
+ 
+(c) 
+1.5:1 
+ 
+(d) 
+2.5:1
+
+of |-x³ + x² - x| include 
+ 
+(a) 
+2, 4  
+ 
+(b) 
+2, 14  
+ 
+(c) 
+4, 52  
+ 
+(d) 
+14, 52
+
+GATE CSE - 2014 MCQ  SET – 3 (2-MARKS)
+
+GATE CSE - 2014 MCQ  SET – 3 (1-MARKS)
+
+2, 5, 10, 17, 26, 37, 50, 64
+
+GATE CSE - 2014 MCQ  SET – 3 (1-MARKS)
+
+Not 
+Attempted 
+1 
+2 
+21 
+17 
+6 
+2 
+3 
+15 
+27 
+2 
+3 
+2 
+23 
+18 
+3
+
+Marks 
+Answered 
+Correctly
+
+Answered 
+Wrongly
+
+GATE CSE - 2014 MCQ  SET – 2 (2-MARKS)
+
+--- PAGE 700 ---
+GATE CSE - 2014 NAT  SET – 2 (2-MARKS)
+
+Q79. The ratio of male to female students in a college for
+
+Q83. When a point inside of a tetrahedron (a solid with four
+
+five years is plotted in a line graph. If the number 
+of female students doubled in 2009, by what 
+percent did the number of male students increase in 
+2009?
+
+triangular surfaces) is connected by straight lines to 
+its corners, how many (new) internal planes are 
+created with these lines?
+
+Q84. Round-trip tickets to a tourist destination are eligible
+
+GATE CSE - 2014 MCQ  SET – 2 (2-MARKS)
+
+Q85. If (z + 1/z)2 = 98, compute (z² + 1/z²)
+
+Q80. At what time between 6 a.m. and 7 a.m. will the
+
+minute hand and hour hand of a clock make an 
+angle closest to 60°?
+
+(a) 
+6:22 a.m. 
+ 
+(b) 
+6:27 a.m. 
+ 
+(c) 
+6:38 a.m. 
+ 
+(d) 
+6:45 a.m. 
+ 
+ 
+ 
+Q81. 
+What is the average of all multiples of 10 from 2 
+to 198?  
+ 
+ 
+(a) 
+90 
+(b) 
+100 
+(c) 
+110  
+(d) 
+120
+
+Q86. The roots of ax² + bx + c = 0 are real and positive. a,
+
+(a) 
+no roots  
+ 
+(b) 
+2 real roots  
+ 
+(c) 
+3 real roots  
+ 
+(d) 
+4 real roots
+
+GATE CSE - 2014 MCQ  SET – 2 (1-MARKS)
+
+Q87. Find the sum of the expression 1/(√1+√2) +
+
+(a) 
+7  
+ 
+(b) 
+8  
+ 
+(c) 
+9  
+ 
+(d) 
+10
+
+GATE CSE - 2014 MCQ  SET – 2 (1-MARKS)
+
+Q82. 
+The value of √12 + √12 + √12 + ⋯ is
+
+(a) 
+3.464 
+ 
+(b) 
+3.932 
+ 
+(c) 
+4.000 
+ 
+(d) 
+4.444
+
+GATE CSE - 2014 NAT  SET – 1 (2-MARKS)
+
+GATE CSE - 2014 MCQ  SET – 1 (2-MARKS)
+
+for a discount of 10% on the total fare. In addition,
+
+groups of 4 or more get a discount of 5% on the total
+
+fare. If the one way single person fare is Rs 100, a
+
+group of 5 tourists purchasing round-trip tickets will
+
+be charged Rs _______.
+
+GATE CSE - 2014 NAT  SET – 1 (1-MARKS)
+
+GATE CSE - 2014 MCQ  SET – 1 (1-MARKS)
+
+b and c are real. Then ax² + b|x| + c = 0 has
+
+GATE CSE - 2013 MCQ  (2-MARKS)
+
+1/(√2+√3) + 1/(√3+√4) + ............ + 1/(√80+√81)
+
+--- PAGE 701 ---
+GATE CSE - 2013 MCQ  (2-MARKS)
+
+Q88. Out of all the 2-digit integers between 1 and 100, a
+
+2-digit number has to be selected at random. What
+
+is the probability that the selected number is not
+
+divisible by 7?
+
+(a) 
+8 meters  
+ 
+(b) 
+10 meters 
+ 
+(c) 
+12 meters 
+ 
+(d) 
+14 meters
+
+(a) 
+13/90
+
+(b) 
+12/90 
+ 
+(c) 
+78/90  
+ 
+(d) 
+77/90
+
+GATE CSE - 2013 MCQ  (2-MARKS)
+
+Q93. An automobile plant contracted to buy shock
+
+Q89. A tourist covers half of his journey by train at 60
+
+km/h, half of the remainder by bus at 30 km/h and 
+the rest by cycle at 10 km/h. The average speed of 
+the tourist in km/h during his entire journey is
+
+(a) 
+36 
+ 
+(b) 
+30  
+ 
+(c) 
+24  
+ 
+(d) 
+18
+
+(a) 
+0.288  
+ 
+(b) 
+0.334  
+ 
+(c) 
+0.667  
+ 
+(d) 
+0.72 
+ 
+ 
+ 
+Q94. The cost function for a product in a firm is given by
+
+GATE CSE - 2013 MCQ  (2-MARKS)
+
+Q90. The current erection cost of a structure is Rs.
+
+13,200. If the labour wages per day increase by 1/5 
+of the current wages and the working hours 
+decrease by 1/24 of the current period, then the new 
+cost of erection in Rs. is  
+ 
+ 
+ 
+ 
+ 
+(a) 
+16500 
+ 
+(b) 
+15180 
+ 
+(c) 
+11000 
+ 
+(d) 
+10120
+
+(a) 
+5  
+ 
+(b) 
+10 
+ 
+(c) 
+15 
+ 
+(d) 
+25
+
+GATE CSE - 2013 MCQ  (1-MARKS)
+
+Q91. What will be the maximum sum of 44, 42, 40, ... ?
+
+(a) 
+502 
+ 
+(b) 
+504  
+ 
+(c) 
+506  
+ 
+(d) 
+500
+
+Q95. If log(P)=(1/2)log(Q)=(1/3)log(R) 
+ 
+log(P)=(1/2)log(Q)=(1/3)log(R), then which of the 
+following options is TRUE?
+
+GATE CSE - 2012 MCQ  (2-MARKS)
+
+Q92. A political party orders an arch for the entrance to
+
+(a) 
+P2 = Q3R2 
+ 
+(b) 
+Q2 = PR
+
+the ground in which the annual convention is being
+
+held. The profile of the arch follows the equation y = 
+2x − 0.1x² where y is the height of the arch in meters. 
+The maximum possible height of the arch is 
+:
+
+GATE CSE - 2012 MCQ  (2-MARKS)
+
+absorbers from two suppliers X and Y. X supplies 
+60% and Y supplies 40% of the shock absorbers. All 
+shock absorbers are subjected to a quality test. The 
+ones that pass the quality test are considered reliable. 
+Of X's shock absorbers, 96% are reliable. Of Y's 
+shock absorbers, 72% are reliable. The probability 
+that a randomly chosen shock absorber, which is 
+found to be reliable, is made by Y is
+
+GATE CSE - 2012 MCQ  (1-MARKS)
+
+5q², where q is the amount of production. The firm 
+can sell the product at a market price of Rs. 50 per 
+unit. The number of units to be produced by the firm 
+such that the profit is maximized is:
+
+GATE CSE - 2011 MCQ  (2-MARKS)
+
+--- PAGE 702 ---
+(c) 
+Q2 = R3P 
+ 
+(d) 
+R = P2Q2
+
+Q99. If 137+276=435 how much is 731+672?
+
+Q96. The variable cost (V) of manufacturing a product
+
+GATE CSE - 2011 MCQ  (2-MARKS)
+
+(a) 
+534 
+ 
+(b) 
+1403 
+ 
+(c) 
+1623 
+ 
+(d) 
+1513
+
+varies according to the equation V=4q, where  q is 
+the quantity produced. The fixed cost (F) of 
+production of the same product reduces with q 
+according to the equation  F=100/q. How many 
+units should be produced to minimize the total cost 
+(V+F) 
+ 
+ 
+ 
+(a) 
+4 
+ 
+(b) 
+5 
+ 
+(c) 
+7 
+ 
+(d) 
+6
+
+Q100. 25 people are in a room. 15 of them play hockey, 17
+
+(a) 
+2 
+ 
+(b) 
+17 
+ 
+(c) 
+13 
+ 
+(d) 
+3
+
+GATE CSE - 2011 MCQ  (2-MARKS)
+
+Q97. A transporter receives the same number of orders
+
+each day. Currently, he has some pending orders 
+(backlog) to be shipped. If he uses 7 trucks, then at 
+the end of the 4th day he can clear all the orders. 
+Alternatively, if he uses only 3 trucks, then all the 
+orders are cleared at the end of the 10th day. What 
+is the minimum number of trucks required so that 
+there will be no pending order at the end of 5th day? 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+(a) 
+4 
+ 
+(b) 
+5 
+ 
+(c) 
+6 
+ 
+(d) 
+7 
+ 
+ 
+ 
+Q98. A container originally contains 10 litres of pure
+
+Q101.  5 skilled workers can build a wall in 20 days; 8 semi-
+
+(a) 
+20 days 
+ 
+(b) 
+18 days 
+ 
+(c) 
+16 days 
+ 
+(d) 
+15 days
+
+GATE CSE - 2011 MCQ  (2-MARKS)
+
+Q102. Given digits 2, 2, 3, 3, 3, 4, 4, 4, 4 how many distinct
+
+spirit. From this container, 1 litre of spirit is 
+replaced with 1 litre of water. Subsequently, 1 litre 
+of the mixture is again replaced with 1 litre of water 
+and this process is repeated one more time. How 
+much spirit is now left in the container?
+
+4 digit numbers greater than 3000 can be formed?       
+ 
+ 
+ 
+ 
+ 
+ 
+(a) 
+50 
+ 
+(b) 
+51 
+ 
+(c) 
+52 
+ 
+(d) 
+54
+
+(a) 
+7.58 litres 
+ 
+(b) 
+7.84  litres 
+ 
+(c) 
+7  litres 
+ 
+(d) 
+7.29  litres
+
+GATE CSE - 2010 MCQ  (2-MARKS)
+
+GATE CSE - 2010 MCQ  (1-MARKS)
+
+of them play football and 10 of them play both hockey 
+and football. Then the number of persons playing 
+neither hockey nor football is:
+
+GATE CSE - 2010 MCQ  (2-MARKS)
+
+skilled workers can build a wall in 25 days; 10 
+unskilled workers can build a wall in 30 days. If a 
+team has 2 skilled, 6 semi-skilled and 5 unskilled 
+workers, how long will it take to build the wall?
+
+GATE CSE - 2010 MCQ  (2-MARKS)
+
+--- PAGE 703 ---
+HINTS & SOLUTIONS 
+ 
+1. 
+ANSWER: - (C) 
+ 
+Number of players left after each match: 64 → 32 → 
+16→8→4→2→1 
+ 
+Number of matches being played: 32 
++16+8+4+2+1=63 
+ 
+So, the correct answer is C. 
+ 
+2. 
+ANSWER: - (D) 
+ 
+60 <= Credits <= 70 
+ 
+Credits = Project + Core Course + Special. Course + 
+Elective Course, since we want maximum credits for 
+Elective course,assign minimum values to each 
+project, core course and Special Course. 
+ 
+45+ Elective Course = 70 
+ 
+Elective Course = 25 
+ 
+3. 
+ANSWER: - (A) 
+ 
+HK(S)=max(S−K,0) → starts from S=K, slope = 1 
+ 
+From Graph:
+
+ANSWER KEY
+
+1. (c) 
+2. (d) 
+3. (a)
+
+4. (c) 
+5. (a) 
+6. (a)
+
+7. (a) 
+8. (c) 
+9. (c)
+
+10. (a) 
+11. (a) 
+12. (b)
+
+13. (a) 
+14. (b) 
+15. (d)
+
+16. (d) 
+17. (a) 
+18. (c)
+
+19. (b) 
+20. (a) 
+21. (c)
+
+22. (a) 
+23. (a) 
+24. (c)
+
+25. (c) 
+26. (d) 
+27. (c)
+
+28. (b) 
+29. (c) 
+30. (d)
+
+31. (c) 
+32. (c) 
+33. (c)
+
+34. (c) 
+35. (b) 
+36. (b)
+
+37. (c) 
+38. (a) 
+39. (c)
+
+40. (b) 
+41. (c) 
+42. (c)
+
+43. (d) 
+44. (c) 
+45. (b)
+
+46. (c) 
+47. (d) 
+48. (c)
+
+49. (b) 
+50. (d) 
+51. (d)
+
+52. (b) 
+53. (b) 
+54.(c)
+
+So it behaves like:
+
+55.(d) 
+56. (a) 
+57. (d)
+
+58. (b) 
+59. (b) 
+60. (a)
+
+61. (c) 
+62.(c) 
+63.(2006)
+
+64. (b) 
+65.(a) 
+66. (b)
+
+Final Expression:N(S)=H10(S)−H20(S)
+
+67. (8) 
+68. (c) 
+69. (c)
+
+4. 
+ANSWER: - (C) 
+ 
+We need Probability that second number is a 
+multiple of the first. 
+ 
+Total Outcomes: Dice rolled twice → 6×6=36. 
+ 
+Favorable Cases:Fix first roll and count valid second 
+rolls:
+
+70. (c) 
+71. (d) 
+72. (a)
+
+73. (d) 
+74. (c) 
+75. (c)
+
+76. (c) 
+77. (c) 
+78. (d)
+
+79. (140%) 
+80. (a) 
+81. (b)
+
+82. (c) 
+83. (6) 
+84.(850)
+
+85. (96) 
+86. (d) 
+87. (b)
+
+88. (d) 
+89. (c) 
+90. (b)
+
+1 
+1,2,3,4,5,6 
+6 
+2 
+2,4,6 
+3 
+3 
+3,6 
+2 
+4 
+4 
+1 
+5 
+5 
+1 
+6 
+6 
+1 
+ 
+Total favorable = 6+3+2+1+1+1=14
+
+91. (c) 
+92. (b) 
+93. (b)
+
+94. (a) 
+95. (b) 
+96. (b)
+
+97. (c) 
+98. (d) 
+99.(c)
+
+100. (d) 
+101. (d) 
+102. (b)
+
+Probability:14/36=7/18.
+
+So, the correct answer is C.
+
+● N(S)=0 for S<10 
+● Linear increase from 10 to 20 
+● Constant (=10) after S=20
+
+● Starts at 10 → use H10(S) 
+● Stops increasing after 20 → subtract H20(S)
+
+First 
+Roll
+
+Multiples in (1-6) 
+Count
+
+--- PAGE 704 ---
+So, the correct answer is A. 
+ 
+8. 
+ANSWER: - (C) 
+ 
+When a six-faced die is rolled twice, the total 
+number of possible outcomes in the sample space S 
+is:
+
+5. 
+ANSWER: - (A) 
+ 
+A day can either be cloudy or sunny only. 
+ 
+ 
+If probability of a day being cloudy is 0.5 then it 
+being sunny is also 0.5. 
+ 
+ 
+ 
+Use binomial ditribution : 
+ 
+ 
+Out of 4 days, choose 3 days for cloudy.
+
+4
+3) ∗(
+1
+2)
+3
+(
+
+1
+2) = 4 ∗(
+1
+16) =
+1
+4 
+ 
+6. 
+ANSWER: - (A) 
+ 
+Investor investing =  Rs 100 in A means 2 stocks 
+of A of 50rs each and Rs 80 in B means 1 stock of 
+80rs. 
+ 
+ 
+The next day the values of the stocks change to A 
+= Rs 55 and B = Rs 70. 
+ 
+ 
+He sold all the stocks he had, meaning two stock 
+of A and a stock of B, thus total sold at = 55x2 + 
+70 = 180. 
+ 
+ 
+Invested =  100 + 80 = 180. 
+ 
+ 
+Net profit =  sale - buy =  180 - 180 = 0. 
+ 
+ 
+So, the correct answer is A. 
+ 
+7. 
+ANSWER: - (A)
+
+here we use six-sided dice as a pair, then the 
+minimum possible sum will be 1 + 1 = 2, and the 
+maximum will be 6 + 6 = 12. so the required prime 
+numbers between 2 and 12 are: {2,3,5,7,11}.
+
+(
+
+Now, we have to find the pairs (x, y) that result in 
+these sums:
+
+We check for a Hamiltonian cycle.
+
+9. 
+ANSWER: - (C) 
+ 
+The difference in average is 31.4 − 30.8 = 0.6 
+ 
+The total correction was 42 − 24 = 18 
+ 
+So, number of students = 18 ÷ 0.6 = 30 
+ 
+So, the correct answer is C.
+
+(i) Grid graph (4×4)
+
+This graph does have a Hamiltonian cycle.
+
+You can trace a loop around the grid in a “zig-
+zag”/snake pattern and return to the start.
+
+10. 
+ANSWER: - (A)
+
+Possible
+
+(ii) Irregular graph 
+ 
+There is a vertex (the inner one) that effectively 
+creates a bottleneck.
+
+To include it, you must enter and leave through 
+the same limited connections, which forces 
+revisiting or skipping another vertex. 
+Not possible
+
+Possible for (i), but not for (ii).
+
+n(S) = 6 × 6 = 36
+
+ Sum = 2: (1,1) →𝟏 possibilities
+
+ Sum = 3: (1,2), (2,1) →2 possibilities
+
+ Sum = 5: (1,4), (4,1), (2,3), (3,2) →4
+
+possibilities
+
+ Sum = 7: (1,6), (6,1), (2,5), (5,2), (3,4), (4,3) →
+
+6 possibilities
+
+ Sum = 11: (5,6), (6,5) →𝟐 possibilities
+
+therefore total favorable outcome is: n(E) = 1 +
+2 + 4 + 6 + 2 = 15 
+P( Sum is Prime ) =
+
+n(E)
+n(S) =
+
+15
+36
+
+Option (C) is correct.
+
+1
+2×2a×x
+
+ΔPST
+T,   QRST =
+
+2ax
+6ax =
+1
+3
+
+1
+2×(4a+2a)
+=
+
+--- PAGE 705 ---
+11. ANSWER: - (A) 
+ 
+ 
+ Required probability  = A × B‾ × C‾ + A‾ × B‾ × C + A‾ × B × C‾
+
+= 1
+
+6 × 5
+6 × 5
+6 + 5
+6 × 5
+6 × 1
+6 + 5
+6 × 1
+6 × 5
+6
+
+= 75
+
+216
+
+12. ANSWER: - (B)
+
+Given:
+
+● 4 flavors 
+● 3 scoops 
+● Order doesn’t matter 
+● Repetition allowed
+
+△𝑃𝑄𝐿 similica to △𝑃𝑁𝑆 
+               So,
+
+Formula:
+
+Number of ways to choose rrr items from nnn 
+types with repetition:(n+r−1Cr)
+
+Apply: (4+3−1C3)=(6C3)=20
+
+16. ANSWER: - (D) 
+ 
+(x + y) ∝ (x - y) 
+(x + y) =K (x - y) 
+x/y = (K+1)/(K-1) = K' (constant) 
+17. ANSWER: - (A)
+
+13. ANSWER: - (A)
+
+The given equation is: 𝑃𝑒 𝑥 = 𝑄𝑒 −𝑥
+
+=> 𝑃𝑒 2𝑥 = 𝑄 
+For this to be true for all x, Pe2x must always be 
+equal to a constant Q. This is only possible if both 
+sides are constant. The only way this holds is if 
+both P=0 and Q=0, so that both sides remain 0.
+
+Arrange the data in ascending order:
+
+9,10,11,11,13,14,15,17,18,69
+
+Total numbers=n=10(even).Hence,
+
+Hence, the correct answer is P=Q=0
+
+Median=[(n/2)th term + (n/2 +1)th term] /2
+
+14. ANSWER: - (B)
+
+=(13+14)/2 = 13.5
+
+Let's consider p1=2 and p2=3 as two prime 
+numbers
+
+18. ANSWER: - (C) 
+ 
+Given the ratio of coins: ₹1 : ₹5 : ₹10 = 5x : 3x : 13x
+
+p1+p2=5 is a prime number. Hence, Option (A) is 
+incorrect.
+
+Total number of coins = 5x + 3x + 13x = 21x
+
+p1p2=6 is not a prime number. Hence, Option (B) 
+is correct.
+
+Total amount of money = ₹(5x + 15x + 130x) = 
+₹150x
+
+p1+p2+1=6 is not a prime number. Hence, Option 
+(C) is incorrect.
+
+Percentage of money in ₹5 coins = (Amount 
+contributed by ₹5 coins / Total amount) * 100% 
+= (15x / 150x) * 100% 
+= 10%
+
+p1p2+1=7 is a prime number in this case but it not 
+valid for all prime numbers. Take, p1=5 and p2=7 
+then, p1p2+1=36 which is not prime. Hence, 
+Option (D) is incorrect.
+
+15. ANSWER: - (D)
+
+𝑃𝑄
+𝑃𝑁= 𝑃𝐿
+
+𝑃𝑆⇒2
+
+𝑃𝑁= 𝑃𝐿
+
+2
+ ⇒𝑃𝐿× 𝑃𝑁= 4 ⇒ Area of PLMN
+
+--- PAGE 706 ---
+19. ANSWER: - (B)
+
+By applying Product rule and power rule for 
+logarithms, we get log (p2+q2)= log (9pq)
+
+Hence, number of core students is 1800. 
+Hence, the correct option is A.
+
+On comparing and squaring both sides, 
+(p2+q2)2=(9pq)2 . This expression evaluates to 79.
+
+20. ANSWER: - (A)
+
+Area of rectangular sheet = 54×4=216 cm2
+
+As given in the question,
+
+Surface area of cube =216= 6 (side)3
+
+ln((x+y)/2) = 1/2[ ln x + ln y]
+
+Side=6
+
+ln((x+y)/2) = 1/2 [ ln xy ]
+
+Volume of cube = 63 = 216
+
+ln((x+y)/2) = ln√(xy)
+
+Radius of cylinder = 4/2π
+
+Removing ln from both sides, we get
+
+Volume of cylinder = πr2h=216/π
+
+(x+y)/2 = √(xy)
+
+Volume of cylinder/Volume of cube=(216/π)/216 
+= 1/π
+
+x2 + y2 + 2xy = 4xy
+
+x/y + y/x + 2 = 4
+
+21. ANSWER: - (C) 
+ 
+The total percentage contribution of fat 
+macronutrients = 45% of 2000 = 900 
+ 
+ 
+The total fat (all three types), in grams = 900/9 = 
+100 (since energy density (kcal/g) of all fat 
+macronutrients is 9) 
+ 
+ 
+22. ANSWER: - (A)
+
+x/y + y/x = 2
+
+Hence, the correct option is C.
+
+As per the given data in the question, the selling 
+price is the same for both items. Profit and loss are 
+also the same for both, then overall it will give loss. 
+Hence, Loss% = x2/100 = 102/100 = 1%.
+
+As per the given data in the question, there are 
+four elements. Hence, we will use a combination 
+of four elements. 
+Therefore, the result is 4 * 3 * 2 * 1 = 24.
+
+Therefore, the correct option is C.
+
+Hence, the correct option is A.
+
+As per the information given in the question, 
+Considering year 2007, Electricity generated 
+through renewable sources = Hydro + Solar + Wind 
+= 30% + 5% + 5% = 40 %
+
+23. ANSWER: - (A)
+
+From the given data, the Total number of students 
+= 10000. 
+Number of students who are not interested in both 
+= 1500. 
+Remaining Students = 10000-1500 = 8500.
+
+Similarly, if we consider for the year 2023, 
+Electricity generated through renewable sources = 
+35% + 20% +  10% = 65%.
+
+Therefore, Percentage increase in the electricity 
+generation = (65-40)/40 % = 62.5%  
+Hence, the correct option is D.
+
+Let x represent core students, therefore, 4x will 
+represent not core students. 
+=> x+4x = 8500+500. 
+5x = 9000.
+
+X = 1800.
+
+24. ANSWER: - (C)
+
+25. ANSWER: - (C)
+
+26. ANSWER: - (D)
+
+--- PAGE 707 ---
+both functions are constant, so they are equal to 
+some constant value. 
+ 
+(C) f(x) ≠ constant and g(y) ≠ constant: This is not 
+true, as both functions are  
+ 
+constant. 
+ 
+ 
+ 
+29. ANSWER: - (C) 
+ 
+Area = ∫0
+
+27. ANSWER: - (C)
+
+f(t) = 0.01t²
+
+g(t) = 4t, where t > 0
+
+To compare f(t) and g(t), solve:
+
+0.01t² = 4t
+
+0.01t² - 4t = 0
+
+t(0.01t - 4) = 0
+
+So, t = 0 or t = 400
+
+Since t > 0, we consider t = 400
+
+Now check intervals:
+
+For 0 < t < 400:
+
+Take t = 100
+
+f(100) = 0.01 × 100² = 100
+
+g(100) = 4 × 100 = 400
+
+So, g(t) > f(t)
+
+Total area =
+
+Hence, statement (i) is true
+
+30. ANSWER: - (D)
+
+For t > 400:
+
+Take t = 500
+
+f(500) = 0.01 × 500² = 2500
+
+g(500) = 4 × 500 = 2000
+
+So, f(t) > g(t)
+
+Also, for all t > 400, f(t) will always be greater
+
+than g(t)
+
+So, statement (ii) is true (T = 400)
+
+Final Answer:
+
+(c) Both (i) and (ii) are correct
+
+28. 
+ANSWER: - (B)
+
+Let's analyze from the given information: 
+ 
+We know that f(x) and g(y) are functions of x and 
+y, respectively, and f(x) 
+ 
+= g(y) for all real values of x and y. 
+ 
+Since f(x) and g(y) are equal for all real values of 
+x and y, this means that 
+ 
+both functions are constant. 
+ 
+Now let's consider the options: 
+ 
+(A) f(x) = 0 and g(y) = 0: This is not necessarily 
+true because the  
+ 
+functions can be any constant value, not 
+necessarily zero. 
+ 
+(B) f(x) = g(y) = constant: This is correct. We 
+already established that
+
+31. 
+ANSWER: - (C)
+
+To solve this problem, the key is understanding that 
+the total number of students in the class must be 
+divisible by the sum of the ratio values (7 for boys 
+and 3 for girls).
+
+1
+ y(x)dx. Add the areas of the three 
+constant pieces:
+
+1
+3) : height 2 , width 
+1
+3 ⇒ area 2 ⋅
+1
+3 =
+2
+3.
+
+ On [0,
+
+1
+3 ,
+3
+4) : height 3 , width 
+3
+4 −
+1
+3 =
+5
+12 ⇒ area 3 ⋅
+
+ On [
+
+5
+12 =
+5
+4.
+
+3
+4 , 1] : height 1 , width 
+1
+4 ⇒ area 1 ⋅
+1
+4 =
+1
+4.
+
+ On [
+
+2
+3 +
+5
+4 +
+1
+4 =
+2
+3 +
+6
+4 =
+2
+3 +
+3
+2 =
+13
+6 .
+
+= (𝑟2 + 7𝑟+ 10)(𝑟2 + 7𝑟+ 12)
+
+= [(𝐫2 + 2𝐫) + 5𝑟+ 10][(𝐫2 + 2𝐫) + 5𝑟+ 12]
+ = (−6 + 5𝑟+ 10)(−6 + 5𝑟+ 12)
+
+= (5𝑟+ 4)(5𝑟+ 6)
+
+Expend the terms:
+
+= 25𝑟2 + 30𝑟+ 20𝑟+ 24
+
+= 25𝑟2 + 50𝑟+ 21
+
+Factor out 25
+
+= 25(𝑟2 + 2𝑟) + 24
+
+Substitute 𝑟2 + 2𝑟= −6 one last time:
+
+= 25(−6) + 24
+
+=-150 +24 =-126
+
+--- PAGE 708 ---
+Ratio of boys to girls = 7 : 3, The total number of 
+students in the class must be a multiple of 10 
+(since the distribution follows a ratio of 7:3).
+
+35. 
+ANSWER: - (B)
+
+Take a cube of side a.
+
+Hence, from given option, only 50 satisfies = 35 : 
+15 = 7 : 3 (50: Divisible by 10, so acceptable.)
+
+Using dot product:
+
+32. ANSWER: - (C) 
+ 
+Sheet M (Cylinder): > *Circumference of the 
+base = 6 cm ⟹𝑟=
+
+cos⁡θ=(a,a,a)⋅(a,0,0)/|(a,a,a)|⋅|(a,0,0)|
+
+6
+2𝜋=
+3
+𝜋 cm
+
+=a2 /(√3a)(a)=1/√3
+
+ 
+Height (ℎ) = 1 cm
+
+2
+(1) =
+
+So, the correct answer is B.
+
+3
+𝜋)
+
+9
+𝜋 cm3
+
+ 
+𝑉cylinder = 𝜋𝑟2ℎ= 𝜋(
+
+ 
+Sheet N (Cube): > * Total area = 6 cm ×
+1 cm = 6 cm2
+
+36. 
+ANSWER: - (B)
+
+ 
+Cut into 6 equal square faces, the area of 
+each face =
+
+Given: (x−1/2)2−(x−3/2)2=x+2
+
+6
+6 = 1 cm2 ⟹ side (𝑎) = 1 cm
+
+Use identity: a2−b2=(a−b)(a+b)
+
+ 
+𝑉cube = 𝛼3 = 13 = 1 cm3
+
+Let a=x−1/2,  b=x−3/2
+
+9
+𝜋
+
+𝑉cylinder
+
+1 =
+9
+𝜋
+
+ 
+Ratio: >∗
+
+=
+
+𝑉cube
+
+Then: a−b=1,a+b=2x−2
+
+33. ANSWER: - (C)
+
+So LHS: 1⋅(2x−2)=2x−2
+
+Given, ratio of cost of item P to cost of item Q is 3:4
+
+Now: 2x−2=x+2⇒x=4
+
+So, Costp/CostQ = 3/4
+
+So, the correct answer is 4.
+
+5400/CostQ = 3/4 = 7200
+
+37. 
+ANSWER: - (C) 
+ 
+According to given conditions, 3x+18 : 13x+18 : 
+6x+18 = 15 : 35 : 21.
+
+Acc. to Question: Profit % = 25 %
+
+Now, Selling Price (SP) = 7200+ 720 (10% profit) 
++ 720 (10% profit) + 360 (5% profit) = 9,000 
+[Here we break down the 25% profit into 3 parts]
+
+On solving, (3x+18) / (13x+18) = 15/35 105x + 630 
+= 195x + 270 195x - 105x = 630 - 270 90x = 360 x = 
+360/90 = 4
+
+So the Marked Price is = 10,000 & Selling price = 
+9000, which clearly shows the difference of 10%.
+
+So total number of students in these three classes, 
+3*4 + 13*4 + 6*4 = 88 (In total 88 students are 
+there).
+
+That means Discount is of 10%.
+
+34. ANSWER: - (C)
+
+38. 
+ANSWER: - (A) 
+ 
+From the above graph we obtained following 
+information-
+
+● Bags are identical but not chocolates. 
+Chocolates are distinct. 
+● We picked one chocolates from each bag. 
+Order does not matter here. 
+● The probability that at least two chocolates are 
+identical = 1 - (all are distinct chocolates) = 1 - 
+(10/10*9/10*8/10*7/10*6/10) = 1 - 30240 / 
+100000 = 69760 / 100000 = 0.6976
+
+● Longest diagonal (space diagonal) vector: (a,a,a) 
+● Edge vector (say along x-axis): (a,0,0)
+
+--- PAGE 709 ---
+40. 
+ANSWER: - (B) 
+ 
+Solution: 
+ 
+Relative speed = 60 − 50 = 10 km/h   
+ 
+Time = Distance / Relative speed = 20 / 10 = 2 hours 
+ 
+41. 
+ANSWER: - (C) 
+ 
+Let total cost be x   
+ 
+Original share = x/10   
+ 
+New share = x/8   
+ 
+x/8 − x/10 = 150   
+ 
+(5x − 4x)/40 = 150   
+ 
+x/40 = 150   
+ 
+x = 6000 
+ 
+42. 
+ANSWER: - (C)
+
+Year 
+Cost/Unit 
+Cost Price No. of Units
+
+1 
+3 
+300 
+100
+
+2 
+2 
+400 
+200
+
+3 
+1 
+300 
+300
+
+Let selling price of year 2 = SP2 and Selling price 
+of year3 = SP3
+
+Given that- 
+Taxes for year 2 = 13% of SP2 = 0.13SP2 
+Taxes for year 3 = 15% of SP3 = 0.15SP3 
+Cost per unit of year 3 = 1 
+(Cost per unit of year 2)/2 = 1 
+So now Cost / unit of year 2 = 2×1 = 2
+
+Net profit formula now = Selling Price - (Cost 
+Price + (Tax% × selling price )
+
+For year 2 
+=> 296 = SP2- (200×2 + 0.13×SP2)
+
+=> SP2 = 696×100/87 SP2 = 800
+
+For year 3 
+=> 210 = SP3 - (300×1+0.15×SP3)
+
+=> SP3 = 510×100/85 SP3 = 600
+
+Read question carefully. We cannot directly use the 
+formula
+
+Required Ratio 800/600= 4/3 (Correct Option A)
+
+39. 
+ANSWER: - (C)
+
+Total expenditure during each year = 500 
+million rupees 
+Total expenditure for 5 years = 500 × 5 =
+2500 million rupees
+
+because of the only keyword which means we do not 
+directly know what is P(A), P(B) or P(C) 
+Here, according to question statement, we can 
+calculate total number of students belonging to at 
+least one club :
+
+ 
+Revenue in 2014 = 500 million rupees
+
+ 
+Revenue in 2015 = 700 million rupees
+
+ 
+Revenue in 2016 = 800 million rupees
+
+ 
+Revenue in 2017 = 600 million rupees
+
+ 
+Revenue in 2018 = 400 million rupees
+
+This is just 25% of the total no of students since 
+75% do not belong to any club. 
+So, total number of students = 225 ÷ 25% =
+225 × 4 = 900.
+
+Total revenue = 500 + 700 + 800 + 600 +
+400 = 3000 million rupees 
+Profit = 3000 −2500 = 500 million rupees
+
+500
+2500) × 100 = 20%.
+
+Profit percentage = (
+
+P(A∪B∪C)=P(A)+P(B)+P(C)-P(A∩B)-P(B∩C)-
+
+P(C∩A)+P(A∩B∩C)
+
+P(A∪B∪C)=60+80+30+(40-2)+(12-2)+(7-
+2)+2=225
+
+--- PAGE 710 ---
+43. 
+ANSWER: - (D) 
+ 
+The area of a square is d 
+We know that, if a square has a units as the length of its 
+side, then its area will be a2.
+
+We know Area of the circle is πr2, where, r = radius of 
+the circle
+
+⇒ every side of the square will be √d 
+Now, the diagonal of the square will be
+
+√(√d)2 + (√d)2 = √2d
+
+44. 
+ANSWER: - (C) 
+ 
+ 
+Required number = LCM(20, 42, 76) + 7   
+ 
+LCM: 
+ 
+20 = 2² × 5   
+ 
+42 = 2 × 3 × 7   
+ 
+76 = 2² × 19   
+ 
+ 
+LCM = 2² × 3 × 5 × 7 × 19 = 7980   
+ 
+Number = 7980 + 7 = 7987 
+ 
+ 
+ 
+45. 
+ANSWER: - (B)
+
+Now, √2d is the diameter of a circle.
+
+∴ Radius of the circle will be √2d
+
+2
+
+= 22
+
+7 × √2d
+2
+× √2d
+
+2
+
+= 22
+
+7 × 2d
+2 × 2
+
+= 22
+
+7 × d
+2
+
+We know Area of the circle is πr2, where, 
+r = radius of the circle
+
+Option (D)
+
+2 × 6 = 12
+12 × 5 = 60
+60 × 4 = 240
+240 × 3 = 720
+720 × 2 = 1440
+1440 × 1 = 1440
+
+So, option B, 1440 is the next term.
+
+--- PAGE 711 ---
+46. 
+ANSWER: - (C) 
+ 
+ 
+Probability of green = 4/6 = 2/3   
+ 
+ 
+Expected value = n × p = 7 × (2/3) ≈ 4.67   
+ 
+ 
+Closest integer = 5   
+ 
+ 
+Hence most likely outcome is 5 green and 2 red. 
+ 
+47. 
+ANSWER: - (D)
+
+162 = 2×34 
+Make powers multiple of 3 → multiply by 22 * 32 
+= 36
+
+51. 
+ANSWER: - (D) 
+ 
+ 
+ 
+64 cubes → cube of side 4   
+ 
+ 
+Original surface area = 6 × 4² = 96   
+ 
+ 
+Removing 8 corner cubes: 
+ 
+Each removal removes 3 faces but exposes 3 new 
+faces → no net change per corner   
+ 
+ 
+Total surface area remains 96. 
+ 
+52. 
+ANSWER: - (B) 
+ 
+ 
+ 
+To calculate the revenue generated by each product 
+in a year we need to first calculate total units of each 
+category sold, and then multiply it with the cost per 
+unit.
+
+48. 
+ANSWER: - (C)
+
+Digits allowed = 1–9 except {5,9} → also exclude 
+0 
+Allowed digits = 7 out of 10 
+Probability per digit = 0.7 
+So total = 0.7k
+
+49. 
+ANSWER: - (B)
+
+Let MCQs = x, essays = y
+
+x + y = 20
+
+3x + 11y = 100
+
+Substitute y = 20 − x:
+
+3x + 11(20 − x) = 100
+
+Revenue generated by products
+
+3x + 220 − 11x = 100
+
+−8x = −120 → x = 15
+
+From the table above we can see that the max 
+revenue is generated by Executive. 
+Hence answer is B.
+
+50. 
+ANSWER: - (D)
+
+53. 
+ANSWER: - (B) 
+ 
+ 
+ 
+Check x = 1: 
+ 
+f(1) = 2 + 3 − 5 = 0
+
+3C2 + 4C2 + 3C2
+
+= 4
+
+15.
+
+10C2
+
+assuming ball are not identical 
+Correct Answer: D
+
+Total units sold 
+Price per unit 
+Total revenue 
+Elegance 
+102,510 
+48 
+4,920,480 
+Smooth 
+80,059 
+63 
+5,043,717 
+Soft 
+72,186 
+78 
+5,630,508 
+Executive 
+39,284 
+173 
+6,796,132
+
+--- PAGE 712 ---
+Hence (x − 1) is a factor. 
+ 
+54. 
+ANSWER :- (C) 
+ 
+ 
+ 
+Graph is inverted V-shape with peak at (1,2) → 
+form: 
+ 
+f(x) = 2 − |x − 1| 
+ 
+ 
+55. 
+ANSWER :- (D)
+
+Hence total roots = 2. 
+ 
+58. 
+ANSWER: - (B) 
+ 
+Exponential relation: 
+ 
+N = A e(−kL) 
+ 
+Using given points: 
+ 
+100 → 80   
+ 
+10000 → 40   
+ 
+Solve ratio: 
+ 
+10000/100 = e^(k×40)   
+ 
+100 = e(40k)   
+ 
+Take ln: 
+ 
+ln100 = 40k → k = ln100/40   
+ 
+ 
+Now for N = 5000: 
+ 
+5000/100 = e^(k(80 − L))   
+ 
+50 = e(k(80 − L))   
+ 
+ 
+Solve: 
+ 
+ln50 = k(80 − L) 
+ 
+ 
+Substitute k: 
+ 
+80 − L = (ln50)/(ln100/40)   
+ 
+≈ 33.98   
+ 
+ 
+L ≈ 46.02 
+ 
+59. 
+ANSWER: - (B)
+
+Total possibilities = 4! = 24. 
+No. of ways 'Arun chooses red' or 'Shwetha 
+chooses white' 
+= (no.of ways 'Arun chooses red') 
++(no.of ways 'Shwetha chooses white') 
+-(no.of ways 'Arun chooses red' and 'Shwetha 
+chooses white') 
+= 6 + 6 −2 = 10 
+required = 24 −10 = 14.
+
+56. 
+ANSWER :- (A) 
+ 
+ 
+  
+X = 4777 … (729 times )
+
+It can be written as X = 4.7777 ⋯∗1029
+
+X3 = (4.777 ⋯∗1029)3 = (4.777 … )3 ∗1087
+
+Now, even if we round up 4.777 … to 5 , we could 
+represent 53 = 125 in 3 digits. So, We can say 
+(4.77 … )3 also has 3 digits before decimal point.
+
+So, X3 requires 3 + 87 = 90 digits. 
+Correct Answer: A
+
+57. 
+ANSWER :- (D) 
+ 
+ 
+ 
+Let f(x) = ex + 0.5x2 − 2 
+ 
+Check values: 
+ 
+f(0) = 1 − 2 = −1 
+ 
+f(1) = e + 0.5 − 2 > 0 → one root between 0 and 1 
+ 
+ 
+f(−2) = e(−2) + 2 − 2 ≈ positive 
+ 
+f(−1) = e(−1) + 0.5 − 2 < 0 → another root between 
+−2 and −1
+
+as product of roots, αβ = 4 
+Correct Answer: B
+
+60. 
+ANSWER: - (A) 
+ 
+ 
+ 
+Total = 150   
+ 
+Neither = 30 → at least one = 120
+
+αn + βn
+
+α−n + β−n
+
+= αn + βn
+
+( 1
+
+αn + 1
+
+βn)
+
+= αn + βn
+
+(αn + βn
+
+αnβn )
+
+= (αβ)n
+
+=4n
+
+--- PAGE 713 ---
+FB = 55, WA = 85   
+ 
+ 
+Intersection = 55 + 85 − 120 = 20   
+ 
+ 
+Only FB = 55 − 20 = 35 
+ 
+61. 
+ANSWER: - (C) 
+ 
+Number of rectangles = (m(m+1)/2) × (n(n+1)/2) 
+ 
+ 
+= (2×3/2) × (4×5/2)   
+ 
+= 3 × 10 = 30 
+ 
+62. 
+ANSWER: - (C) 
+ 
+f(x) is linear means it is of the form ax + b 
+ 
+given f(-2) and f(3) 
+ 
+solve the equation and find out value for a and b 
+then find f(5). it will be 43 
+ 
+Correct Answer: C 
+ 
+63. 
+ANSWER: - (2006) 
+ 
+Answer is 2006 
+ 
+No need to do any calculations, just observe the 
+bar chart. 
+Here % increase is asked, so just check for 
+previous year & next year pair, where you can find 
+maximum positive change. 
+ 
+Consider year 2006. 
+ 
+Red Bar is above 3 steps than 2005 AND Blue Bar 
+is 3 steps more than 2005, total 3+36, it's 
+maximum. 
+ 
+64. 
+ANSWER: - (B) 
+ 
+Because If we multiply the terms of an  AP with a 
+constant, the common difference will get 
+multiplied by the constant  and if we subtract the 
+terms of an  AP with a constant, the common 
+difference will be same but if we make square of 
+AP  element  then difference will not be same.
+
+Solving we get x = 5.34. 
+Correct Answer: A
+
+66. 
+ANSWER: - (B) 
+ 
+Area of a △=
+
+so, choice (B) is correct..
+
+67. 
+ANSWER: - (8) 
+ 
+To find the value of f(g(h(2, 5, 7, 3), 4, 6, 8)), we 
+solve it from the inside out.
+
+1. Evaluate the inner function: h(2, 5, 7, 3)
+
+The function h calculates the remainder of the larger 
+product divided by the smaller product of the pairs 
+(p, q) and (r, s).
+
+65. 
+ANSWER: - (A)
+
+a = 1
+
+√2
+x = √[4 + (2 −a)]2 + a2
+
+1
+2 × acsin B =
+1
+2 × bcsin A =
+1
+2 absin C
+
+so, Here area (△PQR) = area (△PQS) + area (△
+PRS)
+
+1
+2 rqsin 120 = 1
+2 PS × rsin 60 + 1
+2 PS × qsin 60
+
+⇒PS =
+rq
+(r + q)
+
+● First pair (p * q): 2 X 5 = 10 
+● Second pair (r * s): 7 X 3 = 21 
+● Calculate Remainder: 21 / 10 = 2 with a 
+remainder of 1. 
+● Result: h(2, 5, 7, 3) = 1.
+
+--- PAGE 714 ---
+2. Evaluate the outer function: fg(1, 4, 6, 8)
+
+71. 
+ANSWER: - (D)
+
+Now, substitute the result back into the 
+expression: fg(1, 4, 6, 8).
+
+P(at least one) = p+m+c - P(exactly two) - 2P(all 
+three) = 0.75.
+
+The function fg is defined as f(set) X g(set).
+
+P(exactly two) = 0.40,
+
+● Find f (Maximum): max(1, 4, 6, 8) = 8 
+● Find g (Minimum): min(1, 4, 6, 8) = 1 
+● Final Calculation: 8 X 1 = 8
+
+P(at least two) = 0.50,
+
+so P(all three) = 0.10.
+
+Final Answer:
+
+Thus p+m+c = 0.75 + 0.40 + 0.10 = 1.35 = 27/20 
+and (p)(m)(c) = 1/10. So I and III are true.
+
+8
+
+72. 
+ANSWER: - (A)
+
+68. 
+ANSWER: - (C)
+
+Total pairs = 4 x 5 = 20. Pairs that sum to 16: (2,14), 
+(3,13), (4,12), (5,11) = 4 pairs. Probability = 4/20 = 
+0.2.
+
+f(x) = 1 − |x| is maximum when |x| is minimum. |x| 
+is minimum at x = 0,
+
+giving f(0) = 1 − 0 = 1. So the function attains a 
+maximum value of 1 at x = 0.
+
+73. 
+ANSWER: - (D)
+
+69. 
+ANSWER: - (C)
+
+From Statement I: one pole = 20 Kg,
+
+so 10 poles = 200 Kg.
+
+From Statement II: 10x - 2x = 160,
+
+so 8x = 160, x = 20 Kg, 10 poles = 200 Kg.
+
+Both statements independently give the answer, so 
+either alone is sufficient.
+
+70. 
+ANSWER: - (C)
+
+Total students = 21+17+6 = 44.
+
+Total marks = 
+(21x2)+(15x3)+(11x1)+(23x2)+(31x5) = 
+42+45+11+46+155 = 299.
+
+Average = 299/44 = 6.795.
+
+Let India's GDP = Rs. x 
+Rs. 50 = 1 USD
+
+1
+50 × xUSD
+
+Rs. x =
+
+New GDP = GDP + 0.07 × GDP
+
+= Rs1.07x
+
+Rs60 = 1USD
+
+1
+60 × 1.07x
+
+Rs 1.07x =
+
+new old
+
+Change in GDP =
+
+old 
+× 100
+
+(1.07x
+
+60 ) −( x
+50)
+x
+50
+× 100
+
+=
+
+(−13x
+
+6000)
+
+=
+
+50)
+× 100
+
+( x
+
+= (−13
+
+120) × 100
+
+= −0.10833 × 100
+ = −10.833
+ ≈−11
+
+So, there is an 11% decrease 
+Answer = option D
+
+--- PAGE 715 ---
+Note : There is no negative or partial marking for the 
+wrongly attempted and the non attempted questions.
+
+74. 
+ANSWER: - (C)
+
+From graph, ratio in 2011 = 1 and in 2012 = 1.5. 
+Since female students are equal in both years, 
+male students in 2012/male students in 2011 = 
+1.5/1 = 1.5:1.
+
+Correct Answer: C
+
+78. 
+ANSWER: - (D)
+
+|x² - 2x + 3| = 11 gives x² - 2x + 3 = 11 or x² - 2x + 3 
+= -11.
+
+75. 
+ANSWER: - (C)
+
+Subtracting in octal: 7526₈ − 4364₈ = 3142₈. 
+Borrowing is done in base 8 instead of base 10. So 
+Y = 3142₈.
+
+First gives x² - 2x - 8 = 0,
+
+so x = 4 or x = -2.
+
+76. 
+ANSWER: - (C)
+
+For x = 4: |-64 + 16 - 4| = 52.
+
+The pattern is n² + 1: 1+1=2, 4+1=5, 9+1=10, 
+16+1=17, 25+1=26, 36+1=37, 49+1=50, 
+64+1=65. So 64 should be 65, making 64 the 
+wrong number.
+
+For x = -2: |8 + 4 + 2| = 14.
+
+So values are 14 and 52.
+
+79. 
+ANSWER: - (140%)
+
+Q 
+No.
+
+Not 
+Attempte
+d 
+1 
+2 
+21 
+17 
+6
+
+Marks 
+Answered 
+Correctly
+
+Answered 
+Wrongly
+
+From the graph, ratio in 2008 = 2.5 and in 2009 = 3. 
+If female students doubled, let female = f in 2008, so 
+female = 2f in 2009. Male in 2008 = 2.5f, male in 
+2009 = 3 x 2f = 6f. Increase = (6f - 2.5f)/2.5f x 100 
+= 140%.
+
+2 
+3 
+15 
+27 
+2
+
+3 
+2 
+23 
+18 
+3
+
+77. 
+ANSWER: - (C) 
+ 
+The question paper has only 3 questions. There are 
+3 ways a student can attempt a question.
+
+80. 
+ANSWER: - (A)
+
+At 6:00, the hour hand is at 180°. The minute hand 
+gains 5.5° per minute over the hour hand. For a 60° 
+angle, we need 180° - 60° = 120°.
+
+1. Attempt correctly
+
+2. Attempt wrongly
+
+3. Not attempted
+
+So 120/5.5 = 21.8 ≈ 22 minutes. Hence 6:22 a.m.
+
+Each row lists number of students who attempted 
+the question correctly, wrongly and who did not 
+attempt. 
+Sum of these, of any row gives the total strength 
+of class, 21 + 17 + 6 = 44. 
+Average marks obtained by the class in the 
+examination,
+
+81. 
+ANSWER: - (B)
+
+Multiples of 10 from 2 to 198 are 10, 20, 30, ... 190. 
+This is an arithmetic series with first term 10, last 
+term 190. Average = (first + last)/2 = (10 + 190)/2 = 
+100.
+
+= ( Total marks(Q1) + Total marks(Q2) + Total marks (Q3))
+
+82. 
+ANSWER: - (C) 
+ 
+Let x = √(12 + √(12 + √(12 + ....))). 
+  
+So x = √(12 + x). 
+ 
+Squaring both sides, x² = 12 + x.  
+ 
+So, x² - x - 12 = 0, giving (x-4)(x+3) = 0.
+
+Total strength of class
+
+= ((2 × 21) + (3 × 15) + (2 × 23))
+
+44
+
+= 133
+
+44 = 3.02
+
+Since x is positive, x = 4.
+
+--- PAGE 716 ---
+83. 
+ANSWER: - (6)
+
+87. 
+ANSWER: - (B)
+
+Tetrahedron has 4 corner points. So, it forms 4
+
+Rationalizing each term by multiplying numerator 
+and denominator by (√(n+1) - √n), each term 
+becomes √(n+1) - √n. The series is telescoping, so 
+the sum
+
+planes. Now, we add an internal point making a
+
+total of 5 points. Any three combination of points
+
+leads to a plane and thus we can get 5C3 planes.
+
+So, newly created planes = 10-4 = 6
+
+= √81 - √1
+
+= 9 - 1
+
+84. 
+ANSWER: - (850)
+
+1. 
+Calculate the Base Fare:
+
+= 8.
+
+● One-way fare per person = Rs. 100
+
+88. 
+ANSWER: - (D)
+
+● Round-trip fare per person = Rs. 200
+
+Total 2-digit numbers = 90 (from 10 to 99). 
+Numbers divisible by 7 between 10 and 99 are: 14, 
+21, 28, 35, 42, 49, 56, 63, 70, 77, 84, 91, 98 = 13 
+numbers. So probability of not divisible by 7 = (90-
+13)/90 = 77/90.
+
+● Total fare for 5 people = Rs. 1,000
+
+2. 
+Apply the Discounts:
+
+● Round-trip discount (10%): 10% of 1000 =
+
+Rs. 100
+
+● Group discount (5%): 5% of 1000 = Rs. 50
+
+89. 
+ANSWER: - (C)
+
+● Total Discount: 100+50 = Rs. 150
+
+Let total distance = 4d.
+
+Time by train = 2d/60,
+
+3. 
+Final Amount:
+
+● Total Fare - Total Discount =  Rs. 850
+
+Time by bus = d/30,
+
+Time  by cycle = d/10.
+
+85. 
+ANSWER: - (96)
+
+Total time = d/30 + d/30 + d/10
+
+2
+
+(Z + 1
+
+Z)
+
+= d/30 + d/30 + 3d/30 = 5d/30.
+
+2
+
+=(z2 + 2(z) (1
+
+z) + (1
+
+) = (z2 + 1
+
+z)
+
+z2) + 2 = 98
+
+Average speed = 4d / (5d/30)
+
+⇒98 −2 = 96 is answer..
+
+= 4d x 30/5d
+
+= 24 km/h.
+
+86. 
+ANSWER: - (D)
+
+90. 
+ANSWER: - (B)
+
+Since ax² + bx + c = 0 has real and positive roots, 
+say p and q,
+
+Given Data
+
+then for ax² + b|x| + c = 0,
+
+substituting |x| means both +p, +q and -p, -q 
+satisfy the equation, giving 4 real roots.
+
+● Current Cost (C): Rs. 13,200 
+● Wage Increase: 1/5 of current wages. 
+● Working Hours Decrease: 1/24 of the current 
+period.
+
+--- PAGE 717 ---
+1. Define the Relationship
+
+91. 
+ANSWER: - (C)
+
+The total cost of erection is generally the product 
+of the wage rate and the time (duration) spent on 
+the project: 
+ 
+Cost = Wage X Time
+
+This is a decreasing arithmetic series ending at 2.
+
+Sum = (n/2)(first + last) = (22/2)(44 + 2) = 11 x 46 = 
+506.
+
+Ans. C) 506.
+
+2. Determine the New Scaling Factors
+
+92. 
+ANSWER: - (B)
+
+Let the original wage be W and the original time 
+period be T.
+
+To find maximum height, differentiate
+
+● New Wage (W_new): 
+W_new = W + 1/5W = 6/5W 
+● New Time (T_new): 
+T_new = T - 1/24T = 23/24T
+
+y = 2x − 0.1x² and set dy/dx = 0.
+
+So 2 − 0.2x = 0, giving x = 10.
+
+Substituting back, y = 2(10) − 0.1(100) = 20 − 10 = 
+10 meters.
+
+3. Calculate the New Cost (C_2)
+
+We can express the new cost as a ratio of the old 
+cost:
+
+93. 
+ANSWER: - (B)
+
+Using Bayes' theorem,
+
+C2 = Wnew × Tnew
+
+C2 = (6
+
+5 W) × (23
+24 T)
+
+P(Y|Reliable) = P(Reliable|Y) x P(Y) / P(Reliable). 
+P(Reliable)
+
+C2 = (6
+
+5 × 23
+24) × (W × T)
+
+= (0.96 x 0.60) + (0.72 x 0.40)
+
+Since the original cost (W  X T) = 13,200
+
+= 0.576 + 0.288 = 0.864.
+
+C_2 = 6/5 X 23/24 X 13,200
+
+So P(Y|Reliable) = 0.288 / 0.864 = 0.334.
+
+4. Simplify and Solve
+
+94. 
+ANSWER: - (A)
+
+6
+24 to 
+1
+4 :
+
+First, simplify the fraction
+
+Profit = Revenue - Cost = 50q - 5q². To maximize 
+profit, differentiate with respect to q and set equal to 
+zero
+
+C2 = 1
+
+5 × 23
+4 × 13,200
+
+20 × 13,200
+
+C2 = 23
+
+: dP/dq = 50 - 10q = 0
+
+which gives q = 5.
+
+Divide 13, 200 by 20 :
+
+Since the second derivative is negative, this 
+confirms it is a maximum.
+
+C2 = 23 × 660
+C2 = 15,180
+
+Final Result
+
+The new cost of erection is Rs. 15,180.
+
+--- PAGE 718 ---
+For a local minimum or maximum, the first 
+derivative must be zero:
+
+95. 
+ANSWER: - (B)
+
+log (P) = 1
+
+2 log (Q) = 1
+3 log (R) = k
+
+log (P) = k, 1
+
+2 log (Q) = k, 1
+3 log (R) = k
+
+log (P) = k, log (Q) = 2k, log (R) = 3k
+P = 10k, Q = 102k, R = 103k
+
+by looking at the values of P, Q, R we can easily 
+guess that option B is True.
+
+(Note: We ignore q = -5 because production quantity 
+cannot be negative.)
+
+Q2 = PR
+(102t)2 = 10t ⋅103t
+
+102×2t = 10t+3t
+
+Step 3: Verify the Minimum (Second Derivative 
+Test)
+
+104t = 104t
+
+L.H.S. = R.H.S
+
+96. 
+ANSWER: - (B)
+
+To confirm q=5 is a minimum, we find the second 
+derivative:
+
+Given Data
+
+● Variable Cost (V): 4q 
+● Fixed Cost (F): 100/q 
+● Objective Function (Total Cost C): C(q) = V 
++ F = 4q + 100/q
+
+At q = 5:
+
+Method 1: Calculus Approach (Differentiation)
+
+To find the minimum value of a function, we look 
+for the point where its rate of change (slope) is 
+zero.
+
+Since 1.6 > 0 (positive), the function is concave up 
+at q=5 , confirming it is a minimum.
+
+Step 1: Find the First Derivative
+
+Method 2: Alternative Approach (AM-GM 
+Inequality)
+
+We differentiate the cost function C(q) with 
+respect to q:
+
+The Arithmetic Mean-Geometric Mean (AM-GM) 
+inequality states that for non-negative real numbers a 
+and b:
+
+dC
+dq = d
+
+dq (4q + 100q−1)
+
+d
+dx xn = nxn−1) :
+
+Using the power rule (
+
+The minimum value occurs when a = b.
+
+dC
+dq = 4 −100q−2 = 4 −100
+
+q2
+
+Step 1: Apply to the Cost Function
+
+Step 2: Set the Derivative to Zero
+
+4 −100
+q2 = 0
+
+4 = 100
+q2
+
+4q2 = 100
+q2 = 25
+
+q = √25 = 5
+
+d2C
+dq2 = d
+
+dq (4 −100q−2) = 0 −(−2) ⋅100q−3
+
+= 200
+
+q3
+
+200
+53 = 200
+125 = 1.6
+
+a + b
+
+2
+≥√ab
+
+--- PAGE 719 ---
+Let a = 4q and b = 100/q . The total cost is a + b. 
+According to the inequality:
+
+98. 
+ANSWER: - (D) 
+ 
+Explanation: Each time you replace 1/10th of the 
+volume, you are keeping 9/10ths of the spirit. After 
+three rounds, you simply have:
+
+4q + 100
+q
+2
+≥√4q ⋅100
+
+q
+
+10 * 0.9 * 0.9 * 0.9 = 7.29
+
+4q + 100
+q
+≥2√4 ⋅100
+
+99. 
+ANSWER: - (C) 
+ 
+Assume base is x then convert numbers in given 
+equation to decimal then find the value of x
+
+C(q) ≥2√400
+C(q) ≥2 ⋅20 = 40
+
+x2+3x+7+2x2+7x+6=4x2+3x+5
+
+Step 2: Find the value of q
+
+x = 8,-1
+
+The minimum value (40) is reached only when the 
+two terms being added are equal:
+
+base cannot be -1 so x = 1623
+
+(137)8 + (276)8 = (435) 8
+
+4q = 100
+q
+4q2 = 100
+q2 = 25
+q = 5
+
+So basically the numbers are given in Octal base. 
+ 
+Similarly, addition of 731, 672 gives 1623 in octal. 
+100. ANSWER: - (D) 
+ 
+No. of persons who play either football or hockey = 
+15 + 17 -10 = 22
+
+Both methods yield the same result. To minimize 
+the total cost, 5 units should be produced.
+
+No. of persons playing neither hockey nor football  
+= 25-22 = 3
+
+Correct Option: (b) 5
+
+101. ANSWER: - (D)
+
+97. 
+ANSWER: - (C)
+
+Let the amount of orders received per day be x, 
+the amount of pending orders be y and the 
+amount of orders carried by a truck each day be 
+z.
+
+5 skilled → 1 wall in 20 days 
+ ⇒ 1 skilled in 1 day = 1 / (5 × 20) = 1/100
+
+8 semi-skilled → 1 wall in 25 days 
+ ⇒ 1 semi-skilled in 1 day  = 1 / (8 × 25) = 1/200
+
+7z × 4 = 4x + y →(1)
+3z × 10 = 10x + y →(2)
+
+10 unskilled → 1 wall in 30 days 
+ ⇒ 1 unskilled in 1 day = 1 / (10 × 30) = 1/300
+
+(2) −(1) ⟹2z = 6x, z = 3x, y = 80x
+
+2 skilled = 2/100 = 1/50 
+ 6 semi-skilled = 6/200 = 3/100 
+ 5 unskilled = 5/300 = 1/60 
+ 
+Total work per day = 1/50 + 3/100 + 1/60 
+ 
+LCM = 300 
+ = 6/300 + 9/300 + 5/300 = 20/300 = 1/15 
+ 
+Time = 15 days
+
+We want to find the number of trucks to finish 
+the orders in 5 days. Let it be A .
+
+Az × 5 = 5x + y
+15Ax = 5x + 80x
+
+A = ⌈85/15⌉= ⌈17/3⌉= 6
+
+So, minimum 6 trucks must be used. 
+Correct Answer: C
+
+Answer: 15 days
+
+--- PAGE 720 ---
+102. ANSWER: - (B) 
+ 
+first place should be occupied by either 3 or 4  
+ 
+Case 1: First digit is 3
+
+The number looks like 3.
+
+● Remaining digits in set:{2, 2, 3, 4, 4, 4, 4} 
+● Total theoretical ways: If we had an unlimited 
+supply of 2s, 3s, and 4s, there would be 3^3 = 
+27 ways to fill the remaining three spots. 
+● The Constraint: We only have two 2s and one 
+3 left. 
+● Impossible Case: The only number we cannot 
+form is 3333, because we only have three 3s 
+total (one used in the first spot, two left in the 
+set). 
+○ Note: We have enough 2s to fill the remaining 
+spots? No, we only have two 2s. However, 
+since there are 3 spots left, the only 
+"impossible" 2-heavy number would be 2222, 
+which is impossible anyway since we only 
+have two 2s total. 
+● Calculation: 27 - 1 (for  3333) - 1 {for  2222) 
+= 25
+
+Case 2: First digit is 4
+
+The number looks like 4 .
+
+● Remaining digits in set: {2, 2, 3, 3, 4, 4, 4} 
+● Total theoretical ways: 3^3 = 27 ways. 
+● The Constraint: We only have two 2s and 
+two 3s left. 
+● Impossible Cases: We cannot form numbers 
+that require three of a kind for 2 or 3. 
+1. 2222 (Requires three 2s in the blanks; we only 
+have two). 
+2. 3333 (Requires three 3s in the blanks; we only 
+have two). 
+● Calculation: 27 - 2 = 25
+
+Final Summation
+
+By adding the valid permutations from both 
+independent cases:
+
+26 + 25 = 51 ways

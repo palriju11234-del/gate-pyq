@@ -1,0 +1,301 @@
+SUBJECT: C PROGRAMMING
+CHAPTER: 1 DATA TYPE AND OPERATOR
+PAGE_RANGE: 7-9
+
+--- PAGE 7 ---
+DATA TYPE AND OPERATOR 
+1
+
+GATE CSE – 2022 MCQ (2-MARKS) 
+GATE CSE – 2017 SET 2 NAT (2-MARKS)
+
+Q1. 
+What is printed by the following ANSI C program? 
+#include<stdio.h> 
+int main (int argc, char *argv[]) 
+{ 
+char 𝑎= ′𝑃′; 
+char 𝑏= ' x '; 
+char 𝑐= (𝑎 & 𝑏)+′ ∗′; 
+char 𝑑= (𝑏) −   ′ −′; 
+char 𝑒= (𝑎∧𝑏) + ′ + ′; 
+printf("%c %c %c \n", c, d, e); 
+return 0; 
+} 
+ASCII encoding for relevant characters is given 
+below.
+
+A 
+B 
+C 
+….. 
+Z
+
+65 
+66 
+67 
+….. 
+90
+
+a 
+b 
+c 
+… … 
+z
+
+97 
+98 
+99 
+… … 
+122
+
+∗ 
++ 
+-
+
+42 
+43 
+45
+
+(a)  
+z K S 
+(b) 
+122 75 83 
+(c) 
+* - + 
+(d) 
+P x +
+
+Q2.  Consider the following C program
+
+#include<stdio.h> 
+int main ( ) { 
+int 𝑚= 10 
+int n, nl; 
+n=++m;
+
+nl=m++; 
+n--; 
+--n1; 
+𝑛−= 𝑛𝑙; 
+printf("%d", n); 
+return 0; 
+} 
+The output of the program is ____.
+
+GATE CSE – 2014 MCQ (1-MARKS)
+
+Q3. Suppose n and p are unsigned int variables in a C
+
+program. We wish to set p to 𝑛𝐶3. If n is large, which 
+one of the following statements is most likely to set 𝑝 
+correctly? 
+ 
+ 
+(a) 
+𝑝= 𝑛∗(𝑛−1)∗(𝑛−2)/6; 
+(b) 
+𝑝= 𝑛∗(𝑛−1)/2∗(𝑛−2)/3; 
+(c) 
+𝑝= 𝑛∗(𝑛−1)/3∗(𝑛−2)/2; 
+(d) 
+𝑝= 𝑛∗(𝑛−1)∗(𝑛−2)/6.0; 
+ 
+ 
+ 
+ 
+Q4. Which combination of the integer variables 𝑥, 𝑦,and 𝑧
+
+GATE CSE – 2008 MCQ (2-MARKS)
+
+makes the variable 𝑎 get the value 4 in the following 
+expression?
+
+𝑎= (𝑥> 𝑦)? ((𝑥> 𝑧)? 𝑥: 𝑧): ((𝑦> 𝑧)? 𝑦: 𝑧) 
+ 
+(a) 
+ x = 3, y = 4, z = 2 
+(b) 
+ x = 6, y = 5, z = 3 
+(c) 
+ x = 6, y = 3, z = 5 
+(d) 
+ x = 5, y = 4, z = 5
+
+--- PAGE 8 ---
+ANSWER KEY
+
+1. (a) 
+2. (0 to 0) 3. (b) 
+4. (a) 
+ 
+ 
+ 
+ 
+HINTS & SOLUTIONS 
+ 
+1. 
+Answer: (A) 
+ 
+Solution: 
+ 
+char a = ‘P’ 
+char b = ‘x’ 
+As per precedence of operators, () evaluated prior 
+to + /- 
+ 
+Note that &,^ and | are bit wise operators and 
+Addition/Subtraction of characters applied on their 
+ASCII values. 
+a = ‘P’  ===> a = Ascii value of (‘P’) = 65+15 = 80 
+==> a = (0101 0000)2 
+b = ‘x’  ===> b = Ascii value of (‘x’) = 97+23 = 120 
+==> b = (0111 1000)2
+
+a & b    = (0101 0000)2  [ apply & logic on 
+corresponding bits ] = (80)10 
+‘*’ = 42 = (0010 1010)
+2 
+a&b + ‘*’ = (0111 1010)2 = 64+32+16+8+2 = 
+122    [ add corresponding bits ], [ simply 80+42 = 
+122 ] 
+print character ( 122 ) = small ‘z’ 
+ 
+ a | b    = (0111 1000)2  [ apply | logic on 
+corresponding bits ] = (120)10 ‘-’ = 45 
+a|b - ‘-’ = 120-45 = 75 = 65 + 10 
+print character ( 75 ) = Capital ‘K’ 
+ 
+a ^ b    = (0010 1000)2  [ apply ^ logic on 
+corresponding bits ] = (40)10 
+‘+’ = 43 
+a^b + ‘+’ = 40+43 = 83 = 65 + 18 
+print character ( 83 ) = Capital ‘S’ 
+ 
+2. 
+Answer:(0 to 0)  
+ 
+Solution: 
+ 
+ 
+1. int m = 10; 
+o m = 10
+
+2. 𝑛= + + 𝑚;
+
+ 
+Pre-increment ( ++m ): m is incremented first, 
+changing from 10 to 11 .
+
+ 
+The updated value ( 11 ) is then assigned to 𝑛.
+
+ 
+Current State: m = 11, n = 11
+
+3. n1 = m + +;
+
+ 
+Post-increment ( m + + ): The current value of 
+m(11) is assigned to n 1 first.
+
+ 
+After assignment, m is incremented from 11 to 12 .
+
+ 
+Current State: m = 12, n = 11, n1 = 11
+
+4. n--;
+
+ 
+n is decremented by 1 .
+
+ 
+Current State: 𝑛= 10
+
+5. --n1;
+
+ 
+n1 is decremented by 1 .
+
+ 
+Current State: n1 = 10
+
+6. n -= n1;
+
+ 
+This is equivalent to 𝑛= 𝑛−𝑛1.
+
+ 
+𝑛= 10 −10 = 0
+
+ 
+Current State: n = 0
+
+7. printf("%d", n);
+
+ 
+Prints the final value of 𝑛, which is 𝟎.
+
+3. 
+Answer:(b) 
+ 
+Solution: 
+ 
+We need to set 𝑝= 𝑛𝐶3 where 𝑛𝐶3 = 𝑛(𝑛−1) ( 
+𝑛−2)/6. 
+𝑛 and 𝑝 are unsigned int. If 𝑛 is large, overflow can 
+happen during multiplication before division. 
+ 
+Check options: 
+(a) 𝑝= 𝑛∗(𝑛−1)(𝑛−2)/6; 
+ 
+Here multiplication happens first. For large 𝑛, 𝑛(𝑛−
+1)∗(𝑛−2) becomes very large and may overflow 
+before dividing by 6 . So result may be wrong. 
+(b) 𝑝= 𝑛∗(𝑛−1)/2∗(𝑛−2)/3; 
+ 
+Here division is done early. Since 6 = 2 × 3, we 
+divide step by step. This reduces intermediate values 
+and avoids overflow. This is most safe and correct. 
+ 
+(c) 𝑝= 𝑛∗(𝑛−1)/3∗(𝑛−2)/2; 
+ 
+Division by 3 first may not divide exactly at that 
+stage, so integer truncation can happen. This may 
+give wrong result. 
+(d) 𝑝= 𝑛∗(𝑛−1)∗(𝑛−2)/6.0; 
+6.0 is double. Expression becomes floating point, 
+then converted back to unsigned int. This is not safe 
+and may lose precision.
+
+--- PAGE 9 ---
+4.  
+Answer: (A) 
+ 
+Solution:  
+ 
+Given expression: 
+a = (x > y) ? ((x > z) ? x : z) : ((y > z) ? y : z) 
+ 
+This nested ternary operator essentially finds the 
+maximum of x, y, and z. 
+ 
+Case 1: If x > y → a = max(x, z) 
+Case 2: Otherwise → a = max(y, z) 
+ 
+So overall, a = max(x, y, z) 
+ 
+Checking options: 
+ 
+A. x = 3, y = 4, z = 2 
+max = 4 (Correct) 
+ 
+B. x = 6, y = 5, z = 3 
+max = 6 (Incorrect) 
+ 
+C. x = 6, y = 3, z = 5 
+max = 6(Incorrect) 
+ 
+D. x = 5, y = 4, z = 5 
+max = 5 (Incorrect)

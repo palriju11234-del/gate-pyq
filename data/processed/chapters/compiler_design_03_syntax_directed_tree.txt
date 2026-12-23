@@ -1,0 +1,821 @@
+SUBJECT: COMPILER DESIGN
+CHAPTER: 3 SYNTAX DIRECTED TREE
+PAGE_RANGE: 272-278
+
+--- PAGE 272 ---
+SYNTAX DIRECTED TREE 
+3
+
+Q1. Consider the following two syntax-directed
+
+Let P and Q be the languages specified by grammars 
+G1 and G2, respectively.  
+ 
+Which of the following statements is/are true? 
+ 
+ 
+ 
+(a) 
+The languages P and Q are the same 
+ 
+(b) 
+SDD2 is S-attributed and contains only 
+synthesized attributes  
+ 
+(c) 
+SDD1 is L-attributed and contains only 
+inherited attributes  
+ 
+(d) 
+The specifications of SDD1 and SDD2 are such 
+that the same entries get added to the symbol 
+table 
+ 
+ 
+ 
+ 
+Q2. Given the following syntax-directed translation rules:          
+ 
+Rule 1: 
+ 
+R → AB { B.i = R.i - 1;  A.i = B.i;  R.i = A.i + 1; } 
+ 
+ 
+Rule 2: 
+ 
+P → CD { P.i = C.i + D.i;  D.i = C.i + 2; } 
+ 
+ 
+Rule 3: 
+ 
+Q → EF { Q.i = E.i + F.i; } 
+ 
+Which ONE is the CORRECT option among the 
+following? 
+ 
+ 
+ 
+(a) 
+Rule 1 : is S-attributed and L-attributed; Rule 2 
+is S-attributed and not L-attributed; Rule 3 is 
+neither S-attributed nor L-attributed 
+ 
+(b) 
+Rule 1 : is neither S-attributed nor L-attributed; 
+Rule 2 is S-attributed and L-attributed; Rule 3 
+is S-attributed and L-attributed. 
+ 
+(c) 
+Rule 1 : is neither S-attributed nor L-attributed; 
+Rule 2 is not S-attributed and is L-attributed; 
+Rule 3 is S-attributed and L-attributed. 
+ 
+(d) 
+Rule 1 : is S-attributed and not L-attributed; 
+Rule 2 is not S-attributed and is L-attributed; 
+Rule 3 is S-attributed and L-attributed
+
+GATE CSE - 2026 MSQ SET - 1(1-MARKS)
+
+definitions SDD1 and SDD2 for type declarations.
+
+SDD1
+
+Grammar 
+(G1)
+
+Semantic Rules
+
+𝐷→𝑇𝑉 
+D.type = T.type 
+V.type = T.type
+
+𝑇→ int 
+T.type = int
+
+𝑇→ float 
+T.type = float
+
+𝑉→𝑉1 id 
+𝑉1.type = V.type 
+put(id.entry,V.type)
+
+𝑉→ id 
+put(id.entry,V.type)
+
+SDD2
+
+Grammar
+
+Semantic Rules
+
+(G2)
+
+𝐷→𝐷1 id 
+D.type = 𝐷1.type 
+put(id.entry, 𝐷1.type )
+
+𝐷→𝑇 id 
+D.type = T.type 
+put(id.entry, T.type )
+
+𝑇→ int 
+T.type = int
+
+𝑇→ float 
+T.type = float
+
+𝐷 is the start symbol, and 𝑖𝑛𝑡, 𝑓𝑙𝑜𝑎𝑡 and 𝑖𝑑 are the 
+three terminals. The non-terminal 𝑉1 is the same as 
+𝑉 and the non-terminal 𝐷1 is the same as 𝐷. Here, 
+the subscript is used to differentiate the grammar 
+symbols on the two sides of a production. The 
+function 𝑝𝑢𝑡 updates the symbol table with the type 
+information for an identifier.
+
+GATE CSE - 2025 MCQ SET - 2(1-MARKS)
+
+--- PAGE 273 ---
+Q3. Consider the following syntax-directed definition
+
+Q5. Consider the syntax directed translation given by the
+
+GATE CSE - 2024 MCQ SET - 1(1-MARKS)
+
+(SDD) 
+ 
+S → D H T U { S.val = D.val + H.val + T.val + U.val; } 
+ 
+D → "M" D₁         { D.val = 5 + D₁.val; } 
+ 
+D → ε              { D.val = -5; } 
+ 
+H → "L" H₁         { H.val = 5 * 10 + H₁.val; } 
+ 
+H → ε              { H.val = -10; } 
+ 
+T → "C" T₁         { T.val = 5 * 100 + T₁.val; } 
+ 
+T → ε              { T.val = -5; } 
+ 
+U → "K"            { U.val = 5; } 
+ 
+ 
+Given "MMLK" as the input, which one of the 
+following options is the CORRECT value 
+computed by the SDD (in the attribute S.val)?    
+ 
+ 
+(a) 
+45 
+ 
+(b) 
+50 
+ 
+(c) 
+55 
+ 
+(d) 
+60    
+ 
+ 
+ 
+ 
+Q4. Which of the following statements is/are FALSE?                                                                                     
+                                                                              
+ 
+(a) 
+An attribute grammar is a syntax-directed 
+definition (SDD) in which the functions in 
+the semantic rules have no side effects 
+ 
+(b) 
+The attributes in a L-attributed definition 
+cannot always be evaluated in a depth- first 
+order 
+ 
+(c) 
+Synthesized attributes can be evaluated by a 
+bottom-up parser as the input is parsed 
+ 
+(d) 
+All L-attributed definitions based on LR(1) 
+grammar can be evaluated using a bottom-up 
+parsing strategy
+
+following grammar and semantic rules. Here N,I,F 
+and B are non-terminals. N is the starting non-
+terminal, and #, 0, and 1 are lexical tokens 
+corresponding to input letters "#", "0", and "1", 
+respectively. X.val denotes the synthesized attribute 
+(a numeric value) associated with a non-terminal X.I1 
+ and F1 denote occurrences of I and F on the right-
+hand side of a production, respectively. For the tokens 
+0 and 1, 0.val=0 and 1.val= 1 
+    
+ 
+N → I # F      N.val = I.val + F.val 
+ 
+I → I₁ B       I.val = (2 I₁.val) + B.val 
+ 
+I → B          I.val = B.val 
+ 
+F → B F₁       F.val = ½ (B.val + F₁.val) 
+ 
+F → B          F.val = ½ B.val 
+ 
+B → 0          B.val = 0.val 
+ 
+B → 1          B.val = 1.val
+
+The value computed by the translation scheme for the 
+input string: 10#011
+
+GATE CSE - 2024 MSQ SET - 2(2-MARKS)
+
+is ____________. (Rounded off to three decimal 
+places)
+
+Q6. Consider the following grammar along with
+
+translation rules. 
+ 
+S → S₁ # T   { S.val = S₁.val * T.val } 
+ 
+S → T        { S.val = T.val } 
+ 
+T → T₁ % R   { T.val = T₁.val + R.val } 
+ 
+T → R        { T.val = R.val } 
+ 
+R → id       { R.val = id.val }
+
+Here # and % are operators and id is a token that 
+represents an integer and id.val represents the 
+corresponding integer value. The set of non-terminals 
+is {S, T, R, P} and a subscripted non-terminal 
+indicates an instance of the non-terminal.
+
+Using this translation scheme, the computed value of 
+S.val for root of the parse tree for the expression 
+20#10%5#8%2%2 is ______
+
+GATE CSE - 2023 MCQ NAT (2-MARKS)
+
+GATE CSE - 2022 NAT (2-MARKS)
+
+--- PAGE 274 ---
+Q7. Consider the following grammar (that admits a
+
+Q9. Consider the following statements.
+
+GATE CSE - 2021 MCQ (1-MARKS)
+
+series of declarations, followed by expressions) and 
+the associated syntax directed translation (SDT) 
+actions, given as pseudo-code: 
+ 
+P → D* E*
+
+D → int ID {record that ID.lexeme is of type int}
+
+D → bool ID {record that ID. lexeme is of type bool}
+
+E → E1 + E2 {check that E1.type = E2.type = int;   
+set E.type := int}
+
+E → !E1 {check that E1.type = bool; set E.type = 
+bool}
+
+must be declared before its use’ are detected 
+during syntax analysis. 
+ 
+ 
+Which of the above statements is/are TRUE?   
+                                                                                               
+ 
+(a) 
+II only 
+ 
+(b) 
+I only 
+ 
+(c) 
+I and III only 
+ 
+(d) 
+None of I, II and III 
+ 
+ 
+ 
+ 
+Q10. Consider the production A ⟶ PQ and A ⟶  XY.
+
+E → ID {set E.Type := int}
+
+With respect to the above grammar, which one of 
+the following choices is correct?  
+ 
+ 
+(a) 
+The actions can be used to type-check 
+syntactically 
+correct 
+integer 
+variable 
+declarations and integer expressions. 
+ 
+(b) 
+The actions can be used to correctly type-
+check any syntactically correct program. 
+ 
+(c) 
+The actions can be used to type-check 
+syntactically 
+correct 
+Boolean 
+variable 
+declarations and Boolean expressions 
+ 
+(d) 
+The actions will lead to an infinite loop. 
+                                                            
+ 
+ 
+Q8. Consider the following ANSI C program:       
+ 
+ 
+int main() { 
+ 
+Integer x; 
+ 
+return 0; 
+ 
+} 
+ 
+Which one of the following phases in a seven-phase 
+C compiler will throw an error?                                                                    
+ 
+ 
+ 
+(a) 
+Lexical analyzer 
+ 
+(b) 
+Machine dependent optimizer 
+ 
+(c) 
+Semantic analyzer 
+ 
+(d) 
+Syntax analyzer
+
+Each of the five non-terminals A, P, Q, X and Y has 
+two attributes:s is a synthesized attribute, and i is an 
+inherited attribute. Consider the following rules:-
+
+GATE CSE - 2021 MCQ SET – 2 (1-MARKS)
+
+Which one of the following is TRUE?  
+                                                                                             
+ 
+(a) 
+Only Rule 2 is L-attributed 
+ 
+(b) 
+Neither Rule 1 nor Rule 2 is L-attributed. 
+ 
+(c) 
+Both Rule 1 and Rule 2 are L-attributed. 
+ 
+(d) 
+Only Rule 1 is L-attributed.
+
+GATE CSE - 2020 MCQ (1-MARKS)
+
+I. 
+Symbol table is accessed only during lexical
+
+analysis and syntax analysis. 
+ 
+II. 
+Compilers for programming languages that
+
+support recursion necessarily need heap 
+storage for memory allocation in the run-time 
+environment. 
+ 
+III. 
+Errors violating the condition ‘any variable
+
+GATE CSE - 2020 MCQ (2-MARKS)
+
+Rule 1 : P.i = A.i + 2, Q.i = P.i + A.i and A.s = P.s + Q.s 
+ Rule 2 : X.i = A.i + Y.s and Y.i = X.s + A.i
+
+--- PAGE 275 ---
+Q13. Consider the grammar 
+                                          E → E + n | E × n | n 
+ 
+For a sentence n + n × n, the handles in the right-
+
+GATE CSE - 2019 MCQ (2-MARKS)
+
+Q11. Consider the following grammar and the semantic
+
+actions to support the inherited type declaration 
+attributes. Let X1, X2, X3, X4, X5 and X6 be the 
+placeholders for the non-terminals D, T, L or L1 in 
+the following table :
+
+(a) 
+n, E + n and E + n × n 
+ 
+(b) 
+n, E + n and E + E × n 
+ 
+(c) 
+n, n + n and n + n × n 
+ 
+(d) 
+n, E + n and E × n 
+ 
+ 
+ 
+ 
+Q14. Consider the following expression grammar. The
+
+Production Rule 
+Semantic Action
+
+D → TL 
+X1.type = X2.type
+
+T → int 
+T.type = int
+
+T →float 
+T.type = float
+
+L →  L1, id 
+X3.type = X4.type 
+addType(id.entry, 
+X5.type)
+
+seman-tic rules for expression calculation are stated 
+next to each grammar production. 
+       
+E → number  
+ E.val = number. val 
+    
+        | E '+' E  
+ E(1).val = E(2).val + E(3).val 
+     
+        | E '×' E 
+ E(1).val = E(2).val × E(3).val
+
+L → id 
+addType(id.entry, 
+X6.type)
+
+Which one of the following are the appropriate choices
+
+for X1, X2, X3 and X4?
+
+The above grammar and the semantic rules are fed to 
+a Yacc tool (which is an LALR (1) parser generator) 
+for parsing and evaluating arithmetic expressions. 
+Which one of the following is true about the action of 
+Yacc for the given grammar?
+
+(a) 
+X1 = L, X2 = T, X3 = L1, X4 = L 
+ 
+(b) 
+X1 = T, X2 = L, X3 = L1, X4 = T 
+ 
+(c) 
+X1 = L, X2 = L, X3 = L1, X4 = T 
+ 
+(d) 
+X1 = T, X2 = L, X3 = T ,  X4 = L1 
+ 
+ 
+ 
+ 
+Q12. Consider 
+the 
+following 
+Syntax 
+Directed 
+Translation Scheme (SDTS), with non-terminals 
+{S, A} and terminals {a,b}. 
+                       S → aA   { print 1 } 
+                       S → a    { print 2 } 
+                       A → Sb   { print 3 } 
+ 
+Using the above SDTS, the output printed by a 
+bottom-up parser, for the input aab is: 
+ 
+(a) 
+1 3 2 
+ 
+(b) 
+2 2 3 
+ 
+(c) 
+2 3 1 
+ 
+(d) 
+syntax error
+
+(a) 
+It detects recursion and eliminates recursion 
+ 
+(b) 
+It detects reduce-reduce conflict, and resolves 
+ 
+(c) 
+It detects shift-reduce conflict, and resolves the 
+conflict in favor of a shift over a reduce action 
+ 
+(d) 
+It detects shift-reduce conflict, and resolves the 
+conflict in favor of a reduce over a shift action
+
+GATE CSE - 2016 MCQ SET - 1(2-MARKS)
+
+Answer key 
+ 
+ 
+ 
+𝟏. (𝐚, 𝐛, 𝐝) 
+𝟐. (𝐜) 
+𝟑. (𝐚) 
+𝟒. (𝐛, 𝐝) 
+𝟓. (𝟐. 𝟑𝟕𝟓) 
+𝟔. (𝟖𝟎) 
+𝟕. (𝐚) 
+𝟖. (𝐜) 
+𝟗. (𝐝) 
+𝟏𝟎. (𝐝) 
+𝟏𝟏. (𝐚) 
+𝟏𝟐. (𝐜) 
+𝟏𝟑(𝐝) 
+𝟏𝟒(𝐜)
+
+GATE CSE - 2005 MCQ (1-MARKS)
+
+sentential form of the reduction are
+
+GATE CSE - 2005 MCQ (2-MARKS)
+
+--- PAGE 276 ---
+4. 
+ 
+ANSWER:- B,D
+
+HINTS  &  SOLUTIONS 
+ 
+       1. ANSWER:- (A) (B) AND (D) 
+ 
+ 
+ 
+(A) Both grammars G1 and G2 generate the same 
+declarations, so the languages P and Q are the same.  
+(B) In SDD2, attributes such as D.type and T.type 
+are computed from the right-hand side symbols. 
+Thus only synthesized attributes are used, making 
+it S-attributed. 
+ 
+(C) In SDD1, attributes like V1.type = V.type are 
+passed from parent to child, so it contains inherited 
+attributes as well, not only inherited ones.  
+(D) Both SDDs assign the same type information to 
+identifiers using put(id.entry, type), so the same 
+symbol table entries are produced. 
+ 
+       2. ANSWER:- C 
+ 
+ 
+ 
+‘i’ is inherited attribute and is evaluated from the 
+right subtree for the rule A. i = B.i, Therefore it is 
+not ‘L’ attributed. 
+ 
+ 
+Rule 2: In D.i = C.i+2; i is inherited attributed, so 
+it is not ‘S’ attributed, but it is evaluated from the 
+left subtree therefore it is ‘L’ attributed. 
+ 
+ 
+Rule 3: In Q.i = E. i + F.i, ‘i’ is a synthesized 
+attribute, therefore it is both ‘S’ and ‘L’ attributed. 
+ 
+       3. ANSWER:- A
+
+So the output of the given SDT is 45.
+
+A. An attribute grammar is an SDD in which the
+
+functions in the semantic rules have no side 
+effects (TRUE) 
+By definition, an Attribute Grammar is a 
+formal way to define attributes for the 
+symbols of a grammar. It is a subset of Syntax-
+Directed Definitions (SDDs) where the rules 
+are purely functional and do not produce side 
+effects (like printing a value or updating a 
+global table) outside of calculating the 
+attribute values. 
+ 
+B. The attributes in an L-attributed definition
+
+cannot always be evaluated in a depth-first 
+order (FALSE)
+
+L-attributed 
+definitions 
+are 
+specifically 
+designed so that they can always be evaluated 
+in a depth-first, left-to-right manner. In an L-
+attributed SDD, an attribute of a node can 
+depend on:
+
+Attributes of its parent node (Inherited).
+
+Attributes of its siblings to its left (Inherited).
+
+Its own attributes (Synthesized). Because of 
+this "left-to-right" dependency, a standard 
+depth-first traversal (specifically a pre-order 
+or post-order traversal depending on the 
+attribute type) always works.
+
+C.  Synthesized attributes can be evaluated by a
+
+bottom-up parser as the input is parsed 
+(TRUE)
+
+Synthesized attributes (like in S-attributed 
+definitions) depend only on the children of a 
+node. Since a bottom-up parser (like LR) 
+works by "reducing" children into a parent, it 
+can calculate these attributes exactly at the 
+moment of reduction. This is why S-attributed 
+definitions are highly compatible with 
+Yacc/Bison tools.
+
+D. All L-attributed definitions based on LR(1)
+
+grammar can be evaluated using a bottom-up 
+parsing strategy (FALSE)
+
+This is a common trap. While all L-
+attributed definitions can be evaluated in a
+
+--- PAGE 277 ---
+top-down (LL) parser, they cannot all be 
+evaluated 
+during 
+bottom-up 
+parsing. 
+Bottom-up parsers struggle with inherited 
+attributes because the parent or left-siblings 
+might not be fully "reduced" or known when 
+a specific action needs to be taken. Only a 
+specific subset of SDDs (like S-attributed or 
+specialized L-attributed translations) can be 
+handled easily in a single-pass bottom-up 
+parse.
+
+8. 
+ANSWER:- C 
+ 
+ 
+ 
+The semantic analyzer checks meaning — verifies if 
+Integer has been declared as a type. Since, Integer is 
+undeclared, 
+ 
+Error occurs in the semantic analysis phase.  
+ 
+9. 
+ANSWER:- D 
+ 
+ 
+ 
+I. is wrong as the Symbol table is also accessed during
+
+5. ANSWER:- 2.375
+
+II. is wrong as compilers which support recursion
+
+III. is wrong “any variable must be declared before its
+
+10. 
+ANSWER:- D 
+ 
+ 
+ 
+In rule 2 for production A→XY  the attribute “i” is 
+calculated from the right sibling Y in
+
+6. 
+ANSWER:- 80
+
+X.i= A.i + Y.s which is violating the L attribute 
+definition, as in L attribute calculating attribute value 
+from RHS sibling is not allowed.
+
+11. 
+ANSWER:- A 
+ 
+ 
+ 
+In SDT: 
+ D → T L {X₁.type = X₂.type} 
+ L.type = T.type (Inherited attributed) 
+ ∴ X₁ = L and X₂ = T 
+ T can be int or float.
+
+7. 
+ANSWER:- A 
+ 
+ 
+ 
+E → !E {If E1.type = int then E.type bool} 
+Note: Here instead of int, it is given as bool. 
+ 
+All actions can be used to type check syntactically 
+correct integer variable declaration and integer 
+expressions.
+
+In SDT: 
+ L → L₁, id {X₃.type = X₄.type} 
+ L₁.type = L.type (Inherited attributed) 
+ ∴ X₃ = L₁ and X₄ = L
+
+the semantic analysis phase.
+
+require stack memory in run time environment.
+
+use” is a   semantic error and not syntax error.
+
+--- PAGE 278 ---
+Once we have the parse table with us, we can clearly 
+see that 
+ 
+i. reduce/reduce conflict will not arise in the above 
+given grammar 
+ 
+ii. shift/reduce conflict will be resolved by giving 
+preference to shift, hence making the expression 
+calculator right associative.
+
+12. 
+ANSWER:- C 
+ 
+ 
+ 
+By using bottom up parser, the output will be “2 3 
+1”
+
+13. 
+ANSWER:- D 
+ 
+ 
+ 
+E → E * n       {Applying E → E * n }   → E + n * 
+n   {Applying E → E + n }   → n + n * n   {Applying 
+E → n }
+
+Hence, the handles in right sentential form is n, E + 
+n and E × n.
+
+14. 
+ANSWER:- C 
+ 
+ 
+ 
+yacc conflict resolution is done using following 
+rules: 
+ 
+shift is preferred over reduce while shift/reduce 
+conflict. 
+ 
+first reduce is preferred over others while 
+reduce/reduce conflict. 
+ 
+You can answer to this question straightforwardly 
+by constructing LALR(1) parse table, though its a 
+time taking process. To answer it faster, one can see 
+intuitively that this grammar will have a shift-
+reduce conflict for sure. In that case, given this is a 
+single choice question, (C) option will be the right 
+answer. 
+ 
+ 
+Fool-proof explanation would be to generate 
+LALR(1) parse table, which is a lengthy process.

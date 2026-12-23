@@ -1,0 +1,2307 @@
+SUBJECT: ENGINEERING MATHEMATICS
+CHAPTER: 1 PROBABILITY & STATISTICS
+PAGE_RANGE: 645-659
+
+--- PAGE 645 ---
+PROBABILITY & STATISTICS 
+1
+
+Let E1 be the event that among the second, fourth, 
+and sixth coin tosses, there are at least two heads. Let 
+E2 be the event that among the first, second, third, and 
+fifth coin tosses, there are equal number of heads and 
+tails. 
+ 
+The conditional probability P(E1 | E2) is equal to the 
+_____.(rounded off to one decimal place) 
+ 
+ 
+ 
+ 
+Q5. A box contains 5 coins: 4 regular coins and 1 fake
+
+Q1. Let X be a random variable which takes values in
+
+GATE CSE - 2026 NAT SET - 1(2-MARKS)
+
+the set {1, 2, 3, 4, 5, 6, 7, 8}. Further,  
+ 
+Pr(X = 1) = Pr(X = 2) = Pr(X = 5) = Pr(X = 7) = 1/6 
+ 
+Pr(X = 3) = Pr(X = 4) = Pr(X = 6) = Pr(X = 8) = 
+1/12 
+ 
+The expected value of X, denoted by E[X], is equal 
+to ____. (Round off to two decimal places) 
+ 
+ 
+ 
+ 
+Q2. An urn contains one red ball and one blue ball. At
+
+GATE CSE - 2026 MCQ SET - 1(2-MARKS)
+
+coin. When a regular coin is tossed, P(head) = 0.5 and 
+for a fake coin P(head) = 1. 
+ 
+You pick a coin at random and toss it twice, and get 
+two heads. 
+ 
+The probability that the coin you have chosen is the 
+fake coin is _______ (rounded off to two decimal 
+places). 
+ 
+ 
+ 
+ 
+Q6. The unit interval (0,1) is divided at a point chosen
+
+each step, a ball is picked uniformly at random from 
+the urn, and this ball together with another ball of 
+the same color is put back in the urn. The 
+probability that there are equal number of red and 
+blue balls after two steps is 
+ 
+ 
+ 
+(a) 
+1/4 
+ 
+(b) 
+1/3 
+ 
+(c) 
+1/2 
+ 
+(d) 
+2/3 
+ 
+ 
+ 
+ 
+Q3. The probability density function 𝑓(𝑥) of a random
+
+uniformly distributed over (0,1) into two disjoint 
+subintervals. 
+ 
+The expected length of the subinterval that contains 
+0.4 is ___________ (rounded off to two decimal 
+places). 
+ 
+ 
+ 
+ 
+Q7. A bag contains 10 red balls and 15 blue balls. Two
+
+GATE CSE - 2026 MCQ SET - 2(1-MARKS)
+
+variable 𝑋 which takes real values is
+
+3√2𝜋
+exp⁡(−𝑥2
+
+𝑓(𝑥) =
+1
+
+18) , 𝑥∈(−∞, +∞)
+
+Which one of the following statements is correct 
+about the random variable 𝑋 ? 
+ 
+ 
+ 
+(a) 
+X is an exponential random variable 
+ 
+(b) 
+X is a normal random variable 
+ 
+(c) 
+X is a Poisson random variable 
+ 
+(d) 
+X is a uniform random variable 
+ 
+ 
+ 
+ 
+Q4. Suppose an unbiased coin is tossed 6 times. Each
+
+balls are drawn randomly without replacement. 
+ 
+Given that the first ball drawn is red, the probability 
+(rounded off to 3 decimal places) that both balls 
+drawn are red is _______. 
+ 
+ 
+ 
+ 
+Q8. Let A and B be two events in a probability space
+
+GATE CSE - 2026 NAT SET - 2(2-MARKS)
+
+with P(A) = 0.3, P(B) = 0.5, and P(A∩B) = 0.1 Which 
+of the following statements is/are TRUE?
+
+coin toss is independent of all previous coin tosses.
+
+GATE CSE - 2025 NAT SET - 1(1-MARKS)
+
+GATE CSE - 2025 NAT SET - 2(2-MARKS)
+
+GATE CSE - 2024 NAT SET - 1(2-MARKS)
+
+GATE CSE - 2024 MSQ SET - 1(1-MARKS)
+
+--- PAGE 646 ---
+(a) 
+The two events A and B are independent 
+ 
+(b) 
+P(A ∪ B) = 0.7 
+ 
+(c) 
+P(A ∩ Bc) = 0.2, where Bc is the complement 
+of the event B  
+ 
+(d) 
+P(Ac ∩ Bc) = 0.4, where Ac and Bc are the 
+complements 
+of 
+the 
+events A and B, 
+respectively
+
+Q12. In an examination, a student can choose the order in
+
+Q9. When six unbiased dice are rolled simultaneously,
+
+GATE CSE - 2024 MCQ SET - 2(1-MARKS)
+
+the probability of getting all distinct numbers (i.e., 
+1, 2, 3, 4, 5, and 6) is: 
+ 
+ 
+(a) 
+1/324    
+ 
+ 
+(b) 
+5/324    
+ 
+ 
+(c) 
+7/324    
+ 
+(d) 
+11/324 
+ 
+ 
+ 
+ 
+Q10. Let 𝑥 and 𝑦 be random variables, not necessarily
+
+The following table shows the probability of correctly 
+answering a question and the marks of the question 
+respectively.
+
+GATE CSE – 2024 MCQ SET- 2 (2-MARKS)
+
+independent, that take real values in the interval 
+[0,1]. Let 𝑧 = 𝑥𝑦 and let the mean values of 𝑥, 𝑦, 𝑧 
+be 𝑥̅, 𝑦̅, 𝑧̅, respectively. Which one of the following 
+statements is TRUE?   
+ 
+ 
+ 
+(a) 
+𝑧̅ = 𝑥̅ 𝑦̅ 
+ 
+(b) 
+𝑧̅ <= 𝑥̅ 𝑦̅ 
+ 
+(c) 
+𝑧̅ >= 𝑥̅ 𝑦̅ 
+ 
+(d) 
+𝑧̅ <= 𝑥̅  
+ 
+ 
+ 
+ 
+Q11. Two fair coins are tossed. Let A = HEAD on both
+
+Assuming that the student always wants to maximize 
+her expected marks in the examination, in which 
+order should she attempt the questions and what is 
+the expected marks for that order (assume that the 
+questions are independent)? 
+ 
+ 
+(a) 
+First QuesA and then QuesB. Expected  
+ 
+ 
+marks 14. 
+(b) 
+First QuesB and then QuesA. Expected  
+ 
+ 
+marks 14. 
+(c) 
+First QuesB and then QuesA. Expected  
+ 
+marks 22. 
+(d) 
+First QuesA and then QuesB. Expected marks 
+16. 
+ 
+ 
+ 
+ 
+Q13. A bag has 𝑟 red balls and 𝑏 black balls. All balls are
+
+GATE CSE - 2023 MSQ (2-MARKS)
+
+throws, B = HEAD on the first throw, C = HEAD 
+on the second throw. 
+ 
+Which of the following statements is/are TRUE? 
+ 
+ 
+(a) 
+A and B are independent 
+ 
+(b) 
+A and C are independent 
+ 
+(c) 
+B and C are independent 
+ 
+(d) 
+P(B|C) = P(B)
+
+GATE CSE - 20221 MCQ (2-MARKS)
+
+which two questions (QuesA and QuesB) must be 
+attempted.
+
+ If the first question is answered wrong, the student
+
+gets zero marks.
+
+ If the first question is answered correctly and the
+
+second question is not answered correctly, the 
+student gets the marks only for the first question.
+
+ If both the questions are answered correctly, the
+
+student gets the sum of the marks of the two 
+questions.
+
+probabilty of  
+answering
+
+question
+
+marks
+
+correctly
+
+QuesA 
+0.8 
+10
+
+QuesB 
+0.5 
+20
+
+GATE CSE - 2021 MCQ SET - 2(2-MARKS)
+
+identical except for their colours. In a trial, a ball is 
+randomly drawn from the bag, its colour is noted and 
+the ball is placed back into the bag along with another 
+ball of the same colour. Note that the number of balls
+
+--- PAGE 647 ---
+in the bag will increase by one, after the trial. A 
+sequence of four such trials is conducted. Which 
+one of the following choices gives the probability 
+of drawing a red ball in the fourth trial?
+
+Q17. Two people, 𝑃 and 𝑄, decide to independently roll
+
+(a) 
+r/(r+b)    
+ 
+(b) 
+r/(r+b+3)    
+ 
+(c) 
+(r+3)/(r+b+3)    
+ 
+(d) 
+(
+
+𝑟+3
+𝑟+𝑏+3) 
+ 
+ 
+ 
+ 
+Q14. Consider the following two statements: 
+ 
+S1: There exist random variables X and Y such that  
+(𝔼[(X–E(X))(Y–E(Y))])²  >  Var[X]·Var[Y] 
+ 
+S2: For all random variables X and Y,  Cov[X,Y] = 
+𝔼 [|X– 𝔼 [X]|·|Y– 𝔼 [Y]|]  
+ 
+Which one of the following choices is correct? 
+ 
+ 
+(a) 
+Both S1 and S2 are true 
+ 
+(b) 
+S1 is true, but S2 is false 
+ 
+(c) 
+S1 is false, but S2 is true 
+ 
+(d) 
+Both S1 and S2 are false 
+ 
+ 
+ 
+ 
+Q15. The lifetime of a component of a certain type is a
+
+𝑟
+𝑟+𝑏) (
+
+𝑟+1
+𝑟+𝑏+1) (
+
+𝑟+2
+𝑟+𝑏+2) (
+
+GATE CSE - 2021 MCQ SET - 1(2-MARKS)
+
+Q18. 𝑃 and 𝑄 are considering to apply for a job. The
+
+GATE CSE - 2021 NAT SET - 1(1-MARKS)
+
+random variable whose probability density function 
+is exponentially distributed with parameter 2 . For 
+a randomly picked component of this type, the 
+probability that its lifetime exceeds the expected 
+lifetime (rounded to 2 decimal places) is 
+____ .
+
+Q19. In hypothesis testing, N independent tests are
+
+Q16. For a given biased coin, the probability that the
+
+GATE CSE - 2021 NAT SET - 2(1-MARKS)
+
+conducted. Each test independently has a probability 
+β of a Type II error (false negative). 
+ 
+What is the expected number of tests that result in a 
+Type II error? 
+ 
+ 
+(a) 
+Nβ(1−β)    
+ 
+(b) 
+Nβ    
+ 
+(c) 
+N(1−β)    
+ 
+(d) 
+Not expressible in terms of N and β alone
+
+outcome of a toss is a head is 0.4 . This coin is 
+tossed 1,000 times. Let 𝑋 denote the random 
+variable whose value is the number of times that 
+head appeared in these 1,000 tosses. The standard 
+deviation of 𝑋 (rounded to 2 decimal place) is ____
+
+GATE CSE - 2018 NAT (1-MARKS)
+
+two identical dice, each with 6 faces, numbered 1 to 
+6 . The person with the lower number wins. In case of 
+a tie, they roll the dice repeatedly until there is no tie. 
+Define a trial as a throw of the dice by 𝑃 and 𝑄. 
+Assume that all 6 numbers on each dice are equi-
+probable and that all trials are independent. The 
+probability (rounded to 3 decimal places) that one of 
+them wins on the third trial is ____
+
+GATE CSE - 2017 MCQ SET - 2(2-MARKS)
+
+1
+4, the
+
+probability that 𝑃 applies for the job is
+
+probability that 𝑃 applies for the job given that 𝑄
+
+1
+2, and the probability that 𝑄
+
+applies for the job is
+
+applies for the job given that 𝑃 applies for the job is 
+1
+3. Then the probability that 𝑃 does not apply for the
+
+job given that 𝑄 does not apply for this job is
+
+4
+5)
+
+(a) 
+(
+
+5
+6)
+
+(b) 
+(
+
+7
+8)
+
+(c) 
+(
+
+11
+12)
+
+(d) 
+(
+
+GATE CSE - 2017 MCQ SET - 2(2-MARKS)
+
+--- PAGE 648 ---
+Q20. If a random variable X has a Poisson distribution
+
+Q25. Suppose 𝑋𝑖 for 𝑖= 1,2,3 are independent and
+
+GATE CSE - 2017 NAT SET - 2(2-MARKS)
+
+with mean 5, then E[(X+2)²] equals _______. 
+ 
+ 
+ 
+ 
+Q21. Let 𝑋 be a Gaussian random variable with mean 0
+
+GATE CSE - 2017 NAT SET - 1(1-MARKS)
+
+and variance 𝜎2. Let 𝑌= max(𝑋, 0) where 
+max(𝑎, 𝑏) is the maximum of 𝑎 and 𝑏. The median 
+of 𝑌 is ____ .
+
+Q26. Let 𝑆 be a sample space and two mutually exclusive
+
+Q22. Consider the following experiment.
+
+GATE CSE - 2016 NAT SET - 1(2-MARKS)
+
+Step 1. Flip a fair coin twice. 
+Step 2. If the outcomes are (TAILS, HEADS) then 
+output 𝑌 and stop. 
+Step 3. If the outcomes are either (HEADS, 
+HEADS) or (HEADS, TAILS), then output 𝑁 and 
+stop.
+
+Q27. The probability that a given positive integer lying
+
+Step 4. If the outcomes are (TAILS, TAILS), then 
+go to Step 1. 
+The probability that the output of the experiment 
+is 𝑌 is (up to two decimal places)
+
+Q28. Four fair six-sided dice are rolled. The probability
+
+Q23. A probability density function on the interval
+
+that the sum of the results is 22 is X/1296. 
+ 
+The value of X is ___________. 
+ 
+ 
+ 
+Q29. The security system at an IT office is composed of 10
+
+GATE CSE - 2016 NAT SET - 1(2-MARKS)
+
+[𝑎, 1] is given by 1/𝑥2 and outside this interval 
+the value of the function is zero. The value of 𝑎 is 
+____ .
+
+Q24. Suppose that a shop has an equal number of LED
+
+GATE CSE - 2016 NAT SET - 2(1-MARKS)
+
+bulbs of two different types. The probability of an 
+LED bulb lasting more than 100 hours given that it 
+is of Type 1 is 0.7 , and given that it is of Type 2 is 
+0.4 . The probability that an LED bulb chosen 
+uniformly at random lasts more than 100 hours is 
+____ .
+
+GATE CSE - 2015 NAT SET - 1(2-MARKS)
+
+identically distributed random variables whose 
+probability mass functions are Pr[𝑋𝑖= 0] = Pr[𝑋𝑖=
+
+1] =
+1
+2 for 𝑖= 1,2,3. Define another random variable
+
+𝑌= 𝑋1𝑋2 ⊕𝑋3, where ⊕ denotes XOR. Then 
+Pr[𝑌= 0 ∣𝑋3 =0] = ____ .
+
+GATE CSE - 2014 NAT SET - 3(2-MARKS)
+
+events 𝐴 and 𝐵 be such that 𝐴∪𝐵= 𝑆. If P(.) denotes 
+the probability of the event, the maximum value of 
+𝑃(𝐴)𝑃(𝐵) is ____ .
+
+GATE CSE - 2014 NAT SET - 2(2-MARKS)
+
+between 1 and 100 (both inclusive) is NOT divisible 
+by 2,3 or 5 is ____.
+
+GATE CSE - 2014 NAT SET - 1(2-MARKS)
+
+GATE CSE - 2014 NAT SET - 2(1-MARKS)
+
+computers of which exactly four are working. To 
+check whether the system is functional, the officials 
+inspect four of the computers picked at random 
+(without replacement). The system is deemed 
+functional if at least three of the four computers 
+inspected are working. Let the probability that the 
+system is deemed functional be denoted by 𝑝. Then 
+100𝑝= ____ .
+
+--- PAGE 649 ---
+Q30. The number of distinct positive integral factors of
+
+Q33. Consider a random variable 𝑋 that takes values +1
+
+GATE CSE - 2014 MCQ SET - 2(1-MARKS)
+
+2014 is _________. 
+ 
+ 
+(a) 
+7     
+ 
+(b) 
+8    
+ 
+(c) 
+9    
+ 
+(d) 
+10 
+ 
+ 
+ 
+ 
+ 
+Q31. Suppose 𝑝 is the number of cars per minute passing
+
+and -1 with probability 0.5 each. The values of the 
+cumulative distribution function 𝐹(𝑥) at 𝑥= −1 
+and +1 are 
+ 
+ 
+(a) 
+0 and 0.5 
+(b) 
+0 and 1 
+(c) 
+0.5 and 1 
+(d) 
+0.25 and 0.75 
+ 
+ 
+ 
+ 
+ 
+Q34. If Two fair coins are flipped and at least one of the
+
+GATE CSE - 2013 MCQ (1-MARKS)
+
+through a certain road junction between 5 PM and 
+6 PM , and 𝑝 has a Poisson distribution with mean 
+3 . What is the probability of observing fewer than 
+3 cars during any given minute in this interval?
+
+outcome is known to be a head. 
+ 
+What is the probability that both outcomes are heads? 
+ 
+ 
+(a) 
+1/3    
+ 
+(b) 
+1/4    
+ 
+(c) 
+1/2    
+ 
+(d) 
+2/3 
+ 
+ 
+ 
+ 
+Q35. Consider a finite sequence of random values
+
+8
+(2𝑒3)
+
+(a)
+
+9
+(2𝑒3)
+
+(b)
+
+17
+(2𝑒3)
+
+(c)
+
+26
+(2𝑒3)
+
+(d)
+
+Q32. Suppose a fair six-sided die is rolled once. If the
+
+GATE CSE - 2012 MCQ (2-MARKS)
+
+value on the die is 1,2 , or 3 , the die is rolled a 
+second time. What is the probability that the sum 
+total of values that turn up is at least 6 ?
+
+Which 
+one 
+of the 
+following 
+statements is 
+INCORRECT?
+
+10
+21
+
+(a)
+
+5
+12
+
+(b)
+
+2
+3
+
+(c)
+
+1
+6
+
+(d)
+
+GATE CSE - 2012 MCQ (1-MARKS)
+
+GATE CSE – 2011 MCQ (2-MARKS)
+
+GATE CSE – 2011 MCQ (2-MARKS)
+
+X={x1,x2…..xn}. Let 𝜇𝑥 be the mean and 𝜎𝑥 be the 
+standard deviation of 𝑋. Let another finite sequence 
+𝑌 of equal length be derived from this as 𝑦𝑖= 𝑎∗
+𝑥𝑖+ 𝑏, where 𝑎 and 𝑏 are positive constants. Let 𝜇𝑦 
+be the mean and 𝜎𝑦 be the standard deviation of this 
+sequence.
+
+(a) 
+Index position of mode of 𝑋 in 𝑋 is the  
+ 
+same as the index position of mode of 𝑌 in 𝑌 
+(b) 
+Index position of median of 𝑋 in 𝑋 is the same 
+as the index position of median of 𝑌 in 𝑌
+
+(c) 
+𝜇𝑦= 𝑎𝜇𝑥+ 𝑏 
+(d) 
+𝜎𝑦= 𝑎𝜎𝑥+ 𝑏
+
+--- PAGE 650 ---
+Q36. A deck of 5 cards (each carrying a distinct number
+
+Q39. Consider a company that assembles computers. The
+
+GATE CSE – 2011 MCQ (2-MARKS)
+
+from 1 to 5 ) is shuffled thoroughly. Two cards are 
+then removed one at a time from the deck. What is 
+the probability that the two cards are selected with 
+the number on the first card being one higher than 
+the number on the second card?
+
+probability of a faulty assembly of any computer is 
+𝑝. The company therefore subjects each computer to 
+a testing process. This testing process gives the 
+correct result for any computer with a probability of 
+𝑞. What is the probability of a computer being 
+declared faulty? 
+ 
+ 
+(a) 
+𝑝𝑞+ (1 −𝑝)(1 −𝑞) 
+(b) 
+(1 −𝑞)𝑝 
+(c) 
+(1 −𝑝)𝑞 
+(d) 
+𝑝𝑞 
+ 
+ 
+ 
+ 
+ 
+Q40. An unbalanced dice (with 66 faces, numbered
+
+1
+5)
+
+(a) 
+(
+
+4
+25)
+
+(b) 
+(
+
+1
+4)
+
+(c) 
+(
+
+2
+5)
+
+(d) 
+(
+
+Q37. If the difference between the expectation of the
+
+GATE CSE – 2011 MCQ (2-MARKS)
+
+from 11 to 66) is thrown. The probability that the face 
+value is odd is 90% of the probability that the face 
+value is even. The probability of getting any even 
+numbered face is the same. If the probability that the 
+face is even given that it is greater than 33 is 0.75, 
+which one of the following options is closest to the 
+probability that the face value exceeds 33? 
+ 
+ 
+ 
+(a) 
+0.453      
+ 
+(b) 
+0.468      
+ 
+(c) 
+0.485      
+ 
+(d) 
+0.492 
+ 
+ 
+ 
+ 
+ 
+Q41. Let 𝑋 be a random variable following normal
+
+square of a random variable (𝐸[𝑋2]) and the 
+square of the expectation of the random variable 
+(𝐸[𝑋])2 is denoted by 𝑅, then 
+ 
+ 
+(a) 
+𝑅= 0 
+(b) 
+𝑅< 0 
+(c) 
+𝑅≥0 
+(d) 
+𝑅> 0 
+ 
+ 
+ 
+ 
+Q38. What is the probability that a divisor of 10⁹⁹ is a
+
+GATE CSE – 2010 MCQ (2-MARKS)
+
+multiple of 10⁹⁶? 
+ 
+ 
+(a) 
+(
+
+1
+625)
+
+distribution with mean +1 and variance 4 . Let 𝑌 be 
+another normal variable with mean -1 and variance 
+unknown. If 𝑃(𝑋≤−1) = 𝑃(𝑌≥2), the standard 
+deviation of 𝑌 is 
+ 
+ 
+ 
+(a) 
+3      
+ 
+(b) 
+2      
+ 
+(c) 
+√2      
+ 
+(d) 
+1
+
+4
+625)
+
+(b) 
+(
+
+12
+625)
+
+(c) 
+(
+
+16
+625)
+
+(d) 
+(
+
+GATE CSE – 2010 MCQ (2-MARKS)
+
+GATE CSE – 2009 MCQ (2-MARKS)
+
+GATE CSE – 2008 MCQ (2-MARKS)
+
+--- PAGE 651 ---
+Q42. Aishwarya studies either computer science or
+
+GATE CSE – 2008 MCQ (2-MARKS)
+
+mathematics everyday. If she studies computer 
+science on a day, then the probability that she 
+studies mathematics the next day is 0.6 . If she 
+studies mathematics on a day, then the probability 
+that she studies computer science the next day is 0.4 
+. Given that Aishwarya studies computer science on 
+Monday, what is the probability that she studies 
+computer science on Wednesday?
+
+(a)
+
+Q45. Suppose we uniformly and randomly select a
+
+(a) 
+0.24 
+(b) 
+0.36 
+(c) 
+0.4 
+(d) 
+0.6
+
+Q43. What is the probability that in a randomly chosen
+
+GATE CSE – 2008 MCQ (2-MARKS)
+
+group of 𝑟 people at least three people have the 
+same birthday?
+
+(a) 
+1 −
+365−364…(365−𝑟+1)
+365𝑟
+
+Q46. In a certain town, the probability that it will rain
+
+365⋅364…(365−𝑟+1)
+365𝑟
++ ⁡𝑟𝐶1 ⋅365.
+
+(b)
+
+364.363…(364−(r−2)+1)
+364r+2
+
+TODAY is 0.5. 
+ 
+The probability that it will rain tomorrow is 0.6. 
+ 
+The probability that it will rain on BOTH today and 
+tomorrow is 0.3. 
+ 
+The probability that it will rain today OR tomorrow 
+is: 
+ 
+ 
+(a) 
+0.2      
+ 
+(b) 
+0.5      
+ 
+(c) 
+0.8      
+ 
+(d) 
+1.0 
+ 
+ 
+ 
+ 
+Q47. When a coin is tossed, the probability of getting a
+
+(c) 
+1 −
+365⋅364…(365−𝑟+1)
+365𝑟
+−⁡𝑟𝐶2 ⋅365.
+
+364⋅363…(364−(𝑟−2)+1)
+364𝑟−2
+
+365⋅364…(365−𝑟+1)
+365𝑟
+
+(d)
+
+Q44. Box 𝑃 has 2 red balls and 3 blue balls and box 𝑄
+
+GATE CSE – 2007 MCQ (1-MARKS)
+
+has 3 red balls and 1 blue ball. A ball is selected as 
+follows: (i) select a box (ii) choose a ball from the 
+selected box such that each ball in the box is 
+equally likely to be chosen. The probabilities of
+
+1
+3 and 
+2
+3 respectively.
+
+selecting boxes 𝑃 and 𝑄 are
+
+Given that a ball selected in the above process is a 
+red ball, the probability that it came from the box 𝑃 
+is:
+
+4
+19
+
+5
+19
+
+(b)
+
+2
+9
+
+(c)
+
+19
+30
+
+(d)
+
+GATE CSE – 2007 MCQ (1-MARKS)
+
+permutation from the 20 ! permutations of 
+1,2,3 … ,20. What is the probability that 2 appears at 
+an earlier position than any other even number in the 
+selected permutation?
+
+1
+2)
+
+(a) 
+(
+
+1
+10)
+
+(b) 
+(
+
+9!
+20!)
+
+(c) 
+(
+
+(d) 
+None of these
+
+GATE CSE – 2006 MCQ (1-MARKS)
+
+GATE CSE – 2006 MCQ (2-MARKS)
+
+Head is 𝑝, 0 < 𝑝< 1. Let 𝑁 be the random variable 
+denoting the number of tosses till the first Head 
+appears, including the toss where the Head appears. 
+Assuming that successive tosses are independent, the
+
+--- PAGE 652 ---
+(a) 
+1/36      
+ 
+(b) 
+1/6      
+ 
+(c) 
+1/4      
+ 
+(d) 
+1/3
+
+expected value of 𝑁 is
+
+1
+𝑝
+
+(a)
+
+1
+(1−𝑝)
+
+(b)
+
+Answer key 
+ 
+ 
+1. (4.25) 
+2. (b) 
+3. (b) 
+4. (0.5)
+
+1
+𝑝2
+
+(c)
+
+1
+(1−𝑝2)
+
+(d)
+
+Q48. Let 𝑓(𝑥) be the continuous probability density
+
+GATE CSE – 2005 MCQ (2-MARKS)
+
+function of a random variable 𝑥, the probability 
+that 𝑎< 𝑥≤𝑏, is: 
+ 
+ 
+(a) 
+𝑓(𝑏−𝑎) 
+(b) 
+𝑓(𝑏) −𝑓(𝑎)
+
+𝑏
+𝑎𝑓(𝑥)𝑑𝑥
+
+(c) 
+∫
+
+𝑏
+𝑎𝑥𝑓(𝑥)𝑑𝑥 
+ 
+ 
+ 
+ 
+ 
+Q49. A random bit string of length n is constructed by
+
+(d) 
+∫
+
+GATE CSE – 2005 MCQ (2-MARKS)
+
+tossing a fair coin n times and 
+ 
+setting a bit to 0 or 1 depending on outcomes 
+HEAD and TAIL, respectively. 
+ 
+The probability that two such randomly generated 
+strings are NOT identical is: 
+ 
+ 
+(a) 
+1/2ⁿ      
+ 
+(b) 
+1 − 1/n      
+ 
+(c) 
+1/n!      
+ 
+(d) 
+1 − 1/2ⁿ 
+ 
+ 
+ 
+ 
+Q50. A bag contains 10 blue marbles, 20 green marbles
+
+GATE CSE – 2005 MCQ (2-MARKS)
+
+and 30 red marbles. A marble is drawn from the 
+bag, its colour recorded and it is put back in the bag. 
+This process is repeated 3 times. The probability 
+that no two of the marbles drawn have the same 
+colour is
+
+5. (0.50) 
+6. (0.74) 
+7. (0.375) 
+8. (b,c)
+
+9. (b) 
+10.(d) 
+11. (c,d) 
+12. (d)
+
+13. (a) 
+14. (d) 
+15. (0.35 - 0.39)
+
+𝟏𝟔. (𝟏𝟓. 𝟎𝟎−𝟏𝟔. 𝟎𝟎) 
+17. (0.0230 - 0.0232)
+
+18. (a) 
+19.(b) 
+20. (54) 
+21. (0)
+
+22. (0.33 - 0.34) 
+23. (0.5) 
+24.(0.55)
+
+25. (0.75) 
+26. (0.25) 
+27. (0.259 - 0.261)
+
+28. (10) 
+29. (11.85 - 11.95) 
+30. (c)
+
+31. (c) 
+32. (b) 
+33. (c) 
+34. (a)
+
+35. (d) 
+36. (a) 
+37. (c) 
+38. (a)
+
+39. (a) 
+40. (b) 
+41. (a) 
+42. (c)
+
+43. (c) 
+44. (a) 
+45. (b) 
+46. (c)
+
+47. (a) 
+48. (c) 
+49. (d) 
+50. (b)
+
+--- PAGE 653 ---
+HINTS & SOLUTIONS 
+ 
+1. 
+ANSWER:- 4.25 
+ 
+First, interpret the probabilities correctly (there's a 
+small typo in the question). The intended 
+distribution is: 
+ 𝑃(𝑋= 1) = 𝑃(𝑋= 2) = 𝑃(𝑋= 5) = 𝑃(𝑋=
+
+(−∞, +∞) 
+ 
+Answer: Option B 
+ 
+4. 
+ANSWER:- 0.5 
+ 
+Let 
+● E1: At least 2 heads on tosses 2, 4, and 6 
+ 
+● E2: Number of heads = number of tails on tosses 
+1, 2, 3, and 5 
+ 
+ 
+We need to find P(E1∣E2). So the sample space is 
+restricted to E2. 
+ 
+Sample Space under E2 
+ 
+(Tosses 1,2,3,5 → equal heads and tails) 
+      
+ 
+1  2  3  4  5  6 
+ 
+(A)   H  H  T  _  T  _ 
+ 
+(B)   H  T  H  _  T  _ 
+ 
+(C)   H  T  T  _  H  _ 
+ 
+(D)   T  T  H  _  H  _ 
+ 
+(E)   T  H  T  _  H  _ 
+ 
+(F)   T  H  H  _  T  _ 
+ 
+Tosses 4 and 6 are free → 22=4 possibilities each. 
+ 
+Total cases = 6×4=24 
+ 
+Favorable Cases (E1): 
+ 
+For tosses 2, 4, 6 → at least 2 heads. 
+ 
+Possible combinations for (4,6): HH, HT, TH, TT 
+● For (A), (E), (F): 3 valid combinations each → 
+3×3=9 
+ 
+● For (B), (C), (D): 1 valid combination each → 
+3×1=3 
+ 
+Total favorable cases = 9+3=12 
+ 
+P(E1/E2) =  12/24 = 0.5 
+ 
+5. 
+ANSWER:- 0.50 
+ 
+ Using Bayes' Theorem: 
+   
+P(HH | fake) = 1 × 1 = 1 
+     
+P(HH | regular) = 0.5 × 0.5 = 0.25 
+     
+P(fake) = 1/5,  P(regular) = 4/5 
+     
+P(HH) = 1×(1/5) + 0.25×(4/5) = 0.2 + 0.2 = 0.4 
+ 
+P(fake | HH) = P(HH|fake)×P(fake) / P(HH) = (1 × 
+1/5) / 0.4 = 0.2/0.4 = 0.50 
+ 
+6. 
+ANSWER:- 0.74 
+ 
+Let U ~ Uniform(0,1) be the random division point. 
+     
+Case 1: U < 0.4  →  the subinterval containing 0.4 is 
+[U, 1], length = 1 − U. 
+     
+Case 2: U > 0.4  →  the subinterval containing 0.4 is 
+[0, U], length = U. 
+     
+E[length] = P(U<0.4)·E[1−U | U<0.4] + 
+P(U>0.4)·E[U | U>0.4] 
+           = 0.4 × 0.8 + 0.6 × 0.7  =  0.32 + 0.42  =  0.74
+
+7) =
+1
+6
+
+ 𝑃(𝑋= 3) = 𝑃(𝑋= 4) = 𝑃(𝑋= 6) = 𝑃(𝑋=
+
+8) =
+1
+12 
+ 
+Check total probability:
+
+4 ⋅1
+6 + 4 ⋅1
+12 = 4
+6 + 4
+12 = 2
+3 + 1
+3 = 1
+
+Now compute the expected value:
+
+𝐸[𝑋] = ∑⁡ 𝑥⋅𝑃(𝑋= 𝑥)
+
+First group:
+
+1 + 2 + 5 + 7
+6
+= 15
+
+6 = 2.5
+
+Second group:
+
+3 + 4 + 6 + 8
+12
+= 21
+
+12 = 1.75
+
+Total:
+
+𝐸[𝑋] = 2.5 + 1.75 = 4.25 
+2. 
+ANSWER:- B 
+ 
+ 
+ 
+After 2 draws we will have total of 4 balls in the 
+urn. In our case we want equal number of Red and 
+Blue balls i.e. 2𝑅&2𝐵 
+ 
+So one draw should be Blue and another should be 
+Red, the 2 sequence can be 𝑅𝐵 & 𝐵𝑅
+
+→𝑃(𝑅𝐵) = 𝑃(" 𝑓𝑖𝑟𝑠𝑡⁡𝑖𝑠 "⁡𝑅)
+
+× 𝑃(" 𝑠𝑒𝑐𝑜𝑛𝑑⁡𝑖𝑠 "⁡𝐵
+∣" 𝑓𝑖𝑟𝑠𝑡⁡𝑖𝑠 "⁡𝑅)
+
+= (1
+
+2) (1
+3) = 1
+6⁡
+
+→𝑃(𝐵𝑅) = " 𝑠𝑎𝑚𝑒⁡𝑐𝑎𝑠𝑒⁡𝑎𝑠 "⁡𝑃(𝑅𝐵) = 1
+
+6⁡⁡
+
+1
+6 +
+1
+6 =
+1
+3 
+ 
+ 
+3. 
+ANSWER:- B 
+ 
+ 
+ 
+Poisson is Discrete, eliminates Poisson 
+immediately. 
+Now check Domain: 
+ Exponential PDF: 𝑓(𝑥) = 𝜆𝑒∧(−𝜆𝑥) for 𝐱≥
+
+Total Probability 𝑃( Equal 𝑅 & 𝐵) =
+
+0 → eliminates Exponential (question says 𝐱∈
+(−∞, +∞) ) 
+ Uniform: defined on (𝐚, 𝐛) → finite interval →
+
+eliminates Uniform
+
+ Normal: only distribution that lives on
+
+--- PAGE 654 ---
+7. 
+ANSWER:- 0.375 
+ 
+Given the first ball is red, the bag now has 9 red 
+and 15 blue balls (24 total). 
+     
+P(2nd ball is red | 1st is red) = 9/24 = 0.375. 
+ 
+8. 
+ANSWER:- B and C 
+ 
+(A) 
+INCORRECT: For independence, P(A∩B) 
+must equal P(A)×P(B) = 0.15, but P(A∩B) = 0.1 ≠ 
+0.15. 
+     
+(B) 
+CORRECT: P(A∪B) = 0.3 + 0.5 − 0.1 = 
+0.7. 
+     
+(C) 
+CORRECT: P(A∩Bᶜ) = P(A) − P(A∩B) = 
+0.3 − 0.1 = 0.2. 
+     
+(D) 
+INCORRECT: P(Aᶜ∩Bᶜ) = 1 − P(A∪B) = 1 
+− 0.7 = 0.3 ≠ 0.4. 
+ 
+9. 
+ANSWER:- B 
+ 
+Total outcomes = 6⁶ = 46656. 
+    
+Favourable outcomes = 6! = 720 (all permutations 
+of {1,2,3,4,5,6}). 
+     
+Probability = 720 / 46656 = 5/324. 
+ 
+10. 
+ANSWER:- D 
+ 
+As given in the question, X and Y can take values 
+in the interval of [0,1]. From this, we can write 0 
+<= Y <= 1.  
+ 
+This can also be rewritten as 0 <= XY <= X. 
+ 
+E(X–c) = E(X)–c where c is a constant. Also 
+called: mathematical expectation. 
+ 
+Taking the expectation of the above inequality, we 
+will get this: 
+ 
+E(0) <= E(XY) <= E(X) 
+ 
+This is also equal to 0 <= E(XY) <= E(X) 
+ 
+This can only be true in the case when the range is 
+specified between 0 and 1. 
+ 
+Therefore, the correct option is D. 
+ 
+11. 
+ANSWER:- C, D 
+ 
+Sample space: {HH, HT, TH, TT}, each with prob 
+1/4. 
+     
+P(A)=1/4, P(B)=1/2, P(C)=1/2. 
+     
+(i)  P(A∩B)=1/4 ≠ P(A)×P(B)=1/8.  NOT 
+independent. 
+     
+(ii) P(A∩C)=1/4 ≠ P(A)×P(C)=1/8.  NOT 
+independent. 
+     
+(iii)P(B∩C)=P(HH)=1/4 = P(B)×P(C)=1/4.  
+INDEPENDENT.  
+     
+(iv) Since B and C are independent, P(B|C) = 
+P(B). TRUE.
+
+12. 
+ANSWER:- D 
+ 
+Case 1: Attempt Qa first, then Qb
+
+Outcomes:
+
+Case 2: Attempt Qb first, then Qa
+
+Final Comparison
+
+13. 
+ANSWER:- A 
+ 
+This is Pólya's Urn model. 
+     
+By symmetry (exchangeability), the probability of 
+drawing a red ball on any trial is always r/(r+b), 
+     
+regardless of the trial number. 
+     
+Verification for 2nd trial: 
+     
+P(red 2nd) = (r/(r+b))×(r+1)/(r+b+1) + 
+(b/(r+b))×r/(r+b+1) 
+             = r(r+1+b)/[(r+b)(r+b+1)] = r/(r+b).  ✓ 
+14. 
+ANSWER:- D 
+ 
+S1 is FALSE: By Cauchy-Schwarz, (Cov(X,Y))² ≤ 
+Var(X)·Var(Y). The strict reverse is impossible. 
+     
+S2 is FALSE: Cov[X,Y] = E[(X–E[X])(Y–E[Y])], 
+which can be negative. 
+       
+E[|X–E[X]|·|Y–E[Y]|] is always non-negative, so 
+they are not equal in general.
+
+ Probability of correct Qa = 0.8, incorrect = 0.2
+
+ Probability of correct Qb = 0.5, incorrect = 0.5
+
+ Both correct →0.8 × 0.5 = 0.4, marks = 10 +
+
+20 = 30
+
+ Only Qa correct →0.8 × 0.5 = 0.4, marks = 10
+
+ If Qa is incorrect ( 0.2 ), no marks (as second
+
+attempt doesn't help)
+
+Expected marks:
+
+𝐸1 = (0.4 × 30) + (0.4 × 10) = 12 + 4 = 16
+
+ Probability of correct Qb = 0.5, incorrect = 0.5
+
+ Probability of correct Qa = 0.8, incorrect = 0.2
+
+Outcomes:
+
+ Both correct →0.5 × 0.8 = 0.4, marks = 30
+
+ Only Qb correct →0.5 × 0.2 = 0.1, marks = 20
+
+Expected marks:
+
+𝐸2 = (0.4 × 30) + (0.1 × 20) = 12 + 2 = 14
+
+𝐸1 = 16 > 𝐸2 = 14
+
+--- PAGE 655 ---
+Each round: TH→Y (prob 1/4), HH or HT→N (prob 
+2/4), TT→restart (prob 1/4). 
+     
+Let p = P(output Y). 
+     
+p = 1/4 + (1/4)×p  ⟹  (3/4)p = 1/4  ⟹  p = 1/3 ≈ 
+0.33. 
+23. 
+ANSWER:- 0.5
+
+15. 
+ANSWER:- 0.35 - 0.39 
+ 
+Expected lifetime E[X] = 1/λ = 1/2. 
+     
+P(X > 1/2) = e(−λ × 1/2) = e(−2 × 0.5) = e(−1) ≈ 0.3679 ≈ 
+0.37. 
+ 
+16. 
+ANSWER:- 15.00 - 16.00 
+ 
+X ~ Binomial(n=1000, p=0.4). 
+     
+Variance = n×p×(1−p) = 1000 × 0.4 × 0.6 = 240. 
+     
+Standard Deviation = √240 ≈ 15.49. 
+ 
+17. 
+ANSWER:- 0.023 
+ 
+P(tie) = 6/36 = 1/6  
+{(1,1),(2,2),(3,3),(4,4),(5,5),(6,6)} 
+     
+P(no tie) = 5/6. 
+     
+Win on 3rd trial ⟹ trials 1 and 2 are ties, trial 3 is 
+not a tie: 
+     
+P = (1/6) × (1/6) × (5/6) = 5/216 ≈ 0.023. 
+ 
+18. 
+ANSWER:- A 
+ 
+Given: P(P)=1/4, P(P|Q)=1/2, P(Q|P)=1/3. 
+     
+By Bayes: P(P|Q) = P(Q|P)×P(P)/P(Q) 
+       
+⟹ 1/2 = (1/3 × 1/4)/P(Q)  ⟹  P(Q) = 1/6,  P(Q') 
+= 5/6. 
+    
+P(Q'|P) = 1 − P(Q|P) = 2/3. 
+     
+P(P|Q') = P(Q'|P)×P(P)/P(Q') = (2/3 × 1/4)/(5/6) = 
+(1/6)/(5/6) = 1/5. 
+    
+ P(P'|Q') = 1 − 1/5 = 4/5. 
+ 
+19. 
+ANSWER:- B 
+ 
+Each of the N tests independently has probability 
+β of resulting in a Type II error. 
+     
+Let X = number of tests with Type II error. Then 
+X ~ Binomial(N, β). 
+     
+E[X] = N × β = Nβ. 
+     
+Note: Nβ(1−β) is the variance of X, not the 
+expectation. 
+ 
+20. 
+ANSWER:- 54 
+ 
+For Poisson: E[X] = Var[X] = λ = 5. 
+     
+E[X²] = Var[X] + (E[X])² = 5 + 25 = 30. 
+     
+E[(X+2)²] = E[X² + 4X + 4] = E[X²] + 4E[X] + 4 
+               = 30 + 20 + 4 = 54. 
+ 
+21. 
+ANSWER:- 0 
+ 
+X ~ N(0, σ²): P(X ≤ 0) = 0.5 and P(X > 0) = 0.5. 
+     
+When X ≤ 0, Y = 0; when X > 0, Y = X > 0. 
+     
+So P(Y = 0) = 0.5 and P(Y > 0) = 0.5. 
+     
+Median m satisfies P(Y ≤ m) ≥ 0.5 and P(Y ≥ m) 
+≥ 0.5. 
+     
+At m = 0: P(Y ≤ 0) = 0.5 ✓ and P(Y ≥ 0) = 1 ✓.  
+Hence, median = 0. 
+ 
+22. 
+ANSWER:- 0.33
+
+24. 
+ANSWER:- 0.55 
+ 
+P(Type 1) = P(Type 2) = 0.5. 
+     
+By total probability: P(lasts > 100) = 0.7×0.5 + 
+0.4×0.5 = 0.35 + 0.20 = 0.55. 
+ 
+25. 
+ANSWER:- 0.75 
+ 
+Given X₃ = 0:  Y = X₁·X₂ ⊕ 0 = X₁·X₂. 
+     
+P[Y=0 | X₃=0] = P[X₁·X₂ = 0]. 
+     
+X₁·X₂ = 1 only when X₁=1 AND X₂=1. 
+     
+P(X₁·X₂=1) = 1/2 × 1/2 = 1/4. 
+    
+P[Y=0 | X₃=0] = 1 − 1/4 = 3/4 = 0.75. 
+ 
+26. 
+ANSWER:- 0.25 
+ 
+Since A∩B = ∅ and A∪B = S:  P(A) + P(B) = 1. 
+     
+By AM-GM inequality: (P(A)+P(B))/2 ≥ 
+√(P(A)·P(B)) 
+     
+⟹ 1/2 ≥ √(P(A)·P(B))  ⟹  P(A)·P(B) ≤ 1/4. 
+     
+Equality when P(A) = P(B) = 1/2. Maximum = 0.25. 
+ 
+27. 
+ANSWER:- 0.26 
+ 
+n(divisible by 2)=50, n(by 3)=33, n(by 5)=20. 
+     
+n(by 2∩3)=16, n(by 3∩5)=6, n(by 2∩5)=10, n(by 
+2∩3∩5)=3. 
+     
+|A∪B∪C| = 50+33+20−16−6−10+3 = 74. 
+     
+P(NOT divisible by 2, 3, or 5) = 1 − 74/100 = 0.26.
+
+A probability density function is a function of 
+continuous random variable, whose Integral 
+across 
+an interval gives the probability that the value of 
+the variable lies within the same interval.
+
+Calculation: 
+Integral value must be equal to 1 .
+
+1
+
+1
+
+1
+𝑎1 = [−1
+
+= [−1 + 1
+
+𝑎]
+
+∫
+
+𝑎]
+
+𝑎
+
+𝑎
+
+Equate this to 1.
+
+⁡−1 + 1
+
+𝑎= 1
+
+𝑎= 0.5
+
+--- PAGE 656 ---
+28. 
+ANSWER:- 10 
+ 
+Need x₁+x₂+x₃+x₄ = 22, each xᵢ ∈ {1,…,6}. 
+Maximum = 24. 
+     
+Combination (6,6,6,4): permutations = 4!/3! = 4. 
+     
+Combination (6,6,5,5): permutations = 4!/(2!2!) = 
+6. 
+     
+Total = 4 + 6 = 10.  ∴ X = 10. 
+ 
+29. 
+ANSWER:- 11.90 
+ 
+Initially 𝑃 (working computer) =
+
+32. 
+ANSWER:- B 
+ 
+Favourable outcomes: 6 alone, 
+(1,5),(1,6),(2,4),(2,5),(2,6),(3,3),(3,4),(3,5),(3,6). 
+     
+P(6 on first roll) = 1/6. 
+     
+P(first=1, second≥5) = (1/6)(2/6);  P(first=2, 
+second≥4) = (1/6)(3/6);  P(first=3, second≥3) = 
+(1/6)(4/6). 
+     
+P = 1/6 + 2/36 + 3/36 + 4/36 = 6/36 + 9/36 = 15/36 
+= 5/12. 
+ 
+33. 
+ANSWER:- C 
+ 
+F(x) = P(X ≤ x). 
+     
+F(−1) = P(X ≤ −1) = P(X = −1) = 0.5. 
+     
+F(+1) = P(X ≤ +1) = P(X=−1) + P(X=+1) = 0.5 + 
+0.5 = 1 
+ 
+34. 
+ANSWER:- A 
+ 
+Given at least one head, the reduced sample space = 
+{HH, HT, TH} (3 equally likely outcomes). 
+     
+Only {HH} satisfies 'both heads'. 
+     
+P(both heads | at least one head) = 1/3. 
+ 
+ 
+35. 
+ANSWER:- D 
+ 
+When yᵢ = a·xᵢ + b:  Var(Y) = a²·Var(X)  ⟹  σy = 
+a·σx. 
+     
+The constant b shifts the distribution but does NOT 
+affect the spread. 
+     
+So σy = aσx (not aσx + b). All other options (A), 
+(B), (C) are correct 
+ 
+36. 
+ANSWER:- A 
+ 
+Favourable ordered pairs (first, second) where first = 
+second + 1: 
+     
+(2,1), (3,2), (4,3), (5,4)  →  4 pairs. 
+     
+Total ordered pairs = 5 × 4 = 20. 
+     
+Probability = 4/20 = 1/5. 
+ 
+37. 
+ANSWER:- C 
+ 
+R = E[X²] − (E[X])² = Var(X), which is always ≥ 0. 
+     
+R = 0 only when X is a constant, so R > 0 does not 
+always hold. 
+     
+∴ Correct answer is R ≥ 0.
+
+4
+10 , 𝑃 (non-
+
+6
+10.
+
+working computer) =
+
+Case 1 : three computers are functional : There are 
+4 sub-cases 
+𝑊𝑊𝑊𝑁, 𝑊𝑊𝑁𝑊, 𝑊𝑁𝑊𝑊, 𝑁𝑊𝑊𝑊, where 𝑊 
+means working, 𝑁 means non-working, but 
+𝑃(𝑊𝑊𝑊𝑁) = 𝑃(𝑊𝑊𝑁𝑊) = 𝑃(𝑊𝑁𝑊𝑊) =
+𝑃(𝑁𝑊𝑊𝑊), because for example 𝑃(𝑊𝑊𝑊𝑁) =
+
+4
+10 ×
+3
+9 ×
+2
+8 ×
+6
+7 =
+144
+5040
+
+In all other 3 sub-cases, we get same numerators 
+and denominators (in different order), so total prob 
+in this case is
+
+4 × 144
+5040
+= 576
+
+5040.
+
+Case 2 : all 4 are working
+
+𝑃(𝑊𝑊𝑊𝑊) = 4
+
+10 × 3
+9 × 2
+8 × 1
+7 =
+24
+5040
+
+𝑃( atleast 3 are working) = 600
+
+5040
+
+So 100 × 𝑝= 11.90
+
+30. 
+ANSWER:- C 
+ 
+Prime factorisation of 2014 = 2¹ × 19¹ × 53¹. 
+     
+Number of factors = (1+1)×(1+1)×(1+1) = 2×2×2 
+= 8. 
+     
+The 8 factors are: 1, 2, 19, 38, 53, 106, 1007, 
+2014. 
+ 
+31. 
+ANSWER:- C 
+ Poisson Probability Mass Function (with mean
+
+𝜆𝑘
+
+(𝑒𝜆𝑘!),
+
+𝜆) =⁡
+
+We have to sum the probability mass function for
+
+𝑘= 0,1 and 2 and 𝜆= 3 (thus finding the 
+cumulative mass function)
+
+⁡= ( 1
+
+𝑒3) + ( 3
+
+𝑒3) + ( 9
+
+2𝑒3)
+
+⁡=
+17
+(2𝑒3)
+
+--- PAGE 657 ---
+38. 
+ANSWER:- A 
+ 
+10⁹⁹ = 2⁹⁹ × 5⁹⁹.  Total divisors = 100 × 100 = 
+10000. 
+     
+A multiple of 10⁹⁶ that divides 10⁹⁹  =  10⁹⁶ × 
+(divisor of 10³). 
+     
+10³ = 2³ × 5³.  Number of divisors of 10³ = 
+(3+1)(3+1) = 16. 
+     
+Probability = 16/10000 = 1/625. 
+ 
+39. 
+ANSWER:- A 
+ 
+Declared faulty in two cases: 
+     
+1. IS faulty AND test correctly identifies it: p × q. 
+     
+2. NOT faulty AND test incorrectly declares it 
+faulty: (1−p) × (1−q). 
+     
+P(declared faulty) = pq + (1−p)(1−q). 
+ 
+40. 
+ANSWER:- B 
+ 
+𝑃({1,3,5}) = 0.9𝑃({2,4,6}) and their sum must be 
+1 . So,
+
+∴ 1 − Φ(1) = 1 − Φ(3/σY)  →  3/σY = 1  →  σY = 3. 
+ 
+42. 
+ANSWER:- C 
+ 
+Transition matrix (row = today, column = next day): 
+   
+P(CS→CS) = 1 − 0.6 = 0.4      P(CS→M) = 0.6 
+  
+P(M→CS)  = 0.4                 P(M→M)  = 1 − 0.4 = 
+0.6 
+ 
+ 
+P(Wed = CS | Mon = CS) 
+   
+= P(Wed=CS | Tue=CS) × P(Tue=CS | Mon=CS) 
+   
++ P(Wed=CS | Tue=M)  × P(Tue=M  | Mon=CS) 
+   
+= (0.4)(0.4) + (0.4)(0.6) 
+   
+= 0.16 + 0.24 = 0.40 
+ 
+ 
+ 
+ 
+43. 
+ANSWER:- C 
+ 
+Strategy: complement method. 
+   
+P(at least 3 share) = 1 − P(all birthdays different) − 
+P(exactly one pair shares) 
+ 
+ 
+Term 1 — P(all r birthdays different): 
+   
+= 365 × 364 × 363 × … × (365 − r + 1) / 365^r 
+   
+= 365! / [(365 − r)! × 365^r]   (falling factorial form) 
+ 
+ 
+Term 2 — P(exactly one pair shares, rest all 
+different from each other & from pair): 
+ 
+ Step a: Choose which 2 people share:     C(r, 2) 
+ways. 
+   
+Step b: Choose their common birthday:    365 ways. 
+   
+Step c: Assign distinct birthdays ≠ pair's to 
+remaining (r−2) people: 
+          364 × 363 × … × (367 − r)   →   (r−2) terms, starting
+
+𝑃({1,3,5}) = 0.9
+
+1.9 = 0.4736 and
+
+1.9 = 0.5263
+
+𝑃({2,4,6}) = 1
+
+Given that probability of getting 2 or 4 or 6 is 
+same. 
+So, 𝑃(2) = 𝑃(4) = 𝑃(6) =
+
+0.5263
+3
+= 0.1754 
+𝑃({4,6}) ∣𝑥> 3) = 0.75
+⇒𝑃(5 ∣𝑥> 3) = 0.25
+
+⇒𝑃(5) = 1
+
+3 (𝑃(4) + 𝑃(6)) ∵𝑥> 3
+
+⇒𝑥∈{4,5,6}
+
+⇒𝑃(5) = 2. 𝑃(4)
+
+3
+∵𝑃(4) = 𝑃(6).
+
+8
+3 × 
+0.1754 = 0.468 
+ 
+ 
+41. 
+ANSWER:- A 
+ 
+Step-by-Step Explanation: 
+ 
+X ~ N(μ=+1, σ²=4),  so σX = 2. 
+ 
+ 
+Standardise P(X ≤ −1): 
+  
+ z = (−1 − 1)/2 = −2/2 = −1 
+  
+ ∴ P(X ≤ −1) = Φ(−1) 
+ 
+ 
+Standardise P(Y ≥ 2):  Y ~ N(−1, σY2) 
+  
+ z = (2 − (−1)) / σY = 3/σY 
+ 
+  ∴ P(Y ≥ 2) = P(Z ≥ 3/σY) = 1 − Φ(3/σY) 
+ 
+ 
+Set equal:  Φ(−1) = 1 − Φ(3/σY) 
+ 
+By symmetry of standard normal:  Φ(−a) = 1 − 
+Φ(a)
+
+at 364. 
+   
+Step d: Divide by total outcomes 365^r. 
+ 
+  
+ P(exactly one pair) = C(r,2) × 365 × [364 × 363 × 
+… × (367−r)] / 365^r 
+                      = C(r,2) × [364 × 363 × … × (367−r)] /
+
+So, 𝑃(𝑥> 3) = 𝑃(4) + 𝑃(5) + 𝑃(6) =
+
+365^(r−1) 
+ 
+ 
+∴  P(at least 3 share) = 1 − 
+[365×364×…×(366−r)]/365^r 
+                              −
+
+C(r,2)×[364×363×…×(367−r)]/365^(r−1) 
+ 
+This matches Option (C). ✓
+
+--- PAGE 658 ---
+44. 
+ANSWER:- A 
+ 
+The probability of selecting a red ball,
+
+47. 
+ANSWER:- A 
+⁡⁡⁡⁡⁡𝐸= 1 × 𝑝+ 2 × (1 −𝑝)𝑝+ 3 × (1 −𝑝)(1 −𝑝)𝑝+ ⋯
+
+⁡= (1
+
+3) ∗(2
+5) + (2
+3) ∗(3
+4)
+
+⁡= 2
+
+15 + 1
+2 = 19
+30
+
+Probability of selecting a red ball from box,
+
+𝑃= (1
+
+3) ∗(2
+5) = 2
+15
+
+Given that a ball selected in the above process is a 
+red ball, the probability that it came from the
+
+48. 
+ANSWER:- C 
+ 
+𝐴. This gives the probability at the point of 𝑏−𝑎 
+which is not having any significant w.r.t 𝑎 and 𝑏. 
+𝐵. This gives the difference of the probabilities at 𝑏 
+and 𝑎. Note: This is different from cumulative 
+distribution function 𝐹(𝑏) −𝐹(𝑎). 
+𝐶. This is Probability Density Function. 
+𝐷. This is expected value of continuous random 
+variable.  
+ 
+49. 
+ANSWER:- D 
+ 
+Each bit string of length n is produced by n 
+independent fair coin tosses. 
+ 
+Total distinct strings = 2ⁿ, each generated with equal 
+probability. 
+ 
+ 
+Fix string S₁ (the first generated string — any 
+specific string). 
+ 
+The second string S₂ is generated independently. 
+ 
+ 
+P(S₂ identical to S₁) 
+  
+ = P(all n bits of S₂ match S₁) 
+ 
+  = (1/2)¹ × (1/2)¹ × … × (1/2)¹   [n times, 
+independent] 
+ 
+  = (1/2)ⁿ = 1/2ⁿ 
+ 
+ 
+P(S₂ NOT identical to S₁) 
+ 
+  = 1 − 1/2ⁿ  ✓
+
+box 𝑃 is = ( 2
+
+15 ÷ 19
+30) = 4
+19
+
+45. 
+ANSWER:- B 
+ 
+The even numbers in {1, 2, …, 20} are:  2, 4, 6, 8, 
+10, 12, 14, 16, 18, 20. 
+ 
+There are exactly 10 even numbers. 
+ 
+ 
+Key Insight: The odd numbers are irrelevant. 
+ 
+We only need to consider the RELATIVE 
+ORDER of the 10 even numbers 
+ 
+among themselves within the permutation. 
+ 
+ 
+Since the permutation is chosen uniformly at 
+random, every one of the 
+ 
+10! orderings of {2, 4, 6, 8, 10, 12, 14, 16, 18, 20} 
+is equally likely. 
+ 
+ 
+P(2 is first among all even numbers) = 1/10. 
+ 
+Intuition: By symmetry, each of the 10 even 
+numbers is equally likely to 
+ 
+appear first (leftmost) among all even numbers. So 
+the probability = 1/10.  
+ 
+46. 
+ANSWER:- C 
+ 
+Using the Addition Rule of Probability: 
+   
+P(A ∪ B) = P(A) + P(B) − P(A ∩ B) 
+           = 0.5  + 0.6  − 0.3 
+           = 0.8   
+ 
+ 
+Verification: since P(A ∩ B) = 0.3 > 0 the events 
+are NOT mutually exclusive, 
+ 
+so we must subtract the intersection to avoid 
+double-counting.
+
+multiply both side with (1 −𝑝) and subtract:
+
+𝐸⁡−(1 −𝑝)𝐸= 1 × 𝑝+ (1 −𝑝)𝑝+ (1 −𝑝)(1 −𝑝)𝑝+ ⋯
+
+⁡= 𝑝/(1 −(1 −𝑝)) = 1 (because it is now forming a GP) 
+⁡⟹(1 −1 + 𝑝)𝐸= 1
+⁡⟹𝐸= 1/𝑝
+
+So, option (𝐴).
+
+--- PAGE 659 ---
+50. 
+ANSWER:- B 
+ 
+Total marbles = 10 + 20 + 30 = 60. 
+ 
+ 
+Individual probabilities (with replacement, so 
+constant each draw): 
+ 
+  P(blue)  = 10/60 = 1/6 
+ 
+  P(green) = 20/60 = 1/3 
+ 
+  P(red)   = 30/60 = 1/2 
+ 
+ 
+"No two same colour" means all THREE draws 
+are DIFFERENT colours. 
+ 
+There are 3! = 6 orderings of (blue, green, red). 
+ 
+ 
+P(one blue, one green, one red in any order) 
+ 
+  = 3! × P(blue) × P(green) × P(red) 
+ 
+  = 6 × (1/6) × (1/3) × (1/2) 
+ 
+  = 6 × 1/36 
+ 
+  = 6/36 = 1/6

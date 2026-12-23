@@ -1,0 +1,2174 @@
+SUBJECT: COMPUTER NETWORK
+CHAPTER: 2 DATA LINK LAYER
+PAGE_RANGE: 533-546
+
+--- PAGE 533 ---
+DATA LINK LAYER 
+2
+
+Q1. Consider a file of size 4 million bytes being
+
+The frame size is 3000 bits. The transmission rate of 
+the channel is 2000 bps (bits per second) and the 
+propagation delay between the two nodes is 100 
+milliseconds. Assume that the processing times at the 
+source and destination are negligible. Also, assume 
+that the size of the acknowledgment packet is 
+negligible. Which ONE of the following most 
+accurately gives the channel utilization for the above 
+scenario in percentage?  
+ 
+ 
+ 
+(a) 
+88.23 
+ 
+(b) 
+93.75 
+ 
+(c) 
+85.44 
+ 
+(d) 
+66.67
+
+GATE CSE – 2026 MCQ (1-MARKS)
+
+transferred between two hosts connected via a path 
+consisting of three consecutive links of bandwidth 
+2 Mbps, 500 kbps, and 1 Mbps, respectively. 
+ 
+All processing delays and propagation delays are 
+negligible. Assume there is no other background 
+traffic over the path and no additional overhead to 
+transfer the file. 
+ 
+Which one of the following is the total time  
+ 
+(in seconds) to transfer the file? 
+ 
+Note: 1M = 10⁶, 1k = 10³  
+ 
+ 
+ 
+(a) 
+731 
+(b) 
+64 
+(c) 
+8 
+(d) 
+16
+
+Q4. Consider an Ethernet segment with a transmission
+
+Q2. Consider the implementation of a sliding window
+
+GATE CSE - 2026 MCQ SET - 1(2-MARKS)
+
+protocol over a lossless link, with a window size of 
+W frames, where each frame is of size 1000 bits 
+(including header). 
+ 
+The bandwidth of the link is 100 kbps (1k = 10³) 
+and the one-way propagation delay is 100 
+milliseconds. Assume that processing times at the 
+sender and receiver are zero and the transmission 
+time of acknowledgements is also zero. 
+ 
+Which one of the following options gives the 
+minimum size of W (in number of frames) required 
+to achieve 100% link utilization? 
+ 
+ 
+(a) 
+10 
+(b) 
+21 
+(c) 
+20 
+(d) 
+11 
+ 
+ 
+ 
+ 
+Q3. Suppose we are transmitting frames between two
+
+Q5. Suppose two hosts are connected by a point-to-point
+
+link and they are configured to use Stop-and-Wait 
+protocol for reliable data transfer. Identify in which 
+one of the following scenarios, the utilization of the 
+link is the lowest.  
+ 
+ 
+ 
+(a) 
+Longer link length and lower transmission rate 
+ 
+(b) 
+Longer link length and higher transmission rate 
+ 
+(c) 
+Shorter link length and lower transmission rate 
+ 
+(d) 
+Shorter link length and higher transmission rate
+
+GATE CSE - 2025 MCQ SET - 2(2-MARKS)
+
+Q6. Consider a 100 Mbps link between an earth station
+
+nodes 
+using 
+Stop-and-Wait 
+protocol.
+
+GATE CSE – 2024 NAT SET - 2(2-MARKS)
+
+speed of 108 bits/sec and a maximum segment length 
+of 500 meters. If the maximum speed of propagation 
+of the signal in the medium is 2×108 meters/sec, then 
+the minimum frame size (in bits) required for 
+collision detection is __________.
+
+GATE CSE – 2023 MCQ (1-MARKS)
+
+GATE CSE – 2022 NAT (2-MARKS)
+
+(sender) and a satellite (receiver) at an altitude of
+
+--- PAGE 534 ---
+2100 km. The signal propagates at a speed of 3×108 
+m/s. The time taken (in milliseconds, rounded off 
+to two decimal places) for the receiver to 
+completely receive a packet of 1000 bytes 
+transmitted by the sender is: ________
+
+Q9. Consider the sliding window flow-control protocol
+
+operating between a sender and a receiver over a full-
+duplex error-free link.  
+ 
+Assume the following: 
+ The time taken for processing the data frame by
+
+GATE CSE – 2021 MCQ (2-MARKS)
+
+Q7. Consider the cyclic redundancy check (CRC) based
+
+error detecting scheme having the generator 
+polynomial 
+x3+x+1. 
+Suppose 
+the 
+message 
+m4m3m2m1m0=11000 is to be transmitted. Check 
+bits c2c1c0 are appended at the end of the message 
+by the transmitter using the above CRC scheme. 
+The transmitted bit string is denoted by 
+m4m3m2m1m0c2c1c0. The value of the check bit 
+sequence c2c1c0 is:  
+ 
+ 
+ 
+(a) 
+110 
+ 
+(b) 
+111 
+ 
+(c) 
+100 
+ 
+(d) 
+101
+
+milliseconds. 
+ 
+The minimum value of the sender’s window size in 
+terms of the number of frames, (rounded to the 
+nearest integer) needed to achieve a link utilization of 
+50% is _______.
+
+GATE CSE – 2021 MCQ (2-MARKS)
+
+Q8. Assume that a 12-bit Hamming codeword
+
+Q10. Consider a network using the pure ALOHA medium
+
+consisting of 8-bit data and 4 check bits is 
+d8d7d6d5c8d4d3d2c4d1c2c1, where the data 
+bits and the check bits are given in the 
+following tables:
+
+Data Bits d8 d7 d6 d5 d4 d3 d2 d1
+
+1 
+1 
+0 
+x 
+0 
+1 
+0 
+1
+
+Check Bits 
+c8 
+c4 
+c2 
+c1
+
+y 
+0 
+1 
+0 
+ 
+ 
+Which one of the following choices gives the 
+correct values of x and y?  
+ 
+ 
+(a) 
+x is 0 and y is 0 
+ 
+(b) 
+x is 0 and y is 1 
+ 
+(c) 
+x is 1 and y is 0 
+ 
+(d) 
+x is 1 and y is 1
+
+Q11. Consider a simple communication system where
+
+multiple nodes are connected by a shared broadcast 
+medium (like Ethernet or wireless).  
+ 
+The nodes in the system use the following carrier-
+sense based medium access protocol.  
+ 
+A node that receives a packet to transmit will carrier-
+sense the medium for 5 units of time.
+
+GATE CSE – 2021 NAT (2-MARKS)
+
+the receiver is negligible. 
+ The 
+time 
+taken 
+for 
+processing 
+the 
+acknowledgement frame by the sender is 
+negligible. 
+ The sender has an infinite number of frames
+
+available for transmission. 
+ The size of the data frame is 2000 bits, and the size
+
+of the acknowledgement frame is 10 bits. 
+ The link data rate in each direction is 1 Mbps (=
+
+106 bits per second). 
+ One-way propagation delay of the link is 100
+
+GATE CSE – 2021 NAT SET-2 (2-MARKS)
+
+access control protocol, where each frame is of length 
+1,000 bits. The channel transmission rate is 
+1Mbps(= 106 bits per second). The aggregate 
+number of transmissions across all the nodes 
+(including new frame transmissions and retransmitted 
+frames due to collisions) is modelled as a Poisson 
+process with a rate of 1,000 frames per second. 
+Throughput is defined as the average number of 
+frames successfully transmitted per second. The 
+throughput of the network (rounded to the nearest 
+integer) is ____________
+
+GATE CSE – 2018 NAT (2-MARKS)
+
+--- PAGE 535 ---
+If the node does not detect any other transmission 
+in this duration, it starts transmitting its packet in 
+the next time unit.  
+ 
+If the node detects another transmission, it waits 
+until this other transmission finishes and then 
+begins to carrier-sense for 5 time units again.  
+ 
+Once they start to transmit, nodes do not perform 
+any collision detection and continue transmission 
+even if a collision occurs.  
+ 
+All transmissions last for 20 units of time. 
+ 
+Assume that the transmission signal travels at the 
+speed of 10 meters per unit time in the medium. 
+ 
+Assume that the system has two nodes P and Q, 
+located at a distance d meter from each other.  
+ 
+P starts transmitting a packet at time t=0 after 
+successfully completing its carrier-sense phase. 
+Node Q has a packet to transmit at time t=0 and 
+begins to carrier-sense the medium. 
+ 
+The maximum distance d (in meters, rounded to the 
+closest integer) that allows Q to avoid a collision 
+between its proposed transmission and P's ongoing 
+transmission is _______.  
+ 
+ 
+ 
+ 
+ 
+Q12. Consider a binary code that consists of only four
+
+Q14. The values of parameters for the Stop-and-Wait ARQ
+
+frame = 20. 
+ 
+Assume that there are no transmission errors. Then, 
+the transmission efficiency (expressed in percentage) 
+of the Stop-and-Wait ARQ protocol for the above 
+parameters is ______ (correct to 2 decimal places).  
+ 
+ 
+ 
+ 
+ 
+Q15. Consider two hosts X and Y ，connected by a single
+
+GATE CSE – 2017 MCQ SET - 2(2-MARKS)
+
+direct link of rate 106 bits /sec ．The distance 
+between the two hosts is 10,000 km and the 
+propagation speed along the link is 2 × 108 m/sec 
+．Host X sends a file of 50,000 bytes as one large 
+message to host Y continuously ．Let the 
+transmission 
+and 
+propagation 
+delays 
+be 
+p 
+milliseconds and q milliseconds respectively．Then 
+the value of p and q are: 
+ 
+ 
+(a) 
+p = 50 and q = 100 
+(b) 
+p = 50 and q = 400 
+(c) 
+p = 100 and q = 50 
+(d) 
+p = 400 and q = 50 
+ 
+ 
+ 
+ 
+ 
+Q16. Consider 
+a 
+128×103 
+bits/second 
+satellite 
+communication link with one-way propagation delay 
+of 150 milliseconds. Selective retransmission (repeat) 
+protocol is used on this link to send data with a frame 
+size of 1 kilobyte. Neglect the transmission time of 
+acknowledgment. The minimum number of bits 
+required for the sequence number field to achieve 
+100% utilization is ______.
+
+valid 
+codewords 
+as 
+given 
+below: 
+00000, 01011, 10101, 11110. 
+ 
+Let the minimum Hamming distance of the code be 
+p and the maximum number of erroneous bits that 
+can be corrected by the code be q. Then the values 
+of p and q are:  
+ 
+ 
+(a) 
+p=3 and q=1 
+ 
+(b) 
+p=3 and q=2 
+ 
+(c) 
+p=4 and q=1 
+ 
+(d) 
+p=4 and q=2
+
+GATE CSE – 2017 MCQ SET - 1(2-MARKS)
+
+Q13. A computer network uses polynomials over GF(2)
+
+for error checking with 8 bits as information bits 
+and uses x3+x+1 as the generator polynomial to 
+generate the check bits. In this network, the 
+message 01011011 is transmitted as:
+
+(a) 
+01011011010 
+ 
+(b) 
+01011011011 
+ 
+(c) 
+01011011101 
+ 
+(d) 
+01011011100
+
+GATE CSE – 2017 NAT SET – 1 (2-MARKS)
+
+protocol are as given below: 
+ Bit rate of the transmission channel = 1 Mbps. 
+ Propagation delay from sender to receiver = 0.75
+
+ms. 
+ Time to process a frame = 0.25 ms. 
+ Number of bytes in the information frame = 1980. 
+ Number of bytes in the acknowledge frame = 20. 
+ Number of overhead bytes in the information
+
+GATE CSE – 2016 MCQ SET - 2(2-MARKS)
+
+GATE CSE – 2016 NAT SET - 2(2-MARKS)
+
+--- PAGE 536 ---
+Q17. A sender uses the Stop-and-Wait ARQ protocol for
+
+1250 bytes, what is the signal speed (km/sec) in the 
+cable?  
+ 
+(a) 
+8000 
+ 
+(b) 
+10000 
+ 
+(c) 
+16000 
+ 
+(d) 
+20000
+
+GATE CSE – 2016 NAT SET - 1(2-MARKS)
+
+reliable transmission of frames. Frames are of size 
+1000 bytes and the transmission rate at the sender 
+is 80 Kbps (1 Kbps = 1000 bits/second). Size of an 
+acknowledgment is 100 bytes and the transmission 
+rate at the receiver is 8 Kbps. The one-way 
+propagation delay is 100 milliseconds. Assuming 
+no frame is lost, the sender throughput is 
+__________ bytes/second.  
+ 
+ 
+ 
+ 
+ 
+Q18. A network has a data transmission bandwidth of
+
+Q21. Consider a LAN with four nodes S1,S2,S3,S4. Time
+
+is divided into fixed-size slots, and a node can begin 
+its transmission only at the beginning of a slot. A 
+collision is said to have occurred if more than one 
+node transmits in the same slot. The probabilities of 
+generation of a frame in a time slot by S1,S2,S3 and 
+S4 are 0.1, 0.2, 0.3, and 0.4, respectively. The 
+probability of sending a frame in the first slot without 
+any collision by any of these four stations is 
+__________.
+
+GATE CSE – 2016 NAT SET - 2(2-MARKS)
+
+20×106 bits per second. It uses CSMA/CD in the 
+MAC layer. The maximum signal propagation time 
+from one node to another node is 40 microseconds. 
+The minimum size of a frame in the network is 
+______ bytes.
+
+Q22. A link has a transmission speed of 10⁶ bits/sec. It uses
+
+GATE CSE – 2016 MCQ SET - 2(2-MARKS)
+
+data packets of size 1000 bytes each. Assume that the 
+acknowledgment has negligible transmission delay, 
+and that its propagation delay is the same as the data 
+propagation delay. Also assume that the processing 
+delays at nodes are negligible. The efficiency of the 
+stop-and-wait protocol in this setup is exactly 25%. 
+The value of the one-way propagation delay (in 
+milliseconds) is:
+
+Q19. In an Ethernet local area network, which one of the
+
+following statements is TRUE?  
+ 
+ 
+(a) 
+A station stops to sense the channel once it 
+starts transmitting a frame. 
+ 
+(b) 
+The purpose of the jamming signal is to pad 
+the frames that are smaller than the minimum 
+frame size. 
+ 
+(c) 
+A station continues to transmit the packet 
+even after the collision is detected. 
+ 
+(d) 
+The exponential backoff mechanism reduces 
+the 
+probability 
+of 
+collision 
+on 
+retransmissions 
+ 
+ 
+ 
+ 
+ 
+Q20. Consider a CSMA/CD network that transmits data
+
+Q23. Two hosts are connected via a packet switch with 10⁷
+
+bits per second links. Each link has a propagation 
+delay of 20 microseconds. The switch begins 
+forwarding a packet 35 microseconds after it receives 
+the same. If 10000 bits of data are to be transmitted 
+between the two hosts using a packet size of 5000 
+bits, the time elapsed between the transmission of the 
+first bit of data and the reception of the last bit of the 
+data in microseconds is:
+
+GATE CSE – 2015 MCQ SET - 3(1-MARKS)
+
+at a rate of 100 Mbps (108 bits per second) over a 1 
+km (kilometer) cable with no repeaters. If the 
+minimum frame size required for this network is
+
+GATE CSE – 2015 NAT SET - 1(2-MARKS)
+
+GATE CSE – 2015 NAT SET - 2(1-MARKS)
+
+GATE CSE – 2015 NAT SET - 3(2-MARKS)
+
+--- PAGE 537 ---
+Q24. Consider a network connecting two systems
+
+Q28. Consider the store and forward packet switched
+
+GATE CSE – 2015 NAT SET - 3(2-MARKS)
+
+located 8000 kilometers apart. The bandwidth of 
+the network is 500 × 10⁶ bits per second. The 
+propagation speed of the media is  
+ 
+4 × 10⁶ meters per second. It is needed to design a 
+Go-Back-N sliding window protocol for this 
+network. The average packet size is 10⁷ bits. The 
+network is to be used to its full capacity. Assume 
+that processing delays at nodes are negligible. 
+Then, the minimum size in bits of the sequence 
+number field has to be
+
+GATE CSE – 2015 NAT SET - 1(2-MARKS)
+
+Q25. Suppose that the stop-and-wait protocol is used on
+
+a link with a bit rate of 64 kilobits per second and 
+20 milliseconds propagation delay. Assume that the 
+transmission time for the acknowledgment and the 
+processing time at nodes are negligible. Then the 
+minimum frame size in bytes to achieve a link 
+utilization of at least 50% is: __________ 
+ 
+ 
+ 
+ 
+ 
+Q26. Consider a selective repeat sliding window
+
+(a) 
+T1 < T2 < T3 
+ 
+(b) 
+T1 > T2 > T3 
+ 
+(c) 
+T2 = T3, T3 < T1 
+ 
+(d) 
+T1 = T3, T3 > T2 
+ 
+ 
+ 
+ 
+ 
+Q29. Determine the maximum length of the cable (in km)
+
+GATE CSE - 2014 MCQ SET - 1(1-MARKS)
+
+protocol that uses a frame size of 1 KB to send data 
+on a 1.5 Mbps link with a one-way latency of 50 
+msec . To achieve a link utilization of 60%, the 
+minimum number of bits required to represent the 
+sequence number field is ____ . 
+ 
+ 
+ 
+ 
+ 
+Q27. A bit-stuffing based framing protocol uses an 8-bit
+
+for transmitting data at a rate of 500 Mbps in an 
+Ethernet LAN with frames of size 10,000 bits. 
+Assume the signal speed in the cable to be 2,00,000 
+km/s.  
+ 
+ 
+(a) 
+1 
+ 
+(b) 
+2 
+ 
+(c) 
+2.5 
+ 
+(d) 
+5 
+ 
+ 
+ 
+ 
+ 
+Q30. Consider a source computer (S) transmitting a file of
+
+GATE CSE - 2014 MCQ SET - 3(1-MARKS)
+
+delimiter pattern of 01111110. If the output bit-
+string after stuffing is 011111100101, then the 
+input bit-string is:  
+ 
+ 
+ 
+(a) 
+0111110100 
+ 
+(b) 
+0111110101 
+ 
+(c) 
+0111111101 
+ 
+(d) 
+0111111111
+
+GATE CSE – 2014 MCQ SET - 2 (2-MARKS)
+
+network given below. Assume that the bandwidth of 
+each link is 10^6 bytes/sec. A user on host A sends a 
+file of size 10^3 bytes to host B through routers R1 
+and R2 in three different ways. In the first case, a 
+single packet containing the complete file is 
+transmitted from A to B. In the second case, the file 
+is transmitted from A to B. In the third case, the file 
+is split into 20 equal parts and these packets are sent 
+from A to B. Each packet contains 100 bytes of 
+header information along with the user data. Consider 
+only transmission time and ignore processing, 
+queuing and propagation delays. Also assume that 
+there are no errors during transmission. Let T1, T2, 
+and T3 be the times taken to transmit the file in the 
+first, second, and third case respectively. Which one 
+of the following is CORRECT?
+
+GATE CSE – 2013 MCQ (2-MARKS)
+
+GATE CSE – 2012 MCQ (2-MARKS)
+
+size 106 bits to a destination computer (D) over a 
+network of two routers (R1 and R2) and three links 
+(L1, L2, and L3).
+
+--- PAGE 538 ---
+L1 connects S to R1; L2 connects R1 to R2; and L3 
+connects R2 to D. Let each link be of length 100 
+km.  
+ 
+Assume signals travel over each link at a speed of 
+108meters per second.  
+ 
+Assume that the link bandwidth on each link is 1 
+Mbps. Let the file be broken down into 1000 
+packets, each of size 1000 bits.  
+ 
+Find the total sum of transmission and propagation 
+delays in transmitting the file from S to D?  
+ 
+ 
+(a) 
+1005 ms 
+ 
+(b) 
+1010 ms 
+ 
+(c) 
+3000 ms 
+ 
+(d) 
+3003 ms 
+ 
+ 
+ 
+ 
+ 
+Q31. Frames of 1000 bits are sent over a 10⁶ bps duplex
+
+Q33. Let 𝑮(𝑥) be the generator polynomial used for CRC
+
+checking. What is the condition that should be 
+satisfied by 𝐺(𝑥) to detect odd number of bits in 
+error? 
+ 
+ 
+(a) 
+𝐺(𝑥) contains more than two terms 
+(b) 
+𝐺(𝑥) does not divide 1 + 𝑥𝑘, for any 𝑘 not  
+ 
+ 
+exceeding the frame length 
+ 
+(c) 
+1 + 𝑥 is a factor of 𝐺(𝑥) 
+(d) 
+𝐺(𝑥) has an odd number of terms. 
+ 
+ 
+ 
+ 
+ 
+Q34. The distance between two stations M and N is L
+
+GATE CSE – 2009 MCQ (2-MARKS)
+
+kilometers. All frames are K bits long. The 
+propagation delay per kilometer is t seconds. Let R 
+bits/second be the channel capacity. Assuming that 
+processing delay is negligible, the minimum number 
+of bits for the sequence number field in a frame for 
+maximum utilization, when the sliding window 
+protocol is used, is: 
+ 
+ 
+(a) 
+⌈𝑙𝑜𝑔₂
+
+link between two hosts. The propagation time is 25 
+ms. Frames are to be transmitted into this link to 
+maximally pack them in transit (within the link). 
+ 
+What is the minimum number of bits (l) required to 
+represent the sequence numbers distinctly? Assume 
+that no time gap needs to be given between 
+transmission of two frames. 
+ 
+ 
+ 
+(a) 
+𝐼 = 2 
+(b) 
+𝐼 = 3 
+(c) 
+𝐼 = 4 
+(d) 
+𝐼 = 5 
+ 
+ 
+ 
+ 
+ 
+Q32. Suppose that the sliding window protocol is used
+
+Q35. The message 11001001 is to be transmitted using the
+
+GATE CSE – 2009 MCQ (2-MARKS)
+
+with the sender window size of 2l, where l is the 
+number of bits identified in the earlier part and 
+acknowledgements are always piggybacked. After 
+sending 2l frames, what is the minimum time the 
+sender will have to wait before starting 
+transmission of the next frame? (Ignore frame 
+processing time.) 
+ 
+ 
+(a) 
+16 ms 
+(b) 
+18 ms 
+(c) 
+20 ms 
+(d) 
+22 ms
+
+CRC polynomial x³ + 1 to protect it from errors. The 
+message that should be transmitted is: 
+ 
+ 
+(a) 
+11001001000 
+(b) 
+11001001011 
+(c) 
+11001010 
+(d) 
+110010010011
+
+GATE CSE – 2009 MCQ (2-MARKS)
+
+GATE CSE – 2007 MCQ (2-MARKS)
+
+(2𝐿𝑡𝑅+2𝐾)
+
+𝐾
+⌉
+
+2𝐿𝑡𝑅
+𝐾)⌉
+
+(b) 
+⌈𝑙𝑜𝑔2 (
+
+2𝐿𝑡𝑅 + 𝐾)
+𝐾
+)⌉
+
+(c) 
+⌈𝑙𝑜𝑔₂((
+
+(2𝐿𝑡𝑅 + 𝐾)
+
+(d) 
+⌈𝑙𝑜𝑔₂(
+
+(2𝐾)
+)⌉
+
+GATE CSE – 2007 MCQ (2-MARKS)
+
+--- PAGE 539 ---
+Q36. In a token ring network, the transmission speed is
+
+what is the number of packets that A will transmit for 
+sending the message to B? 
+ 
+ 
+ 
+(a) 
+12 
+(b) 
+14 
+(c) 
+16 
+(d) 
+18 
+ 
+ 
+ 
+ 
+ 
+Q40. Consider the diagram shown below where a number
+
+GATE CSE – 2007 MCQ (2-MARKS)
+
+10⁷ bps and the propagation speed is 200 metres/μs. 
+The 1-bit delay in this network is equivalent to: 
+ 
+ 
+(a) 
+500 metres of cable 
+(b) 
+200 metres of cable 
+(c) 
+20 metres of cable 
+(d) 
+50 metres of cable 
+ 
+ 
+ 
+ 
+Q37. There are n stations in a slotted LAN. Each station
+
+GATE CSE – 2007 MCQ (2-MARKS)
+
+of LANs are connected by (transparent) bridges. In 
+order to avoid packets looping through circuits in the 
+graph, the bridges organize themselves in a spanning 
+tree. First, the root bridge is identified as the bridge 
+with the least serial number. Next, the root sends out 
+(one or more) data units to enable the setting up of the 
+spanning tree of shortest paths from the root bridge to 
+each bridge. 
+ 
+Each bridge identifies a port (the root port) through 
+which it will forward frames to the root bridge. Port 
+conflicts are always resolved in favour of the port 
+with the lower index value. When there is a 
+possibility of multiple bridges forwarding to the same 
+LAN (but not through the root port), ties are broken 
+as follows: bridges closest to the root get preference 
+and between such bridges, the one with the lowest 
+serial number is preferred.
+
+attempts to transmit with a probability p in each 
+time slot. What is the probability that ONLY one 
+station transmits in a given time slot? 
+ 
+ 
+(a) 
+𝑛𝑝(1 − 𝑝)ⁿ⁻¹ 
+(b) 
+(1 − 𝑝)ⁿ⁻¹ 
+(c) 
+𝑝(1 − 𝑝)ⁿ⁻¹ 
+(d) 
+1 − (1 − 𝑝)ⁿ⁻¹ 
+ 
+ 
+ 
+ 
+ 
+Q38. Station A uses 32 byte packets to transmit messages
+
+GATE CSE – 2006 MCQ (2-MARKS)
+
+to Station B using a sliding window protocol. The 
+round trip delay between A and B is 80 
+milliseconds and the bottleneck bandwidth on the 
+path between A and B is 128 kbps. What is the 
+optimal window size that A should use? 
+ 
+ 
+(a) 
+20 
+(b) 
+40 
+(c)  
+160 
+(d) 
+320 
+ 
+ 
+ 
+ 
+ 
+Q39. Station A needs to send a message consisting of 9
+
+GATE CSE – 2006 MCQ (2-MARKS)
+
+For the given connection of LANs by bridges, which 
+one of the following choices represents the depth first 
+traversal of the spanning tree of bridges?
+
+packets of Station B using sliding window (window 
+size 3) and go-back-n error control strategy. All 
+packets are ready and immediately available for 
+transmission. If every 5th packet that A transmits 
+gets lost (but no ACKs from B ever get lost), then
+
+GATE CSE – 2006 MCQ (2-MARKS)
+
+--- PAGE 540 ---
+(a) 
+B1, B5, B3, B4, B2 
+(b) 
+B1, B3, B5, B2, B4 
+(c) 
+B1, B5, B2, B3, B4 
+(d) 
+B1, B3, B4, B5, B2 
+ 
+ 
+ 
+ 
+ 
+Q41. Consider the correct spanning tree for the previous
+
+Q43. In a network of LANs connected by bridges, packets
+
+are sent from one LAN to another through 
+intermediate bridges. Since more than one path may 
+exist between two LANs, packets may have to be 
+routed through multiple bridges. Why is the spanning 
+tree algorithm used for bridge-routing? 
+ 
+ 
+(a) 
+For shortest path routing between LANs 
+(b) 
+For avoiding loops in the routing paths 
+(c) 
+For fault tolerance 
+(d) 
+For minimizing collisions 
+ 
+ 
+ 
+ 
+Q44. Suppose the round trip propagation delay for a 10
+
+GATE CSE – 2006 MCQ (2-MARKS)
+
+question. Let host H1 send out a broadcast ping 
+packet. Which of the following options represents  
+ 
+the correct forwarding table on B3? 
+ 
+ 
+ 
+(a)
+
+Hosts 
+Port
+
+H1, H2, H3, H4 
+3
+
+H5, H6, H9, H10 
+1
+
+H7, H8, H11, H12 
+2
+
+Mbps Ethernet having 48-bit jamming signal is 46.4 
+μs. The minimum frame size is: 
+ 
+ 
+(a) 
+94 
+(b) 
+416 
+(c) 
+464 
+(d) 
+512
+
+(b)
+
+Hosts 
+Port
+
+H1, H2 
+4
+
+H3, H4 
+3
+
+H5, H6 
+1
+
+H7, H8, H9, H10, H11, H12 
+2
+
+(c)
+
+Answer key
+
+Hosts 
+Port
+
+H3, H4 
+3
+
+H5, H6, H9, H10 
+1
+
+H1, H2 
+4
+
+H7, H8, H11, H12 
+2
+
+(d)
+
+Hosts 
+Port
+
+H1, H2, H3, H4 
+3
+
+H5, H7, H9, H10 
+1
+
+H7, H8, H11, H12 
+4
+
+Q42. The maximum window size for data transmission
+
+GATE CSE – 2005 MCQ (1-MARKS)
+
+using the selective reject protocol with n-bit frame 
+sequence numbers is: 
+ 
+ 
+ 
+(a) 
+2ⁿ 
+(b) 
+2ⁿ⁻¹ 
+(c) 
+2ⁿ −1 
+(d) 
+2ⁿ⁻²
+
+1. 
+ANSWER:- B 
+ 
+File size in bits: 
+4 million bytes = 4 × 10⁶ bytes
+
+GATE CSE – 2005 MCQ (1-MARKS)
+
+GATE CSE – 2005 MCQ (2-MARKS)
+
+1. (b) 
+2. (b) 
+3. (a) 
+4. (500) 
+5. (b) 
+6 . (7.08) 
+7. (c) 
+8. (a) 
+9. (51) 
+10.(135) 
+11.(50) 
+12.(a)
+
+13. (c) 
+14.(86.5-89.5) 
+15.(d)
+
+16. (4) 
+17. (2500) 
+18. (200) 
+19. (d) 
+20. (d) 
+21. (0.4404)
+
+22. (12) 
+23. (1575) 
+24. (8) 
+25. (320) 
+26.(5) 
+27.(b) 
+28.(d) 
+29. (b) 
+30. (a) 
+31.(d) 
+32. (c) 
+33.(c) 
+34. (c) 
+35. (b) 
+36. (c) 
+37. (a) 
+38. (b) 
+39. (c) 
+40. (a) 
+41. (a) 
+42. (c) 
+43. (b) 
+44. (d) 
+ 
+ 
+HINTS & SOLUTIONS
+
+--- PAGE 541 ---
+= 4 × 10⁶ × 8 bits 
+= 32 × 10⁶ bits 
+ 
+Bottleneck bandwidth: 
+Link rates: 
+2 Mbps = 2 × 10⁶ bps 
+500 kbps = 5 × 10⁵ bps 
+1 Mbps = 1 × 10⁶ bps 
+ 
+Minimum bandwidth = 500 kbps = 5 × 10⁵ bps 
+ 
+Total transfer time: 
+For a large continuous transfer across multiple 
+links, throughput is limited by the bottleneck 
+link. 
+ 
+Time = File size / Bottleneck rate 
+ 
+time = (32 × 10⁶) / (5 × 10⁵) 
+time = 64 seconds 
+ 
+2. 
+ANSWER:- B 
+ 
+For 100% utilization in sliding window: 
+ 
+W ≥ 1 + 2a 
+ 
+where 
+ 
+a = propagation delay / transmission delay 
+ 
+Transmission delay: 
+ 
+Frame size / bandwidth 
+= 1000 / (100 × 10³) 
+= 0.01 s 
+= 10 ms 
+ 
+Propagation delay: 
+ 
+100 ms 
+ 
+a = 100 / 10 = 10 
+ 
+Window size: 
+ 
+W ≥ 1 + 2a
+
+For ethernet, 
+ 
+Tt >= 2 . Tp 
+ 
+where Tt is transmission time and Tp is propagation 
+time  
+ 
+⇒
+
+⇒𝑓𝑠≥2 ×
+
+⇒𝑓𝑠≥2 ×
+
+⇒𝑓𝑠≥500 bits  
+∴𝑓𝑠 𝑚𝑖𝑛= 500 𝑏𝑖𝑡  
+ 
+ 
+5. 
+ANSWER:- B 
+ 
+Utilisation of Link = Efficiency 
+ 
+Efficiency of Stop and wait protocol is
+
+𝜂 = (
+
+where d = link length (distance), v = speed, B = 
+bandwidth (Transmission Rate) and L = packet 
+Length 
+ 
+As Efficiency 𝜂 is inversely proportional to distance 
+d, So Longer Distance means lower efficiency.  
+ 
+As Efficiency 𝜂 is also inversely proportional to  
+Bandwidth B, So Higher Bandwidth means lower 
+efficiency. 
+ 
+Hence option B is correct. 
+ 
+6. 
+ANSWER:- 7.08 
+ 
+Bandwidth (Bw) = 100 Mbps 
+ 
+distance (d) = 2100Km = 2100 × 103 m 
+ 
+velocity (v) = 3 × 108  m / s 
+ 
+packet size (L) = 1000 bytes = 8000 bits 
+ 
+Here, sender is station and receiver is satellite 
+ 
+So, Total time = Transmission time + Propagation 
+time 
+ 
+Transmission time =
+
+W ≥ 1 + 20 
+W ≥ 21 
+ 
+Minimum W = 21 
+ 
+3. 
+ANSWER:- A 
+ Frame size 3000 bits 
+ Transmission rate = 2000 bps 
+ Propagation delay (T) = 100 milliseconds 
+ 
+The formula for channel utilization is: 
+ 
+Channel utilization
+
+𝑇𝑑𝑎𝑡𝑎
+
+× 100T
+
+Propagation time ms =
+
+𝑇𝑑𝑎𝑡𝑎+2𝑇𝑝
+
+Where:  
+ 
+𝑇𝑑𝑎𝑡𝑎=
+
+∴ Total time = 0.08 + 7 = 7.08 ms 
+ 
+7. 
+ANSWER:- C 
+ 
+The given polynomial z³ + z + 1 is written as 1011, 
+which consists of 4 bits so, append 3 bits of Os to the 
+message. 
+ 
+M = 11000000
+
+𝐹𝑟𝑎𝑚𝑒 𝑠𝑖𝑧𝑒 
+𝑇𝑟𝑎𝑛𝑚𝑖𝑠𝑠𝑖𝑜𝑛 𝑟𝑎𝑡𝑒=
+
+300𝑏𝑖𝑡𝑠
+2000 𝑏𝑝𝑠 = 1.5 𝑠𝑒𝑐.
+
+So, the channel utilization becomes:  
+ 
+Channel utilization =
+
+1.5
+1.5
++2×01
+
+1.5
+1.7 × 100
+
+× 100 =
+
+= 88.23 
+ 
+4. 
+ANSWER:- 500 
+ 
+Bw = 108 bits/sec 
+ 
+D = 500 m 
+ 
+V = 2 × 108 m/sec
+
+𝑓𝑠
+
+𝑑
+𝑣
+
+𝐵𝑤≥2 ×
+
+𝑑
+𝑣× 𝐵𝑤
+
+500 𝑚
+2×108 𝑚/𝑠𝑒𝑐× 108bits/sec
+
+1
+
+1
+
+)
+
+) = (
+
+1 + (2 ∗ 𝑑𝐵
+𝑣𝐿)
+
+1 + (
+2𝑇{𝑝}
+𝑇{𝑡}
+
+)
+
+𝐿
+𝐵𝑤 =
+
+800 𝑏
+100×105𝑏/𝑠𝑒𝑐 =0.08 ms
+
+2100×103
+
+𝑑
+𝑣 =
+
+3×108 𝑚/𝑠𝑒𝑐 = 7
+
+--- PAGE 542 ---
+10. 
+Answer: 135 
+Frame length = 1000 bits 
+Transmission rate = 1 Mbps = 10⁶ bits/sec 
+Arrival rate λ = 1000 frames/sec 
+Step 1: Frame transmission time (T): 
+T = frame length / transmission rate 
+T = 1000 / 10⁶ = 0.001 sec 
+Step 2: Offered load (G): 
+G = λ × T 
+G = 1000 × 0.001 = 1 
+Step 3: Throughput formula for Pure ALOHA: 
+S = G e^(−2G) 
+S = 1 × e^(−2) ≈ 0.1353 
+(This is in frames per frame-time) 
+Step 4: Convert to frames per second: 
+Throughput = S / T 
+Throughput = 0.1353 / 0.001 ≈ 135.3 
+ 
+11. 
+ANSWER:- 50 
+At time t=0, station P starts transmitting packet (since 
+it already senses the channel is free). At the same 
+time, station Q is sensing the channel to check if the 
+channel is free or not. 
+ 
+To avoid collision: 
+ 
+Sensing of node Q ≥ Transmitting a packet 
+i.e., if the channel is found free at 5 unit time or more 
+than 5 unit time, station Q data will be collied with 
+station P anywhere in the middle. 
+ 
+So, the distance between P and Q = sensing of node 
+Q ≥ transmitting a packet. 
+ 
+d=5 time unit 
+ 
+d=5 unit × 10 meter/unit 
+ 
+d=50 meter 
+ 
+Note: The idea is simple, the 1st bit of node P data 
+reaches node Q within 5 time units or at exact 5 time 
+unit, then node Q understands that someone is 
+transmitting the data and waits for the next time unit 
+to sense the channel is free or not. 
+ 
+12. 
+ANSWER:- A 
+ 
+code1: 00000, code2: 01011, code3: 10101, code4: 
+411110  
+ 
+Hamming distance = min of all Hamming distances. 
+ 
+Which is 3 between code1 and code2, so p=3. 
+ 
+Now to correct d bit error we need Hamming distance 
+= 2d+1. 
+ 
+So, 2d+1=3 will give d=1. 
+ 
+ 
+13. 
+ANSWER:- C 
+ 
+The generator polynomial has degree 3. So, we 
+append 3 zeroes to the original message.
+
+There the check bits sequence is 100. 
+ 
+8. 
+ANSWER:- A
+
+𝑐1 = 𝑑11 ⊕𝑑9 ⊕𝑑7 ⊕𝑑5 ⊕𝑑3 
+For even parity, the total modulo-2 sum of 
+the check bit and its associated data bits 
+must equal 0 : 
+         𝑐1 ⊕𝑑11 ⊕𝑑9 ⊕𝑑7 ⊕𝑑5 ⊕𝑑3 = 0 (mod2)
+
+Substitute the known values from the tables:
+
+0 ⊕1 ⊕𝑥⊕0 ⊕0 ⊕1 = 0 (mod2) 
+         Simplify the numbers (remembering that 1 ⊕1 = 0 ):
+
+0 ⊕𝑥= 0 (mod2) 
+ 
+𝑐8 = 𝑑12 ⊕𝑑11 ⊕𝑑10 ⊕𝑑9 
+For even parity, the total modulo-2 sum of 𝑐8 
+and these data bits must equal 0 : 
+𝑐8 ⊕𝑑12 ⊕𝑑11 ⊕𝑑10 ⊕𝑑9 = 0 (mod2)
+
+Substitute the known values, including 𝑐8 =
+          𝑦 and the value of 𝑥= 0 we just calculated:
+
+𝑦⊕1 ⊕1 ⊕0 ⊕0 = 0 (mod2) 
+       Simplify the expression:
+
+𝑦⊕0 = 0 (mod2)
+
+𝐲= 𝟎 
+9. 
+ANSWER:- 51 
+ 
+The time taken for a packet (Tt(packet)): 
+ 
+Tt(packet)=L/B.W=2000 bits/106 bps=2×10−3 sec=
+2 msec 
+ 
+The time taken for an acknowledgement 
+(Tt(Ack)): 
+ 
+Tt(Ack) = 10 bits/106 bps = 
+10−5 sec=10−2 msec=0.01 msec 
+ 
+Tp=100 msec 
+ 
+The total time (Total time): 
+ 
+Totaltime=Tt(packet)+2*Tp+Tt(Ack)=2 msec+20
+0 msec+0.01 msec=202.01  
+ 
+Efficiency Calculation: 
+ 
+Efficiency (e) = useful time/total time 
+                    e = n* Tt(packet)/( Totaltime) 
+                0.5 <= n*2/202.01  
+                    n >= 0.5*202.01/2 >= 101.005/2 >=50.5025 
+ 
+hence the window size is 51.
+
+--- PAGE 543 ---
+because bandwidth is 20*106 bits 
+L=2* propagation delay * bw 
+L = 2* (40/106) * 20*106 
+L = 1600 bits(because of bandwidth in bits) 
+L=1600/8 
+L=200 Bytes 
+ 
+ 
+19. 
+ANSWER:- D 
+ 
+exponential backoff of algorithm reduces the 
+probability of collision in next iteration. 
+ 
+20. 
+ANSWER:- D
+
+14. 
+ANSWER:- 86.5-89.5 
+ 
+Processing time of frame = 0.25 msec 
+ 
+Transmission time of data =
+
+𝐷𝑎𝑡𝑎 𝑠𝑖𝑧𝑒
+𝐵𝑎𝑛𝑑𝑤𝑖𝑑𝑡ℎ
+
+(1980+20)𝑏𝑦𝑡𝑒𝑠
+
+106 𝑏𝑖𝑡𝑠/𝑠𝑒𝑐
+=16 msec
+
+Propagation time = 0.75 msec 
+ 
+Transmission time of ACK
+
+20×8 𝑏𝑖𝑡𝑠
+106 𝑏𝑖𝑡/𝑠𝑒𝑐 = 0.16 msec
+
+Transmission efficiency of Stop-and-Wait ARQ
+
+16
+0.25+16+1.5+0.16 =
+16
+17.91 × 100 = 89.33% 
+ 
+15. 
+ANSWER:- D 
+ 
+• Transmission time = 
+𝐷𝑎𝑡𝑎 𝑠𝑖𝑧𝑒
+𝐵𝑟𝑎𝑛𝑑 𝑤𝑖𝑑𝑡ℎ
+
+21. 
+ANSWER:- 0.4404 
+ 
+The probability of sending a frame in the first slot 
+without any collision by any of these four stations is 
+sum of following 4 probabilities 
+ 
+Probability that S1 sends a frame and no one else 
+does + Probability thatS2 sends a frame and no one 
+else does + Probability thatS3 sends a frame and no 
+one else does + 
+Probability thatS4 sends a frame and no one else 
+does 
+ 
+= 0.1 * (1 - 0.2) * (1 - 0.3) *(1 - 0.4) + (1 -0.1) * 0.2 
+* (1 - 0.3) *(1 - 0.4) + (1 -0.1) * (1 - 0.2) * 0.3 *(1 - 
+0.4) + (1 -0.1) * (1 - 0.2) * (1 - 0.3) * 0.4 
+ 
+= 0.4404 
+22. 
+ANSWER:- 12 
+ 
+Efficiency of Stop & Wait = 1/1+2a 
+ 
+0.25=1/1+2a 
+ 
+a=Pd/td, td=8 ms 
+ 
+=> Pd=12 ms 
+ 
+23. 
+ANSWER:- 1575 
+ 
+Extra delay at switch = 35 microseconds for each 
+packet. 
+ 
+Data = 10000 bits 
+ 
+Number of packets = 10000/5000=2 packets 
+ 
+Transmission 
+delay 
+for 
+one 
+packet 
+= 
+500 
+microseconds.
+
+50000 × 8 𝑏𝑖𝑡𝑠
+106 𝑏𝑖𝑡𝑠/𝑠𝑒𝑐= 400 𝑚𝑠𝑒𝑐
+
+=
+
+• Propagation time = 
+𝐷𝑖𝑠𝑡𝑎𝑛𝑐𝑒
+
+𝑉𝑒𝑙𝑜𝑐𝑖𝑡𝑦
+
+10000 ×103 𝑚
+2×108 𝑚 /𝑠𝑒𝑐= 50 × 10−8 sec = 50 𝑚𝑠𝑒𝑐
+
+=
+
+16. 
+ANSWER:- 4 
+ 
+BW= 128 × 103 bits/sec 
+ 
+L=1KB=1 × 103 × 8 bits  
+ 
+Tp = 150 m sec  
+ 
+𝜂 = 100%
+
+1×103×8
+128 ×10 = 0.0625 sec = 62.5 msec
+
+𝐿
+𝐵𝑊 =
+
+Tt =
+
+𝑇𝑝
+
+150
+62.5 = 2.4
+
+a =
+
+=
+
+𝑇𝑡
+
+𝑁
+1 + 2𝑎 = 1 =>
+𝑁
+1+2×2.4 = 1 => 𝑁= 5.8 
+ 
+∴ Ws = Wr = 6 
+ 
+Available Sequence Number ≥  12  
+ 
+Min No. of bits required 4 bits 
+ 
+17. 
+ANSWER:- 2500 
+ 
+Sender Throughput = Data/Total Time 
+ 
+= 1000 bytes/(0.1+0.1+0.1+0.1) 
+ 
+= 2500 bytes/sec 
+ 
+18. 
+ANSWER:- 200
+
+𝜂 =
+
+bandwidth ,b=100 Mbps 
+distance , d= 1km 
+no repeaters 
+I = 1250 * 8 bits 
+tf >= 2tp 
+I/b >= 2∗ d/v 
+v = 2 * 1000 * 100,000000/(1250 ∗8) 
+v = 20000 km/sec
+
+--- PAGE 544 ---
+ At t=500 μsec, last bit of packet 1 is placed on
+
+Transmission time (Tt): 
+Tt = 8192 / (1.5 × 10⁶) ≈ 0.00546 sec 
+Using utilization formula for sliding window: 
+U = min(1, W / (1 + 2a)) 
+where a = Tp / Tt 
+a = 0.05 / 0.00546 ≈ 9.16 
+So, 1 + 2a ≈ 1 + 18.32 = 19.32 
+To achieve U = 0.6: 
+W / 19.32 = 0.6 
+W ≈ 0.6 × 19.32 ≈ 11.59 
+Minimum window size W = 12 
+Selective Repeat condition: 
+W ≤ 2(k−1) 
+So, 
+2(k−1) ≥ 12 
+k−1 = 4 ⇒ k = 5 
+ 
+27. 
+ANSWER:- B 
+ 
+Input string: 0111110101 
+ 
+Output string: 01111100101 
+ 
+After five consecutive 1’s in the input, a bit 0 is 
+inserted. 
+ 
+28. 
+ANSWER:- D 
+ 
+Bandwidth: 10^6 bps 
+Packet size: 1000 bytes 
+ 
+1st transmission: 1000 + 100 = 1100 bytes 
+transmitted at a time from A 
+ 
+T₁: 
+1000+100(overhead)/106=1100×8/106=8800/106=8.
+8 msec 
+ 
+T₁ = 8.8 × 3 = 26.4 msec 
+ 
+2nd transmission: 100 + 100 = 200 bytes transmitted 
+10 times from A 
+ 
+T₂: 
+100+100(overhead)/106=200×8/106=1600/106=1.6 
+msec 
+ 
+T₂ = (3 × 1.6) + (9 × 1.6) = 19.2 msec 
+ 
+3rd transmission: 50 + 100 = 150 bytes transmitted 
+20 times from A 
+ 
+T₃: 
+50+100(overhead)/106=150×8/106=1200/106=1.2 m
+sec 
+ 
+T₃ = (3 × 1.2) + (19 × 1.2) = 26.4 msec 
+ 
+T₁ = T₃ = 26.4 msec 
+T2 < T1 =T₃ 
+ 
+29. 
+ANSWER:- B 
+ 
+transmission time > round trip time of 1 bit 
+ 
+transmission time ≥ 2 × propagation time
+
+link 1 by A and transmission of packet 1 begins. 
+ At t=520 μsec, last bit of packet 1 reaches
+
+switch. 
+ At t=555 μsec, first bit of packet 1 is placed on
+
+link 2 by the switch. 
+ At t=1000 μsec, last bit of packet 2 is placed on
+
+link 1 by A. 
+ At t=1020 μsec, last bit of packet 2 reaches
+
+switch.  
+ Note: Packet 2 needs to wait until 1055 μsec
+
+before the switch transfers it. 
+ Last bit of packet 1 will be placed on link 2 by
+
+switch at 1055 μsec. 
+ Hence, no additional delay for packet 2.  
+ At t=1055 μsec, packet 2’s first bit is placed on
+
+link 2.  
+ At t=1575 μsec, last bit of packet 2 reaches B. 
+ ∴1575 μsec is required. 
+ 
+24. 
+ANSWER:- 8 
+ 
+d=8000km 
+ 
+Bandwidth = 500×106 bps 
+ 
+Propagation delay: 
+ 
+Pd=8000×103/4×106 = 2 sec  
+ 
+Packet size = 107 bits 
+ 
+Transmission delay: 
+ 
+td=107/500×106 = 1/50 sec 
+ 
+n=100% 
+ 
+100/100=N/(1+2a) 
+ 
+a=Pd/td=2/(1/50) sec=100 
+ 
+100/100=N/201 
+ 
+N=201 
+ 
+Number of packets = 201 
+ 
+8 bits are required for the sequence number. 
+ 
+25. 
+ANSWER:- 320 
+ 
+efficiency = td / (td + 2×pd ) 
+ 
+For 50% efficiency: 
+ 
+1/2 = td / (td + 2×pd ) 
+ 
+td = (1/2) * (td + 2×pd ) 
+ 
+td = (1/2) * (td ) + pd  
+ 
+td / 2 = pd = 20 ms 
+ 
+td = 40 ms 
+ 
+Minimum frame size / 64Kbps = 40 ms  
+ 
+Minimum frame size = 64Kbps * 40 ms =2560 bits 
+= 320 bytes 
+ 
+26.    Answer: 5 
+Frame size = 1 KB = 1024 bytes = 8192 bits 
+Bandwidth = 1.5 Mbps = 1.5 × 10⁶ bits/sec 
+One-way delay = 50 ms ⇒ RTT = 100 ms 
+Target utilization = 0.6
+
+--- PAGE 545 ---
+10,000 𝑏𝑖𝑡𝑠
+500 𝑀𝑏𝑝𝑠  ≥ 2 × 
+𝑑
+2×105 𝑘𝑚 𝑝𝑒𝑟 𝑠𝑒𝑐
+
+2 km ≥ d 
+ 
+30. 
+ANSWER:- A 
+ 
+Routers are store and forward devices. 
+ Propagation time = 100 km/108 m/s = 1 ms 
+ Transmission 
+time 
+for 
+a 
+packet 
+= 
+1000 bits/106 bits/sec = 1 ms 
+ 
+Packets will be forwarded in a pipelined manner 
+after the first packet reaches the receiver, with 
+every 1 ms a new one arriving. 
+ 
+Now, the time taken by packet number 1 to reach 
+the destination is: 
+ 
+1 ms (Tx at sender) + 1 ms (Tp from sender to R1) 
++ 1 ms (Tx at R1) 
+ 1 ms (Tp from R1 to R2) + 1 ms (Tx at R2) + 1
+
+33. 
+Answer: C 
+To detect any odd number of bit errors, the 
+generator polynomial must ensure that any error 
+pattern with odd weight is not divisible by 𝐺(𝑥). 
+An error pattern with an odd number of bit errors 
+always has (1+𝑥)as a factor. 
+So, to detect all such errors, 𝐺(𝑥)must also contain 
+(1+𝑥)as a factor. 
+34. 
+ANSWER:- C 
+ 
+Propagation delay = Lt 
+RTT = 2Lt 
+ 
+Transmission time per frame = K / R 
+ 
+Maximum frames in transit (for full utilization): 
+= RTT / transmission time 
+= (2Lt) / (K/R) 
+= 2LtR / K 
+ 
+For continuous transmission, window size W must 
+satisfy: 
+W ≥ 1 + 2LtR/K 
+ 
+So, 
+W ≥ (2LtR + K) / K 
+ 
+Sequence number space ≥ W ⇒ 2^l ≥ W 
+ 
+l ≥ log₂((2LtR + K)/K) 
+ 
+Minimum integer value: 
+l = ⌈log₂((2LtR + K)/K)⌉ 
+ 
+35. 
+ANSWER:- B 
+ 
+Generator polynomial: x³ + 1 ⇒ binary = 1001 
+ 
+Step 1: Append 3 zeros (degree = 3) 
+11001001 → 11001001000 
+ 
+Step 2: Perform modulo-2 division of 11001001000 by 
+1001 
+ 
+After division, remainder = 011 
+ 
+Step 3: Append remainder to original message 
+Final transmitted message = 11001001 + 011 
+= 11001001011 
+ 
+36. 
+ANSWER:- C 
+ 
+Bit rate = 10⁷ bps ⇒ time for 1 bit = 1 / 10⁷ s = 0.1 μs 
+ 
+Propagation speed = 200 m/μs 
+ 
+Distance travelled in 0.1 μs = 200 × 0.1 = 20 metres
+
+ms (Tp from R2 to destination) = 6 ms 
+ 
+So, for packet 1000: 
+6 ms + 999 ms = 1005 ms 
+ 
+31. 
+ANSWER:- D 
+ 
+Propagation time is given as 25 ms . 
+Bandwidth = 106bps. 
+So, to fully utilize the channel, we must send 106 bits into 
+the channel in a second, which will be 1000 frames per 
+second as each frame is 1000 bits. 
+Now, since the propagation time is 25 ms , to fully pack 
+the link we need to send at least 1000 × 25 × 10−3 = 25 
+frames. 
+So, we need  ⌈log2 25⌉ =5 bits
+
+32. 
+ANSWER:- C
+
+1. Timing Parameters
+
+ 
+Transmission Delay of Data Frame (𝑇𝑡) :
+
+𝑇𝑡= 1000bits
+
+106bps = 1 ms
+
+ 
+Round Trip Time (RTT): Since 
+acknowledgments are piggybacked onto 
+full-sized reverse data frames, the 
+acknowledgment transmission delay is also 
+1 ms .
+
+RTT = 𝑇𝑡( Data ) + 𝑇𝑝+ 𝑇𝑡(ACK) + 𝑇𝑝
+
+RTT = 1 ms + 25 ms + 1 ms + 25 ms = 52 ms
+
+2.  
+Sender Activity and Idle Window
+
+ 
+Window Size ( 𝑊 ): Given as 25 = 32 frames.
+
+ 
+Sender Busy Time: The time taken to transmit the 
+entire window continuously without stopping:
+
+Busy Time = 32 frames × 1 ms/ frame = 32 ms
+
+ 
+Sender Waiting Time: The idle time spent waiting 
+for the first acknowledgment to arrive after the 
+transmission of the window finishes:
+
+Waiting Time = RTT - Busy Time
+
+Waiting Time = 52 ms −32 ms = 20 ms
+
+--- PAGE 546 ---
+37. 
+ANSWER:- A 
+ 
+For 
+exactly 
+one 
+station 
+to 
+transmit: 
+One station transmits ⇒ probability = p 
+Remaining (n − 1) stations do not transmit ⇒ 
+probability = (1 − p)ⁿ⁻¹ 
+ 
+Choose which station transmits: n ways 
+ 
+Total probability = n × p × (1 − p)ⁿ⁻¹ 
+ 
+38. 
+ANSWER:- B 
+ 
+Packet size = 32 bytes = 32 × 8 = 256 bits 
+ 
+Bandwidth = 128 kbps = 128000 bits/s 
+ 
+Transmission time per packet = 256 / 128000 = 
+0.002 s = 2 ms 
+ 
+RTT = 80 ms 
+ 
+Optimal window size = RTT / transmission time 
+= 80 / 2 = 40 
+ 
+39. 
+ANSWER:- C 
+ 
+Window size = 3, Go-Back-N 
+ 
+Packets to send = 9 
+ 
+Every 5th transmission is lost (count transmissions, 
+not packet number) 
+ 
+Transmit sequence: 
+ 
+1, 
+2, 
+3,4 
+→ 
+success 
+5, 6, 7 → here 5th transmission (packet 5) is lost 
+ 
+Due to Go-Back-N, packets after lost one are 
+discarded → resend from packet 5 
+ 
+Now retransmit: 
+5, 6 → all success 
+ 
+Next: 
+ 7,8,9 
+ 
+again 7th  packet is lost 
+ 
+Now retransmit: 
+7,8 → all success  
+ 
+and 9 lost 
+ 
+Resend 9 
+ 
+Total no of transmissions = 16 
+ 
+40. 
+ANSWER:- A
+
+The correct DFS traversal will be (a) B1, B5, B3, B4, 
+B2 
+ 
+41. 
+ANSWER:- A
+
+Correct Answer: a 
+ 
+42. 
+ANSWER:- B 
+ 
+In Selective Repeat (Selective Reject), to avoid 
+ambiguity 
+between 
+old 
+and 
+new 
+frames: 
+Window size ≤ 2ⁿ⁻¹ 
+ 
+So maximum window size = 2ⁿ⁻¹ 
+ 
+43. 
+ANSWER:- B 
+ 
+ 
+Since, in a spanning tree, there is a unique path from 
+a source to the destination, which avoids loops, since 
+it is a tree, and contains all the nodes, since it is a 
+spanning tree. 
+ 
+44. 
+ANSWER:- D 
+Tt >=2td + time for sending jamming signal
+
+RTT = 2∗Td = 46.6μ s 
+time for sending jamming signal = 48 bits 
+/10Mbps = 4.8μ s 
+ 
+Now,
+
+Tt >=2*td + time for sending jamming signal 
+Tt >= 46.6μ s + 4.8μ s 
+Tt >= 51.2μ s 
+L >= 51.2μ s∗10Mbps 
+L >= 512

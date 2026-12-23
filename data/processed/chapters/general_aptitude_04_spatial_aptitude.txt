@@ -1,0 +1,781 @@
+SUBJECT: GENERAL APTITUDE
+CHAPTER: 4 SPATIAL APTITUDE
+PAGE_RANGE: 766-775
+
+--- PAGE 766 ---
+SPATIAL APTITUDE 
+4
+
+Q1. The figure shows two 4-tile patterns.
+
+Q2. In Panel I of the figure below, the front view and top
+
+GATE CSE - 2026  MCQ SET-1  (1-MARKS) 
+GATE CSE - 2026 MCQ SET – 1 (2-MARKS)
+
+Either one or both of the patterns can be used any 
+number of times and in any orientation to construct 
+a new pattern. Which one of the options below 
+cannot be constructed by using only these two 4-
+tile patterns assuming there are no overlaps among 
+them?   
+(a)
+
+(a) 
+(i) 
+ 
+(b) 
+(ii) 
+ 
+(c) 
+(iii) 
+ 
+(d) 
+(iv) 
+ 
+ 
+ 
+Q3. A black square PQRS has been cut into two parts. One
+
+(b)
+
+(c)
+
+(d)
+
+(a) 
+(i) 
+ 
+(b) 
+(ii) 
+ 
+(c) 
+(iii) 
+ 
+(d) 
+(iv)
+
+view of a structure are shown. Which one of the 3D 
+structures shown in Panel II possesses the views 
+shown in Panel I?
+
+GATE CSE - 2026 MCQ SET – 2 (1-MARKS)
+
+part of it is shown in Panel I. Which one of the shapes 
+in Panel II is the other part?
+
+--- PAGE 767 ---
+GATE CSE - 2026 MCQ SET – 1 (1-MARKS) 
+GATE CSE - 2025 MCQ SET – 2 (1-MARKS)
+
+Q5. The paper as shown in the figure is folded to make a
+
+Q4. A square paper, shown in figure (I), is folded along
+
+the dotted lines as shown in the figures (II) and 
+(III). Then a few cuts are made as shown in figure 
+(IV). Which one of the following patterns will be 
+obtained when the paper is unfolded?
+
+Note: The figures shown are representative
+
+Note: The figures shown are representative.
+
+(a)
+
+(a)
+
+(b)
+
+(b)
+
+(c)
+
+(c)
+
+(d)
+
+(d)
+
+cube where each square corresponds to a particular 
+face of the cube. Which one of the following options 
+correctly represents the cube?
+
+--- PAGE 768 ---
+GATE CSE - 2024 MCQ SET – 1 (2-MARKS)
+
+Q10. Which one of the options best describes the
+
+Q6. A rectangular paper of 20 cm × 8 cm is folded 3
+
+times. Each fold is made along the line of 
+symmetry, which is perpendicular to its long edge. 
+The perimeter of the final folded sheet (in cm) is 
+ 
+ 
+ 
+(a) 
+18 
+ 
+(b) 
+24 
+ 
+(c) 
+20 
+ 
+(d) 
+21 
+ 
+ 
+ 
+Q7. The least number of squares to be added in the
+
+GATE CSE - 2024 MCQ SET – 1 (2-MARKS)
+
+figure to make AB a line of symmetry is
+
+(a) 
+6 
+ 
+(b) 
+4 
+ 
+(c) 
+5 
+ 
+(d) 
+7 
+ 
+ 
+ 
+Q8. A cube is to be cut into 8 pieces of equal size and
+
+GATE CSE - 2024 MCQ SET – 2 (2-MARKS)
+
+Q11. A palindrome is a word that reads the same forwards
+
+shape. Here, each cut should be straight and it 
+should not stop till it reaches the other end of the 
+cube.
+
+The minimum number of such cuts required is
+
+From the additional plates given in the options, which 
+one of the combinations of additional plates would 
+allow the player to construct a five-letter palindrome. 
+The player should use all the five plates exactly once. 
+The plates can be rotated in their plane. 
+(a)
+
+(a) 
+3 
+ 
+(b) 
+4 
+ 
+(c) 
+7 
+ 
+(d) 
+8 
+ 
+ 
+ 
+Q9. Looking at the surface of a smooth 3-dimensional
+
+GATE CSE - 2023 MCQ (1-MARKS)
+
+object from the outside, which one of the following 
+options is TRUE?  
+ 
+(a) 
+The surface of the object must be concave 
+everywhere. 
+ 
+(b) 
+The surface of the object must be convex 
+everywhere. 
+ 
+(c) 
+The surface of the object may be concave in 
+some places and convex in other places.  
+ 
+(d) 
+The object can have edges, but no corners.
+
+(b)
+
+GATE CSE - 2023 MCQ (2-MARKS)
+
+transformation of the 2-dimensional figure P to Q, 
+and then to R, as shown?
+
+(a) Operation 1: A clockwise rotation by 90∘ about an
+
+axis perpendicular to the plane of the figure 
+Operation 2: A reflection along a horizontal line 
+(b)  Operation 1: A counter clockwise rotation by 90∘
+
+about an axis perpendicular to the plane of the 
+figure Operation 2: A reflection along a horizontal 
+line 
+(c)  Operation 1: A clockwise rotation by 90∘ about an
+
+axis perpendicular to the plane of the figure 
+Operation 2: A reflection along a vertical line 
+(d)  Operation 1: A counter clockwise rotation by 180∘
+
+about an axis perpendicular to the plane of the 
+figure Operation 2: A reflection along a vertical line
+
+GATE CSE - 2022 MCQ (1-MARKS)
+
+and backward. In a game of words, a player has the 
+following two plates painted with letters.
+
+--- PAGE 769 ---
+(c)
+
+(d)
+
+Q12. A plot of land must be divided between four
+
+GATE CSE - 2022 MCQ (2-MARKS)
+
+families. They want their individual plots to be 
+similar in shape, not necessarily equal in area. The 
+land has equally spaced poles, marked as dots in the 
+below figure. Two ropes, R1 and R2, are already 
+present and cannot be moved.
+
+Q14. A circular sheet of paper is folded along the lines in
+
+What is the least number of additional straight 
+ropes needed to create the desired plots? A single 
+rope can pass through three poles that are aligned 
+in a straight line.
+
+(a) 
+2 
+ 
+(b) 
+4 
+ 
+(c) 
+5 
+ 
+(d) 
+3 
+ 
+ 
+ 
+ 
+Q13. A polygon is convex if, for every pair of points, P
+
+GATE CSE - 2021 MCQ SET – 1 (1-MARKS)
+
+and Q belonging to the polygon, the line segment 
+PQ lies completely inside or on the polygon. 
+ 
+Which one of the following is NOT a convex 
+polygon?
+
+GATE CSE - 2021 MCQ SET – 1 (1-MARKS)
+
+the direction shown. The paper, after being punched 
+in the final folded state as shown and unfolded in the 
+reverse order of folding, will look like _______.
+
+--- PAGE 770 ---
+GATE CSE - 2021 MCQ SET – 2 (1-MARKS) 
+GATE CSE - 2021 MCQ SET – 2 (2-MARKS)
+
+Q15.
+
+Q16.
+
+A transparent square sheet shown above is folded 
+along the dotted line. The folded sheet will look like 
+___________.
+
+A jigsaw puzzle has 2 pieces. One of the pieces is 
+shown above. Which one of the given options for the 
+missing piece when assembled will form a rectangle? 
+The piece can be moved, rotated or flipped to 
+assemble with the above piece.
+
+--- PAGE 771 ---
+GATE CSE - 2020 MCQ (2-MARKS)
+
+Q17. The figure below shows an annular ring with outer
+
+and inner radii as b and a, respectively. The annular 
+space has been painted in the form of blue colour 
+circles touching the outer and inner periphery of 
+annular space. If maximum n number of circles can 
+be painted, then the unpainted area available in 
+annular space is ____.
+
+(b)
+
+n
+4 (b −a)2]
+
+(a). π [(b2 −a2) −
+
+(b). π[(b2 −a2) −n(b −a)2]
+
+n
+4 (b −a)2]
+
+(c). π [(b2 −a2) +
+
+(d). π[(b2 −a2) + n(b −a)2]
+
+(c)
+
+GATE CSE - 2020 MCQ (2-MARKS)
+
+Q18. Two straight lines are drawn perpendicular to each
+
+other in X-Y plane. If α and β are the acute angles 
+the straight lines make with the X-axis, then α + β 
+is 
+_  
+ (a) 
+180° 
+ (b) 
+120° 
+ (c) 
+90° 
+ (d) 
+60°
+
+(d)
+
+GATE CSE - 2019 MCQ (2-MARKS)
+
+Q19. Three of the five students allocated to a hostel put
+
+in special requests to the warden. Given the floor 
+plan of the vacant rooms, select the allocation plan 
+that will accommodate all their requests.Request 
+by X: Due to pollen allergy, I want to avoid a 
+wing next to the garden.Request by Y: I want to
+
+live as far from the washrooms as possible, since I 
+am very sensitive to smell. 
+ Request by Z: I believe in Vaastu and so I want to 
+stay in the South-west wing.The shaded rooms are 
+already occupied. WR is washroom. 
+(a)
+
+--- PAGE 772 ---
+GATE CSE - 2017 MCQ SET – 1 (2-MARKS)
+
+Q20. A contour line joins locations having the same
+
+ANSWER KEY
+
+height above the mean sea level. The following is a 
+contour plot of a geographical region. Contour lines 
+are shown at 25 m intervals in this plot. If in a flood, 
+the water level rises to 525 m, which of the villages 
+P, Q, R, S, T get submerged?
+
+1. (c) 
+2. (d) 
+3. (c) 
+4. (a) 
+5. (a) 
+6. (a) 
+7. (a) 
+8. (a) 
+9. (c) 
+10. (a) 
+11. (b) 
+12. (d) 
+13. (a) 
+14. (a) 
+15. (b) 
+16. (a) 
+17. (a) 
+18. (c) 
+19. (d) 
+20. (c) 
+21. (c)
+
+HINT & SOLUTION 
+ 
+1. 
+ANSWER :- (C)
+
+(a) 
+P, Q   
+ 
+(b) 
+P, Q, T   
+ 
+(c) 
+R, S, T   
+ 
+(d) 
+Q, R, S   
+ 
+ 
+ 
+ 
+Q21. An air pressure contour line joins locations in a
+
+GATE CSE - 2017 MCQ SET – 2 (2-MARKS)
+
+region having the same atmospheric pressure. The 
+following is an air pressure contour plot of a 
+geographical region. Contour lines are shown at 
+0.05 bar intervals in this plot.
+
+a 
+If the possibility of a thunderstorm is given by 
+how fast air pressure rises or drops over a region, 
+which of the following regions is most likely to 
+have a thunderstorm?   
+ 
+ 
+(a) 
+P   
+ 
+(b) 
+Q   
+ 
+(c) 
+R   
+ 
+(d) 
+S
+
+Two types of tiles are given:
+
+(1) A 2 × 2 square tile
+
+(2) A 1 × 4 rectangular tile (can be placed
+
+horizontally or vertically)
+
+Each tile covers exactly 4 unit squares.
+
+Necessary Condition:
+
+The total number of unit squares in the pattern must
+
+be divisible by 4.
+
+Checking the options:
+
+(A)Total squares = 4
+
+This can be formed using one 1 × 4 tile.
+
+Hence, possible.
+
+(B)Total squares = 12
+
+This can be formed using three 1 × 4 tiles.
+
+Hence, possible.
+
+(C) Total squares = 20
+
+Although 20 is divisible by 4, the width of the
+
+pattern is 5 (odd).
+
+A 2 × 2 tile requires even dimensions, and a 1 × 4
+
+tile cannot exactly cover a row of length 5.
+
+Hence, complete tiling is not possible.
+
+(D)Total squares = 16
+
+This can be formed using four 2 × 2 tiles or four 1 ×
+
+4 tiles.
+
+Hence, possible.
+
+Final Answer: (C)
+
+--- PAGE 773 ---
+From Figure (IV):
+
+2. 
+ANSWER :- (D)
+
+● Top View → footprint (block positions) 
+● Front View → heights
+
+Step 1: Match Top View
+
+● Required shape: specific L-type footprint 
+● Only (iv) matches exactly 
+(i), (ii), (iii) eliminated
+
+Option (A) matches:
+
+Step 2: Match Front View
+
+● L-shape with correct height variation. 
+● Only (iv) satisfies it.
+
+Others break symmetry or misplace shapes.
+
+5. 
+ANSWER :- (A)
+
+So, the correct answer is D.
+
+Two folds ⇒ paper
+
+3. 
+ANSWER :- (C)
+
+The given shape is one part of a square, so the 
+missing piece must be its exact complement—
+filling all gaps perfectly without overlap.
+
+Observe the given figure:
+
+ It has specific inward cuts (notches) and step-like
+
+boundaries 
+ The missing piece must have matching outward
+
+6. 
+ANSWER :- (A) 
+ 
+The sheet would be folded as shown and resulting 
+perimeter= (5+4)*2 = 18
+
+projections at exactly those positions 
+ Orientation is critical—only rotation (not
+
+reflection mismatch) that fits inside the square is 
+valid 
+ On comparing options: 
+ (i), (ii), and (iv) have mismatched edges or
+
+incorrect step alignment 
+ Only (iii) has:
+
+o Projections exactly matching the gaps 
+o Correct orientation of all steps 
+o Perfect boundary completion of the
+
+square
+
+Hence, (iii) is the exact complementary piece that 
+completes the square.
+
+4. 
+ANSWER :- (A)
+
+● Two folds ⇒ paper has 4 layers ⇒ every cut 
+appears 4 times. 
+● Cuts reflect across both diagonals ⇒ final 
+pattern must have perfect diagonal symmetry.
+
+● ▲ triangle → appears 4 times, all pointing 
+correctly after reflection 
+● ■ square → appears 4 times, symmetric positions 
+● corner notch → shows up at all 4 corresponding 
+corners
+
+● correct count (×4) 
+● correct symmetry 
+● correct orientation
+
+--- PAGE 774 ---
+Therefore, the correct answer is (A) 
+11. 
+ANSWER :- (B)
+
+7. 
+ANSWER :- (A)
+
+12. 
+ANSWER :- (D) 
+ 
+ 
+It is clear that 3 lines can divide the plot into similar 
+shapes.
+
+8. 
+ANSWER :- (A)
+
+Let us suppose x cuts happen on each edge.
+
+For x cut on each edge, number of small cubes = 
+(x+1)3 = 8 [ as per the data given]
+
+Therefore, x = 1 cuts will happen on each edge.
+
+Hence, a total of 3 cuts have to take place.
+
+So, the correct option is A.
+
+9. 
+ANSWER :- (C)
+
+13. 
+ANSWER :- (A)
+
+A smooth 3-dimensional object can have 
+following surfaces:
+
+This shape A polygon "curves inward," meaning it 
+has a concave region where a line segment 
+connecting two points might lie outside the polygon. 
+Thus, Shape A is NOT convex.
+
+1. Convex in some regions. 
+2. Concave in some regions. 
+3. Flat in other regions.
+
+for example:
+
+These shapes B, C, and D are regular polygons or 
+convex shapes with no inward curvature and all 
+angles ≤180∘.
+
+Torus shape (Doughnut like).
+
+10. 
+ANSWER :- (A) 
+ 
+To determine the transformation of the 2-
+dimensional figure P to Q and then to R, let's 
+analyze the changes in the figure step by step: 
+ 
+From P to Q: 
+ 
+The figure is rotated clockwise by 90º about an 
+axis perpendicular to the plane of the figure. The 
+triangular portion with the dot moves to the right. 
+ 
+Based on the change, option (A) "Operation 1: A 
+clockwise rotation by 90º about an axis 
+perpendicular to the plane of the figure" seems 
+correct. 
+ 
+From Q to R: 
+ 
+The figure is reflected along a horizontal line. The 
+triangular portion with the dot now appears below 
+the line. 
+ 
+Based on the change, option (A) "Operation 2: A 
+reflection along a horizontal line" seems correct.
+
+So, the correct answer is A is the shape that is NOT 
+a convex polygon.
+
+14. 
+ANSWER :- (A)
+
+After careful observations you will see that:
+
+Since the paper was folded into a quarter-circle, the 
+punching pattern will be symmetrically replicated in 
+all four quadrants of the original circular sheet when 
+fully unfolded.
+
+The exact pattern of punches depends on the shapes 
+and positions shown in the folded quarter-circle. 
+Upon unfolding the punched pattern will be reflected 
+symmetrically across the folds due to the way the 
+paper was folded and the punched pattern will
+
+--- PAGE 775 ---
+correspond to Option A.
+
+18. 
+ANSWER :- (C)
+
+Perpendicular lines → sum = 90°.
+
+15. 
+ANSWER :- (B)
+
+When the sheet is folded, the vertical lines of the 
+sheet will be above than the horizontal lines. So 
+option (B) is true.
+
+19. 
+ANSWER :- (D)
+
+X want not live nearby garden  due to 
+pollen allergy 
+ 
+Y want not live nearby wash room(WR 
+Z want  to live in the South West wing 
+ 
+Clear it is option D 
+ 
+Because x is far from garden   Y is far from 
+wash room  and Z is staying in South West 
+wing.  
+20. 
+ANSWER :- (C) 
+ 
+ 
+ 
+Villages located below 525 m will be submerged.   
+ 
+From the contour map: 
+ 
+- R is below 525 m   
+ 
+- S is below 525 m   
+ 
+- T is below 525 m   
+ 
+- P and Q are above 525 m   
+ 
+ 
+Hence, submerged villages are R, S, T. 
+ 
+ 
+21. 
+ANSWER :- (C) 
+ 
+ 
+ 
+Region with closest contour lines → highest 
+pressure gradient → strongest change → R
+
+16. 
+ANSWER :- (A)
+
+1. When we join the missing piece, A rectangle 
+should be formed. If we carefully notice the L 
+shape part of the shape, we can easily eliminate 
+option B and option D. 
+2. Now if we notice option A and option C, 
+option A is perfectly matching to complete the 
+shape.
+
+17. 
+ANSWER :- (A) 
+Area of ring = Area of outer circle − Area 
+of inner circle 
+= πb² − πa² 
+= π(b² − a²) 
+Diameter of each small circle = (b − a) 
+Radius = (b − a)/2 
+Area of one small circle = π[(b − a)/2]² = 
+π(b − a)²/4 
+Area of n such circles = n × π(b − a)²/4 
+Required unpainted area = Area of ring − 
+Area of n small circles 
+= π(b² − a²) − nπ(b − a)²/4 
+= π[(b² − a²) − n/4 (b − a)²]

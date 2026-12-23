@@ -1,0 +1,1900 @@
+SUBJECT: ENGINEERING MATHEMATICS
+CHAPTER: 2 CALCULUS
+PAGE_RANGE: 660-668
+
+--- PAGE 660 ---
+CALCULUS 
+2
+
+Q4. The value of 𝑥 such that 𝑥 > 1, satisfying the
+
+Q1. Consider the function 𝑓:ℝ→ℝ defined as follows:
+
+GATE CSE – 2026 NAT SET- 1 (1-MARKS)
+
+equation 
+ 
+∫1
+
+1
+𝑥) ,
+ if 𝑥> 0
+
+𝑓(𝑥) = {𝑐1𝑒𝑥−𝑐2loge⁡(
+
+1
+4 is 
+ 
+ 
+ 
+(a) 
+√e 
+ 
+(b) 
+ e 
+ 
+(c) 
+e2 
+ 
+(d) 
+e-1 
+ 
+ 
+ 
+ 
+Q5. Consider the given function 𝑓(𝑥).
+
+3
+ otherwise
+
+where 𝑐1 ,𝑐2 ∈ℝ.  
+ 
+If 𝑓 is continuous at 𝑥 = 0, then 𝑐1+𝑐2 = 
+_________. (answer in integer) 
+ 
+ 
+ 
+ 
+Q2. Let 𝑓:ℝ→ℝ be defined as follows: 
+ 
+ 
+ 
+ 
+ 
+f(𝑥)=((|𝑥|/2) − 𝑥)(𝑥 − (|𝑥|/2) ) 
+ 
+ 
+Which of the following statements is/are true?  
+ 
+ 
+ 
+(a) 
+𝑓 has a local maximum  
+ 
+(b) 
+𝑓 has a local minimum  
+ 
+(c) 
+𝑓′ is continuous over ℝ  
+ 
+(d) 
+𝑓′ is not differentiable over ℝ 
+ 
+ 
+ 
+ 
+ 
+Q3. For a real number 𝑎, let  
+ 
+ 
+ 
+ 
+𝐼(𝑎) = ∫−1
+
+GATE CSE – 2026 MSQ SET- 1 (2-MARKS)
+
+If the function is differentiable everywhere, the 
+value of 𝑏 must be ________. (rounded off to one 
+decimal place)   
+ 
+ 
+ 
+ 
+Q6. Let f(x) be a continuous function from ℝ to ℝ such
+
+that 
+ 
+f(x) = 1 - f(2-x) 
+ Which one of the following options is the
+
+GATE CSE – 2026 MSQ SET- 2 (1-MARKS)
+
+1
+ (3𝑥2 −𝑎𝑥+ 1)𝑑𝑥 
+ 
+Which of the following statements is/are true? 
+ 
+ 
+ 
+(a) 
+The value of 𝐼(𝑎)is independent of the 
+value of a 
+ 
+(b) 
+The value of 𝐼(𝑎)can vary with the value of 
+a 
+ 
+(c) 
+There exists 𝑎∈(−∞, +∞)such that 𝐼(𝑎)is 
+a positive real number. 
+ 
+(d) 
+There exists 𝑎∈(−∞, +∞)such that 𝐼(𝑎)is 
+a negative real number.
+
+(a) 
+0 
+ 
+(b) 
+1 
+ 
+(c) 
+2 
+ 
+(d) 
+-1 
+ 
+ 
+ 
+ 
+Q7. The value of the definite integral
+
+GATE CSE – 2025 MCQ SET - 2 (1-MARKS)
+
+𝑥
+
+𝑡ln⁡𝑡𝑑𝑡=
+
+GATE CSE – 2025 NAT SET- 1 (1- MARKS)
+
+𝑓(𝑥) = {𝑎𝑥+ 𝑏
+ for 𝑥< 1
+𝑥3 + 𝑥2 + 1
+ for 𝑥≥1
+
+GATE CSE – 2024 MCQ SET - 2 (1-MARKS)
+
+2
+0 𝑓(𝑥)𝑑𝑥 ?
+
+CORRECT value of  of ∫
+
+GATE CSE – 2023 NAT SET - 1 (1-MARKS)
+
+3
+ ∫−2
+
+2
+ ∫−1
+
+1
+ (4𝑥2𝑦−𝑧3)d𝑧 d𝑦 d𝑥
+
+∫−3
+
+--- PAGE 661 ---
+Q8. Let f (x) = x3+ 15x2 − 33x − 36 
+ 
+be a real-valued function. 
+ 
+Which of the following statements is/are TRUE?  
+ 
+ 
+ 
+(a) 
+f(x) has a local maximum. 
+ 
+(b) 
+f(x) does not have a local maximum 
+ 
+(c) 
+f(x) has a local minimum. 
+ 
+(d) 
+f(x) does not have a local minimum. 
+ 
+ 
+ 
+ 
+ 
+ Q9. Consider the functions 
+ 
+I. e−x 
+ 
+II. x2 - sin x 
+ 
+III. √(x3 + 1) 
+ 
+Which of the above functions is/are increasing 
+everywhere in [0, 1]?  
+ 
+ 
+ 
+(a) 
+III only 
+ 
+(b) 
+II only 
+ 
+(c) 
+II and III only 
+ 
+(d) 
+I and III only 
+ 
+ 
+ 
+ 
+Q10. If 𝑔(𝑥) = 1 −𝑥 and ℎ(𝑥) =
+
+(III) A is nonzero and finite 
+ 
+(a) 
+II only 
+ 
+(b) 
+III only 
+ 
+(c) 
+II and III only 
+ 
+(d) 
+I, II and III 
+ 
+ 
+ 
+Q13. Solve
+
+GATE CSE – 2023 MSQ (1-MARKS)
+
+(a) 
+0.99 
+(b) 
+1.00 
+(c) 
+2.00 
+(d) 
+3.00 
+ 
+ 
+ 
+ 
+Q14. The value of lim
+
+GATE CSE - 2020 MCQ (1-MARKS)
+
+(a) 
+0 
+(b) 
+1/2 
+(c) 
+1 
+(d) 
+∞ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Q15. The function f(x) = x sinx satisfies the following
+
+GATE CSE – 2015 MCQ (2-MARKS)
+
+𝑥
+𝑥−1, then
+
+g(h(x))
+h(g(x)) is
+
+equation f''(x) + f(x) + t cosx = 0. The value of t is 
+____.  
+ 
+ 
+ 
+Q16. A function f(x) is continuous in the interval [0,2]. It
+
+(a) 
+h(x)/g(x) 
+(b) 
+−1/𝑥 
+(c) 
+g(x)/h(x) 
+(d) 
+𝑥/(1 −𝑥)2 
+ 
+ 
+ 
+ 
+Q11. Solve: 
+ 
+∫
+ 
+2/𝜋
+1/𝜋
+cos⁡(1/𝑥)
+
+is known that f(0) = f(2) = -1 and f(1) = 1. Which 
+one of the following statements must be true?  
+ 
+ 
+ 
+(a) 
+There exists a y in the interval (0,1) such that 
+f(y) = f(y + 1) 
+ 
+(b) 
+For every y in the interval (0,1),f(y) = f(2 − y) 
+ 
+(c) 
+The maximum value of the function in the 
+interval (0,2) is 1. 
+ 
+(d) 
+There exists a y in the interval (0, 1) such that  
+           
+f(y) = −f(2 − y) 
+ 
+ 
+ 
+Q17. The value of the integral given below is
+
+GATE CSE – 2015  NAT (2-MARKS)
+
+𝑥2
+𝑑𝑥=  
+ 
+ 
+ 
+ 
+ 
+Q12. Let f(x) = x–(1/3) and A denote the area of the
+
+GATE CSE – 2015 MCQ (2-MARKS)
+
+region bounded by f(x) and the X-axis, when x 
+varies from –1 to 1. Which of the following 
+statements is/are TRUE? 
+      
+ (I) f is continuous in [–1, 1] 
+    
+ (II) f is not bounded in [–1, 1]
+
+GATE CSE – 2015  NAT (1-MARKS)
+
+1
+𝑥(𝑥+1) = ____ .
+
+∑
+ 
+99
+𝑥=1
+
+GATE CSE – 2015 MCQ SET – 3 (2-MARKS)
+
+(1 + 𝑥2)𝑒−𝑥
+
+is
+
+𝑥→∞
+
+GATE CSE – 2014 NAT (1-MARKS)
+
+GATE CSE – 2014 MCQ (2-MARKS)
+
+GATE CSE – 2014  MCQ (2-MARKS)
+
+𝜋
+
+0
+𝑥2cos⁡𝑥𝑑𝑥
+
+∫
+
+--- PAGE 662 ---
+(a) 
+0 
+(b) 
+2 
+(c) 
+-i 
+(d) 
+i
+
+(a) 
+−2𝜋 
+(b) 
+𝜋 
+(c) 
+−𝜋 
+(d) 
+2𝜋 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Q18. A non-zero polynomial f(x) of degree 3 has roots
+
+GATE CSE – 2014  MCQ  (1-MARKS)
+
+at x = 1, x = 2 and x = 3.  Which one of the 
+following must be TRUE? 
+ 
+ 
+(a) 
+f(0)f(4) < 0 
+ 
+(b) 
+f(0)f(4) > 0 
+ 
+(c) 
+f(0) + f(4) > 0 
+ 
+(d) 
+f(0) + f(4) < 0 
+ 
+ 
+ 
+Q19. If ∫
+ 
+2𝜋
+0
+|𝑥⁡sin⁡𝑥|𝑑𝑥= 𝑘𝜋, then the value of 𝑘 is      
+equal to ____ . 
+ 
+ 
+(a) 
+4 
+(b) 
+5 
+(c) 
+6 
+(d) 
+7 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Q20. Which one of the following functions is continuous
+
+Q22. What is the value of  lim
+
+(a) 
+0 
+ 
+(b) 
+e−2 
+ 
+(c) 
+e−1/2 
+ 
+(d) 
+1 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Q23. The value of x at which y is minimum for 𝑦= 𝑥2 −
+
+GATE CSE – 2014  MCQ (1-MARKS)
+
+3𝑥+ 1 is 
+      
+ 
+ 
+(a) 
+-3/2 
+      
+(b) 
+3/2 
+      
+(c) 
+0 
+      
+(d) 
+-5/4
+
+GATE CSE – 2013  MCQ (1-MARKS)
+
+Q24.  ∫0
+
+(1 −tan⁡𝑥)/(1 + tan⁡𝑥)𝑑𝑥 evaluates to 
+ 
+ 
+(a) 
+0 
+(b) 
+1 
+(c) 
+ln⁡2 
+(d) 
+1/2ln⁡2 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Q25. If 𝑓(𝑥) is defined as follows, what is the minimum
+
+at       x = 3?
+
+2,
+ if 
+𝑥= 3
+𝑥−1,
+ if 
+𝑥> 3
+𝑥+3
+
+(a) 
+𝑓(𝑥) = {
+
+3 ,
+ if 
+𝑥< 3
+
+(b) 
+𝑓(𝑥) = {4,
+ if 
+𝑥= 3
+8 −𝑥
+ if 
+𝑥≠3
+
+(c) 
+𝑓(𝑥) = {𝑥+ 3,
+ if 
+𝑥≤3
+𝑥−4,
+ if 
+𝑥> 3
+
+1
+𝑥3−27, if x ≠3 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Q21. Given i = √−1, what will be the evaluation of the
+
+(d)  
+𝑓(𝑥) =
+
+GATE CSE – 2011  MCQ (2-MARKS)
+
+definite integral
+
+𝜋/2
+
+cos⁡𝑥+ 𝑖sin⁡𝑥
+cos⁡𝑥−𝑖sin⁡𝑥𝑑𝑥
+
+∫
+
+0
+
+GATE CSE – 2010  MCQ (1-MARKS)
+
+2𝑛
+?
+
+1
+𝑛)
+
+(1 −
+
+𝑛→∞
+
+GATE CSE – 2010   MCQ (1-MARKS)
+
+GATE CSE – 2009   MCQ (2-MARKS)
+
+𝜋/4
+
+GATE CSE – 2008   MCQ (2-MARKS)
+
+value of 𝑓(𝑥) for 𝑥∈(0,2] ?
+
+25
+8𝑥 when 𝑥≤3
+2
+
+𝑓(𝑥) = {
+
+𝑥+ 1
+
+𝑥 otherwise
+
+(a) 
+ 2 
+(b) 
+ 2
+
+1
+12
+
+1
+6
+
+(c) 
+ 2
+
+1
+2
+
+(d) 
+ 2
+
+--- PAGE 663 ---
+Q26. lim𝑥→∞
+
+So,   𝑓(𝑥) ≈𝑐1 −𝑐2 ⋅∞ 
+For limit to be finite ⇒ must have 𝑐2 = 0 
+Then limit becomes 𝑐1 
+ 
+So,  𝑐1 = 3 
+   𝑐1 + 𝑐2 = 3 + 0 = 3 
+ 
+2. 
+ANSWER:- A,C, D 
+ 
+f(x) = (|x|/2 − x)(x − |x|/2) 
+= −(|x|/2 − x)² 
+ 
+Casewise: 
+ For x ≥ 0: f(x) = −x²/4  
+ For x < 0: f(x) = −9x²/4  
+ 
+f′(x): 
+ For x > 0: f′(x) = −x/2  
+ For x < 0: f′(x) = −9x/2  
+ At x = 0: f′(0) = 0 ⇒ continuous  
+ 
+f″(x): 
+ For x > 0: −1/2  
+ For x < 0: −9/2 ⇒ not defined at x = 0  
+ 
+Conclusions: 
+(a) True (local maximum at x = 0) 
+(b) False 
+(c) True (f′ continuous) 
+(d) True (f′ not differentiable at x = 0) 
+ 
+ 
+3. 
+ANSWER:- A,C 
+ 
+∫
+𝑥 𝑑𝑥= 0
+1
+−1
+(odd function over symmetric interval) 
+ 
+So, 𝐼(𝑎)becomes independent of 𝑎 
+ 
+Now,
+
+GATE CSE – 2008   MCQ (2-MARKS)
+
+𝑥−sin⁡𝑥
+𝑥+cos⁡𝑥 equals 
+ 
+ 
+ 
+(a) 
+1 
+ 
+(b) 
+-1 
+ 
+(c) 
+∞ 
+ 
+(d) 
+-∞ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Q27. Consider the following two statements about the
+
+GATE CSE – 2007   MCQ (1-MARKS)
+
+function f(x)=|x|: 
+P. f(x) is continuous for all real values of x 
+Q. f(x) is differentiable for all real values of x 
+Which of the following is TRUE? 
+ 
+ 
+(a) 
+P is true and Q is false. 
+ 
+(b) 
+P is false and Q is true. 
+ 
+(c) 
+Both P and Q are true. 
+ 
+(d) 
+Both P and Q are false. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Q28. What is the value of ∫
+(𝒙−𝝅
+𝟐𝝅
+𝟎
+)𝟐(𝐬𝐢𝐧⁡𝒙)𝒅𝒙 
+ 
+ 
+ 
+(a) 
+-1 
+ 
+(b) 
+0 
+ 
+(c) 
+1 
+ 
+(d) 
+π
+
+GATE CSE – 2005 MCQ (1-MARKS)
+
+4. 
+ANSWER:- A 
+ 
+x = √e 
+ 
+Work: 
+ 
+∫ t ln t dt = (t²/2) ln t − t²/4 + C 
+ 
+So, 
+ 
+ ∫1
+
+ANSWER KEY
+
+1.(3) 
+2.(a,c,d) 
+3.(a,c) 
+4.(a)
+
+5.(-2.0) 
+6.(b) 
+7.(0) 
+8.(a,c)
+
+t ln t dt = [ (x²/2) ln x − x²/4 ] − [ 0 − 1/4 ] 
+= (x²/2) ln x − x²/4 + 1/4 
+ 
+Set equal to 1/4 and solve: 
+ 
+=(x²/2) ln x − x²/4 = 0 
+⇒ ln x = 1/2 
+⇒ x = e (1/2) = √e 
+ 
+5. 
+ANSWER:- (-2.0) 
+ 
+Problem Analysis: 
+ 
+The function f(x) is defined as: 
+ For x < 1, f(x) = ax + b 
+ For x ≥ 1, f(x) = x3 + x2 + 1 
+ 
+We need to find the value of b so that the function is 
+differentiable everywhere.
+
+9. (a) 
+10.(a) 
+11.(-1) 
+12.(c)
+
+13.(a) 
+14.(c) 
+15.(-2) 
+16.(a,d)
+
+17.(a) 
+18.(a) 
+19.(a) 
+20.(a)
+
+21.(d) 
+22.(b) 
+23.(b) 
+24.(d)
+
+25.(b) 
+26.(a) 
+27.(a) 
+28.(b)
+
+HINTS & SOLUTIONS 
+ 
+1. 
+ANSWER:- 3 
+ 
+𝑒𝑥→1, log⁡(1/𝑥) →∞
+
+1
+
+𝑥2 + 1) 𝑑𝑥= 3 ⋅2
+
+𝐼(𝑎) = ∫(3
+
+3 + 2 = 2 + 2 = 4
+
+−1
+
+𝑋
+
+--- PAGE 664 ---
+Step 1: Ensure Continuity at x = 1 
+ 
+For the function to be continuous at x = 1, the left-
+hand limit must equal the right-hand limit. 
+ For x < 1, the left-hand limit at x = 1 is: f(1-) =
+
+a + b 
+ For x ≥ 1, the right-hand limit at x = 1 is: f(1+)
+
+= 3 
+ 
+For continuity, we require: a + b = 3. This gives us 
+Equation 1. 
+ 
+Step 2: Ensure Differentiability at x = 1 
+ 
+For differentiability at x = 1, the derivatives from 
+both sides must match at x = 1. 
+ For x < 1, the derivative of f(x) = ax + b is:
+
+f'(x) = a 
+ For x ≥ 1, the derivative of f(x) = x3 + x2 + 1 is:
+
+= 0 
+ 
+ 
+8.  ANSWER:- A, C 
+ 
+the real valued function 𝑓(𝑥) = 𝑥3 + 15𝑥2 −33𝑥−
+36 = 0 
+1. find 𝑓′(𝑥) = 0 
+⁡⟹3𝑥2 + 30𝑥−33 = 0
+⁡⟹𝑥2 + 10𝑥−11 = 0
+⁡⟹𝑥2 + 11𝑥−𝑥−11 = 0
+⁡⟹(𝑥+ 11)(𝑥−1) = 0
+⁡⟹𝑥= −11,1
+
+f'(x) = 3x2 + 2x. At x = 1, f'(1+) = 5. 
+ 
+For differentiability, we require: a = 5. 
+ 
+Step 3: Solve for b 
+ 
+From Equation 1, we know that a + b = 3. 
+Substituting a = 5 into this equation, we get: 5 + b 
+= 3 Solving for b, we get b = -2. 
+ 
+Final Answer: 
+ 
+The value of b is -2.0 (rounded to one decimal 
+place). 
+ 
+6. 
+ANSWER:- B 
+ 
+Let 𝑢= 𝑎−𝑥, we have 𝑑𝑢= −𝑑𝑥, then
+
+2. find 𝑓′′(𝑥) we get: 𝑓′′(𝑥) = 6𝑥+ 30 
+3. 𝑓′′(1) = 6 + 30 = 36 > 0 it is gives local 
+minima 
+4𝑓′′(−11) = −66 + 30 = −36 < 0 it is gives 
+local maxima. 
+so given function 𝑓(𝑥) will give local maxima at 
+𝑥= −11 and local minima at 𝑥= 1 
+∴ Option 𝐴, 𝐶 is correct. 
+ 
+9. 
+ANSWER:-  A 
+ 
+Concept: Increasing Function 
+A function 𝑓(𝑥) is increasing on an interval if:
+
+𝑎
+
+𝑢=0
+
+∫𝑓(𝑎−𝑥) 𝑑𝑥=
+
+0
+∫
+−𝑓(𝑢) 𝑑𝑢
+
+𝑢=𝑎
+
+0
+
+𝑎
+
+= −∫𝑓(𝑢) 𝑑𝑢=
+
+∫𝑓(𝑢) 𝑑𝑢
+
+0
+
+𝑎
+
+So,
+
+𝑎
+
+𝑎
+
+𝑎
+
+∫𝑓(𝑎−𝑥) 𝑑𝑥=
+
+0
+∫𝑓(𝑢) 𝑑𝑢=
+
+0
+∫𝑓(𝑥) 𝑑𝑥
+
+0
+
+(∵ variable of integration is a dummy variable) 
+ 
+Now,
+
+2
+
+2
+
+2
+
+∫𝑓(𝑥) 𝑑𝑥=
+
+0
+∫𝑓(2 −𝑥) 𝑑𝑥=
+
+0
+∫[1 −𝑓(𝑥)] 𝑑𝑥
+
+0
+
+2
+
+= 2 −∫𝑓(𝑥) 𝑑𝑥
+
+0
+
+That is, as 𝑥 increases, 𝑓(𝑥) should not decrease.
+
+2
+
+Checking the Options 
+Option 1 
+Given:
+
+2 ∫𝑓(𝑥) 𝑑𝑥= 2
+
+0
+
+2
+
+∫𝑓(𝑥) 𝑑𝑥= 1
+
+0
+
+7. 
+ANSWER:- 0
+
+Since:
+
+3
+
+2
+
+1
+
+𝑥2𝑦−𝑧3) 𝑑𝑧 𝑑𝑦 𝑑𝑥
+
+∫∫∫(4
+
+−1
+
+−2
+
+−3
+
+3
+
+1
+2
+
+= ∫∫[4𝑥2𝑦𝑧−𝑧4
+
+𝑑𝑦 𝑑𝑥
+
+4 ]
+−1
+
+−2
+
+−3
+
+3
+
+2
+
+𝑥2𝑦) 𝑑𝑦 𝑑𝑥
+
+= ∫∫(8
+
+−2
+
+−3
+
+2
+3
+
+= ∫[4𝑥2𝑦2]−2
+
+𝑑𝑥
+
+−3
+
+𝑥1 < 𝑥2 ⇒𝑓(𝑥1) ≤𝑓(𝑥2)
+
+𝑓(0) = 1, 𝑓(1) = 0.368
+
+𝑓(1) < 𝑓(0)
+
+--- PAGE 665 ---
+So, as 𝑥 increases from 0 to 1, 𝑓(𝑥) decreases. 
+Not an increasing function
+
+Option II 
+Given:
+
+Lower limit (𝑥= 1/𝜋) :
+
+𝑓(𝑥) = 𝑥2 −sin⁡𝑥
+
+Check values:
+
+o Upper limit (𝑥= 2/𝜋) :
+
+ 𝑓(0) = 0
+
+ 𝑓(0.5) = 0.25 −sin⁡(0.5)
+
+Now, note: 
+The angle must be in radians, so:
+
+sin⁡(0.5) ≈0.479
+
+Thus:
+
+We can eliminate the negative sign by flipping the 
+integration limits:
+
+𝑓(0.5) ≈0.25 −0.479 = −0.229
+
+Since:
+
+𝑓(0.5) < 𝑓(0)
+
+The artiderivative of con( u) is sin( u ):
+
+Again, 𝑓(𝑥) decreases when 𝑥 increases. 
+Not an increasing function
+
+Option III 
+Here, 𝑓(𝑥) behaves such that:
+
+Substitute the standard trigonometric values ( 
+sin⁡(𝜋) = 0 and sin⁡(𝜋/2) = 1 ):
+
+ When 𝑥 increases →𝑓(𝑥) increases
+
+ When 𝑥 decreases → 𝑓(𝑥) decreases
+
+12. 
+ANSWER:- C 
+ 
+Since 𝑓(0) →∞ 
+∴𝑓 is not bounced in [−1,1] and hence 𝑓 is not 
+continuous in [−1,1].
+
+This satisfies the definition of an increasing 
+function on [0,1].
+
+10. 
+ANSWER:-  A 
+ 
+g(h(x)) = g(x/(x-1)) = 1 - x/(x-1) = -1/(x-1) 
+h(g(x)) = h(1-x) = (1-x)/((1-x) - 1) = -(1-x)/x 
+g(h(x)) / h(g(x))  = [-1/(x-1)] / [-(1-x)/x] 
+                  = -x/(x-1)2 
+Therefore: -x/(x-1)2 is same as h(x) / g(x).  
+ 
+11. 
+ANSWER:- (−1)
+
+which is non-zero and finite 
+∴ Statement II & III are true. 
+ 
+13.    ANSWER:- A 
+     
+ 
+S = 1/1*2 + 1/2*3 + 1/3*4 + ..... + 1/99*100 
+= (1 - 1/2) + (1/2 - 1/3) + (1/3 - 1/4) + .... + (1/99 -
+
+1
+𝑥= 𝑥−1.
+
+Let 𝑢=
+
+Now, find the differential 𝑑𝑢 by differentiating with 
+respect to 𝑥 :
+
+𝑑𝑢= −𝑥−2𝑑𝑥= −1
+
+𝑥2 𝑑𝑥
+
+−𝑑𝑢= 1
+
+𝑥2 𝑑𝑥
+
+𝑢=
+1
+1/𝜋= 𝜋
+
+𝑢=
+1
+2/𝜋= 𝜋
+2
+
+𝜋/2
+
+cos⁡(𝑢) ⋅(−𝑑𝑢)
+
+∫
+
+𝜋
+
+𝜋
+
+cos⁡(𝑢)𝑑𝑢
+
+∫
+
+𝜋/2
+
+𝜋
+= sin⁡(𝜋) −sin⁡(𝜋
+
+2)
+
+[sin⁡(𝑢)]𝜋/2
+
+0 −1 = −1
+
+1
+
+0
+
+1
+
+𝑥−1/3𝑑𝑥+ ∫
+
+0
+ 𝑥−1/3𝑑𝑥
+
+𝐴= ∫
+
+𝑓(𝑥)𝑑𝑥= −∫
+
+−1
+
+−1
+
+⁡= −3
+
+0
++ 3
+
+1
+= 3
+
+2 + 3
+2 = 3
+
+2 (𝑥2/3)−1
+
+2 (𝑥2/3)0
+
+--- PAGE 666 ---
+1/100) 
+= (1 + 1/2 + 1/3 .... 1/99) - (1/2 + 1/3 + 1/4 ... 
+1/100) 
+= 1 - 1/100 
+= 99/100 
+= 0.99 
+ 
+14 
+ANSWER:- C 
+ 
+Use Logarithms 
+Let 𝑦= (1 + 𝑥2)𝑒−𝑥
+
+⇒ t + 2 = 0 
+ 
+⇒ t = −2 
+ 
+16. 
+ANSWER:- A, D 
+For Option A: comparing 𝑓(𝑥) and 𝑓(𝑥+ 1)
+
+. Taking the natural logarithm
+
+ln⁡(1+𝑥2)
+
+gives ln⁡(𝑦) = 𝑒−𝑥ln⁡(1 + 𝑥2) =
+
+𝑒𝑥
+. 
+ 
+Evaluate the Limit of ln⁡(𝑦) 
+Apply L'Hôpital's Rule to the
+
+∞
+∞ form:
+
+2𝑥
+1 + 𝑥2
+
+𝑑
+𝑑𝑥[ln⁡(1 + 𝑥2)]
+
+lim
+𝑥→∞
+
+= lim
+
+𝑑
+𝑑𝑥[𝑒𝑥]
+
+𝑒𝑥
+
+𝑥→∞
+
+2𝑥
+𝑒𝑥(1 + 𝑥2)
+
+= lim
+
+𝑥→∞
+
+Apply L'Hôpital's Rule a second time as it remains 
+in
+
+∞
+∞ form:
+
+𝑑
+𝑑𝑥[2𝑥]
+
+lim
+𝑥→∞
+
+𝑑
+𝑑𝑥[𝑒𝑥(1 + 𝑥2)]
+
+2
+𝑒𝑥(1 + 𝑥2) + 𝑒𝑥(2𝑥)
+
+= lim
+
+𝑥→∞
+
+2
+𝑒𝑥(𝑥+ 1)2
+
+= lim
+
+𝑥→∞
+
+Since the denominator is now infinitely large,
+
+ln⁡(𝑦) = 0.
+
+lim
+𝑥→∞
+
+Solve for 𝑦 
+Since ln⁡(𝑦) →0, then 𝑦→𝑒0 = 1. 
+Final Answer: The value of the limit is 1. 
+ 
+15. 
+ANSWER:-  -2   
+ 
+We have f(x) = x sin x 
+ 
+⇒ f'(x) = x cos x + sin x 
+ 
+⇒ f′′(x) = x (− sin x ) + cos x + cos x = (−x sin x ) 
++ 2 cos x 
+ 
+Now, it is given that f(x) = x sin x satisfies the 
+equation f′′(x) + f(x) + t cos x = 0 
+ 
+⇒ (−x sin x ) + 2 cos x + x sin x + t cos x = 0 
+ 
+⇒ 2 cos x + t cos x = 0 
+ 
+⇒ cos x ( t + 2 ) = 0
+
+𝑓(0) = −1, 𝑓(1) = 1
+
+ 𝑓(1) = 1, 𝑓(2) = −1
+
+So for 𝑥∈[0,1] :
+
+ 𝑓(𝑥) goes from −𝟏−𝟏
+
+ 𝑓(𝑥+ 1) goes from 1 →−1
+
+Now define:
+
+𝑔(𝑥) = 𝑓(𝑥) −𝑓(𝑥+ 1)
+
+Then:
+
+ 𝑔(0) = −1 −1 = −2
+
+ 𝑔(1) = 1 −(−1) = 2
+
+Since 𝑔(𝑥) is continuous, it must cross 0 
+somewhere in (0,1). 
+So there exists 𝑐∈(0,1) such that:
+
+𝑓(𝑐) = 𝑓(𝑐+ 1)
+
+So Option A is TRUE,
+
+For Option D: comparing 𝑓(𝑦) and −𝑓(2 −𝑦)
+
+ Reflect → shift → reflect gives −𝑓(2 −𝑦)
+
+Now check values on [0,1] :
+
+ 𝑓(0) = −1, 𝑓(1) = 1
+
+ −𝑓(2 −0) = −𝑓(2) = −(−1) = 1 ↓
+
+ −𝑓(2 −1) = −𝑓(1) = −1
+
+So:
+
+ 𝑓(𝑦) : goes −1 →1
+
+ −𝑓(2 −𝑦) : goes 1 →−1
+
+Define:
+
+ℎ(𝑦) = 𝑓(𝑦) + 𝑓(2 −𝑦)
+
+--- PAGE 667 ---
+Then:
+
+Therefore,
+
+𝑘= 4 
+ 
+20. 
+ANSWER:- A 
+ 
+A function is continuous at some point c, 
+ 
+Value of f(x) defined for x > c = Value of f(x) 
+defined for x < c = Value of f(x) defined for x = c  
+ 
+All values are 2 in option A, thus A is continuous at 
+x = 3. 
+ 
+21. 
+ANSWER:-  D 
+           We know that,
+
+ ℎ(0) = −1 + (−1) = −2
+
+ ℎ(1) = 1 + 1 = 2
+
+Again, by continuity, ℎ(𝑦) = 0 somewhere 
+in (0,1), i.e.:
+
+𝑓(𝑦) = −𝑓(2 −𝑦)
+
+So Option D is also TRUE.
+
+17. 
+ANSWER:-  A
+
+So, I = ∫
+ 
+𝜋/2
+0
+eix
+
+𝜋
+
+𝜋
+
+𝜋−∫0
+
+𝑥2cos⁡𝑥𝑑𝑥= 𝑥2[sin⁡𝑥]0
+
+⁡∫0
+
+2𝑥⋅sin⁡𝑥
+
+𝜋
+
+𝜋−∫0
+
+⁡= (𝜋2(0) −0) −[[−2𝑥cos⁡𝑥]0
+
+2cos⁡𝑥𝑑𝑥]
+⁡= 0 −[2𝜋−0 + 2[sin⁡𝑥]0
+
+𝜋]
+⁡= −[2𝜋+ 2(0 −0)]
+⁡= −2𝜋
+
+18. 
+ANSWER:-  A 
+       
+Roots of polynomial of degree ‘3’ are 1, 2, 3 
+       
+Polynomial will be 
+       
+F(x) = (x-1)(x-2)(x-3) 
+       
+f(0) = -1 × -2 × -3 = -6 
+       
+f(4) = 3 × 2 × 1 = 6 
+       
+f(0)∙f(4) = - 36 
+       
+f(0) + f(4) = 6 - 6 = 0 
+       
+Option (A) is correct. 
+ 
+19. 
+ANSWER:- A 
+ 
+Given:
+
+= -1/i 
+                           = i 
+22.     ANSWER:- B
+
+Let 𝐿= lim
+
+2𝜋
+
+0
+|𝑥sin⁡𝑥|𝑑𝑥= 𝑘𝜋
+
+∫
+
+Break integral:
+
+𝜋
+
+2𝜋
+
+𝑥sin⁡𝑥𝑑𝑥
+
+= ∫
+
+0
+𝑥sin⁡𝑥𝑑𝑥−∫
+
+𝜋
+
+Using integration by parts:
+
+Evaluate the limit as 𝑛→∞: ln⁡(𝐿) = −2
+
+𝐿= 𝑒−2 
+ 
+23. 
+ANSWER:- B  
+ 
+y=x2-3x+1 
+ 
+y'=2x-3 
+ 
+y''=2 // So, y has minimum value 
+ 
+the value at point (2x-3)=0 
+ 
+or, x=3/2
+
+∫⁡ 𝑥sin⁡𝑥𝑑𝑥= −𝑥cos⁡𝑥+ sin⁡𝑥+ 𝐶
+
+Evaluate:
+
+𝜋
+
+∫
+
+0
+ 𝑥sin⁡𝑥𝑑𝑥= 𝜋
+
+2𝜋
+
+∫
+
+𝑥sin⁡𝑥𝑑𝑥= −3𝜋
+
+𝜋
+
+So,
+
+2𝜋
+
+0
+|𝑥sin⁡𝑥|𝑑𝑥= 𝜋−(−3𝜋) = 4𝜋
+
+∫
+
+𝑒𝑖𝑥= cos⁡𝑥+ 𝑖sin⁡𝑥
+
+e−ix dx
+
+𝜋/2
+
+0
+ ei2xdx
+
+⁡= ∫
+
+𝜋/2
+
+⁡= [ei2x
+
+2i ]
+
+0
+
+⁡= 1
+
+2i [cos⁡2x + isin⁡2x]0
+𝜋/2
+
+= 1
+
+2𝑖× (−2)
+
+2𝑛
+
+1
+𝑛)
+
+(1 −
+
+𝑛→∞
+
+Take the natural log of both sides: ln⁡(𝐿) =
+
+1
+𝑛)
+
+lim
+𝑛→∞
+
+2𝑛ln⁡(1 −
+
+Rewrite as a fraction to apply L'Hôpital's Rule: 
+ln⁡(𝐿) = lim
+
+2ln⁡(1−1/𝑛)
+1/𝑛
+
+𝑛→∞
+
+Applying L'Hôpital's Rule Differentiate the 
+numerator and the denominator: ln⁡(𝐿) =
+
+2 ⋅
+1
+1 −1/𝑛⋅1
+𝑛2
+
+⁡ lim
+
+−1/𝑛2
+
+𝑛→∞
+
+−2
+1 −1/𝑛
+
+ln⁡(𝐿) = lim
+
+𝑛→∞
+
+--- PAGE 668 ---
+24. 
+ANSWER:- D
+
+28. 
+ANSWER:- B 
+The definite integral evaluates to 𝟎 due to 
+symmetry. 
+Using the substitution 𝑢= 𝑥−𝜋, the integral 
+shifts from the interval [0,2𝜋] to the symmetric 
+interval [−𝜋, 𝜋] :
+
+𝜋
+4  
+cos⁡𝑥−sin⁡𝑥
+cos⁡𝑥+sin⁡𝑥𝑑𝑥 
+Now put cos⁡𝑥+ sin⁡𝑥= 𝑡, Then (−sin⁡𝑥+
+cos⁡𝑥)𝑑𝑥= 𝑑𝑡 and changing limit So we get 𝐼=
+
+𝜋
+4  
+1−tan⁡𝑥
+1+tan⁡𝑥𝑑𝑥= ∫0
+
+Let 𝐼= ∫0
+
+√2
+
+1
+𝑡𝑑𝑡= [ln⁡𝑡] = ln⁡(√2) =
+
+ln⁡2
+
+2 
+ 
+25. 
+ANSWER:- B 
+ 
+For 𝑥≤
+
+∫1
+
+3
+2:
+
+25
+8𝑥→ decreasing ⇒ min at 𝑥=
+3
+2
+
+𝑓(𝑥) =
+
+𝑓= 25
+
+12
+
+3
+2:
+
+For 𝑥>
+
+1
+𝑥→ increasing in this interval ⇒ min
+
+𝑓(𝑥) = 𝑥+
+
+3
+2
+
+near
+
+𝑓= 13
+
+6
+
+Compare:
+
+25
+12 < 13
+6
+
+1
+12(Option B) 
+ 
+26. 
+ANSWER:- A
+
+Minimum = 2
+
+𝑥−sin⁡𝑥
+
+𝑥+ cos⁡𝑥
+
+lim
+𝑥→∞
+
+Divide numerator and denominator by 𝑥 :
+
+1 −sin⁡𝑥
+𝑥
+1 + cos⁡𝑥
+𝑥
+
+=
+
+As 𝑥→∞ :
+
+sin⁡𝑥
+
+𝑥
+→0, cos⁡𝑥
+
+𝑥
+→0
+
+So,
+
+lim = 1 −0
+
+1 + 0 = 1
+
+Final Answer: 1 
+ 
+27. 
+ANSWER:- A 
+ 
+𝑓(𝑥) = |𝑥|. Here, for all values of 𝑥, 𝑓(𝑥) exists. 
+Therefore, it is continuous for all real values of 𝑥. 
+At 𝑥= 0, 𝑓(𝑥) is not differentiable. Because if we 
+take the left hand derivative here, it is negative 
+while the right hand derivative is positive making 
+LHD ≠ RHD.
+
+𝜋
+
+𝜋
+
+𝑢2sin⁡(𝑢+ 𝜋)𝑑𝑢= ∫
+
+−𝑢2sin⁡𝑢𝑑𝑢
+
+∫
+
+−𝜋
+
+−𝜋
+
+The function 𝑓(𝑢) = −𝑢2sin⁡𝑢 is an odd function 
+because plugging in −𝑢 negates the entire 
+expression:
+
+𝑓(−𝑢) = −(−𝑢)2sin⁡(−𝑢) = 𝑢2sin⁡𝑢= −𝑓(𝑢)
+
+The integral of any odd function over a 
+symmetric interval [−𝑎, 𝑎] is always 0 because 
+the areas on the left and right sides of the 𝑦-axis 
+completely cancel each other out.

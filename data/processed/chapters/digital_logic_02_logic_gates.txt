@@ -1,0 +1,1328 @@
+SUBJECT: DIGITAL LOGIC
+CHAPTER: 2 LOGIC GATES
+PAGE_RANGE: 164-173
+
+--- PAGE 164 ---
+LOGIC GATES 
+2
+
+Q1. Consider the Boolean expression  
+ 
+𝐹(𝑃, 𝑄) = (𝑃̅ + 𝑄) ⊕(𝑃̅𝑄). 
+Which 
+of 
+the 
+following expressions is equivalent to F? 
+ 
+ 
+ 
+(a) 
+𝑃⊕𝑄 
+(b) 
+𝑃⊕𝑄 
+(c) 
+𝑃‾ ⊕𝑄 
+(d) 
+𝑃‾ ⊕𝑄‾ 
+ 
+ 
+ 
+ 
+Q2.  Consider a Boolean function F with the following
+
+Q4. Which one of the following options is not a property
+
+GATE CSE – 2026 SET 1 MSQ (1-MARKS)
+
+of Boolean Algebra? 
+ 
+ 
+ 
+(a) 
+a + b = b + a 
+ 
+(b) 
+a · a' = 1 
+ 
+(c) 
+a + a' = 1 
+ 
+(d) 
+a · b = b · a 
+ 
+ 
+ 
+ 
+Q5. Which of the following Boolean algebraic
+
+GATE CSE – 2026 SET 1 MSQ (2-MARKS)
+
+equation(s) is/are CORRECT?  
+ 
+ 
+(a) 
+𝐴‾𝐵𝐶+ 𝐴𝐵‾𝐶‾ + 𝐴‾𝐵‾𝐶‾ + 𝐴𝐵‾𝐶+ 𝐴𝐵𝐶= 𝐵𝐶+ 𝐵‾𝐶‾ + 𝐴‾𝐵‾ 
+ 
+(b) 
+𝐴𝐵+ 𝐴‾𝐶+ 𝐵𝐶= 𝐴𝐵+ 𝐴‾𝐶 
+ 
+(c) 
+(𝐴+ 𝐶)(𝐴‾ + 𝐵) = 𝐴𝐵+ 𝐴‾𝐶 
+ 
+(d) 
+(𝐴+ 𝐵‾ + 𝐷‾ )(𝐶+ 𝐷)(𝐴‾ + 𝐶+ 𝐷)(𝐴+ 𝐵+ 𝐷‾ ) = 𝐴‾𝐷+ 𝐶‾𝐷‾ 
+ 
+ 
+ 
+ 
+Q6. Let X be a 3-variable Boolean function that produces
+
+min-term expression: 
+F(P, Q, R, S) = Σm(1, 2, 3, 4, 5, 7, 10, 12, 13, 14) 
+ 
+Which of the following options is/are the minimal 
+sum-of-products expression(s) of F? 
+ 
+ 
+(a) 𝑃‾𝑆+ 𝑄𝑅‾ + 𝑃‾𝑄‾𝑅+ 𝑄‾𝑅𝑆‾ 
+(b) 𝑃‾𝑆+ 𝑄𝑅‾ + 𝑃‾𝑄𝑅‾ + 𝑃𝑅𝑆‾ 
+(c) 𝑃‾𝑆+ 𝑄𝑅‾ + 𝑃𝑄𝑆‾ + 𝑃𝑅𝑆‾ 
+(d) 𝑃‾𝑆+ 𝑄𝑅‾ + 𝑃𝑄𝑆‾ + 𝑄‾𝑅𝑆‾ 
+ 
+ 
+ 
+ 
+Q3. Consider the following 4-variable Boolean
+
+output as ‘1’ when at least two of the         input 
+variables are ‘1’. Which of the following statement(s) 
+is/are CORRECT, where a, b, c, d, e are Boolean 
+variables?  
+ 
+ 
+(a) 
+X(a, b, X(c, d, e)) = X(X(a, b, c), d, e) 
+ 
+(b) 
+X(a, b, X(a, b, c)) = X(a, b, c) 
+ 
+(c) 
+X(a, b, X(a, c, d)) = (X(a, b, a) AND X(c, d, c)) 
+ 
+(d) 
+X(a, b, c) = X(a, X(a, b, c), X(a, c, c)) 
+ 
+ 
+ 
+ 
+Q7. For a Boolean variable x, which of the following
+
+GATE CSE – 2026 SET 2 MCQ (2-MARKS)
+
+function  
+F(A, B, C, D) = Σm(0, 1, 2, 3, 8, 9, 10, 11)  
+ 
+Consider A as MSB, D as LSB. Which one of the 
+following options represents the minimal sum of 
+products form for the above function?  
+ 
+Note: + is OR operation, · is AND operation, ' is 
+NOT operation  
+ 
+(a) 
+A' + B' + C' + D'  
+(b) 
+B'  
+(c) 
+A'·B' + A·B  
+(d) 
+A'
+
+statements is/are FALSE? 
+ 
+(a) 
+x · 1 = x 
+ 
+(b) 
+x + 1 = x 
+ 
+(c) 
+x · x = 0 
+ 
+(d) 
+x + x̅ = 1
+
+GATE CSE – 2026 SET-2 MCQ (1-MARKS)
+
+GATE CSE – 2025 SET-2  MSQ (2-MARKS)
+
+GATE CSE – 2025 SET-1  MSQ (1-MARKS)
+
+GATE CSE – 2024 SET-2 MSQ (1-MARKS)
+
+--- PAGE 165 ---
+Q8. Consider the circuit shown below where the gates
+
+Q11.  Let ⊕ and ⊙ denote the Exclusive OR and
+
+GATE CSE – 2024 SET-1 MSQ (1-MARKS)
+
+may have propagation delays. Assume that all 
+signal transitions occur instantaneously and that 
+wires have no delays. Which of the following 
+statements about the circuit is/are CORRECT?
+
+Exclusive NOR operations, respectively. Which one 
+of the following is NOT CORRECT?  
+ 
+ 
+(a) 
+ (𝑃 ⊕ 𝑄)̅̅̅̅̅̅̅̅̅̅̅̅ = 𝑃 ⊙ 𝑄 
+ 
+(b) 
+𝑃̅ ⊕ 𝑄 = 𝑃 ⊙ 𝑄 
+ 
+(c) 
+𝑃̅ ⊕  𝑄̅ = 𝑃 ⊕ 𝑄 
+ 
+(d) 
+𝑃 ⊕ 𝑃̅ ⊕ 𝑄 = (𝑃 ⊙ 𝑃̅ ⊙ 𝑄̅) 
+ 
+ 
+ 
+ 
+Q12. If w, x, y, z are Boolean variables, then which one of
+
+(a) 
+With no propagation delays, the output Y is 
+always logic Zero   
+ 
+(b) 
+With no propagation delays, the output Y is 
+always logic One   
+   
+(c) 
+With propagation delays, the output Y can 
+have a transient logic One after X 
+transitions from logic Zero to logic One   
+   
+(d) 
+With propagation delays, the output Y can 
+have a transient logic Zero after X 
+transitions from logic One to logic Zero 
+ 
+ 
+ 
+ 
+Q9. Consider the following Boolean expression. 
+ 
+F = (X + Y + Z)(X̅ + Y)(Y̅ + Z) 
+ 
+Which of the following Boolean expressions is/are 
+equivalent to F̅ (complement of F)?  
+ 
+ 
+(a) 
+(X̅ + Y̅ + Z̅)(X + Y̅)(Y + Z̅) 
+ 
+(b) 
+XY̅ + Z̅ 
+ 
+(c) 
+(X + Z̅)(Y̅ + Z̅) 
+ 
+(d) 
+XY̅ + YZ̅ + X̅Y̅Z̅ 
+ 
+ 
+ 
+ 
+Q10. Which one of the following is NOT a valid
+
+the following is INCORRECT?  
+ 
+ 
+(a) 
+wx + w(x + y) + x(x + y) = x + wy  
+ 
+(b) 
+(wx̄(y + z̄))' + w̄x = w̄ + x + ȳz 
+ 
+(c) 
+(wx̄(y + xz̄) + w̄x̄)y = xȳ 
+ 
+(d) 
+(w + y)(wxy + wyz) = wxy + wyz 
+ 
+ 
+ 
+ 
+Q13. Let, x₁ ⊕ x₂ ⊕ x₃ ⊕ x₄ = 0 where x₁, x₂, x₃, x₄ are
+
+GATE CSE – 2021 SET-1 MSQ (2-MARKS)
+
+Boolean variables, and ⊕ is the XOR operator. 
+Which one of the following must always be TRUE?  
+ 
+ 
+(a) 
+𝑥1𝑥2𝑥3𝑥4 = 0 
+(b) 
+𝑥1𝑥3 + 𝑥2 = 0 
+(c) 
+𝑥‾1 ⊕𝑥‾3 = 𝑥‾2 ⊕𝑥‾4 
+(d) 
+𝑥1 + 𝑥2 + 𝑥3 + 𝑥4 = 0 
+ 
+ 
+ 
+ 
+Q14. Consider the Boolean operator # with the following
+
+GATE CSE – 2019 MCQ (1-MARKS)
+
+properties: 
+         x # 0 = x 
+         x # 1 = x̅ 
+         x # x = 0 
+         x # x̅ = 1 
+ 
+ 
+Then x # y is equivalent to   
+ 
+ 
+(a) 
+xȳ + x̅y 
+ 
+(b) 
+xȳ + x̅ȳ 
+ 
+(c) 
+x̅y + xy 
+ 
+(d) 
+xy + x̅ y̅
+
+identity?  
+ 
+ 
+(a) 
+(x ⊕ y) ⊕ z = x ⊕ (y ⊕ z) 
+ 
+(b) 
+(x + y) ⊕ z = x ⊕ (y + z) 
+ 
+(c) 
+x ⊕ y = x + y, if xy = 0 
+ 
+(d) 
+x ⊕ y = (xy + x'y')'
+
+GATE CSE – 2018 MCQ (1-MARKS)
+
+GATE CSE – 2017 SET 2 MCQ (1-MARKS)
+
+GATE CSE – 2016 SET-2 MCQ (1-MARKS)
+
+GATE CSE – 2016 SET-1 MCQ (1-MARKS)
+
+--- PAGE 166 ---
+Q15. The number of min-terms after minimizing the
+
+Q19.  The truth table represents the Boolean function 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+(a) 
+X 
+(b) 
+X + Y 
+(c) 
+X ⊕Y 
+(d) 
+Y 
+ 
+ 
+ 
+ 
+ 
+Q20.   Which one of the following circuits is NOT
+
+GATE CSE – 2015 SET-2 NAT (2-MARKS)
+
+following Boolean expression is ________. 
+ 
+[D' + AB' + A'C + AC'D + A'C'D]'. 
+ 
+ 
+ 
+ 
+ 
+Q16. The dual of a Boolean function F(x₁, x₂, . . ., xₙ)
+
+GATE CSE – 2014 SET-2 MCQ (1-MARKS)
+
+written as Fᴰ is the same expression as that of F 
+with + and · swapped. F is said to be self-dual if F 
+= Fᴰ. The number of self-dual functions with n 
+Boolean variables is  
+ 
+ 
+(a) 
+2n 
+ 
+(b) 
+2n-1 
+ 
+(c) 
+2²ⁿ
+
+(d) 
+2²ⁿ⁻¹
+
+Q17.  Let ⊕ denote the exclusive OR (XOR) operation.
+
+GATE CSE – 2014 SET-3 MCQ (1-MARKS)
+
+equivalent to a 2-input XNOR (exclusive NOR) gate?
+
+Let '1' and '0' denote the binary constants. Consider 
+the following Boolean expression for F over two 
+variables P and Q: 
+ 
+F(P, Q) = ((1 ⊕ P) ⊕ (P ⊕ Q)) ⊕ ((P ⊕ Q) ⊕ (Q 
+⊕ 0)) 
+  
+The equivalent expression for F is  
+ 
+ 
+(a) 
+𝑃 + 𝑄 
+ 
+(b) 
+(𝑃 + 𝑄)̅̅̅̅̅̅̅̅̅̅̅̅ 
+ 
+(c) 
+𝑃 ⊕ 𝑄 
+ 
+(d) 
+(𝑃 ⊕ 𝑄)̅̅̅̅̅̅̅̅̅̅̅̅ 
+ 
+ 
+ 
+ 
+Q18.   Which one of the following expressions does NOT
+
+GATE CSE – 2013 MCQ (1-MARKS)
+
+represent exclusive NOR of x and y?  
+ 
+ 
+(a) 
+xy+x′y′ 
+(b) 
+x⊕y′ 
+(c) 
+x′⊕y 
+(d) 
+x′⊕y′
+
+GATE CSE – 2012 MCQ (1-MARKS)
+
+X 
+Y 
+(X,Y) 
+0 
+0 
+0 
+0 
+1 
+0 
+1 
+0 
+1 
+1 
+1 
+1
+
+GATE CSE – 2011 MCQ (1-MARKS)
+
+(a) 
+  
+ 
+         
+ 
+ 
+(b) 
+ 
+ 
+ 
+(c)  
+ 
+ 
+ 
+(d)
+
+--- PAGE 167 ---
+Q24.  Given f1,f2 and f in the canonical sum of products
+
+Q21. What is the boolean expression for the output of the
+
+GATE CSE – 2010 MCQ (1-MARKS)
+
+combinational logic circuit of NOR gates given 
+below?
+
+f₁ = Σm(4, 5, 6, 7, 8)   
+ 
+f₃ = Σm(1, 6, 15)   
+ 
+f = Σm(1, 6, 8, 15)   
+ 
+ 
+then f₂ is 
+ 
+(a) 
+Σm(4, 6) 
+ 
+ 
+ 
+ 
+ 
+(b) 
+Σm(4, 8)   
+ 
+ 
+ 
+ 
+(c) 
+Σm(6, 8)  
+(d) 
+Σm(4, 6, 8) 
+ 
+ 
+ 
+ 
+ 
+Q25. Define the connective * for the Boolean variables X
+
+(a) 
+(𝑄 + 𝑅̅̅̅̅̅̅̅̅̅) 
+ 
+(b) 
+(𝑃 + 𝑄̅̅̅̅̅̅̅̅̅) 
+ 
+(c) 
+(𝑃 + 𝑅̅̅̅̅̅̅̅̅̅) 
+ 
+(d) 
+(𝑃 + 𝑄 + 𝑅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅) 
+ 
+ 
+ 
+ 
+ 
+Q22. What is the minimum number of gates required to
+
+GATE CSE – 2009 MCQ (1-MARKS)
+
+and Y as: 
+            X * Y = XY + X'Y'. 
+ 
+Let Z = X * Y. Consider the following expressions 
+P, Q and R. 
+                P: X = Y * Z, 
+                Q: Y = X * Z, 
+                R: X * Y * Z = 1 
+ 
+Which of the following is TRUE?  
+ 
+ 
+(a) 
+Only P and Q are valid. 
+ 
+(b) 
+Only Q and R are valid. 
+ 
+(c) 
+Only P and R are valid. 
+ 
+(d) 
+All P, Q, R are valid. 
+ 
+ 
+ 
+ 
+Q26.  Let f(w,x,y,z) = Σ (0,4,5,7,8,9,13,15). Which of the
+
+implement the Boolean function (AB+C) if we 
+have to use only 2-input NOR gates?
+
+(a) 
+2 
+(b) 
+3 
+(c) 
+4 
+(d) 
+5 
+ 
+ 
+ 
+ 
+ 
+Q23.  If P, Q, R are Boolean variables, then  
+ 
+(P + Q̅)(P·Q̅ + P·R)(P̅·R + Q̅) simplifies to  
+ 
+ 
+(a) 
+P·Q̅ 
+ 
+(b) 
+P·R 
+ 
+(c) 
+P·Q̅ + R 
+ 
+(d) 
+P·𝑅̅ + Q
+
+GATE CSE – 2008 MCQ (1-MARKS)
+
+following expressions are NOT equivalent to f?  
+              
+          P: x'y'z' + w'xy' + wy'z + xz 
+ 
+          Q: w'y'z' + wx'y' + xz  
+ 
+          R: w'y'z' + wx'y' + xyz + xy'z
+
+GATE CSE – 2008 MCQ (1-MARKS)
+
+form(in decimal) for the circuit
+
+GATE CSE – 2007 MCQ (2-MARKS)
+
+GATE CSE – 2007 MCQ (1-MARKS)
+
+--- PAGE 168 ---
+S: x'y'z' + wx'y' + w'y 
+ 
+(a) 
+P only        
+ 
+(b) 
+Q and S         
+ 
+(c) 
+R and S        
+ 
+(d) 
+S only
+
+ANSWER KEY
+
+GATE CSE – 2007 MCQ (1-MARKS)
+
+Q27. The following expression was to be realized using
+
+2-input AND and OR gates. However, during the 
+fabrication all 2-input AND gates were mistakenly 
+substituted by 2-input NAND gates. 
+ 
+(a.b).c + (a'.c).d + (b.c).d + a.d . What is the 
+function finally realized?   
+ 
+ 
+(a) 
+1   
+ 
+(b) 
+a' + b' + c' + d'   
+ 
+(c) 
+a' + b + c' + d'   
+ 
+(d) 
+a' + b' + c + d' 
+ 
+ 
+ 
+ 
+Q28.   The boolean function for a combinational circuit
+
+HINTS & SOLUTIONS 
+ 
+1. 
+Answer: A, C 
+ 
+Solution:  
+ 
+We know that 𝑃⊕𝑄= 𝑃′𝑄+ 𝑃𝑄′ ,using this 
+property we solve below:
+
+GATE CSE – 2006 MCQ (1-MARKS)
+
+with four inputs is represented by the following 
+Karnaugh map.
+
+𝐹(𝑃, 𝑄) = (𝑃̅ + 𝑄̅̅̅̅̅̅̅̅). (𝑃ˉ𝑄) + (𝑃ˉ + 𝑄). (𝑃‾𝑄) 
+ 
+𝐹(𝑃, 𝑄) = 𝑃̅ˉ. 𝑄ˉ. (𝑃ˉ𝑄) + (𝑃ˉ + 𝑄). (𝑃ˉˉ + 𝑄ˉ) 
+ 
+𝐹(𝑃, 𝑄) = 𝑃ˉ𝑄ˉ + 𝑃𝑄 
+                    ≡𝑃⊙𝑄≡𝑃ˉ ⊕𝑄= 𝑃⊕𝑄ˉ ≡𝑃⊕𝑄 
+ 
+2. 
+Answer: (B,D) 
+ 
+Solution: 
+ 
+F(P, Q, R, S) = Σm(1, 2, 3, 4, 5, 7, 10, 12, 13, 14)
+
+Which of the product terms given below is an 
+essential prime implicant of the function?
+
+(a) 
+QRS 
+(b) 
+PQS 
+(c) 
+PQ’S’ 
+(d) 
+Q’S’ 
+ 
+ 
+ 
+ 
+Q29. Which of the following expressions is equivalent
+
+GATE CSE – 2005 MCQ (1-MARKS)
+
+to (A ⊕ B) ⊕ C ?
+
+Upon simplification (b) and (d) are options. 
+(b) 𝑃 ̅𝑆+ 𝑄𝑅̅ + 𝑃̅𝑄̅𝑅+ 𝑃𝑅𝑆̅  
+(d) 𝑃̅𝑆 + 𝑄𝑅̅ + 𝑃𝑄𝑆̅ + 𝑄̅𝑅𝑆̅
+
+(a) 
+(A + B + C)(A̅ + B̅ + C̅) 
+(b) 
+(A + B + C)(A̅ + B̅ + C) 
+ 
+(c) 
+ABC + A̅(B ⊕ C) + B̅(A ⊕ C) 
+(d) 
+None of these
+
+𝟏. (𝐚. 𝐜) 
+𝟐. (𝐛, 𝐝) 
+𝟑. (𝐛)
+
+𝟒. (𝐛) 
+𝟓. (𝐛, 𝐜, 𝐝) 
+𝟔. (𝐛, 𝐝)
+
+𝟕. (𝐛. 𝐜) 
+𝟖. (𝐚, 𝐜) 
+𝟗. (𝐛, 𝐜, 𝐝)
+
+𝟏𝟎. (𝐛) 
+𝟏𝟏. (𝐝) 
+𝟏𝟐. (𝐜)
+
+𝟏𝟑. (𝐜) 
+𝟏𝟒. (𝐚) 
+𝟏𝟓. (𝟏)
+
+𝟏𝟔. (𝐝) 
+𝟏𝟕. (𝐝) 
+𝟏𝟖. (𝐝)
+
+𝟏𝟗. (𝐚) 
+𝟐𝟎. (𝐝) 
+𝟐𝟏. (𝐚)
+
+𝟐𝟐. (𝐛) 
+𝟐𝟑. (𝐚) 
+𝟐𝟒. (𝐜)
+
+𝟐𝟓. (𝐝) 
+𝟐𝟔. (𝐝) 
+𝟐𝟕. (𝐜)
+
+𝟐𝟖. (𝐝) 
+𝟐𝟗. (𝐜)
+
+𝐹(𝑃, 𝑄) = (𝑃ˉ + 𝑄) ⊕(𝑃ˉ𝑄)
+
+--- PAGE 169 ---
+(A + C)(A̅ + B)  
+= AA̅ + AB + CA̅ + CB  
+= 0 + AB + A̅C + BC  
+= AB + A̅C + BC  
+= AB + A̅C (using Consensus) → True  
+ 
+Option D →  
+Apply De Morgan and simplify:  
+[(𝐴 + 𝐵 + 𝐷̅)(𝐶 + 𝐷)(𝐴̅ + 𝐶 + 𝐷)(𝐴 + 𝐵 + 𝐷)̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅]  
+ 
+ 
+ 
+                    = 𝐴‾𝐷+ 𝐶‾𝐷‾ → True  
+ 
+Final Answer: Options B, C and D are correct, A is false
+
+3. 
+Answer:(B) 
+ 
+Solution: 
+ 
+F(A, B, C, D) = Σm(0, 1, 2, 3, 8, 9, 10, 11)
+
+So, F = B̅ is correct. 
+4. 
+Answer: B 
+ 
+Solution: 
+ 
+(a) 𝑎+ 𝑏= 𝑏+ 𝑎 
+ 
+This is the Commutative Law of OR. So (a) is 
+correct. 
+(b) 
+Complement law states: 
+a + a' = 1 
+ a · a' = 0 
+So (b) a · a' = 1 is incorrect. 
+(c) 
+𝑎+ 𝑎′ = 1 . 
+This is the Complement Law (OR form). So (c) is 
+correct. 
+(d) 𝑎⋅𝑏= 𝑏⋅𝑎 
+This is the Commutative Law of AND. So, option 
+(d) is correct. 
+ 
+5. 
+Answer - (B,C, D) 
+ 
+Solution: 
+ 
+Option A: Let, A = 0, B = 0, C = 1  
+ 
+Evaluate LHS: 
+All terms contain A or B ⇒ each term = 0  
+⇒ LHS = 0  
+ 
+Evaluate RHS: 
+BC = 0  
+B̅C̅ = 1·0 = 0  
+A̅B̅ = 1·1 = 1  
+⇒ RHS = 1  
+ 
+Since LHS ≠ RHS, Option A is false. 
+ 
+Option B →  
+AB + A̅C + BC = AB + A̅C (Consensus Theorem) 
+→ True  
+Option C →
+
+6. 
+Answer: (B and D) 
+Solution: 
+Given: 
+X(x, y, z) = Majority function (output = 1 if at least 
+two inputs are 1).So, 
+X(x,y,z) = xy + yz + zx 
+Option A: 
+Both sides compute the majority hierarchically, but 
+the majority function is not associative. 
+Incorrect 
+Option B: 
+Let M = X(a,b,c) 
+Then X(a,b,M): 
+If at least two among a,b,c are 1 → M=1 → output 
+remains 1   
+If fewer than two are 1 → M=0 → output remains 0 
+Hence unchanged. 
+Correct  
+Option C: 
+LHS = X(a,b,X(a,c,d)) 
+RHS = X(a,b,a) AND X(c,d,c) 
+Since: 
+X(a,b,a) = a 
+X(c,d,c) = c 
+RHS = a AND c 
+But LHS depends on b and d also. 
+Incorrect 
+Option D: 
+X(a,c,c) = c 
+So RHS: 
+X(a, X(a,b,c), c) 
+Using majority property: 
+Majority(a, Majority(a,b,c), c) = Majority(a,b,c) 
+Correct.
+
+--- PAGE 170 ---
+7. 
+Answer: B , C 
+Solution:  
+x·1 = x → True 
+x + 1 = 1 → False 
+x·x = x → False 
+x + x' = 1 → True 
+ 
+8. 
+Answer: (A, C) 
+Solution:
+
+𝐹‾ = (𝑋+ 𝑍‾)(𝑌‾ + 𝑍‾) → Option (C) 
+ 
+So, Correct Option are B,C,D 
+ 
+ 
+10. 
+Answer: B 
+Solution: 
+Option A: 
+(x ⊕ y) ⊕ z = x ⊕ (y ⊕ z) 
+XOR is associative → TRUE 
+Option B: 
+(x + y) ⊕ z = x ⊕ (y + z) 
+Let x = 1, y = 1, z = 0 
+LHS = (1 + 1) ⊕ 0 = 1 ⊕ 0 = 1   
+RHS = 1 ⊕ (1 + 0) = 1 ⊕ 1 = 0   
+LHS ≠ RHS → FALSE 
+Option C: 
+x ⊕ y = x + y, if xy = 0 → TRUE 
+Option D: 
+ 
+x ⊕ y = (xy + x'y')' → TRUE 
+ 
+11. 
+Answer - (D) 
+Solution :  
+ (𝑃⊕𝑄) = 𝑃∘𝑄
+
+9. 
+Answer: (B,C,D) 
+Solution:
+
+𝐹= (𝑋+ 𝑌+ 𝑍)(𝑋‾ + 𝑌)(𝑌‾ + 𝑍) 
+Taking complement of above expression.
+
+𝐹‾ = (𝑋+ 𝑌+ 𝑍)(𝑋‾ + 𝑌)(𝑌‾ + 𝑍) 
+Applying De-Morgan's law,
+
+𝐹‾ = (𝑋+ 𝑌+ 𝑍) + (𝑋‾ + 𝑌) + (𝑌‾ + 𝑍)
+
+𝐹‾ = (𝑋‾ ⋅𝑌‾ ⋅𝑍‾) + 𝑋‾ ⋅𝑌‾ + 𝑌‾ ⋅𝑍‾
+
+[∵𝑋‾ = 𝑋, Using double negation law ]
+ ∴𝐹‾ = (𝑋‾ ⋅𝑌‾ ⋅𝑍‾) + (𝑋⋅𝑌‾) + (𝑌⋅𝑍‾) → Option (D)
+
+Taking 𝑌‾ as common we get:
+
+𝐹‾ = 𝑌‾[(X̅Z̅ + 𝑋] + 𝑌𝑍‾
+
+[∵𝐴+ 𝐵𝐶= (𝐴+ 𝐵)(𝐴+ 𝐶) Applying distributive law here ]
+𝐹‾ = 𝑌‾[(𝑋+ 𝑋‾)(𝑋+ 𝑍‾)] + 𝑌𝑍‾
+
+𝐹‾ = 𝑌‾[𝑋+ 𝑍‾] + 𝑌𝑍‾
+
+𝐹‾ = 𝑋𝑌‾ + Y̅Z̅ + 𝑌𝑍‾
+
+Taking 𝑍‾ as common
+
+𝐹‾ = 𝑋𝑌‾ + 𝑍‾(𝑌+ 𝑌‾) 
+         ∵(Y + Y = 1) using complement law
+
+∴𝐹‾ = 𝑋𝑌‾ + 𝑍‾ → Option (B)  
+         Applying distributive law here we get;
+
+ Correct. By definition, XNOR (O) is the
+
+exact complement of XOR ( ⊕ ). 
+(b) 𝑃‾ ⊕𝑄= 𝑃∘𝑄
+
+ Correct. Inverting exactly one input of an
+
+XOR gate turns the operation into an XNOR 
+gate. 
+(c) 𝑃‾ ⊕𝑄‾ = 𝑃⊕𝑄
+
+ Correct. Inverting both inputs of an XOR gate
+
+cancels out the changes. leaving the output 
+identical to the original XOR. 
+(d) 𝑃⊕𝑃‾ ⊕𝑄= (𝑃⊙𝑃‾ ⊙𝑄‾)
+
+ INCORRECT. * LHS: (𝑃⊕𝑃‾) ⊕𝑄= 1 ⊕
+
+𝑄= 𝑄‾
+
+ RHS: (𝑃∘𝑃‾) ∘𝑄‾ = 0 ∘𝑄‾ = 𝑄
+
+--- PAGE 171 ---
+ Since 𝑄‾ ≠𝑄, this identity fails.
+
+15. 
+Answer: 1 
+Solution: 
+ 
+Let f(A, B, C, D) = [D' + AB' + A'C + AC'D + 
+A'C'D]' 
+⇒ [D' + AB' + A'C + C'D]' 
+⇒ [D' + C' + AB' + A'C]' 
+⇒ [D' + C' + A' + AB']' 
+⇒ [D' + C' + A' + B']' 
+⇒ ABCD 
+So the number of min-terms = 1 
+ 
+16. 
+Answer: (D) 
+Solution: 
+For self-dual functions, 
+1. 
+Number of min-terms equals number of  
+max-terms 
+2. 
+Function should not contain two 
+complementary min-terms - whose sum equals 2𝑛−
+1, where 𝑛 is the number of variables. 
+ 
+𝐀 
+𝐁 
+𝐂 
+0 
+0 
+0 
+0 
+1 
+0 
+0 
+1 
+2 
+0 
+1 
+0 
+3 
+0 
+1 
+1 
+4 
+𝟏 
+0 
+0 
+5 
+𝟏 
+0 
+1 
+6 
+𝟏 
+𝟏 
+0 
+7 
+𝟏 
+1 
+𝟏
+
+12. 
+Answer:  (C)
+
+Solution: 
+Option - A:  𝑤𝑥 + 𝑤(𝑥 + 𝑦) + 𝑥(𝑥 + 𝑦) =
+ 𝑥 + 𝑤𝑦
+
+𝑤𝑥 + 𝑤𝑥 + 𝑤𝑦 + 𝑥
+
+𝑤𝑥 + 𝑤𝑦 + 𝑥 
+𝑥(1 + 𝑤) + 𝑤𝑦
+
+𝑥 + 𝑤𝑦 
+Option - B:  (𝑤𝑥 (𝑦 + 𝑧̄ ))̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅ + 𝑤̅𝑥 = 𝑤 ̅̅̅ + 𝑥 +
+ 𝑦̅𝑧̄
+
+𝑤 + 𝑥 + 𝑦 𝑧̄ + 𝑤 𝑥 
+𝑤 + 𝑤 𝑥 + 𝑥 + 𝑦 𝑧̄
+
+𝑤 + 𝑥 + 𝑦 𝑧̄ 
+Option - D:
+
+(𝑤 + 𝑦)(𝑤𝑥𝑦 + 𝑤𝑦𝑧̄) = 𝑤𝑥𝑦 + 𝑤𝑦𝑧̄
+
+𝑤𝑥𝑦 + 𝑤𝑦𝑧̄ + 𝑤𝑥𝑦 + 𝑤𝑦𝑧̄
+
+𝑤𝑥𝑦 + 𝑤𝑦𝑧̄ 
+Option A, B, D are matching fine. 
+Hence, Option - C is the answer. 
+13. 
+Answer: C 
+ 
+Solution: 
+Given: 
+x₁ ⊕ x₂ ⊕ x₃ ⊕ x₄ = 0 
+Property of XOR: 
+If XOR of variables is 0, then the number of 1’s 
+among them is even. 
+Rearrange using associativity and commutativity 
+of XOR: 
+x₁ ⊕ x₂ ⊕ x₃ ⊕ x₄ = 0 
+⇒ (x₁ ⊕ x₃) ⊕ (x₂ ⊕ x₄) = 0 
+For XOR: 
+A ⊕ B = 0  ⇒  A = B 
+Therefore, 
+x₁ ⊕ x₃ = x₂ ⊕ x₄ 
+Hence this statement must always be true. 
+ 
+14. 
+Answer: (a) 
+ 
+Solution:
+
+𝑥 𝑦 # 
+0 0 0 
+0 1 1 
+1 0 1 
+1 1 0 
+ 
+So, according to this # function results in XOR 
+operation on x and y . 𝑥#𝑦 equivalent to 𝑥. 𝑦‾ +
+𝑥‾. 𝑦
+
+(option D)
+
+So, here (0,7)(1,6)(2,5)(3,4) are complementary 
+terms so in self-dual we can select any one of them 
+but not both. 
+Totally 2 × 2 × 2 × 2 = 24 possibility because say 
+from (0,7) we can pick anyone in minterm but not 
+both. 
+For example, let 𝑓= ∑(0,6,2,3) 
+NOTE: here I have taken only one of the 
+complementary term for min term from the sets. 
+So, remaining numbers will go to MAX-TERMS 
+For above example, 24 = 16 self dual functions are 
+possible 
+So, If we have 𝑁 variables, total Min-terms possible 
+is 2𝑛 
+Then half of them we selected so 2𝑛−1. 
+Now we have 2 choices for every pair for being 
+selected. 
+So total such choices = 2 × 2 × 2 × 2 … 2
+⏟
+
+2𝑛−1 times
+
+∴22𝑛−1
+
+--- PAGE 172 ---
+17. 
+Answer: (D) 
+Solution: 
+1 ⊕ P = P' 
+Q ⊕ 0 = Q 
+So, 
+F = (P' ⊕ (P ⊕ Q)) ⊕ ((P ⊕ Q) ⊕ Q) 
+First part: 
+P' ⊕ (P ⊕ Q) 
+= P' ⊕ P ⊕ Q 
+= 1 ⊕ Q 
+= Q' 
+Second part: 
+(P ⊕ Q) ⊕ Q 
+= P ⊕ (Q ⊕ Q) 
+= P ⊕ 0 
+= P 
+Thus, 
+F = Q' ⊕ P 
+= P ⊕ Q' 
+= (P ⊕ Q)' . 
+ 
+18.  
+Answer:(D) 
+Solution:  
+XNOR = xy + x'y' 
+Check options: 
+A → xy + x'y' = XNOR 
+B → x ⊕ y' = xy + x'y' = XNOR 
+C → x' ⊕ y = xy + x'y' = XNOR 
+D → x' ⊕ y' = x ⊕ y = XOR 
+ 
+19. 
+ Answer: (A) 
+Solution:  
+F = XY' + XY 
+= X(Y' + Y) 
+= X(1) 
+= X 
+ 
+20. 
+Answer: D 
+Solution: 
+All circuits except option D implement the XNOR 
+function: 
+XNOR = AB + A'B' 
+Option D implements XOR instead of XNOR. 
+ 
+21. 
+Answer - (A) 
+ 
+Solution:
+
+22. 
+Answer: (𝑩) 
+ 
+Solution: Given boolean function is
+
+𝑓= 𝐴𝐵+ 𝐶 
+ 
+= (𝐴+ 𝐶). (𝐵+ 𝐶)
+
+= ((𝐴+ 𝐶)′ + (𝐵+ 𝐶)′)′
+
+Therefore, 3 NOR gates required . 
+ 
+23. 
+Answer - (A) 
+Solution:  
+(P + Q̅)(PQ̅ + PR)(P̅R + Q̅) 
+Step 1: Simplify the middle bracket Factor out P 
+from the middle terms: P(Q̅ + R) 
+Step 2: Multiply the first two brackets Substitute 
+it back with the first bracket: (P + Q̅) · P(Q̅ + R) 
+Rearrange the terms: P(P + Q̅)(Q̅ + R) 
+Apply the Absorption Law [ A(A + B) = A ] to the 
+first part, so P(P + Q̅) simply becomes P: P(Q̅ + R) 
+Expand this out: PQ̅ + PR 
+Step 3: Multiply with the final bracket Take the 
+result and multiply it by the last bracket:  
+(PQ̅ + PR)(P̅R + Q̅) 
+Step 4: Expand and apply Boolean rules Multiply 
+using the distributive property:  
+= (PQ̅ · P̅R) + (PQ̅ · Q̅) + (PR · P̅R) + (PR · Q̅) 
+Apply the rules [ A · A̅ = 0 ] and [ A · A = A ]:  
+= 0 + PQ̅ + 0 + PQ̅R = PQ̅ + PQ̅R 
+Step 5: Factor and apply the Annulment Law 
+Factor out the common term PQ̅: = PQ̅(1 + R) 
+Apply the Annulment Law [ 1 + A = 1 ], so (1 + R) 
+becomes 1: = PQ̅ · 1 
+Final Answer: PQ̅ 
+ 
+24.  
+Answer : (C) 
+Solution: 
+With AND gates we will choose intersection of min-
+terms. 
+With OR gates we will take union of min-terms. 
+ 
+25. 
+Answer:( D)  
+Solution: 
+Given: 
+X * Y = XY + X'Y' 
+This operation represents XNOR (equivalence), i.e., 
+X * Y = 1 when X = Y. 
+Let: 
+Z = X * Y = XY + X'Y' 
+So, Z = 1 when X = Y and Z = 0 when X ≠ Y.
+
+--- PAGE 173 ---
+Now verify each statement. 
+P: X = Y * Z 
+Y * Z = YZ + Y'Z' 
+Substitute Z = X * Y. 
+Since Z indicates whether X and Y are equal: 
+If X = Y → Z = 1   
+Then Y * Z = Y * 1 = Y = X 
+If X ≠ Y → Z = 0   
+Then Y * Z = Y * 0 = Y' = X 
+Hence, P is TRUE. 
+Q: Y = X * Z 
+Similarly, 
+X * Z = XZ + X'Z' 
+If X = Y → Z = 1   
+X * Z = X = Y 
+If X ≠ Y → Z = 0   
+X * Z = X' = Y 
+Hence, Q is TRUE. 
+R: X * Y * Z = 1 
+Since Z = X * Y, 
+X * Y * Z = Z * Z 
+Using XNOR property: 
+A * A = 1 
+Therefore, 
+Z * Z = 1 
+Hence, R is TRUE. 
+All P, Q and R are valid. 
+Final Answer: D. All P, Q, R are valid. 
+ 
+26. 
+Answer: (D)   
+Solution: 
+Let w = 1, x = 1, y = 1, z = 1, then the value of f is 
+1. 
+Consider each statement: 
+x'y'z' + w'x'y' + w'y'z + xz 
+= 0·0·0 + 0·1·0 + 1·0·1 + 1·1 
+= 1 
+w'y'z' + wx'z'y' + xz 
+= 0·0·0 + 1·0·0 + 1·1 
+= 1 
+w'y'z' + wx'y' + xyz + xy'z 
+= 0·0·0 + 1·0·0 + 1·1·1 + 1·0·1 
+= 1 
+x'y'z' + wx'y' + w'y 
+= 0·0·0 + 1·0·0 + 0·1 
+= 0 
+So statement (d) is false because when w = 1, x = 
+1, y = 1, z = 1 the value of f is 0. 
+(d) does not contain the essential min-terms. 
+ 
+27. 
+Answer: (C) 
+Solution: 
+a' + c' + d' + a'c + ab + bc
+
+= a'(c + 1) + c' + d' + ab + bc 
+= a' + c' + d' + ab + bc 
+= (a' + a)(a' + b) + (c' + c)(c' + b) + d' 
+= a' + b + c' + b + d' 
+= a' + b + c' + d' 
+Option is C. 
+ 
+ 
+28. 
+Answer: (D) 
+Solution:
+
+Only the top leftmost and bottom rightmost 1𝑠 have 
+no alternate groupings. So, they form the essential 
+prime implicants. 
+ 
+29. 
+Answer: (C) 
+Solution: 
+Assume A = 0, the given expression becomes 
+B ⊕ C 
+Option A → B + C 
+Option B → B + C̅ 
+Option C →ABC + A̅(B ⊕ C) + B̅(A ⊕ C) 
+=ABC + A̅(BC̅ + B̅C) + B̅(AC̅ + A̅C) 
+=ABC + A̅BC̅ + A̅B̅C + AB̅C̅ + A̅B̅C 
+=ABC + A̅BC̅ + AB̅C̅ + A̅B̅C 
+=A̅B̅C + A̅BC̅ + AB̅C̅ + ABC  
+=m1 + m2 + m4 + m7 
+=Σm(1,2,4,7) 
+=A ⊕ B ⊕ C 
+ 
+.

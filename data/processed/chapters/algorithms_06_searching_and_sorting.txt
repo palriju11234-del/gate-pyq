@@ -1,0 +1,190 @@
+SUBJECT: ALGORITHMS
+CHAPTER: 6 SEARCHING AND SORTING
+PAGE_RANGE: 144-145
+
+--- PAGE 144 ---
+SEARCHING AND SORTING
+
+6
+
+6
+
+GATE CSE – 2026 SET-2 MCQ (2-MARKS)
+
+Q4. 
+What is the worst-case number of arithmetic 
+operations performed by recursive binary search 
+on a sorted array of size n 
+a) 
+O(n) 
+b) 
+O(n2)
+
+Q1. Consider an array A of integers of size n. The
+
+indices of A run from 1 to n. An algorithm is to 
+be designed to check whether A satisfies the 
+condition given below. 
+for all i, j {1, ..., n - 1} such that i > j, 
+( A[i + 1] - A[i] ) > ( A[j + 1] - A[j] ) 
+Which one of the following gives the worst case 
+time complexity of the fastest algorithm that can 
+be designed for the problem?
+
+a) 
+Θ(n) 
+b) Θ(logn) 
+c) 
+Θ(nlogn) 
+d) Θ(n2)
+
+GATE CSE – 2024 SET-2 NAT (1-MARKS)
+
+Q2. Let A be an array containing integer values. The
+
+distance of A is defined as the minimum number of 
+elements in A that must be replaced with another 
+integer so that the resulting array is sorted in non-
+decreasing order. The distance of the array [2, 5, 3, 
+1, 4, 2, 6] is  
+.
+
+bound that represents the number of swaps 
+required to sort n numbers using selection sort?
+
+GATE CSE – 2024 SET-1 MCQ (1-MARKS)
+
+Q3. Given an integer array of size N, we want to check
+
+if the array is sorted (in either ascending or 
+descending order). An algorithm solves this 
+problem by making a single pass through the array 
+and comparing each element of the array only with 
+its adjacent elements. The worst-case time 
+complexity of this algorithm is
+
+a) 
+Both O(n)and Ω (n) 
+b) 
+O(n) but not Ω (n) 
+c) 
+Ω (n) but not O(n) 
+d) 
+Neither O(n) nor Ω (n)
+
+GATE CSE – 2021 SET-2 MCQ (1-MARKS)
+
+c) 
+O(√𝑛 ) 
+d) 
+O(log2n)]
+
+GATE CSE – 2017 SET-1 NAT (2-MARKS)
+
+Q5. Let A be an array of 31 numbers consisting of
+
+sequence of 0’s followed by a sequence of 1’s. The 
+problem is to find the smallest index i that A[i] is 1 
+by probing the minimum numbers of locations in A. 
+The worst case number of probes performed by an 
+optimal algorithm is   .
+
+GATE CSE – 2013 MCQ (1-MARKS)
+
+Q6. Which one of the following is the tightest upper
+
+a) 
+O(log n) 
+b) 
+O(n) 
+c) 
+O(n log n) 
+d) 
+O(n2)
+
+--- PAGE 145 ---
+5. 
+Answer : 5 
+The smallest index i where A[i] is 1 in an array A of 
+31 numbers consisting of a sequence of 0's followed 
+by a sequence of 1's can be found by an optimal 
+algorithm using binary search. Since the array is 
+sorted in the form of all 0's followed by all 1's, the 
+problem reduces to finding the boundary between 0 
+and 1. 
+The worst-case number of probes (comparisons) 
+performed by the optimal algorithm is log231, 
+which is approximately 5.
+
+ANSWER KEY
+
+𝟏. (a) 
+𝟐. (𝟑) 
+𝟑. (𝐚)
+
+𝟒. (𝐝) 
+𝟓. (𝟓) 
+𝟔. (b)
+
+HINTS & SOLUTION
+
+1. 
+Answer : A 
+ 
+Identify the Term: Let 
+D[k] = A[k+1] - A[k]. This represents the 
+difference between consecutive elements in 
+the array. 
+ 
+Condition: The condition states that for any
+
+6. 
+Answer : B 
+In selection max you can do is n swaps.. selecting 
+the smallest element from all the elements and 
+replacing it correct position so O(n). ∴⁡ The 
+solution is (b)
+
+i> j, then D[i] > D[j]. 
+ 
+Conclusion: This is the mathematical 
+definition of a strictly increasing sequence. 
+The problem is asking us to check if the 
+sequence of differences (D[1], D[2],.,D[n-1]) 
+is strictly increasing. 
+We visit each element of the array exactly once 
+to calculate the differences and perform a single 
+comparison per step. For an array of size n, this 
+requires n-1iterations. Therefore, the worst-case 
+time complexity is Θ(n) 
+2. 
+Answer : (3) 
+Replace second last 2 with 5 -> 2 2 3 1 4 5 6 
+Replace 1 with first 2 -> 1 2 3 2 4 5 6 
+Replace second 2 with 3 -> 1 2 2 3 4 5 6 
+3. 
+Answer : (A) 
+The objective of the algorithm is to check 
+whether the array is sorted or not, and it does so 
+by making a single pass through the array.
+
+For this the worst case will be when the array is 
+already sorted. 
+So, for this worst case, the algorithm has to 
+traverse the whole array and in doing so it will 
+take 𝑂(𝑛) time when specified in 𝑂(. ) notation 
+or Ω(𝑛) time when specified in Ω(. ) notation. 
+4. 
+Answer : D 
+Worst case is when the element not present in 
+the sorted array 
+n elements
+
+𝑛/2 
+𝑛/4
+
+... 
+𝑛/2∧𝑥 = 1
+
+It then states: 
+" x = log2 𝑛

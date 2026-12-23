@@ -1,0 +1,2165 @@
+SUBJECT: DISCRETE MATHEMATICS
+CHAPTER: 4 GRAPH THEORY
+PAGE_RANGE: 627-642
+
+--- PAGE 627 ---
+GRAPH THEORY
+
+4
+
+Q1. Let 𝐺(𝑉, 𝐸) be a simple, undirected graph. A vertex
+
+Q4. The chromatic number of a graph is the minimum
+
+GATE CSE – 2026 MSQ SET - 1(2-MARKS)
+
+cover of 𝐺 is a subset 𝑉 ′ ⊆ 𝑉 such that for every 
+(𝑢, 𝑣) ∈ 𝐸, 𝑢 ∈ 𝑉 ′or 𝑣 ∈ 𝑉 ′ . Let the size of the 
+smallest vertex cover in 𝐺 be 𝑘. Let 𝑆 be any vertex 
+cover of size 𝑘.  
+ 
+For a vertex 𝑣 ∈ 𝑉, which of the following 
+constraints will always ensure that 𝑣 ∈ 𝑆 ? 
+ 
+ 
+a) 
+The degree of 𝑣 is at least 𝑘 + 1 
+ 
+b) 
+The vertex 𝑣 is on a path of length 𝑘 + 1 
+ 
+c) 
+The vertex 𝑣 is on a cycle of length 𝑘 + 1  
+ 
+d) 
+The vertex 𝑣 is a part of a clique of size k 
+ 
+ 
+ 
+ 
+ 
+ 
+Q2. Let 𝐺 be an undirected graph, which is a path on 8
+
+Q5. The chromatic number of a graph is the minimum
+
+GATE CSE – 2026 NAT SET - 1(2-MARKS)
+
+number of colours used in a proper colouring of the 
+graph. Let G be any graph with n vertices and 
+chromatic number k. Which of the following 
+statements is/are always TRUE?  
+ 
+a) 
+G contains a complete subgraph with k 
+vertices. 
+b) 
+G contains an independent set of size at least 
+n/k. 
+ 
+c) 
+G contains at least k(k−1)/2 edges. 
+ 
+d) 
+G contains a vertex of degree at least k.
+
+vertices. The number of matchings in 𝐺 is ______. 
+(answer in integer) 
+ 
+ 
+ 
+ 
+ 
+ 
+Q3. Consider a complete graph 𝐾𝑛 with 𝑛 vertices (𝑛 >
+
+GATE CSE – 2026 MCQ SET - 2(2-MARKS)
+
+4). Note that multiple spanning trees can be 
+constructed over 𝐾𝑛. Each of these spanning trees 
+is represented as a set of edges. The Jaccard 
+coefficient between any two sets is defined as the 
+ratio of the size of the intersection of the two sets 
+to the size of the union of the two sets.  
+ 
+Which one of the following options gives the 
+lowest possible value for the Jaccard coefficient 
+between any two spanning trees of 𝐾𝑛?  
+ 
+ 
+a) 
+1/n 
+ 
+b) 
+1/(2n-3) 
+ 
+c) 
+0 
+ 
+d) 
+1/(n-1)
+
+GATE CSE – 2024 NAT SET - 2(2-MARKS)
+
+number of colours used in a proper colouring of the 
+graph. The chromatic number of the following graph 
+is ______.
+
+GATE CSE – 2024 MSQ SET - 1(2-MARKS)
+
+--- PAGE 628 ---
+Q9. Consider a simple undirected unweighted graph with
+
+Q6. Let G be a simple, finite, undirected graph with
+
+GATE CSE – 2023 MSQ (2-MARKS)
+
+vertex set {v1,...,vn}. 
+ 
+Let Δ(G) denote the maximum degree of G and let 
+N = {1, 2,...} denote the set of all possible colors. 
+Color the vertices of G using the following greedy 
+strategy: 
+ 
+for i = 1,...,n 
+ 
+color(vi) ← min {j ∈ N : no neighbour of vi is 
+colored j} 
+ 
+Which of the following statements is/are TRUE? 
+ 
+ 
+a) 
+This procedure results in a proper vertex 
+coloring of G. 
+ 
+b) 
+The number of colors used in at most Δ (G) 
++ 1. 
+ 
+c) 
+The number of colors used is at most Δ (G). 
+ 
+d) 
+The number of colors used is equal to the 
+chromatic number of G. 
+ 
+ 
+ 
+ 
+ 
+ 
+Q7. Consider a simple undirected graph of 10 vertices.
+
+at least three vertices. If A is the adjacency matrix of 
+the graph, then the number of 3-cycles in the graph is 
+given by the trace of ___.  
+ 
+ 
+ 
+a) 
+A³ 
+ 
+b) 
+A³ divided by 2 
+ 
+c) 
+A³ divided by 3 
+ 
+d) 
+A³ divided by 6 
+ 
+ 
+ 
+ 
+ 
+ 
+Q10. Which of the properties hold for the adjacency
+
+matrix A of a simple undirected unweighted graph 
+having n vertices?  
+ 
+ 
+ 
+a) 
+The diagonal entries of A² are the degrees of 
+the vertices of the graph. 
+ 
+b) 
+If the graph is connected, then none of the 
+entries of An- ¹ + Iₙ can be zero. 
+ 
+c) 
+If the sum of all the elements of A is at most 
+2(n-1), then the graph must be acyclic. 
+ 
+d) 
+If there is at least a 1 in each of A’s rows and 
+columns, then the graph must be connected. 
+ 
+ 
+ 
+ 
+ 
+ 
+Q11. Consider the following directed graph:
+
+GATE CSE – 2022 NAT (2-MARKS)
+
+If the graph is disconnected, then the maximum 
+number of edges it can have is ____ . 
+ 
+ 
+ 
+ 
+ 
+ 
+Q8. Let G(V, E) be a directed graph, where V = {1, 2,
+
+GATE CSE – 2022 NAT (2-MARKS)
+
+3, 4, 5} is the set of vertices and E is the set of 
+directed edges, as defined by the following 
+adjacency matrix A. 
+ 
+A[i][j] = 1, 1 ≤ j ≤ i ≤ 5 
+ 
+A[i][j] = 0, otherwise 
+ 
+A[i][j] = 1 indicates a directed edge from node i to 
+node j. A directed spanning tree of G, rooted at r ∈ 
+V, is defined as a subgraph T of G such that the 
+undirected version of T is a tree, and T contains a 
+directed path from r to every other vertex in V. 
+The number of such directed spanning trees rooted 
+at vertex 5 is ____________.
+
+Which of the following is/are correct about the 
+graph?
+
+GATE CSE – 2022  MCQ (2-MARKS)
+
+GATE CSE – 2022 MCQ (2-MARKS)
+
+GATE CSE – 2021 MSQ SET-2(2-MARKS)
+
+--- PAGE 629 ---
+a) 
+The graph does not have a strongly 
+connected component. 
+ 
+b) 
+The graph does not have a topological 
+order. 
+ 
+c) 
+A depth-first traversal starting at vertex S 
+classifies three directed edges as back 
+edges. 
+ 
+d) 
+For each pair of vertices u and v, there is a 
+directed path from u to v. 
+ 
+ 
+ 
+ 
+ 
+ 
+Q12. In an undirected connected planar graph G, there
+
+Q14. Graph G is obtained by adding vertex s to K 3,4 and
+
+making s adjacent to every vertex of K 3,4 . The 
+minimum number of colours required to edge-colour 
+G is _____. 
+ 
+ 
+ 
+ 
+ 
+ 
+Q15. Let G be an undirected complete graph on n vertices,
+
+GATE CSE – 2021 NAT SET-1(1-MARKS)
+
+where n > 2. Then, the number of different 
+Hamiltonian cycles in G is equal to ____. 
+ 
+ 
+a) 
+n! 
+ 
+b) 
+1 
+ 
+c) 
+(n-1)! 
+ 
+d) 
+(n-1)!/2 
+ 
+ 
+ 
+ 
+ 
+ 
+Q16. Let G be a graph with 100! vertices, with each
+
+are eight vertices and five faces. The number of 
+edges in G is_______  
+ 
+ 
+ 
+ 
+ 
+ 
+Q13. In a directed acyclic graph with a source vertex s,
+
+GATE CSE – 2021 NAT SET-2(1-MARKS)
+
+the quality-score of a directed path is defined to be 
+the product of the weights of the edges on the 
+path. Further, 
+ 
+for a vertex v other than s, the quality-score of v is 
+defined to be the maximum among the quality-
+scores of all the paths from s to v. The quality-
+score of s is assumed to be 1.
+
+vertex labelled by a distinct permutation of the 
+numbers 1, 2, …, 100. 
+ 
+There is an edge between vertices u and v if and 
+only if the label of u can be obtained by swapping 
+two adjacent numbers in the label of v. Let y denote 
+the degree of a vertex in G and z denote the number 
+of connected components in G. Then, y + 10z = 
+___________.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Q17. The chromatic number of the following graph is
+
+The sum of the quality-scores of all the vertices in 
+the graph shown above is _____.
+
+GATE CSE – 2020 NAT (2-MARKS)
+
+GATE CSE – 2019 MCQ (1-MARKS)
+
+GATE CSE – 2018 NAT (2-MARKS)
+
+GATE CSE – 2018 NAT (1-MARKS)
+
+_______.
+
+--- PAGE 630 ---
+Q18. Let T be a tree with 10 vertices. The sum of the
+
+Q23. A graph is self-complementary if it is isomorphic to
+
+GATE CSE – 2017 NAT SET - 1(1-MARKS)
+
+its complement. For all self-complementary graphs 
+on n vertices, n is ____.  
+ 
+ 
+a) 
+A multiple of 4 
+ 
+b) 
+Even 
+ 
+c) 
+Odd 
+ 
+d) 
+Congruent to 0 mod 4, or, 1 mod 4 
+ 
+ 
+ 
+ 
+ 
+ 
+Q24. Let G = (V,E) be a directed graph where V is the set
+
+degrees of all the vertices in T is___________.  
+ 
+ 
+ 
+ 
+ 
+ 
+Q19. G is an undirected graph with n vertices and 25
+
+GATE CSE – 2017 NAT SET - 2(1-MARKS)
+
+edges such that each vertex of G has degree at 
+least 3. Then the maximum possible value of n is 
+___________.  
+ 
+ 
+ 
+ 
+ 
+ 
+Q20. The minimum number of colours that is sufficient
+
+of vertices and E the set of edges. Then which one of 
+the following graphs has the same strongly 
+connected components as G?  
+ 
+ 
+a) 
+G1 =(V, E1 ) where E1 ={(u,v) | (u,v) ∉ E} 
+ 
+b) 
+ G2 =(V,E2 ) where E2 ={(u,v)│(v,u) ∈ E} 
+ 
+c) 
+G3 =(V,E3 ) where E3 ={(u,v) | there is a path 
+of length ≤2 from u to v in E} 
+ 
+d) 
+G4 =(V4 ,E) where V4 is the set of vertices in 
+G which are not isolated 
+ 
+ 
+ 
+ 
+ 
+ 
+Q25. Consider the directed graph given below.
+
+GATE CSE – 2016 NAT SET - 2(1-MARKS)
+
+to vertex-colour any planar graph is ________.  
+ 
+ 
+ 
+ 
+ 
+ 
+Q21. Let G be a connected planar graph with 10
+
+GATE CSE – 2015 NAT SET - 1(2-MARKS)
+
+vertices. If the number of edges on each face is 
+three, then the number of edges in G is 
+_______________. 
+ 
+ 
+ 
+ 
+ 
+ 
+Q22. In a connected graph, a bridge is an edge whose
+
+GATE CSE – 2015 MCQ (2-MARKS)
+
+removal disconnects a graph. Which one of the 
+following statements is true? 
+ 
+ 
+a) 
+A tree has no bridges 
+ 
+b) 
+A bridge cannot be part of a simple cycle 
+ 
+c) 
+Every edge of a clique with size > = 3 is a 
+bridge (A clique is any complete sub graph 
+of a graph) 
+ 
+d) 
+A graph with bridges cannot have a cycle
+
+Which one of the following is TRUE?  
+ 
+ 
+ 
+a) 
+The graph does not have any topological 
+ordering. 
+ 
+b) 
+Both PQRS and SRQP are topological. 
+ 
+c) 
+Both PSRQ and SPRQ are topological 
+orderings. 
+ 
+d) 
+PSRQ is the only topological ordering.
+
+GATE CSE – 2015 MCQ SET - 2(2-MARKS)
+
+GATE CSE – 2014 MCQ SET - 1(1-MARKS)
+
+GATE CSE – 2014 MCQ SET - 1(1-MARKS)
+
+--- PAGE 631 ---
+GATE CSE – 2014 NAT (2-MARKS)
+
+Q26. A cycle on n vertices is isomorphic to its
+
+Q29. Which of the following statements is/are TRUE for
+
+complement. The value of n is  _____. 
+ 
+ 
+ 
+ 
+ 
+ 
+Q27. Consider an undirected random graph of eight
+
+undirected graphs? 
+ 
+P: Number of odd degree vertices is even. 
+ 
+Q: Sum of degrees of all vertices is even.  
+ 
+ 
+a) 
+P only 
+ 
+b) 
+Q only 
+ 
+c) 
+Both P and Q 
+ 
+d) 
+Neither P nor Q
+
+GATE CSE – 2013 MCQ (1-MARKS)
+
+vertices. The probability that there is an edge 
+between a pair of vertices is 1/2. What is the 
+expected number of unordered cycles of length 
+three?  
+ 
+ 
+a) 
+1/8 
+ 
+b) 
+1 
+ 
+c) 
+7 
+ 
+d) 
+8
+
+Q30. Which of the following graphs is isomorphic to
+
+GATE CSE – 2013 MCQ (2-MARKS)
+
+Q28. The line graph L(G) of a simple graph G is
+
+a)
+
+defined as follows: 
+ 
+There is exactly one vertex v(e) in L(G) for each 
+edge e in G. 
+ 
+For any two edges e and e' in G, L(G) has an edge 
+between v(e) and v(e'), if and only if e and e' are 
+incident with the same vertex in G. 
+ 
+Which of the following statements is/are TRUE? 
+ 
+(P) 
+The line graph of a cycle is a cycle. 
+ 
+(Q) 
+The line graph of a clique is a clique. 
+ 
+(R) 
+The line graph of a planar graph is planar. 
+ 
+(S) 
+The line graph of a tree is a tree.  
+ 
+ 
+ 
+a) 
+P only 
+ 
+b) 
+P and R only 
+ 
+c) 
+R only 
+ 
+d) 
+P, Q and S only
+
+b)
+
+c)
+
+GATE CSE – 2013 MCQ (1-MARKS)
+
+GATE CSE – 2012 MCQ (2-MARKS)
+
+--- PAGE 632 ---
+d)
+
+Which one of the following statements is TRUE in 
+relation to these graphs?  
+ 
+ 
+a) 
+K4 is planar while Q3 is not 
+ 
+b) 
+Both K4 and Q3 are planar 
+ 
+c) 
+Q3 is planar while K4 is not 
+ 
+d) 
+Neither K4 nor Q3 is planar 
+ 
+ 
+ 
+ 
+ 
+Q34. Let G = (V, E) be a graph. Define ξ(G) = Σ id *d,
+
+Q31. Let G be a complete undirected graph on 6
+
+GATE CSE – 2012 MCQ (2-MARKS)
+
+vertices. If vertices of G are labelled, then the 
+number of distinct cycles of length 4 in G is equal 
+to ____.  
+ 
+ 
+ 
+a) 
+15 
+ 
+b) 
+30 
+ 
+c) 
+45 
+ 
+d) 
+360 
+ 
+ 
+ 
+ 
+ 
+ 
+Q32. Let G be a simple undirected planar graph on 10
+
+where id is the number of vertices of degree d in G. 
+If S and T are two different trees with ξ(S) = ξ(T), 
+then 
+ 
+ 
+a) 
+|S| = 2|T| 
+ 
+b) 
+|S| = |T| - 1 
+ 
+c) 
+|S| = |T| 
+ 
+d) 
+|S| = |T| + 1 
+ 
+ 
+ 
+ 
+ 
+ 
+Q35. The degree sequence of a simple graph is the
+
+GATE CSE – 2012 MCQ (1-MARKS)
+
+vertices with 15 edges. If G is a connected graph, 
+then the number of bounded faces in any 
+embedding of G on the plane is equal to ____. 
+ 
+ 
+a) 
+3 
+ 
+b) 
+4 
+ 
+c) 
+5 
+ 
+d) 
+6 
+ 
+ 
+ 
+ 
+ 
+ 
+Q33. K4 and Q3 are graphs with the following
+
+sequence of the degrees of the nodes in the graph in 
+decreasing order. Which of the following sequences 
+can not be the degree sequence of any graph? 
+ 
+ 
+ 
+I) 7,6,5,4,4,3,2,1 
+ 
+II) 6,6,6,6,3,3,2,2 
+ 
+III) 7,6,6,4,4,3,2,2 
+ 
+IV) 8,7,7,6,4,2,1,1 
+ 
+ 
+ 
+a) 
+I and II 
+ 
+b) 
+III and IV 
+ 
+c) 
+IV only 
+ 
+d) 
+II and IV
+
+GATE CSE – 2011 MCQ (1-MARKS)
+
+structures.
+
+GATE CSE – 2010 MCQ (1-MARKS)
+
+GATE CSE – 2010 MCQ (2-MARKS)
+
+--- PAGE 633 ---
+Q36. What is the chromatic number of an n-vertex
+
+GATE CSE – 2009 MCQ (1-MARKS)
+
+Q40. What is the chromatic number of the following
+
+simple connected graph which does not contain 
+any odd length cycle ? Assume n ≥ 2. 
+ 
+ 
+a) 
+2 
+ 
+b) 
+3 
+ 
+c) 
+n-1 
+ 
+d) 
+n
+
+GATE CSE – 2009 MCQ (1-MARKS)
+
+Q37. Which one of the following is TRUE for any
+
+a) 
+2 
+ 
+b) 
+3 
+ 
+c) 
+4 
+ 
+d) 
+5
+
+simple connected undirected graph with more than 
+2 vertices? 
+ 
+ 
+a) 
+No two vertices have the same degree. 
+ 
+b) 
+At least two vertices have the same degree. 
+ 
+c) 
+At least three vertices have the same degree. 
+ 
+d) 
+All vertices have the same degree.
+
+Q41. Let G be the non-planar graph with the minimum
+
+GATE CSE – 2008 MCQ (2-MARKS)
+
+possible number of edges. Then G has 
+ 
+ 
+a) 
+9 edges and 5 vertices 
+ 
+b) 
+9 edges and 6 vertices 
+ 
+c) 
+10 edges and 5 vertices 
+ 
+d) 
+10 edges and 6 vertices 
+ 
+ 
+ 
+ 
+ 
+Q42. Which of the following graphs has an Eulerian
+
+Q38. Which of the following statements is true for
+
+every planar graph on n vertices? 
+ 
+ 
+a) 
+The graph is connected 
+ 
+b) 
+The graph is Eulerian 
+ 
+c) 
+The graph has a vertex-cover of size at most 
+3n/4 
+ 
+d) 
+The graph has an independent set of size at 
+least n/3 
+ 
+ 
+ 
+ 
+Q39. G is a simple undirected graph. Some vertices of
+
+circuit?  
+ 
+ 
+a) 
+Any k-regular graph where k is an even 
+number. 
+ 
+b) 
+A complete graph on 90 vertices.  
+ 
+c) 
+The complement of a cycle on 25 vertices.  
+ 
+d) 
+None of the above.
+
+GATE IT – 2008 MCQ (2-MARKS)
+
+G are of odd degree. Add a node v to G and make 
+it adjacent to each odd degree vertex of G. The 
+resultant graph is sure to be 
+ 
+ 
+ 
+a) 
+Regular 
+ 
+b) 
+Complete 
+ 
+c) 
+Hamiltonian 
+ 
+d) 
+Euler
+
+GATE IT – 2008 MCQ (1-MARKS)
+
+graph?
+
+GATE CSE – 2007 MCQ (1-MARKS)
+
+GATE CSE – 2007 MCQ (2-MARKS)
+
+--- PAGE 634 ---
+a) 
+12 
+ 
+b) 
+8 
+ 
+c) 
+less than 8 
+ 
+d) 
+more than 12
+
+GATE IT – 2006 MCQ (2-MARKS)
+
+Q43. Consider the undirected graph G defined as
+
+Q47. Which one of the following graphs is NOT planar?
+
+follows. The vertices of G are bit strings of length 
+n. We have an edge between vertex u and vertex v 
+if and only if u and v differ in exactly one bit 
+position (in other words, v can be obtained from u 
+by flipping a single bit). The ratio of the chromatic 
+number of G to the diameter of G is 
+ 
+ 
+a) 
+1/2n-1 
+ 
+b) 
+1/n 
+ 
+c) 
+2/n 
+ 
+d) 
+3/n 
+ 
+ 
+ 
+ 
+ 
+ 
+Q44. If all the edge weights of an undirected graph are
+
+GATE IT – 2006 MCQ (1-MARKS)
+
+positive, then any subset of edges that connects all 
+the vertices and has minimum total weight is a 
+ 
+ 
+a) 
+Hamiltonian cycle 
+b) 
+grid 
+c) 
+hypercube 
+d) 
+tree
+
+a) 
+G1 
+ 
+b) 
+G2 
+ 
+c) 
+G3 
+ 
+d) 
+G4
+
+GATE CSE – 2005 MCQ (2-MARKS)
+
+ANSWER KEY 
+ 
+ 
+1. (a) 
+2. (34) 
+3. (c) 
+4. (2)
+
+Q45. Let G be a simple connected planar graph with 13
+
+vertices and 19 edges. Then, the number of faces in 
+the planar embedding of the graph is: 
+ 
+ 
+a) 
+6 
+ 
+b) 
+8 
+ 
+c) 
+9 
+ 
+d) 
+13 
+ 
+ 
+ 
+ 
+Q46. Let G be a simple graph with 20 vertices and 100
+
+GATE CSE – 2005 MCQ (1-MARKS)
+
+edges. The size of the minimum vertex cover of G 
+is 8. Then, the size of the maximum independent set 
+of G is:
+
+GATE CSE – 2005 MCQ (2-MARKS)
+
+5. (b.c) 
+6. (a,b) 
+𝟕. (𝟑𝟔) 
+8. (24)
+
+9. (d) 
+10. (a) 
+11. (b.c) 
+12.(11)
+
+13. (929) 
+14.(7) 
+15. (d) 
+16.(109)
+
+17. (3) 
+18. (18) 
+19. (16) 
+20. (4)
+
+21. (24) 
+22. (b) 
+23. (d) 
+24. (b)
+
+25. (c) 
+26. (5) 
+27. (c) 
+28. (a)
+
+29. (c) 
+30. (b) 
+31. (c) 
+32. (d)
+
+33. (b) 
+34. (c) 
+35. (d) 
+36. (a)
+
+37. (b) 
+38. (c) 
+39. (d) 
+40. (b)
+
+41. (b) 
+42. (c) 
+43. (c) 
+44. (d)
+
+45. (b) 
+46. (a) 
+47. (a)
+
+--- PAGE 635 ---
+In a complete graph Kn (with n>4), it is possible to 
+construct two edge-disjoint spanning trees (they 
+share no common edges). 
+ 
+So: 
+ 
+∣T1∩T2∣=0 
+ 
+Hence, 
+ 
+J=0/(∣T1∪T2∣)=0 
+ 
+ 
+So, the answer is c. 
+ 
+4. 
+ANSWER:- 2 
+ 
+Theorem - graph is bipartite ⟷ graph has no odd 
+length cycles notice that graph doesn't have any odd 
+length cycles so graph is bipartite. 
+ 
+ 
+A bipartite graph with atleast 1 edge always has a 
+chromatic number of 2.
+
+HINTS & SOLUTIONS
+
+1. 
+ANSWER:- A 
+ 
+ 
+We analyze each option given that: 
+ G(V,E) is a simple undirected graph. 
+ The minimum vertex cover size is k. 
+ S is a vertex cover of size k (so S is a minimum 
+vertex cover) 
+ 
+We want a condition that forces a vertex v to belong 
+to every minimum vertex cover of size k. 
+ 
+Option (A) Degree(v) ≥k+1 
+ 
+If v∉S, then all its neighbors must be in S. 
+But deg(v)≥k+1 means at least k+1 neighbors are 
+needed in S, which is impossible since ∣S∣=k. 
+So v must be included. 
+ 
+Option (B) On a path of length k+1 
+ 
+A path of length k+1 needs only about (k+1)/2 
+vertices in a cover. Not forced. 
+ 
+Option (C) On a cycle of length k+1 
+ 
+A cycle needs about (k+1)/2 vertices. Not forced. 
+ 
+Option (D) In a clique of size k 
+ 
+A clique of size k needs only k−1 vertices in a 
+cover. One vertex can be excluded. 
+ 
+2. 
+ANSWER:- 34 
+ 
+For a path on n vertices, the number of matchings 
+follows: 
+ 
+M(n)=M(n−1)+M(n−2) 
+ 
+Reason: 
+ Either the first vertex is not matched → reduce 
+to path of n−1 
+ Or it is matched with its neighbor → reduce to 
+path of n−2 
+ 
+Base cases: 
+ 
+M(0)=1,M(1)=1 
+ 
+Compute sequentially: 
+ 
+M(2)=2 
+M(3)=3 
+M(4)=5 
+M(5)=8 
+M(6)=13 
+M(7)=21 
+M(8)=34 
+ 
+So, the final answer is 34. 
+ 
+3. 
+ANSWER:- C 
+ Each spanning tree of Kn has n−1 edges. 
+ The Jaccard coefficient is 
+ J=∣T1∩T2∣/∣T1∪T2∣ 
+ To minimize J, we minimize the intersection.
+
+5. 
+ANSWER:- B,C 
+ 
+First Option is false because chromatic number 'k' not 
+necessarily means that graph contains a clique on 'k' 
+vertices. For example, Chromatic Number of a Cycle 
+Graph on odd vertices is 3 but it doesn't contain any 
+complete subgraph on 3 vertices. 
+ 
+Second Option is True by virtue of Pigeon-Hole 
+Principle. If there are 'k' color classes and n vertices, 
+then one color class size is atleast n/k. Note that, a 
+color class is nothing but an independent set.  
+ 
+Third Option is True because minimum number of 
+edges between k color classes is C(K,2) or 'k choose 
+2' 
+ 
+Fourth Option is False because take a cycle graph on 
+odd vertices, chromatic number is 3 but degree is not 
+3 for any vertex. Similarly, for any complete graph, 
+degree for every vertex is n-1 but chromatic number 
+is n 
+ 
+6. 
+ANSWER:- A,B 
+ 
+Greedy means Assign the colour only if required 
+otherwise use the existing assigned colours. 
+ 
+ 
+So here colour is getting assigned only if none of the 
+neighbours have that colour and that assigning 
+happening in greedy mode.
+
+--- PAGE 636 ---
+So it'll result in proper vertex colouring of G and 
+also at max Chromatic Number will be <= 1+ Max 
+Degree (There is a theorem on this.) 
+ 
+7. 
+ANSWER:- 36 
+ 
+To make a disconnected graph with maximum 
+edges, we can make a fully connected graph with 
+(n-1) edges and isolate 1 vertex. 
+ 
+Now, no. of edges in fully connected graph with (n-
+1) edges will be: (n-1)C2. 
+ 
+Therefore, the maximum possible number of edges 
+is: 
+ 
+9C2=9*8/2=36 
+ 
+8. 
+ANSWER:- 24
+
+hence The diagonal entries of A² are the degrees of 
+the vertices of the graph. 
+ 
+11. 
+ANSWER:- B,C 
+• False, The graph does have a strongly connected 
+component. 
+• True, because of cycle in the bottom left corner of 
+the graph. 
+• True 
+• False, not a strongly connected graph. 
+ 
+12. 
+ANSWER:- 11 
+ 
+|V| – |E| + |R| = 2 [According to Euler’s Formula] 
+ 
+Here, |V| = 8, |E| = ?, |R| = 5 
+ 
+8 – |E| + 5 = 2 
+ 
+|E| = 11 
+ 
+13. 
+ANSWER:- 929 
+ 
+Let Q(V) denote the quality-score of vertex V. 
+ 
+Q(S) = 1 (Given) 
+ 
+Q(C) = 1 (S → C) 
+ 
+Q(F) = 1 * 9 (S  → C  → F) 
+ 
+Q(A) = 9 (S  → A) 
+ 
+Q(D) = 9*1 (S  → A  → D) 
+ 
+Q(G) = 9 * 1 * 9 (S  → A  → D  → G) 
+ 
+Q(B) = 9 * 1 (S  → A  → B) 
+ 
+Q(E) = 9 * 1 * 9 (S  → A  → D  → E) 
+ 
+Q(T) = 9*1*9*9 (S  → A  → D  → E → T) 
+ 
+Sum of quality-score of all vertices, 
+ 
+= 1 + 1 + 9 + 9 + 9 + 81 + 9 + 81 + 729  
+ 
+= 929 
+ 
+14. 
+ANSWER:- 7 
+ 
+In k 3,4 we have two sets with sizes as 3,4 (its a 
+complete bipartite graph). 
+ 
+The vertex in the set having size 3 has 4 edges and is 
+connected to the set having 4 vertices. So, the edge 
+color of G is max(3,4) i.e. 4. 
+ 
+When a vertex is added to the graph having 7 
+vertices ( K 3,4 has 7 vertices), we would be having 
+7 edges associated to that new vertex.Now, as per 
+the edge coloring 
+ 
+“no two adjacent edges have same color”. So,as the 
+new vertex with 7 edges need to be colored with 7 
+colors, the edge color of graph G is 7. 
+ 
+15. 
+ANSWER:- D 
+ 
+A Hamiltonian cycle is a cycle having a closed loop 
+on a graph in which every node(vertex) is visited 
+exactly once. 
+ 
+The Total number of Hamiltonian cycles in a 
+Complete graph is given by: (n-1)!/2, where n is 
+number of vertices in the graph.
+
+In a directed graph where edges only go from 
+higher-numbered 
+nodes 
+to 
+lower-numbered 
+nodes, every node (except the root) must choose 
+exactly one parent from the nodes higher than 
+itself. Because edges only go downwards, 
+choosing any higher node as a parent is 
+guaranteed to form a valid tree without any 
+cycles.
+
+Counting the Choices
+
+ 
+Node 4 can only choose: 5 (1 choice)
+
+ 
+Node 3 can choose: 4 or 5 (2 choices)
+
+ 
+Node 2 can choose: 3, 4, or 5 (3 choices)
+
+ 
+Node 1 can choose: 2, 3, 4, or 5 (4 choices)
+
+Multiply the independent choices together:
+
+Total Trees = 1 × 2 × 3 × 4 = 24
+
+9. 
+ANSWER:- D 
+ 
+Take a cycle graph on 3 vertices i.e. C₃. 
+ 
+Write the adjacency matrix A of C₃, find A³. The 
+trace of A³ is 6, but we have only one 3-cycle (3 
+length cycle) in C₃. 
+ 
+So, we have to divide the trace of A³ by 6 to find 
+out the number of 3-cycles. That's our answer. 
+Option A³ divided by 6 . 
+ 
+10. 
+ANSWER:- A 
+ 
+In an adjacency matrix, 
+ 
+the (i,j)th entry in AK denotes the number of walks 
+of length k from i to j 
+ 
+so in A2 , the (i,i)th entry denotes the number of 
+walks of length 2 from i to i i.e. the degree of the 
+vertex 'i'
+
+--- PAGE 637 ---
+16. 
+ANSWER:- 109 
+ 
+G is a graph with 100! vertices. Label of each 
+vertex is obtained from a distinct permutation of 
+numbers “1, 2, … 100”. 
+ 
+There exists an edge between two vertices iff the 
+label of ‘u’ is obtained by swapping two adjacent 
+numbers in the label of ‘v’. 
+ 
+The sets of the swapping numbers be (1,2) (2, 3) 
+(3, 4) … (99,100). 
+ 
+The no. of such sets are 99 i.e., no. of edges = 99. 
+ 
+As this is regular graph, each vertex has ‘99’ 
+edges correspond to it. 
+ 
+So, degree of each vertex = 99 = y. 
+ 
+As the vertices are connected, the number of 
+components formed = 1 = z 
+ 
+y + 10z = 99 + 10(1) = 109 
+ 
+17. 
+ANSWER:- 3 
+ 
+Chromatic number of the graph is “3”
+
+20. 
+ANSWER:- 4 
+ 
+The 4-colour theorem states that we require at most 
+4 colors to color any planar graph. 
+ 
+Here it asks about the sufficient number of colors. 
+So, we can color any planar graph with the 4 colors 
+in the worst case. 
+ 
+ 
+21. 
+ANSWER:- 24
+
+22. 
+ANSWER:- B 
+ 
+Since, every edge in a tree is a bridge 
+ 
+∴ Option (A) is not True. 
+ 
+As, every edge in a complete graph kn (n≥3) is not a 
+bridge ⇒ 
+ 
+∴ (C) is not True. 
+ 
+Let us consider the graph G:
+
+18. 
+ANSWER:- 18 
+ 
+We know that a Tree T with n vertices has n-1 
+number of edges. So, Number of edges in T is : 
+10-1 = 9. 
+ 
+Now, by Handshaking Lemma, Sum of Degree of 
+vertices is equal to twice the number of edges , so 
+2E = Sum of Degree. 
+ 
+Thus, Sum of degree = 2*9 = 18. 
+ 
+19. 
+ANSWER:- 16 
+ 
+An undirected graph ‘G’ is given with ‘n’ vertices 
+& 25 edges. 
+ 
+Degree of each vertex ≥ 3 
+ 
+Sum of degree vertices = 2 (no. of edges) 
+ 
+So, |v| = 2|E| 
+ 
+The relation Between max and min degree of a 
+graph is given by: 
+ 
+m ≤ 2|E| / |v| ≤ M 
+ 
+Given minimum degree = 3. 
+ 
+So, 3 ≤2 |E| / |v| 
+ 
+3|v| ≤ 2|E| 
+ 
+3(n) ≤ 2(25) 
+ 
+n ≤ 50/3 
+ 
+n ≤ 16.6 
+ 
+So, n = 16
+
+The given graph has a bridge i.e., edge ‘e’ 
+ 
+and a cycle of length ‘3’. 
+ 
+So, (D) is not True. 
+ 
+Since, in a cycle every edge is not a bridge 
+ 
+∴ (B) is true and is the correct answer. 
+ 
+23. 
+ANSWER:- D 
+ 
+We have been given an n vertex self-complementary 
+graph. 
+ 
+Now, an n vertex graph which is self complementary 
+has exactly half the number of edges of the complete 
+graph, i.e.,it has n(n-1)/4 number of edges. 
+ 
+Since n(n – 1) must be divisible by 4, n must be 
+congruent to 0 or 1 modulus 4.
+
+By Euler formula for connected planar graph,
+
+n −e + f = 2
+
+10 −3f/2 + f = 2 (An edge is part of two faces)
+
+f/2 = 8
+
+f = 16
+
+e = 3f/2 = 24
+
+--- PAGE 638 ---
+24. 
+ANSWER:- B 
+ 
+G(V, E) is a directed graph. 
+ 
+A) G1 =(V,E1 ) where E1 ={(u,v)|(u,v)∉E} 
+ 
+If (u, v) does not belong to the edge set ‘E’, then it 
+indicates there are no edges present. So, it is not 
+connected. 
+ 
+B) G2 =(V,E2 )where E2 ={(u,v)│(v,u)∈E} 
+ 
+Given that ‘G’ is a directed graph, i.e., it has path 
+from each vertex to every other vertex in the 
+graph. 
+ 
+Though here direction is changed from (u,v) to (v, 
+u), it is still a connected component and is same as 
+‘G’. 
+ 
+C) G3 =(V,E3 ) where E3 ={(u,v) | there is a path of 
+length≤2 from u to v in E} 
+ 
+This is not always true. 
+ 
+it can add extra edges. 
+ 
+D) G4 =(V4 ,E) where V4 is the set of vertices in G 
+which are not isolated. 
+ 
+If ‘G’ has same ‘x’ number of isolated 
+ 
+vertices, one strongly connected component then 
+no. of SCC = x + 1 
+ 
+G4 contain only ‘1’ component, which is not same 
+as G. 
+25. 
+ANSWER:- C 
+ 
+No cycles are there in the graph, so topological 
+orderings do exist. 
+ 
+We can consider P & S as starting vertex, 
+followed by R & Q. 
+ 
+Hence, PSRQ & SPRQ are the topological 
+orderings. 
+ 
+26. 
+ANSWER:- 5 
+ 
+According to Complement of a graph, we need to 
+remove the existing edges from the graph and place the 
+new edges which were not present in the actual graph. 
+ 
+In a cycle of n vertices, each vertex is connected to the 
+other two vertices. So each vertex’s degree is 2. 
+ 
+When we complement it, each vertex will be connected 
+to the remaining n-3 vertices (one is self and two other 
+vertices in the actual graph). 
+ 
+As given in the question, 
+ 
+n-3 =2 
+ 
+n = 3 + 2 
+ 
+n = 5
+
+Graph – 1 
+ 
+Complement of the above graph 1 is
+
+Graph - 2 
+ 
+Graph 1 and Graph 2 are complements of each other. 
+ 
+So, the value of n is 5. 
+ 
+ 
+ 
+ 
+OR 
+Given the graph is cyclic what we can deduce is that the 
+number of vertices= number of edges=n
+
+27. 
+ANSWER:- C 
+1. 
+Find the total number of possible 3-cycles
+
+Cycle of 5 vertices is
+
+Now, it is isomorphic to its complement so no. of edges in 
+its complement graph will also be n . 
+No. of edges in graph G + No. Of edges in graph G′ = no.
+
+𝑛(𝑛−1)
+
+Of edges in the complete graph (
+
+2
+).
+
+𝑛+ 𝑛= 𝑛(𝑛−1)
+
+2
+
+2𝑛= 𝑛(𝑛−1)
+2
+4𝑛= 𝑛(𝑛−1)
+4𝑛= 𝑛2 −𝑛
+𝑛2 −5𝑛= 0
+𝑛(𝑛−5) = 0
+𝑛= 5
+
+A cycle of length three is formed by choosing any 3 
+distinct vertices out of the total 8 vertices available in the 
+graph. 
+The number of ways to choose 3 vertices from 8 is given 
+by the combination formula (𝑛
+
+𝑟) :
+
+(8
+
+3) = 8 × 7 × 6
+3 × 2 × 1 = 56
+
+--- PAGE 639 ---
+So, there are 56 potential 3 -cycles in the graph. 
+     2.  
+Find the probability that a specific 3-cycle exists
+
+30. 
+ANSWER:- B 
+ 
+(A) 3-cycle graph not in original one. 
+(B) is the correct graph as we have 5-cycles & max 
+degree is 4. 
+(C) As the Original graph doesn’t have a degree of 
+3, so it is incorrect. 
+ 
+(D) 4-cycles not in original one. 
+ 
+31. 
+ANSWER:- C 
+ 
+There can be total 6C4 ways to pick 4 vertices from 
+6. The value of 6C4 is 15.  
+ 
+ 
+Note that the given graph is complete so any 4 
+vertices can form a cycle.  
+ 
+ 
+There can be 6 different cycle with 4 vertices. For 
+example, consider 4 vertices as a, b, c and d. The 
+three distinct cycles are  
+ 
+ 
+cycles should be like this  
+ 
+ 
+(a, b, c, d,a)  
+ 
+ 
+(a, b, d, c,a)  
+ 
+ 
+(a, c, b, d,a)  
+ 
+ 
+(a, c, d, b,a)  
+ 
+ 
+(a, d, b, c,a)  
+ 
+ 
+(a, d, c, b,a)  
+ 
+ 
+ 
+and  
+ 
+ 
+(a, b, c, d,a) and (a, d, c, b,a)  
+ 
+(a, b, d, c,a) and (a, c, d, b,a)  
+ 
+(a, c, b, d,a) and (a, d, b, c,a)  
+ 
+are same cycles.  
+ 
+ 
+So total number of distinct cycles is (15*3) = 45.  
+ 
+32. 
+ANSWER:- D 
+ 
+As the given graph is planar, then we have to 
+consider Euler’s formula which is: 
+ 
+v-e+f=2 
+ 
+Given 10 vertices & 15 edges, so 
+ 
+10-15+f=2 
+ 
+f=2+15-10 
+ 
+f=7 
+ 
+There will be an unbounded face always. 
+ 
+So, the number of bounded faces = 6. 
+ 
+33. 
+ANSWER:- B
+
+For any specific set of 3 vertices to form a cycle, all 3 
+edges connecting them must exist simultaneously.
+
+1
+
+ 
+The probability of any single edge existing is 𝑃(𝑒) =
+
+2.
+
+ 
+Since edge existences in a standard random graph 
+(Erdös-Rényi model) are independent events, we 
+multiply the individual probabilities:
+
+𝑃( all 3 edges exist ) = (1
+
+2) × (1
+2) × (1
+2) = 1
+8
+
+3. 
+Calculate the Expected Value
+
+By the linearity of expectation, the total expected 
+number of 3 -cycles is the total number of potential 
+cycles multiplied by the probability that any single one 
+exists:
+
+𝐸[𝑋] = Total potential cycles × 𝑃 (cycle exists)
+
+8 = 7
+
+𝐸[𝑋] = 56 × 1
+
+28. 
+ANSWER:- A 
+ 
+P) True. 
+ 
+Because every edge in the cycle graph will 
+become a vertex in the new graph L(G) and every 
+vertex of cycle graph will become an edge in the 
+new graph. 
+ 
+R) False. 
+ 
+We can give an counter- example. Let a graph G 
+has 5 vertices and 9 edges and it is planar. Assume 
+degree of one vertex is 2 and of all others are 4. 
+Now, L(G) has 9 vertices (because G has 9 edges) 
+and 25 edges. But for a graph to be planar, 
+ 
+|E| ≤ 3|v| - 6 
+ 
+For 9 vertices |E| ≤ 3 × 9 - 6 
+ 
+⇒ |E| ≤ 27 - 6 
+ 
+⇒ |E| ≤ 21. 
+ 
+But L(G) has 25 edges and so is not planar. 
+ 
+As option (R) is false, option (B) & (C) are 
+eliminated. 
+ 
+29. 
+ANSWER:- C 
+ 
+P is true: For undirected graph as adding an edge 
+always increases degree of two vertices by 1. 
+ 
+Q is true: If we consider sum of degrees and 
+subtract all even degrees, we get an even number 
+because every edge increases the sum of degrees 
+by 2. So total number of odd degree vertices must 
+be even.
+
+A Graph is said to be planar if it can be drawn in a 
+plane without any edges crossing each other.
+
+--- PAGE 640 ---
+36. 
+ANSWER:- A 
+ 
+A simple connected graph with no odd-length cycle 
+is, by definition, a bipartite graph. 
+ 
+A graph contains no odd cycle if and only if it is 
+bipartite. 
+ 
+In a bipartite graph: 
+ The vertex set can be divided into two disjoint 
+sets 
+ No two vertices within the same set are adjacent 
+ Therefore, it can be properly colored using only 2 
+colors 
+ 
+Since the graph is: 
+ Simple 
+ Connected 
+ Has n ≥ 2 vertices 
+ Contains no odd cycle 
+ 
+It must be a connected bipartite graph, and any 
+connected bipartite graph with at least one edge 
+requires exactly 2 colors. 
+ 
+37. 
+ANSWER:- B 
+ 
+There are n vertices and at least (n-1) edges. So, for 
+each vertex, the degree should range from 1 (since 
+the graph is connected) to (n-1) (since the graph is 
+simple). 
+ 
+But we have n such vertices- filling n things with (n-
+1) numbers.
+
+34. 
+ANSWER:- C 
+ 
+Sum of degrees in a graph = 2|E|, as each edge 
+contributes two to the sum of degrees. So, when 
+the sum of degrees is the same, the number of 
+edges must also be the same. 
+ 
+ 
+Trees with equal no of edges will have equal no of 
+vertices as :  
+ 
+No of Edges = No of vertices - 1 (in a tree.) 
+ 
+ 
+So, should be |S| = |T| 
+ 
+35. 
+ANSWER:- D 
+ 
+By Havel–Hakimi Theorem we can check the 
+graphical sequence : 
+ 
+ 
+I. 
+ 7, 6, 5, 4, 4, 3, 2, 1 
+ 
+ 
+→5, 4, 3, 3, 2, 1, 0 
+ 
+ 
+ → 3, 2, 2, 1, 0, 0  
+ 
+ 
+→ 1, 1, 0, 0, 0 
+ 
+ 
+→0, 0, 0, 0 so it is graphical. 
+ 
+II. 
+6, 6, 6, 3, 3, 2, 2  
+ 
+ 
+→ 5, 5, 5, 2, 2, 1, 2 (arrange in descending 
+order)  
+ 
+ 
+→ 5, 5, 5, 2, 2, 2, 1 
+ 
+ 
+→ 4, 4, 1, 1, 1, 1  
+ 
+ 
+→ 3, 0, 0, 0, 1  
+ 
+ 
+we cannot continue to get all 0's, so it is not 
+graphical. 
+ 
+III. 
+7, 6, 6, 4, 4, 3, 2, 2 
+ 
+ 
+→ 5, 5, 3, 3, 2, 1, 1  
+ 
+ 
+→ 4, 2, 2, 1, 1, 0  
+ 
+ 
+→ 1, 1, 0, 0, 0  
+ 
+ 
+→ 0, 0, 0, 0  
+ 
+ 
+so it is graphical. 
+ 
+IV. 
+8, 7, 7, 6, 4, 2, 1, 1, here degree of a vertex 
+is 8 and total number of vertices are 8, 
+which is impossible, hence it is not 
+graphical. 
+ 
+Hence, only option (I) and (III) are graphic 
+sequence and answer is option-(D)
+
+⌈
+
+So, at least 2 of them must be equal (pigeonhole 
+principle) 
+ 
+38. 
+ANSWER:- C 
+ 
+A) Incorrect. Consider the following disconnected 
+planar graph.
+
+B) Incorrect. A graph is Eulerian if all its vertices 
+have even degree, but a planar graph can have 
+vertices with odd degree.
+
+C) Correct. Any planar graph can be vertex-colored 
+with at most 4 colors (by the 4-color theorem) such 
+that no two adjacent vertices have the same color.
+
+𝑛
+𝑛−1⌉= ⌈1. ~⌉= 2
+
+--- PAGE 641 ---
+Consider a planar graph with nnn vertices having 
+chromatic number 4. Then we have at most 4 sets 
+of vertices, one for each color, each having size 
+n/4 (assuming they are evenly distributed). If we 
+remove one set, the remaining vertices still include 
+at least one endpoint of every edge. Hence, we 
+obtain a vertex cover of size 
+ n−(n/4)=3n/4. 
+ 
+D)  Incorrect. Consider the K4 graph. It has an 
+independent set of size 1, which is less than 4/3.
+
+For odd length cycles we need minimum 3 colors for 
+vertex coloring and for even length cycles we need 
+just 2.  
+ 
+So, the correct answer is b. 
+ 
+ 
+41. 
+ANSWER:- B 
+ 
+Non planar graph with smallest number of edges is 
+K3,3; it has 9 edges and 6 vertices 
+ 
+K5 is also non planar but it has 10 edges and 5 
+vertices. 
+ 
+42. 
+ANSWER:- C 
+ 
+A connected graph  G has an Eulerian circuit if and 
+only if every vertex in the graph has an even degree.  
+ 
+Option A:In a k-regular graph: 
+ Every vertex has degree k. 
+ If k is even → all vertices have even degree. 
+ 
+If the graph is connected, it is Eulerian. 
+ 
+However, the option does not guarantee 
+connectivity. 
+ A disconnected k-regular graph (with multiple 
+components) would not have a single Eulerian 
+circuit. 
+ 
+So this is not always true. 
+ 
+Option B: 
+ 
+For a complete graph Kn: 
+ 
+Each vertex has degree n−1. 
+ 
+Here: 
+ 
+n=90⇒degree=89 
+ 
+Since 89 is odd, all vertices have an odd degree. 
+ 
+So no Eulerian circuit. 
+ 
+Option C: 
+ 
+Cycle C25: 
+ Each vertex has degree 2.
+
+39. 
+ANSWER:- D 
+ 
+In any simple undirected graph, total degree of all 
+vertices is even (since each edge contributes 
+2 degrees). So number of vertices having odd 
+degrees must be even, otherwise their sum would 
+have been odd, making total degree also odd. 
+ 
+Now Single vertex v is connected to all these even 
+number of vertices (which have odd degrees). So 
+degree of v is also even. Moreover, now degree of 
+all vertices which are connected to v is increased 
+by 1, hence vertices which had odd degree earlier 
+now have even degree. 
+ 
+So now, all vertices in graph have even degree, 
+which is necessary and sufficient condition for 
+euler graph. So (D) is correct.  
+ 
+40. 
+ANSWER:- B
+
+In complement: 
+ 
+Total possible degree = 24 
+ 
+So complement degree: 
+ 
+24−2=22 
+ 
+Every vertex has degree 22 (even). 
+ 
+Also, the complement of C25 (for n≥5) is 
+ 
+connected. 
+ 
+Thus: 
+ Connected 
+ All degrees even 
+ 
+Eulerian circuit exists. 
+ 
+Option D: 
+ 
+Incorrect since (c) works. 
+ 
+So, the correct answer is C
+
+The chromatic number of a graph is the smallest 
+number of colors needed to color the vertices so 
+that no two adjacent vertices share the same color. 
+ 
+Hence minimum number of colors needed to color 
+given graph is equal to 3
+
+--- PAGE 642 ---
+and the same set of nodes would be the independent 
+set in the original graph. 
+ 
+Size of minimum vertex cover = 8 
+Size of maximum independent set = 20-8 =12 
+Therefore, the correct answer would be (A). 
+ 
+47. 
+ANSWER:- A
+
+43. 
+ANSWER:- C 
+ 
+Bipartite graph:- 
+ 
+A bipartite graph is a graph G(V,E) where vertices 
+can be decomposed into two disjoint sets such that 
+no two vertices within the same set are adjacent. 
+ 
+Diameter of a graph:- 
+ 
+The longest shortest path in between any two 
+vertices of a graph The given graph is a bipartite 
+graph => chromatic number is equals to 2 The 
+diameter of graph is equals to n because at most 
+we need to traverse n-1 edges. The ratio = 2/n. 
+ 
+So, the correct answer is c. 
+ 
+44. 
+ANSWER:- D 
+ 
+Hamiltonian cycle : This is a cycle. A cycle will 
+not only connect all vertices, it will have 1 extra 
+edge than necessary. So I can just remove that 
+edge & get better cost "subset of edges" which 
+connect all vertices. So, this is FALSE. 
+grid : A grid graph has cycles and so this is 
+FALSE for same reason as option A. 
+Hypercube : A hypercube graph also has cycles. 
+So, this also is FALSE. 
+Tree : This is answer. We need to have Minimum 
+spanning tree to be exact. 
+"If all the edge weights of an undirected graph are 
+positive, then any subset of edges that connects all 
+the vertices and has minimum total weight is a 
+Minimum Spanning Tree". 
+So, the correct answer is tree
+
+We can form a planar graph for all except G1. Hence 
+G1 is not a planar graph.
+
+45. 
+ANSWER:- B 
+ 
+The number of faces in the planar embedding of 
+the graph is 
+ 
+f=e-n+(k+1) 
+ 
+f=number of faces, 
+ 
+e=number of edges, 
+ 
+n=number of vertices, 
+ 
+k=number of connected components, 
+ 
+for connected graph k=1, so 
+ 
+f=e-n+(1+1) 
+ 
+f=e-n+2 
+ 
+f=19-13+2 
+f=8 
+ 
+46. 
+ANSWER:- A 
+Vertex cover: A set  of vertices such that each 
+edge of the graph is incident to at least one vertex 
+of the set. 
+Therefore, removing all the vertices of the vertex 
+cover from the graph results in an isolated graph

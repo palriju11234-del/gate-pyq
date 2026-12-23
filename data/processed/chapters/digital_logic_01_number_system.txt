@@ -1,0 +1,1381 @@
+SUBJECT: DIGITAL LOGIC
+CHAPTER: 1 NUMBER SYSTEM
+PAGE_RANGE: 153-163
+
+--- PAGE 153 ---
+NUMBER SYSTEM 
+1
+
+Q1. Consider the real valued variables X, Y and Z
+
+Which of the following operations will result in 
+arithmetic overflow? 
+ 
+ 
+(a) 
+N1 + N2      
+ 
+ 
+(b) 
+N2 + N3 
+(c) 
+N3 - N4       
+ 
+ 
+(d) 
+N1 + N4 
+ 
+ 
+ 
+ 
+Q4.  The 32-bit IEEE 754 single precision
+
+GATE CSE – 2026 SET-1 MCQ (1-MARKS)
+
+represented using the IEEE -754 single precision 
+floating-point format. The binary representations 
+of X and Y in hexadecimal notation are as 
+follows: 
+ 
+X: 35C00000 
+Y: 34A00000 
+ 
+Let Z = X + Y. 
+ 
+Which one of the following is the binary 
+representation of Z, in hexadecimal notation? 
+ 
+ 
+(a) 
+35C80000 
+(b) 
+35CD0000 
+(c) 
+35E80000 
+(d) 
+35EC0000 
+ 
+ 
+ 
+ 
+Q2. Consider the 8-bit signed integers X, Y and Z
+
+representation of a number is 0XC2710000.   
+The number in decimal representation is 
+________ (rounded off to two decimal places). 
+ 
+ 
+ 
+ 
+Q5.  The number  6 can be represented as 1010 in 4-
+
+bit 2's complement representation.  
+Which of the following is/are CORRECT 2's 
+complement representation(s) of −6? 
+  
+(a) 
+1000 1010 in 8-bits   
+(b) 
+1111 1010 in 8-bits   
+(c) 
+1000 0000 0000 1010 in 16-bits   
+(d) 
+1111 1111 1111 1010 in 16-bits   
+ 
+ 
+ 
+ 
+Q6. The following two signed 2's complement numbers
+
+GATE CSE – 2026 SET-1 MSQ (1-MARKS)
+
+represented using the sign-magnitude form. The 
+binary representations of X and Y are as follows:  
+ 
+X: 10110100 
+Y: 01001100 
+ 
+Which of the following operations to compute Z 
+result(s) in an arithmetic overflow? 
+ 
+ 
+(a) 
+Z = X + Y 
+(b) 
+Z = X - Y 
+(c) 
+Z = -X + Y 
+(d) 
+Z = -X - Y 
+ 
+ 
+ 
+ 
+ 
+Q3.  In a system, numbers are represented using 4-
+
+(multiplicand M and multiplier Q) are being 
+multiplied using Booth's algorithm:  
+ 
+ 
+M: 1100110111101101   
+ 
+Q: 1010010010101010 
+ 
+ 
+The total number of addition and subtraction 
+operations to be performed is __________.
+
+GATE CSE – 2026 SET-2 MSQ (1-MARKS)
+
+bit two's complement form. Consider four 
+numbers  
+N1 = 1011, N2 = 1101, N3 = 1010 and N4 = 
+1001 in the system.
+
+GATE CSE – 2026 SET-2 NAT (1-MARKS)
+
+GATE CSE – 2025 SET-1 MSQ (1-MARKS)
+
+GATE CSE – 2025 SET-2 NAT (1-MARKS)
+
+--- PAGE 154 ---
+GATE CSE – 2024 SET-2 MSQ (2-MARKS)
+
+Q7. Which of the following is/are EQUAL to 224 in
+
+Q11. Let R1 and R2 be two 4-bit registers that store
+
+radix-5 (i.e., base-5) notation? 
+ 
+ 
+ 
+(a) 
+64 in radix-10   
+ 
+(b) 
+100 in radix-8   
+ 
+(c) 
+50 in radix-16   
+ 
+(d) 
+121 in radix-7 
+ 
+ 
+ 
+ 
+Q8. Consider a system that uses 5 bits for representing
+
+numbers in 2’s complement form. For the operation 
+R1 + R2, which one of the  
+ 
+following values of R1 and R2 gives an arithmetic 
+overflow? 
+ 
+ 
+(a) 
+R1 = 1011 and R2 = 1110   
+ 
+(b) 
+R1 = 1100 and R2 = 1010   
+ 
+(c) 
+R1 = 0011 and R2 = 0100   
+ 
+(d) 
+R1 = 1001 and R2 = 1111 
+ 
+ 
+ 
+ 
+Q12. If the numerical value of a 2-byte unsigned integer on
+
+GATE CSE – 2024 SET-1 MCQ (1-MARKS)
+
+signed integers in 2's complement format. In this 
+system, two integers A and B are represented as A 
+= 01010 and B = 11010. Which one of the 
+following operations will result in either an 
+arithmetic overflow or an arithmetic underflow? 
+ 
+ 
+(a) 
+A + B   
+ 
+(b) 
+A − B   
+ 
+(c) 
+B − A   
+ 
+(d) 
+2 * B 
+ 
+ 
+ 
+ 
+Q9. A particular number is written as 132 in radix-4
+
+a little-endian computer is 255 more than that on a 
+big-endian computer, which of the following choices 
+represent(s) the unsigned integer on a little-endian 
+computer? 
+ 
+ 
+ 
+(a) 
+0x6665   
+ 
+(b) 
+0x0001   
+ 
+(c) 
+0x4243   
+ 
+(d) 
+0x0100 
+ 
+ 
+ 
+ 
+ 
+Q13. If x and y are two decimal digits and  
+ 
+(0.1101)2=(0.8xy5)10, the decimal value of x+y is? 
+ 
+ 
+ 
+ 
+Q14. Let the representation of a number in base 3 be 210.
+
+GATE CSE – 2023 NAT (1-MARKS)
+
+representation. The same number in radix-5 
+representation is __________. 
+ 
+ 
+ 
+ 
+ 
+Q10.  Consider three floating point numbers A, B and C
+
+GATE CSE – 2022 MCQ (2-MARKS)
+
+stored in registers RA, RB and RC, respectively as 
+per IEEE-754 single precision floating point 
+format. The 32-bit content stored in these registers 
+(in hexadecimal form) are as follows. 
+  
+RA = 0xC1400000     RB = 0x42100000      
+ 
+RC = 0x41400000 
+  
+Which one of the following is FALSE? 
+  
+(a) 
+A + C = 0   
+(b) 
+C = A + B   
+(c) 
+B = 3C   
+(d) 
+(B − C) > 0
+
+What is the hexadecimal representation of the 
+number? 
+ 
+ 
+(a) 
+15   
+ 
+(b) 
+21   
+ 
+(c) 
+528 
+ 
+(d) 
+D2   
+ 
+ 
+ 
+ 
+Q15. Consider Z = X − Y where X, Y and Z are all in sign-
+
+GATE CSE – 2022 MCQ (1-MARKS)
+
+GATE CSE – 2021 SET-2 MSQ (2-MARKS)
+
+GATE CSE – 2021 SET-2 NAT (1-MARKS)
+
+GATE CSE – 2021 SET-1 MCQ (1-MARKS)
+
+GATE CSE – 2019 MCQ (1-MARKS)
+
+magnitude form. X and Y are each represented in n 
+bits. To avoid overflow, the representation of Z would 
+require a minimum of:
+
+--- PAGE 155 ---
+(a) 
+n bits   
+ 
+ 
+(b) 
+n − 1 bits   
+ 
+(c) 
+n + 1 bits   
+ 
+ 
+(d) 
+n + 2 bits 
+ 
+ 
+ 
+ 
+Q16. In 16-bit 2’s complement representation, the
+
+Q19. The representation of the value of a 16-bit unsigned
+
+integer X in the hexadecimal number system is 
+BCA9. The representation of the value of X in octal 
+number system is  
+ 
+ 
+ 
+(a) 
+571244  
+ 
+ 
+ 
+(b) 
+736251   
+ 
+(c) 
+571247  
+ 
+ 
+ 
+(d) 
+136251 
+ 
+ 
+ 
+ 
+Q20. Let X be the number of distinct 16-bit integers in 2’s
+
+GATE CSE – 2019 MCQ (1-MARKS)
+
+decimal number  28 is:  
+ 
+ 
+(a) 
+1111 1111 0001 1100   
+ 
+(b) 
+0000 0000 1110 0100   
+ 
+(c) 
+1111 1111 1110 0100   
+ 
+(d) 
+1000 0000 1110 0100 
+ 
+ 
+ 
+ 
+Q17. Two numbers are chosen independently and
+
+GATE CSE – 2019 NAT (1-MARKS)
+
+complement representation. Let Y be the number of 
+distinct 
+16-bit 
+integers 
+in 
+sign 
+magnitude 
+representation. Then X − Y is _____ 
+ 
+ 
+ 
+ 
+ 
+Q21. The 16-bit 2’s complement representation of an
+
+uniformly at random from the set {1, 2, ..., 13}. The 
+probability (rounded off to 3 decimal places) that 
+their 4-bit (unsigned) binary representations have 
+the same most significant bit is ______. 
+ 
+ 
+ 
+ 
+Q18. Consider the unsigned 8-bit fixed point binary
+
+GATE CSE – 2018 MCQ (2-MARKS)
+
+integer is 1111 1111 1111 0101; its decimal 
+representation is __________. 
+ 
+ 
+ 
+ 
+ 
+Q22.  Consider the equation (43)x = (y3)8
+
+Number System below: 
+ 
+b7b6b5b4b3b2b1b0  
+ 
+where the position of the binary point is between 
+b3 and b2. Assume b7 is the most significant bit 
+(MSB). Some of the decimal numbers listed below 
+cannot be represented exactly in the above 
+representation: 
+ 
+ (i) 31.500 (ii) 0.875 (iii) 12.100 (iv) 3.001 
+  
+Which one of the following statements is true? 
+  
+(a) 
+None of (i), (ii), (iii), (iv) can be exactly  
+ 
+ 
+represented.   
+(b) 
+Only (ii) cannot be exactly represented.   
+(c) 
+Only (iii) and (iv) cannot be exactly  
+ 
+ 
+represented.   
+(d) 
+Only (i) and (ii) cannot be exactly  
+ 
+ 
+represented.
+
+where 𝑥 and 𝑦 are unknown. The number of possible 
+solutions is ________
+
+Q23. Consider the equation (123)5 = (𝑥8)𝑦 with x and y
+
+as unknown. The number of possible solutions is 
+______. 
+ 
+ 
+ 
+ 
+Q24. The base (or radix) of the number system such that
+
+the following equation holds
+
+312
+20 = 13.1 is ____________
+
+GATE CSE – 2017 SET-2 MCQ (1-MARKS)
+
+GATE CSE – 2016 SET-2 NAT (1-MARKS)
+
+GATE CSE – 2016 SET-1 NAT (1-MARKS)
+
+GATE CSE – 2015 SET-3 NAT (1-MARKS)
+
+GATE CSE – 2014 SET-2 NAT (1-MARKS)
+
+GATE CSE – 2014 SET-1 NAT (1-MARKS)
+
+--- PAGE 156 ---
+Q25. The smallest integer that can be represented by an
+
+Q29. Let r denote the number system radix. The only
+
+GATE CSE – 2013 MCQ (1-MARKS)
+
+value(s) of r that satisfy the equation  
+ 
+√121𝑟 = 11r is/are 
+ 
+ 
+(a) 
+decimal 10   
+(b) 
+decimal 11   
+(c) 
+decimal 10 and 11   
+(d) 
+any value > 2 
+ 
+ 
+ 
+ 
+Q30. Consider numbers represented in 4-bit Gray code. Let
+
+8-bit number in 2’s complement form is   
+ 
+ 
+ 
+(a) 
+−256   
+ 
+ 
+ 
+(b) 
+−128   
+ 
+(c) 
+−127   
+ 
+ 
+ 
+(d) 
+0
+
+GATE CSE – 2010 MCQ (1-MARKS)
+
+Q26. P is a 16-bit signed integer. The 2’s complement
+
+h₃ h₂ h₁ h₀ be the Gray code representation of a 
+number n and let g₃ g₂ g₁ g₀ be the Gray code of (n + 
+1) (modulo 16) value of the number. Which one of the 
+following functions is correct?  
+ 
+ 
+(a) 
+g₀(h₃ h₂ h₁ h₀) = Σ (1, 2, 3, 6, 10, 13, 14, 15) 
+ 
+(b) 
+g₁(h₃ h₂ h₁ h₀) = Σ (4, 9, 10, 11, 12, 13, 14, 15) 
+ 
+(c) 
+g₂(h₃ h₂ h₁ h₀) = Σ (2, 4, 5, 6, 7, 12, 13, 15) 
+ 
+(d) 
+g₃(h₃ h₂ h₁ h₀) = Σ (0, 1, 6, 7, 10, 11, 12, 13) 
+ 
+ 
+ 
+ 
+Q31. We consider the addition of two 2’s complement
+
+representation of P is (F87B)₁₆. The 2’s 
+complement representation of 8 × P is   
+ 
+ 
+ 
+(a) 
+(C3D8)₁₆   
+ 
+(b) 
+(187B)₁₆   
+ 
+(c) 
+(F878)₁₆   
+ 
+(d) 
+(987B)₁₆ 
+ 
+ 
+ 
+ 
+Q27. (1217)₈ is equivalent to   
+ 
+ 
+(a) 
+(1217)₁₆   
+ 
+(b) 
+(028F)₁₆   
+ 
+(c) 
+(2297)₁₀   
+ 
+(d) 
+(0B17)₁₆ 
+ 
+ 
+ 
+ 
+Q28. The two numbers given below are multiplied
+
+GATE CSE – 2009 MCQ (1-MARKS)
+
+numbers bₙ₋₁ bₙ₋₂ … b₀ and aₙ₋₁ aₙ₋₂ … a₀. A binary 
+adder for adding unsigned binary numbers is used to 
+add the two numbers. The sum is denoted by cₙ-1 cₙ₋₂ 
+… c₀ and the carry-out by cout. Which one of the 
+following options correctly identifies the overflow 
+condition?
+
+GATE CSE – 2008 MCQ (1-MARKS)
+
+(a) 
+cout ( an−1 ⊕bn−1̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅) 
+(b) 
+an-1 bn-1cn−1̅̅̅̅̅̅  + an−1̅̅̅̅̅̅ bn−1̅̅̅̅̅̅ cₙ₋₁ 
+(c) 
+cout ⊕ cₙ₋₁ 
+(d) 
+an-1 ⊕ bn₋₁ ⊕ cₙ₋₁  
+ 
+ 
+ 
+ 
+Q32. When multiplicand Y is multiplied by multiplier X =
+
+using the Booth's algorithm. 
+ 
+ 
+Multiplicand: 0101 1010 1110 1110 
+ 
+Multiplier: 0111 0111 1011 1101 
+ 
+ 
+How many additions/Subtractions are required for 
+the multiplication of the above two numbers?  
+ 
+ 
+(a) 
+6      
+ 
+(b) 
+8       
+ 
+(c) 
+10       
+ 
+(d) 
+12
+
+GATE CSE – 2008 MCQ (1-MARKS)
+
+GATE CSE – 2006 MCQ (1-MARKS)
+
+GATE CSE – 2006 MCQ (1-MARKS)
+
+GATE CSE – 2006 MCQ (1-MARKS)
+
+xₙ₋₁ xₙ₋₂ … x₀ using bit-pair recoding in Booth's 
+algorithm, partial products are generated according to 
+the following table.
+
+--- PAGE 157 ---
+ANSWER KEY
+
+1.(C) 
+2. (B, C) 
+3. (B, D) 
+4.(-60.25) 
+𝟓. (𝐁, 𝐃) 
+6. (13) 
+7.(A, B, D) 
+8. (B) 
+9. (110) 
+10.(B) 
+11. (B) 
+12. (A, D) 
+13.(3) 
+14. (A) 
+15. (C) 
+16.(C) 
+17. (0.503) 
+18. (C) 
+19.(D) 
+20. (1) 
+21. (-11) 
+22.(5) 
+23. (3) 
+24. (5) 
+25.(B) 
+26. (A) 
+27. (B) 
+28. (B) 
+29. (D) 
+30. (C) 
+31. (B) 
+32. (C) 
+33. (A) 
+34.(A) 
+35. (A)
+
+The partial products for rows 5 and 8 are? 
+ 
+ 
+(a) 
+2Y and Y 
+ 
+(b) 
+−2Y and 2Y 
+ 
+(c) 
+−2Y and 0 
+ 
+(d) 
+0 and Y 
+ 
+ 
+ 
+ 
+Q33. Using Booth's Algorithm for multiplication, the
+
+GATE CSE – 2005 MCQ (1-MARKS)
+
+HINTS & SOLUTION 
+ 
+1. 
+Answer: (C) 
+Solution: 
+X = 35C00000 
+ Binary: 0 01101011 10000000000000000000000 
+Exponent = 107 - 127 = -20 
+ X = 1.100000... × 2(-20) 
+Y = 34A00000 
+ Binary: 0 01101001 01000000000000000000000 
+Exponent = 105 - 127 = -22 
+ Y = 1.010000... × 2(-22) 
+Align Y to exponent -20: 
+ Y = 0.010100... × 2(-20) 
+Add mantissas: 
+ 1.100000 
+ +0.010100 
+ =1.110100 
+Z = 1.110100 × 2(-20) 
+New exponent = -20 + 127 = 107 
+ Binary exponent = 01101011 
+Final binary: 
+ 0 01101011 11010000000000000000000 
+Hex = 35E80000 
+Answer: (c) 35E80000
+
+multiplier −57 will be recoded as  
+ 
+ 
+(a) 
+0 -1 0 0 1 0 0 -1 
+ 
+(b) 
+1 1 0 0 0 1 1 1 
+ 
+(c) 
+0 -1 0 0 1 0 0 0 
+ 
+(d) 
+0 1 0 0 -1 0 0 1 
+ 
+ 
+ 
+ 
+ 
+Q34. The range of integers that can be represented by an
+
+GATE CSE – 2005 MCQ (1-MARKS)
+
+n-bit 2’s complement number system is: 
+ 
+ 
+(a) 
+-2n-1 to (2n-1-1) 
+ 
+(b) 
+-(2n-1 - 1) to (2n-1 - 1) 
+ 
+(c) 
+-2n-1 to 2n-1 
+ 
+(d) 
+-(2n-1+1) to (2n-1-1) 
+ 
+ 
+ 
+ 
+ 
+Q35. The hexadecimal representation of (657)8 is: 
+ 
+ 
+ 
+(a) 
+1AF 
+ 
+(b) 
+D78 
+ 
+(c) 
+D71 
+ 
+(d) 
+32F
+
+GATE CSE – 2005 MCQ (1-MARKS)
+
+--- PAGE 158 ---
+(d) 1111 1111 1111 1010 in 16-bits: Correct. (Result 
+of sign extension). 
+ 
+6. 
+Answer: 13 
+Solution: 
+In Booth’s algorithm, addition/subtraction is 
+performed whenever the pair (Q₀, Q₋₁) changes: 
+01 → Add M   
+10 → Subtract M   
+00 or 11 → No operation 
+ 
+Initialize Q₋₁ = 0. 
+ 
+Write Q with Q₋₁: 
+Q = 1 0 1 0 0 1 0 0 1 0 1 0 1 0 1 0   
+Q₋₁ = 0 
+Now count transitions by checking adjacent pairs 
+(Q₀, Q₋₁) during shifts. 
+ 
+Number of 01 and 10 transitions equals number of 
+arithmetic operations. 
+Counting transitions in Q: 
+ 
+1→0   
+0→1   
+1→0   
+0→0   
+0→1   
+1→0   
+0→0   
+0→1   
+1→0   
+0→1   
+1→0   
+0→1   
+1→0   
+0→1   
+1→0 
+0→0   
+ 
+Total transitions (01 or 10) = 13 
+ 
+7. 
+Answer: (A,B,D) 
+Solution:  
+To check the equivalent between numbers simply 
+convert it into decimal format. 
+(224)₅ = 4 * 5⁰ + 2 * 5¹ + 2 * 5² = (64)₁₀   
+(100)₈ = 0 * 8⁰ + 0 * 8¹ + 1 * 8² = (64)₁₀   
+(50)₁₆ = 0 * 16⁰ + 5 * 16¹ = (80)₁₀   
+(121)₇ = 1 * 7⁰ + 2 * 7¹ + 1 * 7² = (64)₁₀   
+Option A, B, D is correct.
+
+2. 
+Answer:(B , C) 
+Solution: 
+8-bit sign-magnitude range is: 
+ -(27 - 1) to +(27 - 1) 
+ -127 to +127 
+X : 10110100 = -52 
+ Y : 01001100 = +76 
+Z = X + Y = -52 + 76 = +24 → No overflow 
+Z = X - Y = -52 - 76 = -128 → Overflow 
+Z = -X + Y = 52 + 76 = +128 → Overflow 
+Z = -X - Y = 52 - 76 = -24 → No overflow 
+ 
+3.  
+Answer: (B), (D) 
+Solution: 
+2's complement data given: 
+  
+N1 : 1011 → (-5)₁₀   
+N2 : 1101 → (-3)₁₀   
+N3 : 1010 → (-6)₁₀   
+N4 : 1001 → (-7)₁₀   
+  
+4-bit 2's complement range: {-8 to +7} 
+  
+N1 + N2 → (-5) + (-3) = -8   
+N2 + N3 → (-3) + (-6) = -9 (overflow)   
+N3 - N4 → (-6) - (-7) = +1   
+N1 + N4 → (-5) + (-7) = -12 (overflow) 
+ 
+4. Answer:(-60.25) 
+Solution: 
+ 
+(C2710000)H 
+  
+Binary representation: 
+1 | 10000100 | 1110001000...... 
+ S         BE             
+M 
+  
+Value: 
+(-1)1 (1.1110001000....) × 2(132 − 127) 
+  
+= -(1.1110001000....) × 25   
+  
+= -111100.01000....   
+  
+= -60.25 
+ 
+5. 
+Answer: (B), (D) 
+Solution: 
+(a) 1000 1010 in 8-bits: Incorrect. This is sign-
+magnitude representation, not 2's complement. 
+(b) 1111 1010 in 8-bits: Correct. (Result of sign 
+extension). 
+(c) 1000 0000 0000 1010 in 16-bits: Incorrect. 
+This is also sign-magnitude.
+
+--- PAGE 159 ---
+8. 
+Answer: (B) 
+Solution: 
+It is asked for 5 bits signed value   
+A is having 01010 = 10 in decimal   
+B is having 11010 = −6 in decimal   
+Now A + B is 4 which is 00100, hence no 
+overflow   
+Now A − B is 16 which is 010000, see that we 
+used 6 bits hence it is overflow   
+Now B − A is −16 which is 10000, hence no 
+overflow   
+Now 2 * B is −12 which is 10100, hence no 
+overflow   
+hence our correct option will be option B 
+ 
+9. 
+Answer: (110) 
+Solution: 
+(132)₄ 
+= (1 * 4² + 3 * 4¹ + 2 * 4⁰)₁₀ 
+= (30)₁₀ 
+= (25 + 5 + 0)₁₀ [powers of 5] 
+= (1 * 5² + 1 * 5¹ + 0 * 5⁰)₁₀ 
+= (110)₅ 
+ 
+10. 
+Answer: (B) 
+ 
+Solution:  
+A = −12, B = 36, C = 12 
+(a) A + C = −12 + 12 = 0 → True 
+(b) C = A + B ⇒ 12 ≠ 24 → False 
+(c) B = 3C ⇒ 36 = 36 → True 
+(d) B − C = 24 > 0 → True 
+ 
+11. 
+Answer: (B) 
+Solution: 
+4-bit 2’s complement range = −8 to +7 
+A) 1011 = −5, 1110 = −2   
+   Sum = −5 + (−2) = −7 → within range → NO 
+overflow 
+B) 1100 = −4, 1010 = −6   
+   Sum = −4 + (−6) = −10 → out of range (< −8) 
+→ OVERFLOW 
+C) 0011 = +3, 0100 = +4   
+   Sum = 3 + 4 = 7 → within range → NO 
+overflow 
+D) 1001 = −7, 1111 = −1   
+   Sum = −7 + (−1) = −8 → within range → NO 
+overflow 
+Overflow occurs when: 
+Same sign numbers → result sign changes or goes 
+out of range
+
+12. 
+Answer: (A,D) 
+Solution: 
+It is saying that 0x6665 is the representation of an 
+integer on a little-endian computer, so, it means that 
+the original number must have been 0x6566. 
+So, for the original number 0x6566: 
+• On little endian (LE): 0x6665   
+• On Big endian (BE): 0x6566   
+Clearly, LE = 255 + BE   
+Similarly, for 0x0100. 
+Take 0x0100: 
+It is saying that 0x0100 is the representation of an 
+integer on a little-endian computer, so, it means that 
+the original number must have been 0x0001. 
+So, for the number 0x0001: 
+• On little endian (LE): 0x0100   
+• On Big endian (BE): 0x0001   
+Clearly, LE = 255 + BE   
+Similarly for 0x4243 and 0x0001, they do not satisfy 
+"LE = 255 + BE". So, answer is option A, D. 
+ 
+13. 
+Answer: 3 
+Solution: (0.1101)₂ = 1/2 + 1/4 + 0 + 1/16 = 0.8125 
+(0.8xy5)₁₀ = 0.8 + x/100 + y/1000 + 5/10000 
+= 0.8 + x/100 + y/1000 + 0.0005 
+0.8125 = 0.8 + x/100 + y/1000 + 0.0005 
+0.8125 − 0.8005 = x/100 + y/1000 
+0.012 = x/100 + y/1000 
+Multiplying by 1000: 
+12 = 10x + y 
+Possible digits: 
+x = 1, y = 2 
+x + y = 3 
+ 
+14. 
+Answer: (A) 
+Solution: 
+Firstly convert base 3 into a decimal number system 
+(Base 10): 
+(210)₃ = (x)₁₀ ⇒ 0 * 3⁰ + 1 * 3¹ + 2 * 3² = (21)₁₀ 
+Now convert (21)₁₀ into a hexadecimal system 
+dividing by 16 that is: 
+(21)₁₀ = (15)₁₆ 
+ 
+15. 
+Answer: (C) 
+Solution: 
+Let X and Y represents 31 and −31 respectively in 
+binary sign magnitude form. X and Y will take 6 bits 
+as range of sign magnitude form is −(2ⁿ⁻¹ − 1) to 2ⁿ⁻¹ 
+− 1, where n is the number of bits. 
+Now in question Z = X − Y, 
+Z = 31 − (−31) = 62 
+To represent 62 in sign magnitude form we need 7 
+(6 + 1) bits.
+
+--- PAGE 160 ---
+Hence, n + 1 bits needed. 
+ 
+16. 
+Answer: (C) 
+Solution: 
+(+28)₁₀ = (0000 0000 0001 1100)₂ 
+−28 is nothing but 2's complement of +28. 
+So, 2's complement of (0000 0000 0001 1100)₂ is 
+(1111 1111 1110 0100)₂ 
+(−28)₁₀ = (1111 1111 1110 0100)₂. 
+ 
+17. 
+Answer: (0.503 ) 
+Solution: 
+Numbers are from 1 to 13 → total = 13 numbers 
+4-bit representation: 
+MSB = 0 → numbers 1 to 7 → count = 7   
+MSB = 1 → numbers 8 to 13 → count = 6   
+Total possible pairs = 13 × 13 = 169 
+Favorable cases: 
+Both have MSB = 0 → 7 × 7 = 49   
+Both have MSB = 1 → 6 × 6 = 36   
+Total favorable = 49 + 36 = 85   
+Probability = 85 / 169 ≈ 0.503 
+Final Answer = 0.503 
+ 
+18. 
+Answer: (C) 
+Solution: 
+Format: b7b6b5b4b3b2b1b0 
+  
+4 bits integer, 4 bits fractional   
+ Fraction resolution = 1/16 = 0.0625 
+Check each number: 
+(i) 31.500   
+31 + 0.5 → 0.5 = 8/16 → exact → Representable   
+(ii) 0.875   
+0.875 = 14/16 → exact → Representable   
+(iii) 12.100   
+0.1 not multiple of 1/16 → Not exact   
+(iv) 3.001   
+0.001 not multiple of 1/16 → Not exact   
+Therefore: only (iii) and (iv) cannot be exactly 
+represented   
+ 
+19. 
+Answer: (D) 
+Solution: 
+Given: (BCA9)₁₆ = 1011 1100 1010 1001 
+For octal number system: grouping of three bits 
+from right to left
+
+20. 
+Answer: (1) 
+Solution: 
+2's Complement Representation 
+The range of n-bit 2's Complement Numbers is −(2ⁿ⁻¹) 
+to +(2ⁿ⁻¹ − 1) 
+For example, if n = 2, then −2, −1, 0, 1 belong to the 
+range (which are distinct) 
+In general 2ⁿ distinct integers are possible with n-bit 
+2's Complement Number → X 
+Sign Magnitude Representation 
+The range of n-bit Sign Magnitude numbers is −(2ⁿ⁻¹ 
+− 1) to +(2ⁿ⁻¹ − 1) 
+For example, if n = 2, then −1, −0, +0, +1 belong to 
+the range in which −0 = +0 and both represent zero. 
+In general 2ⁿ − 1 distinct integers are possible with n-
+bit Sign magnitude representation → Y 
+X − Y = 2ⁿ − (2ⁿ − 1) = 1. 
+ 
+21. 
+Answer: (-11) 
+Solution: 
+1111 1111 1111 0101 
+2's complement of 1111 1111 1111 0101 = 0000 
+0000 0000 1011 = +11 
+2's complement of −11 = +11, in 2's complement 
+representation 
+2's complement of +11 = −11, in 2's complement 
+representation 
+So −11 it should be. 
+22. 
+Answer: (5) 
+Solution: 4x + 3 = 8y + 3   
+⇒ 4x = 8y   
+⇒ x = 2y   
+Constraints: 
+Base x > 4  (since digit 4 is present)   
+Digit y ∈ {0,1,2,3,4,5,6,7}   
+Check valid y: 
+y = 0 → x = 0 (invalid base)   
+y = 1 → x = 2 (invalid, digit 4 not allowed)   
+y = 2 → x = 4 (invalid, base must be > 4)   
+y = 3 → x = 6 (valid)   
+y = 4 → x = 8 (valid)   
+y = 5 → x = 10 (valid)   
+y = 6 → x = 12 (valid)   
+y = 7 → x = 14 (valid)   
+Total valid solutions = 5   
+ 
+23. 
+Answer: ( 3 ) 
+Solution:(123)₅ = 1·5² + 2·5 + 3 = 25 + 10 + 3 = 38 
+(x8)ᵧ = x·y + 8 
+x·y + 8 = 38 
+⇒ x·y = 30 
+Possible factor pairs of 30: 
+(1,30), (2,15), (3,10), (5,6), (6,5)
+
+--- PAGE 161 ---
+Valid conditions: x < y and y > 8 
+Valid pairs: 
+(1,30), (2,15), (3,10) 
+Total number of solutions = 3 
+24. 
+Answer: (5 ) 
+Solution: 
+(312 / 20) = 13.1 
+=> 312 = 13.1 * 20 
+=> 3r² + r + 2 = (r + 3 + 1/r) * (2r + 0) 
+So, r = 5 
+ 
+25. 
+Answer: (B) 
+Solution: 
+Range of 2's complement no ⇒ (−2ⁿ⁻¹) to + (2ⁿ⁻¹ − 1) 
+Here n = No of bits = 8. 
+So minimum no = −2⁷ = −128 
+ 
+26. 
+Answer: (A) 
+Solution: Multiplication can be directly carried in 
+2’s complement form. 
+F87B = 1111100001111011 can be left shifted 3 
+times to give 8P = 1100001111011000 = C3D8. 
+Alternate Method: 
+As MSB in (F87B) is 1, P is a negative number. 
+So, P = −1 × 2's complement of (F87B) 
+P = −1 × (0785) = −1 × (0000 0111 1000 0101) 
+8 * P = −1 × (0011 1100 0010 1000)   (P in binary 
+left shifted 3 times) 
+In 2's complement representation, this equals, 
+1100001111011000 = C3D8 
+ 
+27. 
+Answer: (B) 
+Solution: Given number is in base 8 thus each digit 
+can be represented in three binary bits to get overall 
+binary equivalent. 
+(1217)₈ = (001 010 001 111)₂ 
+I have written the equivalent in group of three bits 
+for easy understanding of the conversion. We can 
+rearrange them in group of four to get equivalent 
+hexadecimal number (in similar manner).
+
+And we see that decimal equivalent is not in option 
+therefore we proceed for hexadecimal conversion 
+using division method. 
+(655)₁₀ = (28F)₁₆ 
+ 
+28. 
+Answer: (B) 
+Solution: 
+Append 0 at the end of multiplier : 0111 0111 1011 
+1101 0 
+Now, paired bits from right end as 
+00 → (0) 
+01 → (+1) 
+10 → (-1) 
+11 → (0) 
+Note: pairs are overlapped. 
+Count +1 = 4 (additions required) 
+Count -1 = 4 (subtractions required) 
+So, total = 8 pairs 
+Hence, additions/subtractions required = 8 
+ 
+29. 
+Answer: (D) 
+Solution: √(121)ᵣ = 11ᵣ 
+√(1 × 𝑟0) + (2 × 𝑟1) + (1 × 𝑟2) = 𝑟+ 1   
+=√𝑟0 + 2𝑟1 + 𝑟2 = 𝑟+ 1 
+=√(1 + 𝑟)2 = 𝑟+ 1
+
+𝑟+ 1 = 𝑟+ 1 
+So any integer r satisfies this but r must be greater 
+than 2 as we have 2 in 121 and radix must be greater 
+than any of the digits. (D) is the most appropriate 
+answer. 
+ 
+30. 
+Answer: (C) 
+Solution: 
+The question simply says that if 'h' (coded as ) is the 
+4-bit gray code of n then 'g' (coded as g3g2g1g0) is 
+the gray code of (n+1) mod 16. 
+So, write the gray code as:
+
+(001010001111)2 = (0010 1000 1111)2
+
+= (28𝐹)₁₆ 
+Long Method 
+In a nutshell the long method follows the following 
+conversion 
+OCT → DEC → HEX 
+This procedure is good in a sense that the given 
+option also have a decimal equivalent and thereby 
+might save some time (no in this case, 
+unfortunately). 
+Here is the the decimal equivalent 
+(1217)₈ = (1 * 8³ + 2 * 8² + 1 * 8¹ + 7 * 8⁰)₁₀  
+= (655)₁₀
+
+--- PAGE 162 ---
+Now, we just have to write g₂ as a function of h i.e 
+g₂(h₃h₂h₁h₀) = Σ(min-terms of g₂) 
+To get min-terms, convert h to decimal wherever 
+you get '1' in g₂. 
+∴ g₂ = Σ(2, 4, 5, 6, 7, 12, 13, 15) 
+ 
+31. 
+Answer: (B) 
+Solution: 
+In a 2's complement system, overflow occurs 
+during addition if and only if two numbers 
+with the same sign are added together, but the 
+result has the opposite sign.
+
+100 → −2Y 
+101 → −Y 
+110 → −Y 
+111 → 0 
+Now match rows: 
+Row 5: 100 → −2Y 
+Row 8: 111 → 0 
+ 
+33. Answer: A 
+Solution: 
+Step 1: Write +57 in binary (8-bit) 
+ 
+57 = 00111001 
+ 
+Step 2: Find −57 (2’s complement) 
+Invert bits: 
+11000110 
+Add 1: 
+11000111 
+So multiplier Q = 11000111 
+ 
+Step 3: Append Q₋₁ = 0 
+11000111 0 
+ 
+Step 4: Booth recoding rule 
+(Q₀, Q₋₁) 
+00 → 0   
+11 → 0   
+01 → +1   
+10 → −1 
+Check pairs from LSB side: 
+ 
+1 0 → −1   
+1 1 → 0   
+1 1 → 0   
+0 1 → +1   
+0 0 → 0   
+0 0 → 0   
+1 0 → −1   
+1 1 → 0 
+Booth recoding: 
+          0 -1  0  0  1  0  0  -1 
+ 
+34. 
+Answer :(A)  
+Solution: 
+Range of n-bit 2’s complement numbers: 
+ 
+Minimum = −2ⁿ⁻¹   
+Maximum = 2ⁿ⁻¹ − 1   
+ 
+Range = −2ⁿ⁻¹ to (2ⁿ⁻¹ − 1)
+
+The problem specifies the following notation:
+
+ 𝒂𝒏−𝟏 and 𝒃𝒏−𝟏 : The sign bits (Most
+
+Significant Bits) of the two input numbers.
+
+ 𝒄𝑛−1 : The sign bit (Most Significant Bit) of
+
+the resulting sum.
+
+An overflow happens under exactly two 
+scenarios:
+
+1. Adding two negative numbers yields a 
+positive result: Both input sign bits are 1 , 
+but the output sign bit is 0 .
+
+Condition 1 = 𝑎𝑛−1 ⋅𝑏𝑛−1 ⋅𝑐𝑛−1 
+2. Adding two positive numbers yields a 
+negative result: Both input sign bits are 𝜃, but 
+the output sign bit is 1 .
+
+Condition 2 = 𝑎𝑛−1 ⋅𝑏𝑛−1 ⋅𝑐𝑛−1
+
+Combining both mutually exclusive 
+scenarios using an OR operation gives the 
+complete expression for the overflow flag:
+
+Overflow = 𝑎𝑛−1𝑏𝑛−1𝑐𝑛−1 + 𝑎𝑛−1𝑏𝑛−1𝑐𝑛−1
+
+32. 
+Answer : (C) 
+This is Modified Booth (bit-pair / radix-4) 
+recording. 
+ 
+Standard radix-4 Booth table: 
+ 
+xᵢ₊₁ xᵢ xᵢ₋₁ Operation 
+000 → 0 
+001 → +Y 
+010 → +Y 
+011 → +2Y
+
+--- PAGE 163 ---
+35. 
+Answer: (A) 
+Solution: 
+(657)₈ → convert to binary: 
+6 = 110, 5 = 101, 7 = 111  
+⇒ (657)₈ = (110101111)₂  
+ 
+Group into 4 bits: 
+0001 1010 1111  
+ 
+Convert to hexadecimal: 
+0001 = 1, 1010 = A, 1111 = F  
+ 
+⇒ (657)₈ = (1AF)₁₆

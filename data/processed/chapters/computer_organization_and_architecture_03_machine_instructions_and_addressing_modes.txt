@@ -1,0 +1,2040 @@
+SUBJECT: COMPUTER ORGANIZATION AND ARCHITECTURE
+CHAPTER: 3 MACHINE INSTRUCTIONS AND ADDRESSING MODES
+PAGE_RANGE: 474-489
+
+--- PAGE 474 ---
+3 3
+
+MACHINE INSTRUCTIONS AND ADDRESSING MODES
+
+(c) 
+P-1, Q-4, R-3, S-2 
+(d) 
+P-2, Q-3, R-1, S-4
+
+GATE CSE - 2026 MCQ SET – 1 (1-MARKS)
+
+Q1. Consider a processor P whose instruction set
+
+architecture is the load-store architecture. The 
+instruction format is such that the first operand of 
+any instruction is the destination operand. Which 
+one of the following sequences of instructions 
+corresponds to the high-level language statement 
+Z = X + Y?
+
+Q3. Consider a processor that has 16 general purpose
+
+Note: X, Y, and Z are memory operands. R0, R1, 
+and R2 are registers.
+
+(a) 
+ADD Z, X, Y 
+(b) 
+LOAD R0, X 
+ADD Z, R0, Y 
+(c) 
+ADD R0, X, Y
+
+STORE Z, R0 
+(d) 
+LOAD R0, X 
+LOAD R1, Y 
+ADD R2, R0, R1 
+STORE Z, R2
+
+GATE CSE - 2026 MCQ SET – 1 (1-MARKS)
+
+Q2. Match each addressing mode in List I with a
+
+data element or an element of a data structure 
+(in a high-level language) in List II. 
+List I 
+ P. Immediate 
+ Q. Indirect 
+ R. Base with index 
+ S. Base with offset/displacement 
+List II 
+1. Element of an array 
+2. Pointer 
+3. Element of a record 
+4. Constant
+
+Q4. 
+An application executes 6.4 × 10⁸ number of 
+instructions in 6.3 seconds. There are four types of 
+instructions, the details of which are given in the 
+table. The duration of a clock cycle in nanoseconds 
+is  
+(rounded off to one decimal place).
+
+(a) 
+P-4, Q-3, R-1, S-2 
+(b) 
+P-4, Q-2, R-1, S-3
+
+GATE CSE - 2026 MCQ SET – 1 (1-MARKS)
+
+registers and it uses 2-byte instruction format for all 
+its instructions. Variable-sized opcodes are 
+permitted. There are three different types of 
+instructions; M-type, R-type, and C-type. Each M-
+type instruction has 2 register operands and a 6-bit 
+immediate operand. Each R-type instruction has 3 
+register operands. Each C-type instruction has a 
+register operand and a 6-bit offset value. If there are 
+2 unique M-type opcodes and 7 unique R-type 
+opcodes, which one of the following options gives 
+the maximum number of unique opcodes possible 
+for C-type instructions?
+
+(a) 
+8 
+(b) 
+4 
+(c) 
+64 
+(d) 
+16
+
+GATE CSE - 2025 NAT SET - 2(2-MARKS)
+
+Instruction 
+type
+
+Clock cycles 
+required per 
+instruction 
+(CPI)
+
+Number of 
+instruction 
+executed
+
+Branch 
+2 
+2.25 × 108 
+Load 
+5 
+1.20 × 108 
+Store 
+4 
+1.65 × 108 
+Arithmetic 
+3 
+1.30 × 108
+
+--- PAGE 475 ---
+GATE CSE - 2025 MCQ SET – 2 (1-MARKS)
+
+Q5. 
+Which of the following is/are part of an Instruction 
+Set Architecture of a processor?
+
+(a) 
+The size of the cache memory 
+(b) 
+The clock frequency of the processor 
+(c) 
+The number of cache memory levels 
+(d) 
+The total number of registers
+
+In the OPCODE, 1 bit is used to distinguish between 
+I-type and R-type instructions, and the remaining 
+bits indicate the operation. The processor has 50 
+architectural registers, and all register fields in the 
+instructions are of equal size. 
+Let X be the number of bits used to encode the 
+UNUSED field, Y be the number of bits used to 
+encode the OPCODE field, and Z be the number of 
+bits used to encode the immediate value/address 
+field The value of X + 2Y + Z is  
+.
+
+GATE CSE – 2025 SET – 1 MCQ (2-MARKS)
+
+Q6. 
+A processor has 64 general-purpose registers and 
+50 distinct instruction types. An instruction is 
+encoded in 32-bits. What is the maximum number 
+of bits that can be used to store the immediate 
+operand for the given instruction?
+
+(a) 
+16 
+(b) 
+20 
+(c) 
+22 
+(d) 
+24
+
+Q9. 
+Consider the given C-code and its corresponding 
+assembly code, with a few operands U1-U4 being 
+unknown. Some useful information as well as the 
+semantics of each unique assembly instruction is 
+annotated as inline comments in the code. The 
+memory is byte-addressable.
+
+GATE CSE – 2024 NAT SET- 2 (2-MARKS)
+
+Q7. 
+A processor with 16 general purpose registers uses 
+a 32-bit instruction format. The instruction format 
+consists of an opcode field, an addressing mode 
+field, two register operand fields, and a 16-bit 
+scalar field. If 8 addressing modes are to be 
+supported, the maximum number of unique 
+opcodes possible for every addressing mode is
+
+GATE CSE – 2024 NAT SET- 2 (2- MARKS)
+
+Q8. 
+A processor uses a 32-bit instruction format and 
+supports byte-addressable memory access. The 
+ISA of the processor has 150 distinct instructions. 
+The instructions are equally divided into two 
+types, namely R-type and I-type, whose formats 
+are shown below. 
+R-type Instruction Format:
+
+Which one of the following options is a CORRECT 
+replacement for operands in the position (U1, U2, 
+U3, U4) in the above assembly code?
+
+I- type Instruction Format:
+
+GATE CSE – 2023 MCQ (2-MARKS)
+
+;assembly code (; indicates comments)
+
+;r1-r5 are 32-bit integer registers
+
+//C-code 
+;initialize r1=0, r2=10
+
+;initialize r3, r4 with base address of a, b
+
+L01: jeq r1, r2, end ;if(r1==r2) goto end
+
+L02: lw, r5, 0(r4) ;r5 <- Memory[r4+0]
+
+int a[10], b[10], i; 
+L03: sh1, r5, r5, U1 ;r5 <- r5 << U1
+
+// int is 32 bit 
+L04: sw, r5, 0(r3) ;Memory[r3+0] <- r5
+
+for(i=0; i<10; i++) 
+L05: add, r3, r3, U2 ;r3 <- r3+U2
+
+a[i] = b[i] * 8; 
+L06: add, r4, r4, U3
+
+L07: add, r1, r1, 1
+
+L08: jmp U4 ;goto U4
+
+L09: end
+
+(a) 
+(8, 4, 1, L02) 
+(b) 
+(3, 4, 4, L01) 
+(c) 
+(8, 1, 1, L02) 
+(d) 
+(3, 1, 1, L01)
+
+--- PAGE 476 ---
+GATE CSE – 2021 SET-1 NAT (2-MARKS)
+
+Q10. 
+Consider the following instruction sequence 
+where registers R1, R2 and R3 are general 
+purpose and MEMORY [X] denotes the content 
+at the memory location X .
+
+Instruction 
+Size 
+(bytes)
+
+Q12. A processor has 16 integer registers (R0, R1, ….,
+
+Instruction 
+Semantics
+
+MOV 
+R1,(5000)
+
+R1 ← 
+MEMORY[5000] 
+4
+
+R2 
+←MEMORY[R3] 
+4
+
+MOV 
+R2,(R3)
+
+ADDR2, 
+R1 
+R2 ← R1 + R2 
+2
+
+MOV 
+(R3), R2
+
+MEMORY[R3]← 
+R2 
+4
+
+INC R3 
+R3 ← R3 + 1 
+2
+
+DEC R1 
+R1 ← R1 − 1 
+2
+
+Branch if not zero 
+to the given 
+absolute address
+
+BNZ 1004
+
+2
+
+Q13. The following are some events that occur after a
+
+device controller issues an interrupt while the 
+process L is under execution. 
+(P) The processor pushes the process status of L 
+onto the control stack. 
+(Q) The processor finishes the execution of the 
+current instruction. 
+(R) The processor executes the interrupt service 
+routine. 
+(S) The processor pops the process status of L 
+from the control stack. 
+(T) The processor loads the new PC value based 
+on the interrupt. 
+Which one of the following is the correct order 
+in which these events above occur?
+
+HALT 
+Stop 
+1
+
+Assume that the content of the memory location 
+5000 is 10 , and the content of the register R3 is 
+3000 . The content of each of the memory 
+locations from 3000 to 3010 is 50 . The 
+instruction sequence starts from the memory 
+location 1000. All the numbers are in decimal 
+format. Assume that the memory is byte 
+addressable. 
+After the execution of the program, the content 
+of memory location 3010 is
+
+GATE CSE – 2020 NAT (2-MARKS)
+
+Q11. A processor has 64 registers and uses 16-bit
+
+instruction format. It has two types of instructions:
+
+I-type and R-type. Each I-type instruction contains 
+an opcode, a register name, and a 4-bit immediate 
+value. Each R-type instruction contains an opcode 
+and two register names. If there are 8 distinct I-type 
+opcodes, then the maximum number of distinct R-
+type opcodes is  
+.
+
+GATE CSE – 2018 NAT (2-MARKS)
+
+R15) and 64 floating point registers (F0, F1, …., 
+F63). It uses a 2-byte instruction format. There are 
+four categories of instructions: Type-1, Type-2, 
+Type-3 and Type-4. Type-1 category consists of four 
+instructions, each with 3 integer register operands 
+(3Rs). Type-2 category consists of eight instructions, 
+each with 2 floating point register operands (2Fs). 
+Type-3 category consists of fourteen instructions, 
+each with one integer register operand and one 
+floating point register operand (1R+1F). Type-4 
+category consists of N instructions, each with a 
+floating-point register operand (1F). The maximum 
+value of N is  
+.
+
+GATE CSE – 2018 NAT (1-MARKS)
+
+(a) 
+QPTRS 
+(b) 
+PTRSQ 
+(c) 
+TRPQS 
+(d) 
+QTPRS
+
+--- PAGE 477 ---
+GATE CSE – 2017 NAT SET -1 (2-MARKS)
+
+Q14. Consider a RISC machine where each instruction is
+
+Q16. A processor has 40 distinct instructions and 24
+
+exactly 4 bytes long. Conditional and unconditional 
+branch instructions use the PC-relative addressing 
+mode, with the offset specified in bytes to the target 
+location of the branch instruction. 
+Furthermore, the offset is always with respect to the 
+address of the next instruction in the program 
+sequence. 
+Consider the following instruction sequence:
+
+general purpose registers. A 32-bit instruction word 
+has an opcode, two register operands and an 
+immediate operand The number of bits available for 
+the immediate operand field is  
+.
+
+Instr. No. 
+Instruction 
+i: 
+add R2, R3, R4 
+i + 1: 
+sub R5, R6, R7 
+i + 2: 
+cmpR1, R9, R10 
+i + 3: 
+beqR1, Offset
+
+Q17. Consider a Processor with 64 registers and an
+
+If the target of the branch instruction is i, then the 
+decimal value of the Offset is  
+.
+
+GATE CSE – 2017 MCQ (1-MARKS) 
+GATE CSE – 2015 MCQ SET - 2(2-MARKS)
+
+Q18. Consider a processor with byte-addressable memory.
+
+Q15. Consider the 𝐶 struct defined below:
+
+struct data {
+
+int marks [100]; 
+char grade: 
+int cnumber; 
+l: 
+struct data student:
+
+The base address of student is available in register 
+R1. The field student.grade can be accessed 
+efficiently using:
+
+(a) 
+Post-increment addressing mode, (R1)+ 
+(b) 
+Pre-decrement addressing mode, −(𝑅1) 
+(c) 
+Register direct addressing mode, R1 
+(d) 
+Index addressing mode, 𝑋(𝑅1), where 𝑋 is 
+an offset represented in 2′𝑠 complement 16 
+-bit representation
+
+GATE CSE – NAT 2016 SET- 2 (1-MARKS)
+
+GATE CSE – 2016 NAT SET - 2 (2-MARKS)
+
+instruction set of size twelve. Each instruction has 
+five distinct fields, namely, opcode, two source 
+register identifiers, one destination register 
+identifier, and a twelve-bit immediate value. Each 
+instruction must be stored in memory in a byte 
+aligned fashion. If a program has 100 instructions, 
+the amount of memory (in bytes) consumed by the 
+program text is  
+.
+
+Assume that all registers, including Program 
+Counter (PC) and Program Status Word (PSW), are 
+of size 2 bytes. A stack in the main memory is 
+implemented from memory location (0100)16 and it 
+grows upward The stack pointer (SP) points to the 
+top element of the stack. The current value of SP is 
+(016E)16. The CALL instruction is of two words, the 
+first word is the op-code and the second word is the 
+starting address of the subroutine (one word = 2 
+bytes). The CALL instruction is implemented as 
+follows: 
+• Store the current value of the PC in the stack. 
+• Store the value of the PSW register in the stack. 
+• Load the starting address of the subroutine in PC 
+The content of the PC just before the fetch of a 
+CALL instruction is (5FA0)16. After execution of the 
+CALL instruction, the value of the stack pointer is
+
+(a) 
+(O16A) ₁₆ 
+(b) 
+(O16C) ₁₆ 
+(c) 
+(O170) ₁₆ 
+(d) 
+(O172) ₁₆
+
+--- PAGE 478 ---
+I. It is useful in creating self-relocating code 
+II. If it is included in an Instruction Set Architecture, 
+then an additional ALU is required for effective 
+address calculation 
+III. The amount of increment depends on the size of 
+the data item accessed
+
+Q19. For computers based on three-address instruction
+
+formats, each address field can be used to specify 
+which of the following: 
+S1: A memory operand 
+S2: A processor register 
+S3: An implied accumulator register
+
+(a) 
+Either S1 or S2 
+(b) 
+Either S2 or S3 
+(c) 
+Only S2 and S3 
+(d) 
+All of S1, S2 and S3
+
+Q23. 
+Which of the following must be true for the 
+RFE (Return From Exception) instruction on a 
+general purpose processor? 
+I.It must be a trap instruction 
+II. It must be a privileged instruction 
+III. An exception cannot be allowed to occur 
+during execution of an RFE instruction
+
+GATE CSE - 2014 NAT SET - 1 (2-MARKS)
+
+Q20. A machine has a 32-bit architecture, with 1-word
+
+long instructions. It has 64 registers, each of which 
+is 32 bits long. It needs to support 45 instructions, 
+which have an immediate operand in addition to 
+two register operands. Assuming that the 
+immediate operand is an unsigned integer, the 
+maximum value of the immediate operand is 
+ 
+.
+
+GATE MCQ – 2011 MCQ (1-MARKS)
+
+Q21. Consider a hypothetical processor with an
+
+instruction of type LW R1, 20(R2), which during 
+execution reads a 32-bit word from memory and 
+stores it in a 32-bit register R1. The effective 
+address of the memory location is obtained by the 
+addition of a constant 20 and the contents of 
+register R2. Which of the following best reflects 
+the addressing mode implemented by this 
+instruction for operand in memory?
+
+Q24. Assume that EA = (X)+ is the effective address
+
+(a) 
+Immediate Addressing 
+(b) 
+Register Addressing 
+(c) 
+Register Indirect Scaled Addressing 
+(d) 
+Base or Indexed Addressing
+
+GATE MCQ – 2008 MCQ (1-MARKS)
+
+Q22. Which of the following is/are true of the auto-
+
+increment addressing mode?
+
+(a) 
+I only 
+(b) 
+Il only 
+(c) 
+III only 
+(d) 
+II and III only
+
+GATE MCQ – 2008 MCQ (1-MARKS)
+
+(a) I only 
+(b) II only 
+(c) I and II only 
+(d) I, II and III only
+
+GATE MCQ – 2008 MCQ (2-MARKS)
+
+equal to the contents of location X, with X 
+incremented by one word length after the 
+effective address is calculated; EA = −(X) is the 
+effective address equal to the contents of location 
+X, with X decremented by one word length before 
+the effective address is calculated; EA = (X)− is 
+the effective address equal to the contents of 
+location X, with X decremented by one word 
+length after the effective address is calculated. 
+The format of the instruction is (opcode, source, 
+destination), which means (destination ← source 
+op destination). Using X as a stack pointer, which 
+of the following instructions can pop the top two 
+elements from the stack, perform the addition 
+operation and push the result back to the stack.
+
+--- PAGE 479 ---
+(a) 
+ADD (X)−, (X) 
+(b) 
+ADD (X), (X)− 
+(c) 
+ADD −(X), (X)+ 
+(d) 
+ADD −(X), (X)
+
+Q26. Consider the following program segment. Here R1,
+
+R2 and R3 are the general purpose registers.
+
+GATE CSE – 2007 MCQ (2-MARKS)
+
+Q25. Consider the following program segment. Here
+
+R1, R2 and R3 are the general purpose registers.
+
+Instruction 
+Size (no. 
+of words)
+
+Instruction 
+Operation
+
+MOV 
+R1,(3000) 
+R1 ← M3000] 
+2
+
+LOOP: 
+MOV 
+R2,(R3) 
+R2←M[R3] 
+1
+
+ADD R2,R1 
+R2 ← R1 + R2 
+1
+
+MOV 
+(R3),R2 
+M[R3] ←R2 
+1
+
+INC R3 
+R3←R3+1 
+1
+
+Assume that the content of memory location 3000 is 
+10 and the content of the register R3 is 2000. The 
+content of each of the memory locations from 2000 to 
+2010 is 100. The program is loaded from the memory 
+location 1000. All the numbers are in decimal. 
+Assume that the memory is word addressable. After 
+the execution of this program, the content of memory 
+location 2010 is:
+
+DEC R1 
+R1 ← R1 − 1 
+1
+
+BNZLOOP 
+Branch on not zero 
+2
+
+HALT 
+Stop 
+1
+
+Assume that the content of memory 
+location 3000 is 10 and the content of the 
+register R3 is 2000. The content of each of 
+the memory locations 
+from 2000 to 2010 is 100. The program is 
+loaded from the memory location 1000. All 
+the numbers are in decimal. 
+Assume that the memory is word addressable. The 
+number of memory references for accessing the 
+data in executing the program completely is
+
+(a) 
+10 
+(b) 
+11 
+(c) 
+20 
+(d) 
+21
+
+GATE CSE – 2007 MCQ (2-MARKS)
+
+Instruction 
+Size (no. 
+of words)
+
+Instruction 
+Operation
+
+MOV 
+R1,(3000) 
+R1 ← M3000] 
+2
+
+LOOP: 
+MOV 
+R2,(R3) 
+R2←M[R3] 
+1
+
+ADD R2,R1 
+R2 ← R1 + R2 
+1
+
+MOV 
+(R3),R2 
+M[R3] ←R2 
+1
+
+INC R3 
+R3←R3+1 
+1
+
+DEC R1 
+R1 ← R1 − 1 
+1
+
+BNZLOOP 
+Branch on not zero 
+2
+
+HALT 
+Stop 
+1
+
+(a) 
+100 
+(b) 
+101 
+(c) 
+102 
+(d) 
+110
+
+--- PAGE 480 ---
+GATE CSE – 2007 MCQ (1-MARKS) 
+GATE CSE – 2007 MCQ (1-MARKS)
+
+Q27. Consider the following program segment. Here
+
+Q28. 
+In a simplified computer the instructions are:
+
+R1, R2 and R3 are the general purpose registers.
+
+Instruction
+
+Size 
+(no. of 
+words)
+
+Instruction 
+Operation
+
+MOV 
+R1,(3000) 
+R1←M[3000] 
+2
+
+LOOP: 
+MOV 
+R2,(R3) 
+R2 ← [R3] 
+1
+
+ADD 
+R2,R1 
+R2 ← R1+R2 
+1
+
+MOV 
+(R3),R2 
+M[R3] ←R2 
+1
+
+INC R3 
+R3 ← R3+1 
+1
+
+DEC R1 
+R1 ← R1-1 
+1
+
+ 
+𝑡4 = 𝑡1 − 𝑡3 
+Assume that all operands are initially in memory. The 
+final value of the computation should be in memory. 
+What is the minimum number of MOV instructions in 
+the code generated for this basic block?
+
+BNZ 
+LOOP
+
+Branch on not 
+zero 
+2
+
+HALT 
+Stop 
+1
+
+Assume that the content of memory location 3000 
+is 10 and the content of the register R3 is 2000 . The 
+content of each of the memory locations from 2000 
+to 2010 is 100 . The program is loaded from the 
+memory location 1000. All the numbers are in 
+decimal. 
+Assume that the memory is byte addressable and 
+the word size is 32 bits. If an interrupt occurs during 
+the execution of the instruction "INC R3", what 
+return address will be pushed on to the stack?
+
+(a) 
+2 
+(b) 3 
+(c) 
+5 
+(d) 6
+
+Q29. Data forwarding techniques can be used to speed up
+
+(a) 
+1005 
+(b) 
+1020 
+(c) 
+1024 
+(d) 
+1040
+
+Perform 𝑅𝑗 OP 𝑅𝑖 and store the result in 
+register 𝑅𝑗
+
+OP 𝑅𝑗, 𝑅𝑖
+
+Perform val OP 𝑅𝑖 and store the result in 
+register 𝑅𝑖 
+val denotes the content of the memory 
+location 𝑚
+
+OP 𝑚, 𝑅𝑖
+
+MOV 
+𝑚, 𝑅𝑖
+
+Moves the content of memory location 
+𝑚 to register 𝑅𝑖
+
+MOV 
+𝑅𝑖, 𝑚
+
+Moves the content of register 𝑅𝑖 to 
+memory location 𝑚
+
+The computer has only two registers, and OP is either 
+ADD or SUB. Consider the following basic block:
+
+ 
+𝑡1 = 𝑎 + 𝑏 
+ 
+𝑡2 = 𝑐 + 𝑑 
+ 
+𝑡3 = 𝑒 − 𝑡2
+
+GATE CSE – 2007 MCQ (2-MARKS)
+
+the operation in the presence of data dependencies. 
+Consider the following replacements of LHS with 
+RHS: 
+(i) 
+R1 → Loc, 
+Loc → R2 ≡ R1 → R2,R1→Loc 
+(ii) 
+R1 → Loc, 
+Loc → R2 ≡ R1 → R2 
+(iii) R1 → Loc, 
+R2 → Loc ≡ R1 → Loc 
+(iv) R1 → Loc, 
+R2 → Loc ≡ R2 → Loc 
+In which of the following options will the result of 
+executing the RHS be the same as executing the 
+LHS irrespective of the instruction that follow ?
+
+--- PAGE 481 ---
+(a) 
+(i) and (iii) 
+(b) 
+(i) and (iv) 
+(c) 
+(ii) and (iii) 
+(d) 
+(ii) and (iv)
+
+Q32. Which of the following statements about relative
+
+addressing mode is FALSE? 
+(a) 
+It enables reduced instruction size 
+(b) 
+It allows indexing of array elements with 
+same instruction 
+(c) 
+It enables easy relocation of data 
+(d) 
+It enables faster address calculations than 
+absolute addressing
+
+GATE CSE – 2007 NAT (2-MARKS)
+
+Q30. 
+Following table indicates the latencies of 
+operations between the instruction producing the 
+result and instruction using the result.
+
+Instruction producing 
+the result
+
+Instruction using the 
+result
+
+Latency
+
+ALU Operation 
+ALU Operation 
+2 
+ALU Operation 
+Store 
+2 
+Load 
+ALU Operation 
+1 
+Load 
+Store 
+0
+
+Q33. 
+The memory locations 1000, 1001 and 1020 have 
+data values 18, 1 and 16 respectively before the 
+following program is executed.
+
+Consider the following code segment: 
+Load R1, Loc 1; Load R1 from memory location Loc1 
+Load R2, Loc 2; Load R2 from memory location Loc 2 
+Add R1, R2, R1; Add R1 and R2 and save result in R1 
+Dec R2; Decrement R2 
+Dec R1; Decrement R1 
+Mpy R1, R2, R3; Multiply R1 and R2 and save 
+result in R3 
+Store R3, Loc 3; Store R3 in memory location Loc 3
+
+Which of the statements below is TRUE after the 
+program is executed?
+
+What is the number of cycles needed to execute 
+the above code segment assuming each instruction 
+takes one cycle to execute?
+
+(a) 
+7 
+(b) 
+10 
+(c) 
+13 
+(d) 
+14
+
+Q34. Consider a three-word machine instruction:
+
+GATE CSE – 2006 MCQ (1-MARKS)
+
+Q31. A CPU has 24-bit instructions. A program starts at
+
+address 300 (in decimal). Which one of the 
+following is a legal program counter (all values in 
+decimal)?
+
+(a) 
+400 
+(b) 
+500 
+(c) 
+600 
+(d) 
+700
+
+GATE CSE – 2006 MCQ (2-MARKS)
+
+GATE CSE – 2006 MCQ (2-MARKS)
+
+MOVI 
+Rs, 1 
+Move immediate
+
+LOAD 
+Rd, 1000(Rs) 
+Load from memory
+
+ADDI 
+Rd, 1000 
+Add immediate
+
+STOREI 
+0(Rd), 20 
+Store immediate
+
+(a) 
+Memory location 1000 has value 20 
+(b) 
+Memory location 1020 has value 20 
+(c) 
+Memory location 1021 has value 20 
+(d) 
+Memory location 1001 has value 20
+
+GATE CSE - 2005 MCQ (2 -MARKS)
+
+ADD A [R₀], @B 
+The first operand (destination) “A [R₀]” uses 
+indexed addressing mode with R₀ as the index 
+register. 
+The second operand (source) “@B” uses indirect 
+addressing mode. 
+A and B are memory addresses residing at the 
+second and the third words, respectively. 
+The first word of the instruction specifies the 
+opcode, the index register designation, and the 
+source and destination addressing modes.
+
+--- PAGE 482 ---
+During execution of the ADD instruction, the two 
+operands are added and stored in the destination 
+(first operand). 
+The number of memory cycles needed during the 
+execution cycle of the instruction is:
+
+1. 
+ANSWER: - D 
+In load-store architecture, ALU operations work 
+only on registers, not directly on memory. 
+So:
+
+(a) 
+3 
+(b) 
+4 
+(c) 
+5 
+(d) 
+6
+
+First load X and Y into registers 
+Perform addition in registers 
+Store result back to memory 
+Option (d) follows this exactly: 
+LOAD R0, X 
+LOAD R1, Y 
+ADD R2, R0, R1 
+STORE Z, R2
+
+GATE CSE - 2005 MCQ (2 -MARKS)
+
+Q35. Match List-I with List-II and select the
+
+correct answer using the codes given below 
+the lists: 
+List-I 
+List-II 
+A.[I] = B[J]; 
+1. Indirect addressing 
+B. while(*A++); 
+2. Indexed addressing 
+C. int temp = *x; 
+3. Autoincrement
+
+2. 
+Answer :- B
+
+A B C 
+(a) 3  2 1 
+(b) 1 3 2 
+(c) 2 3 1 
+(d) 1 2 3
+
+3. 
+ANSWER: - B 
+16 general purpose registers, no of bits required = 4 
+instruction format = 2 Byte = 16 bit 
+M inst
+
+ANSWER KEY
+
+1.(d) 
+2.(b) 
+3.(b) 
+4.(3)
+
+5.(d) 
+6.(b) 
+7.(32) 
+8.(34)
+
+9.(b) 
+10.(50) 
+11.(14) 
+12.(32)
+
+13.(a) 
+14.(-16) 
+15.(d) 
+16.(16)
+
+17.(500) 
+18.(d) 
+19.(a) 
+20.(16383)
+
+21. (d) 
+22.(c) 
+23.(d) 
+24.(a)
+
+25.(d) 
+26.(a) 
+27.(c) 
+28.(b)
+
+29.(b) 
+30.(c) 
+31.(c) 
+32.(d)
+
+33.(d) 
+34.(b) 
+35.(c)
+
+HINTS&SOLUTIONS
+
+Immediate Am : Constant 
+Indirect Am : Pointer 
+Base with Index : Element of Array 
+Base with Offset/Displacement : Element of a 
+Record
+
+Opcode 
+2bit 
+Reg 
+4 bit 
+Reg 
+4 bit 
+𝐼𝑚 
+6 𝑏𝑖𝑡
+
+R Inst:
+
+Opcode 
+4 bit 
+Reg 
+4 bit 
+Reg 
+4 bit 
+Reg 
+4 bit
+
+C Inst:
+
+Opcode 
+6 bit 
+Reg 
+4 bit 
+Offset 
+6 bit
+
+Here we use Expand Opcode Technique 
+Inst. Type 
+#Total Opcode 
+#Used Opcode 
+#Available Opcode 
+M 
+22 = 4 
+2 
+4 − 2 = 2 
+R 
+2 × 24−2 = 8 
+7 
+8 − 7 = 1 
+C 
+1 × 26−4 = 4 
+- 
+4
+
+--- PAGE 483 ---
+7. 
+ANSWER: - 32 
+To determine the maximum number of unique 
+opcodes possible for every addressing mode, we 
+need to break down the 32-bit instruction format and 
+understand how the bits are allocated to each field 
+Here's the modified solution in direct format: 
+The 32-bit instruction format consists of the 
+following fields: 
+Opcode field 
+Addressing mode field 
+Two register operand fields 
+16-bit scalar field 
+Given details: 
+The processor has 16 general purpose registers, 
+which means each register operand field needs log₂ 
+(16) = 4 bits. 
+There are 8 addressing modes, so the addressing 
+mode field needs log₂ (8) = 3 bits. 
+The scalar field is fixed at 16 bits. 
+Let opcode be the number of bits allocated to the 
+Opcode Field The bit allocation is as follows: 
+Scalar field: 16 bits 
+Two register operand fields: 4 + 4 = 8 bits 
+Addressing mode field: 3 bits 
+Total bits used by these fields: 
+16 + 8 + 3 = 27 bits 
+The remaining bits for the opcode field are: 
+32 − 27 = 5 bits 
+Therefore, the number of unique opcodes possible 
+for every addressing mode, given 5 bits, is: 
+2⁵ = 32 
+So, the maximum number of unique opcodes 
+possible for every addressing mode is 32.
+
+4. 
+ANSWER: - 3
+
+Instruction 
+Type
+
+Clock cycles 
+required per 
+instruction 
+(CPI)
+
+Number 
+of 
+instruction 
+executed
+
+Branch 
+2 
+2.25 × 108 
+Load 
+5 
+1.20 
+108 
+Store 
+4 
+1.65 × 108 
+Arithmetic 
+3 
+1.30 × 108
+
+Total Execution Time = 6.3 sec 
+Number of clock cycles = Number of instructions 
+executed × CPI 
+Clock cycles for each instruction type: 
+Branch Instructions = 2 × (2.25 × 10⁸) = 4.5 × 10⁸ 
+Load Instructions = 5 × (1.20 × 10⁸) = 6.0 × 10⁸ 
+Store Instructions = 4 × (1.65 × 10⁸) = 6.6 × 10⁸ 
+Arithmetic Instructions = 3 × (1.30 × 10⁸) = 3.9 × 
+10⁸ 
+Total Clock Cycles = (4.5 × 10⁸) + (6.0 × 10⁸) + 
+(6.6 × 10⁸) + (3.9 × 10⁸) = 21 × 10⁸ cycles 
+Execution Time = Total Clock Cycles × Clock 
+Cycle Time 
+Clock Cycle Time = 6.3 / (21 × 10⁸) sec
+
+= 0.3 × 10⁻⁸ sec = 3 × 10⁻⁹ sec = 3 ns 
+Answer: Clock Cycle Time = 3 ns
+
+5. 
+ANSWER: - D 
+ISA (Instruction Set Architecture) defines what 
+is visible to the programmer
+
+It includes: 
+Instruction formats 
+Addressing modes 
+Registers (number, type)
+
+8. 
+ANSWER: - 34 
+• Opcode field (Y): There are 150 instructions, 
+equally divided into two types. Therefore, there are 
+75 I-type instructions and 75 R-type instructions. To 
+encode 75 instructions, we need ⌈log₂ (75) ⌉ = 7 bits. 
+In addition, 1 bit is required to distinguish between I-
+type and R-type instructions. Hence, the total number 
+of bits used for the opcode field is Y = 7 + 1 = 8 bits. 
+• Register field: There are 50 architectural registers. 
+Since all register fields are of equal size, the number 
+of bits required to encode a register is ⌈log₂ (50) ⌉ = 
+6 bits. 
+• Unused field (X): In R-type instructions, the total 
+instruction length is 32 bits. Subtracting the opcode 
+field (8 bits) and three register fields (3 × 6 = 18 
+bits), the unused field size is
+
+It does NOT include: 
+Cache size 
+Cache levels 
+Clock 
+frequency
+
+6. 
+ANSWER: - B 
+we need 6 bits to represent registers 
+we need 6 bits to represent opcode (we have 50 
+distinct types of instructions) 
+we have 32 bits instruction
+
+OPCODE 
+REGISTER 
+VALUE 
+6 
+6 
+32-(6+6)
+
+VALUE = 32 - 12 = 20 
+Maximum 20 bits can be used to store immediate 
+operand.
+
+X = 32 − (8 + 18) = 6 bits. 
+• Immediate value/address field (Z): In I-type 
+instructions, there are two register fields (2 × 6 = 12
+
+--- PAGE 484 ---
+bits) and the opcode field (8 bits). Therefore, the 
+immediate/address field size is
+
+Z = 32 − (8 + 12) = 12 bits. 
+Therefore, the values of X, Y, and Z are: 
+• X = 6 bits (UNUSED field 
+• Y = 8 bits (OPCODE field 
+• Z = 12 bits (immediate value/address field 
+So, the answer is 6 + 2 × 8 + 12 = 34.
+
+9. 
+ANSWER: - B 
+To understand u1, we must first find out what the 
+register r5 is storing. 
+If you check closely the line L02, it’s fetching an 
+element from array b and storing it in r5. 
+Line L04 is storing the value present in r5 to array 
+a, so we’re definitely performing the 
+multiplication by 8 in L03. 
+L03 is a shift-left operator. To multiply by 8, how 
+many bits (in binary) do we need to shift to the 
+left? If you can find out that number, that would 
+be the answer to u1. 
+L05 and L06 are incrementing the values of 
+registers r3 and r5 respectively to point to the next 
+element of a and b respectively. But by how much 
+shall we increase it to make it point to the next 
+element?
+
+11. 
+ANSWER: - 14 
+Instruction Length: 16 bits 
+To distinguish among 64 registers, we need log₂ (64) 
+= 6 bits 
+I-type instruction format: 
+Opcode | Register | Immediate Value 
+R-type instruction format: 
+Opcode | Register | Register 
+Maximum possible encodings = 2¹⁶ 
+It is given that there are 8 I-type instructions. Let the 
+maximum R-type instructions be x. 
+Therefore, 
+(8 × 2⁶ × 2⁴) + (x × 2⁶ × 2⁶) = 2¹⁶ 
+⇒ x = 16 − 2 = 14
+
+Suppose at some point in time, r3 is storing 1000 
+in decimal and pointing to the 2nd element of array 
+a. Recall that each element is 4Bytes in size (given 
+in question). Now, what is the address of the 3rd 
+element of array a, can you guess? Yes, it would 
+be 1004. Hence, 4 must be added. 
+Note: Given memory is byte addressable. Each int 
+takes 32bit=4B, so we need to shift by 4 
+addresses. 
+u4 should be the line to make the loop repeat. Note 
+that if we make it L02, the loop termination 
+condition is skipped and would lead to an infinite 
+loop (or unless we got trapped due to accessing 
+illegal memory). 
+The value of u1, u2, u3, u4 will be 3, 4, 4, L01.
+
+Alternate Solution:
+
+10. 
+ANSWER: 50 
+R1 = M[5000] = 10 
+R3 = 3000 
+Memory[3000…3020] = 50 
+Loop runs 10 times (R1 decreases from 10 
+to 0) 
+Each iteration: 
+R2 = M[R3] = 50
+
+R2 = R1 + 50 
+M[R3] = 50 + R1 
+R3 = R3 + 1 
+So updates are: 
+3000 → 50 + 10 = 60 
+3001 → 50 + 9 = 59 
+… 
+3009 → 50 + 1 = 51 
+Address 3010 is never touched 
+Final value at 3010:50
+
+R-type: 
+ Opcode = 4 bits → Total combinations = 24 =
+
+16operations 
+ Given R-type instructions = 𝑥 
+ Free opcodes after allocating R-type = (16−𝑥)
+
+I-type: 
+ Format includes:
+
+o 
+Opcode = 6 bits 
+o 
+Immediate field present 
+ Total operations in I-type = (Free opcodes) ×
+
+(variations due to immediate bits)
+
+Total I-type operations = (16 − 𝑥) × 2(6−4)
+
+= (16 − 𝑥) × 22
+
+Given:
+
+I-type instructions = 8 
+8 = (16 − 𝑥) × 4 
+2 = 16 − 𝑥 
+𝑥 = 16 − 2 
+𝑥 = 14
+
+--- PAGE 485 ---
+12. 
+ANSWER: - 32 
+Total Instruction Size: 2 Bytes = 16 bits 
+Total Encode Combinations Available: 216 =
+65,536 
+Integer Register (R) : 16 unique options ⟹
+log2 (16) = 4 bits 
+Floating-Point Register (𝐹): 64 unique options ⟹
+log2 (64) = 6 bits
+
+Type 3
+
+Encodings Consumed = ( Number of 
+Instructions ) × 2Total bits used by its
+
+ 
+Type-1 (4 instructions, 3Rs): Operands take 4 + 4 +
+4 = 12 bits.
+
+Encodings 𝑇1 = 4 × 212 = 4 × 4096 = 16,384
+
+ 
+Type-2 (6 instructions, 2 Fs ): Operands take 6 + 6 =
+12 bits.
+
+Encodings 𝑇2 = 8 × 212 = 8 × 4096 = 32,768
+
+Type 4
+
+ 
+Type-3 (14 instructions, 1R + 1F): Operands take 4 +
+6 = 10 bits.
+
+Encodings 𝑇3 = 14 × 210 = 14 × 1024 = 14,336
+
+Remaining Combination Pool for Type-4: 
+Remaining Encodings = 65,536 −(16,384 +
+32,768 + 14,336)
+
+Final Answer : N = 32
+
+13. 
+Answer :- (A) 
+When interrupt occurs, after completion of current 
+instruction, interrupt will be serviced. It push the 
+program counter (PC) value into stack & control 
+transfer to ISR. 
+Q: Process finish the current instruction 
+execution. 
+P: Push the PC value into stack. 
+T: Interrupt → PC 
+R: Service the interrupt 
+S: Pop the PC value 
+Q P T R S:
+
+Remaining Encodings = 65,536 −63,488 = 2,048
+
+ 
+Type-4 Configuration ( 𝑁 instructions, 1F): Operands 
+take 6 bits, which means each unique instruction 
+consumes 26 = 64 binary combinations.
+
+𝑁× 26 = 2,048 ⟹𝑁= 2,048
+
+64
+= 32
+
+Alternate Solution:
+
+Type 1
+
+ Opcode = 4 bits 
+ IR = 4 bits 
+ IR = 4 bits 
+ IR = 4 bits
+
+14. 
+ANSWER: - -16 
+The Program Counter (PC) is updated with the 
+address of the next instruction before the current 
+instruction completes execution. 
+Hence, the question states that the PC already 
+contains the address of the next sequential instruction. 
+Just before executing instruction i+3i + 3i+3, the 
+system state is as follows: 
+Note: BEQ stands for Branch if Equal.
+
+Total no. of operations in Type 1 = 24 = 16
+
+Given = 4 instructions
+
+Free opcodes after allocating Type 1 = 16 − 4
+
+= 12
+
+Type 2
+
+ Opcode = 4 bits 
+ IR = 4 bits 
+ IR = 4 bits
+
+ IR = 4 bits
+
+Total number of operations in Type 2
+
+= Free opcodes × 2increment bits 
+= 12 × 2(4−4) = 12 × 20 = 12
+
+Given Type 2 = 8 instruction operations Free 
+opcodes after Type 2 = 12 − 8 = 4
+
+ Opcode = 6 bits 
+ IC = 4 bits 
+ FR = 6 bits
+
+Total operations in Type 3
+
+= Free opcodes × 2increment bits
+
+= 4 × 2(6−4) = 4 × 4 = 16
+
+Given Type 3 = 14 instruction operations
+
+Free opcodes after Type 3 = 16 − 14 = 2
+
+ Opcode = 10 bits 
+ FR = 6 bits
+
+Total number of operations in Type 4
+
+= Free opcodes × 2increment bits
+
+= 2 × 2(10−6) = 2 × 16 = 32
+
+--- PAGE 486 ---
+The question states that the branch target 
+address is instruction ‘i’, which is located 
+at address 2000 in this example.
+
+18. 
+ANSWER: - D 
+Given 
+Current SP value is = (016E)16
+
+Currently, the Program Counter (PC) contains 
+2016, which is the address of the next sequential 
+instruction. 
+Therefore, we must branch from 2016 back to 
+2000. 
+2016−2000=16 
+Hence, the required offset is –16, meaning 16 
+must be subtracted from the next instruction 
+address (2016) to reach the target address (2000).
+
+15. 
+ANSWER: D 
+Struct layout: 
+int marks[100] → 100 × 4 = 400bytes 
+char grade → next byte ⇒ offset = 400 
+int number → after padding 
+So: 
+student.grade is at R1 + 400 
+Efficient access: 
+Need base + offset ⇒ indexed addressing 
+Answer: 
+Index addressing mode, X(R1) (Option D)
+
+19. 
+ANSWER: - A 
+In a three-address instruction format, each address
+
+16. 
+ANSWER: - 16
+
+Instruction opcode size = ⌈log₂ 40⌉ = 6 bits 
+Register operand size = ⌈log₂ 24⌉ = 5 bits 
+Total instruction length = 32 bits 
+Bits required for opcode + two register operands
+
+= 6 + 2 × 5 
+= 16 bits 
+Bits available for immediate operand 
+= 32 − 16 
+= 16 bits. 
+17. 
+ANSWER: - 500 
+64 Register, 
+Instruction set size = 12 
+5 Fields = Opcode, Source Reg1, S Reg2, D Reg2, 
+12-bit Immediate field 
+64 Register → Reg. AF = 6bit
+
+20. 
+ANSWER: - 16383 
+Instruction size = 1 word = 32 bit 
+45 Operation = 6 bit 
+64 Register = 6 bit 
+Immediate field = 32 – (6 + 6 + 6) 
+= 14 bit 
+Immediate field Range = 0 to 214 –1 = 16383 
+21. 
+ANSWER: - D 
+Base Index Addressing, as the content of register R2 
+will serve as the index, and 20 will be the Base 
+address.
+
+Instruction size = 4 + 6 + 6 + 6 +12 = 34 bits = 5 Byte 
+Program having = 100 Inst. Program size = 
+100 × 5 = 500 byte.
+
+PC = 2 Byte, PSW = 2 byte 
+(1) Store the current value of the PC into the stack. 
+Here PC is 2 bytes so stack pointer to increase by 2 
+bytes 
+(016E)2 + 2 = (0170)16
+
+(2) Store the value of PSW in the stack Here PSW is 
+also 2-byte long. So SP increased by 2 byte 
+(0170)16 + 2 = (0172)16 SP = (0172)16
+
+(3) Load the starting address of the subroutine in the 
+PC 
+PC ← ISR 
+SP= (0172)16
+
+field explicitly specifies an operand location.
+
+Analysis:
+
+ 
+S1: A memory operand → Yes, address fields
+
+can point to memory locations
+
+ 
+S2: A processor register → Yes, address fields
+
+can specify registers
+
+ 
+S3: An implied accumulator register → No,
+
+“implied” means it is not specified in the
+
+instruction field
+
+Conclusion:
+
+Each address field can specify either memory or
+
+register, but not an implied accumulator.
+
+--- PAGE 487 ---
+One memory access is outside the loop for the first 
+instruction: 
+MOV R1, (3000) 
+So, totally 20 + 1 = 21.
+
+22. 
+ANSWER: C 
+I:Auto-increment is for sequential access 
+(arrays), not specifically for self-relocating 
+code 
+II:No extra ALU is required; increment can 
+be handled within existing hardware 
+III:Increment depends on data size (byte, 
+word, etc.) 
+Answer: 
+III only (Option C)
+
+26. ANSWER: A 
+M[3000] = 10 ⇒ R1 = 10 (loop count) 
+R3 = 2000 
+Memory 2000–2010 initially = 100 
+Loop behavior (10 times): 
+Each iteration: 
+R2 ← M[R3] 
+R2 ← R1 + R2 
+M[R3] ← R2 
+R3 ← R3 + 1 
+R1 ← R1 − 1 
+Track updates: 
+Iteration 1: addr 2000 → 100 + 10 = 110 
+Iteration 2: addr 2001 → 100 + 9 = 109 
+… 
+Iteration 10: addr 2009 → 100 + 1 = 101 
+Address 2010 is never modified 
+Final value at 2010: 
+100 
+Answer: 
+100 (Option A)
+
+23. 
+ANSWER: D 
+I:RFE is used to return from exception, not 
+to generate one ⇒ not a trap instruction 
+II:It restores processor state (PC, flags, 
+mode) ⇒ must be privileged 
+III:If exception occurs during RFE, state 
+restoration may break ⇒ must be atomic ⇒ 
+no exception allowed 
+Answer: 
+II and III only (Option D)
+
+24. 
+Answer :- A 
+Explanation :- 
+EA = (X)+ → use value at X, then increase X 
+(post-increment) 
+ 
+EA = −(X) → first decrease X, then use value 
+(pre-decrement) 
+ 
+EA = (X)− → use value at X, then decrease X 
+(post-decrement) 
+To add the top two stack elements: 
+1. First pop the top element → we get a 
+2. Stack pointer moves down (X decreases) 
+3. Pop again → we get b 
+4. Now add them → a + b 
+5. Store the result back on top of the stack 
+This is done by:
+
+27. 
+ANSWER: C
+
+ADD (X)−, X
+
+25. 
+ANSWER: - D 
+The loop is executed 10 times and there are two 
+memory references in the loop (each MOV is 
+loading 1 word, so 1 memory reference for each 
+MOV inside the loop). So number of memory 
+references inside loop is: 
+2 (MOV) × 10 (times iteration) × 1 (1-word access 
+/ MOV) = 20 memory accesses.
+
+Return address = address of next instruction 
+after current instruction 
+Instruction sizes (in words): 
+MOV R1,(3000) → 2 
+MOV R2,(R3) → 1 
+ADD → 1 
+MOV → 1 
+INC → 1 
+Word size = 4 bytes 
+Program starts at 1000 
+Addresses: 
+MOV R1,(3000) → 1000 to 1007 → next = 
+1008 
+MOV R2,(R3) → 1008 to 1011 → next = 
+1012
+
+--- PAGE 488 ---
+30. 
+Answer :- C 
+Explanation 
+Given latencies: 
+ 
+Load → ALU = 1 cycle 
+ 
+ALU → ALU = 2 cycles 
+ 
+ALU → Store = 2 cycles 
+ 
+Load → Store = 0 cycles 
+Instruction Sequence: 
+1. Load R1, Loc1 
+2. Load R2, Loc2 
+3. Add R1, R2 → R1 
+4. Dec R2 
+5. Dec R1 
+6. Mpy R1, R2 → R3 
+7. Store R3, Loc3 
+Cycle-wise Execution:
+
+ADD → 1012 to 1015 → next = 1016 
+MOV → 1016 to 1019 → next = 1020 
+INC → 1020 to 1023 → next = 1024 
+Interrupt occurs during INC R3 ⇒ return 
+address = next instruction 
+Answer: 
+1024 (Option C)
+
+28. 
+ANSWER: B 
+2 registers only ⇒ minimize loads/stores 
+OP m, Ri allows one operand directly from 
+memory ⇒ reduces MOVs 
+Compute efficiently: 
+t1 = a + b 
+MOV a → R1 
+ADD b, R1 → t1 in R1 
+t2 = c + d 
+MOV c → R2 
+ADD d, R2 → t2 in R2 
+t3 = e − t2 
+SUB e, R2 → R2 = e − t2 
+t4 = t1 − t3 
+SUB R2, R1 → R1 = t1 − t3 
+Final result must be in memory: 
+MOV R1 → t4 
+MOV count: 
+MOV a → R1 
+MOV c → R2 
+MOV R1 → memory 
+Total = 3 MOVs 
+Answer: 
+3 (Option B)
+
+29. 
+Answer :- B 
+(i) is correct: both LOC and R2 receive the value 
+from R1 in both LHS and RHS. 
+(ii) is incorrect: although R2 gets the right value 
+in both cases, LOC is not updated in the RHS. 
+(iii) is incorrect: in LHS, R2 is overwritten, 
+whereas this does not happen in RHS. 
+(iv) is correct: the initial write to LOC in LHS 
+has no effect since it is overwritten by the 
+subsequent write. 
+Therefore, the correct answer is (B).
+
+Cycle 
+Instruction 
+Status 
+Reason 
+1 
+Load R1, 
+Loc 1
+
+Execute
+
+2 
+Load R2, 
+Loc 2
+
+Execute
+
+3 
+- 
+Stall 
+Waiting for 
+Load R2 
+(Latency 1) 
+4 
+Add R1, 
+R2, R1
+
+Execute
+
+5 
+Dec R2 
+Execute 
+6 
+- 
+Stall 
+Waiting for 
+Add R1, R2, 
+R1 (Latency 
+2) 
+7 
+Dec R1 
+Execute 
+8 
+- 
+Stall 
+Waiting for 
+Dec R1 
+(Latency 2) 
+9 
+- 
+Stall 
+Waiting for 
+Dec R1 
+(Latency 2) 
+10 
+Mpy R1, 
+R2, R3
+
+Execute
+
+11 
+- 
+Stall 
+Waiting for 
+Mpy R1, R2, 
+R3 (Latency 
+2) 
+12 
+- 
+Stall 
+Waiting for 
+Mpy R1, R2, 
+R3 (Latency 
+2) 
+13 
+Store R3, 
+Loc 3
+
+ExecuteTotal 
+number of 
+cycles = 13 
+Correct Answer: C
+
+--- PAGE 489 ---
+is fetched.
+
+31. 
+ANSWER: - C 
+Each address is multiple of 3 as the starting 
+address is 300 and each instruction consists of 24 
+bits, i.e., 3 bytes. Thus, in the given options the 
+valid counter will be the one which is the multiple 
+of 3. Out of the options we can see that only 600 
+satisfies the condition.
+
+32. 
+Answer:- D 
+• In absolute addressing, the instruction directly 
+contains the full memory address. In contrast, 
+relative addressing calculates the address by 
+adding an offset to the Program Counter (PC), so 
+an extra computation is required. 
+• PC-relative addressing is mainly useful for 
+relocating programs during execution. 
+• It can access nearby memory locations using 
+offsets, which allows limited form of indexing. 
+• Since it uses a small offset instead of a complete 
+address, the instruction length is reduced. 
+Hence, the incorrect statement is: (d)
+
+35. 
+Answer :- C 
+Explanation :- 
+The correct matches are: 
+1. A[i] = B[j]; → Indexed Addressing Mode 
+2. While [*A++]; → Auto-increment Addressing 
+Mode
+
+33. Answer :- D 
+Explanation:-
+Given:
+
+Memory[1000] = 18, Memory[1001] = 1, 
+Memory[1020] = 16 
+Instructions: 
+1. MOVI Rs, 1 
+→ Rs = 1 
+2. LOAD Rd, 1000(Rs) 
+→ Effective address = 1000 + Rs = 1001 
+→ Rd = Memory[1001] = 1 
+3. ADDI Rd, 1000 
+→ Rd = 1 + 1000 = 1001 
+4. STOREI 0(Rd), 20 
+→ Effective address = Rd + 0 = 1001 
+→ Memory[1001] = 20 
+Final Result:
+
+Memory[1001] = 20 
+Correct Answer: (d)
+
+34. 
+ANSWER: - B 
+1 memory read to get the first operand from 
+memory address A + R0 (A is given as part of the 
+instruction) 
+1 memory read to get the address of the second 
+operand (since second uses indirect addressing) 
+1 memory read to get the second operand from the 
+address given by the previous memory read 
+1 memory write to store to first operand (which is 
+the destination) 
+So, a total of 4 memory cycles once the instruction
+
+int temp = *x; → Indirect Addressing Mode

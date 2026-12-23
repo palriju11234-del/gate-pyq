@@ -1,0 +1,594 @@
+SUBJECT: DATA STRUCTURE
+CHAPTER: 3 STACK & QUEUE
+PAGE_RANGE: 61-65
+
+--- PAGE 61 ---
+3 
+STACK & QUEUE
+
+3
+
+We maintain exactly two external pointers FRONT 
+and REAR pointing to the front node and the rear 
+node of the queue, respectively. Which of the 
+following statements is/are CORRECT for such a 
+circular queue, so that insertion and deletion 
+operations can be performed in O(1) time? 
+I. Next pointer of front node points to the rear node. 
+II. Next pointer of rear node points to the front node.
+
+GATE CSE – 2026 SET – 2 MSQ (2-MARKS)
+
+Q1. Consider a stack 𝑆 and a queue 𝑄. Both of them are
+
+initially empty and have the capacity to store ten 
+elements each. The elements 1,2,3,4, and 5 arrive 
+one by one, in that order. When an element arrives, 
+it is assigned either to 𝑆 (pushed on 𝑆 ) or to 𝑄 
+(enqueued to 𝑄 ). Once all the five elements are 
+stored, the output is generated in two steps. First, 
+stack S is emptied by popping all elements. Then 
+queue 𝑄 is emptied by dequeueing all elements. 
+The output obtained by following this process is 
+43125 . 
+Given the output, the objective is to predict whether 
+an element was assigned to 𝑆 or 𝑄. 
+Which of the following options is/are possible valid 
+assignment(s) of the elements? 
+Note: In the options, the notation 𝑥𝑆 denotes that 
+element 𝑥 was assigned to 𝑆 and 𝑦𝑄 denotes that 
+element 𝑦 was assigned to 𝑄.
+
+(a) 
+I only 
+(b) 
+II only 
+(c) 
+Both I and II 
+(d) 
+Neither I nor II
+
+Q4. A queue is implemented using an array such that
+
+ENQUEUE 
+and 
+DEQUEUE 
+operations 
+are 
+performed efficiently. Which one of the following 
+statements is CORRECT (n refers to the number of 
+items in the queue)? 
+Both operations can be performed in O(1) time. 
+(a) 
+Both operations can be performed in O(1) 
+time 
+(b) 
+At most one operation can be performed in 
+O(1) time but the worst case time for the 
+other operation will be Ω(n) 
+(c) 
+The worst case time complexity for both 
+operations will be Ω(n) 
+(d) 
+Worst case time complexity for both 
+operations will be Ω(logn)
+
+(a) 
+1S,2Q,3S,4S,5Q 
+(b) 
+1Q,2Q,3S,4S,5Q 
+(c) 
+1Q,2Q,3Q,4S,5S 
+(d) 
+1S,2S,3S,4Q,5Q
+
+GATE CSE – 2021 NAT (1-MARKS)
+
+Q2. 
+ Consider the following sequence of operations on 
+an empty stack. 
+push(54); push(52); pop(); push(55); push(62); s = 
+pop(); 
+Consider the following sequence of operations on 
+an empty queue. 
+enqueue (21); enqueue (24); dequeue (); enqueue 
+(28); enqueue (32); q = dequeue(); 
+The value of s +q is  
+.
+
+Q5. Let Q denote a queue containing sixteen numbers and
+
+S be an empty stack. Head(Q) returns the element at 
+the head of the queue Q without removing it from Q. 
+Similarly Top(S) returns the element at the top of S 
+without removing it from S. Consider the algorithm 
+given below.
+
+GATE CSE – 2017 SET-2 MCQ (1-MARKS)
+
+Q3. A circular queue has been implemented using a
+
+singly linked list where each node consists of a 
+value and a single pointer pointing to the next node.
+
+GATE CSE – 2016 SET – 1 MCQ (1-MARKS)
+
+GATE CSE – 2016 SET – 1 NAT (2-MARKS)
+
+--- PAGE 62 ---
+Q8. 
+Suppose a stack implementation supports an 
+instruction REVERSE, which reverses the order of 
+elements on the stack, in addition to the PUSH and 
+POP instructions. Which one of the following 
+statements is TRUE (with respect to this modified 
+stack)?
+
+(a) 
+A queue cannot be implemented using this 
+stack. 
+(b) 
+A 
+queue 
+can 
+be 
+implemented 
+where 
+ENQUEUE takes a single instruction and 
+DEQUEUE 
+takes 
+a 
+sequence 
+of 
+two 
+instructions. 
+(c) 
+A 
+queue 
+can 
+be 
+implemented 
+where 
+ENQUEUE takes a sequence of three 
+instructions and DEQUEUE takes a single 
+instruction. 
+(d) 
+A queue can be implemented where both 
+ENQUEUE and DEQUEUE take a single 
+instruction each.
+
+The maximum possible number of iterations of the 
+while loop in the algorithm is  
+.
+
+GATE CSE – 2015 SET-3 MCQ (1-MARKS)
+
+Q6. 
+The result evaluating the postfix expression 
+10 5+60 6/∗8−is
+
+(a) 
+248 
+(b) 
+213 
+(c) 
+142 
+(d) 
+71
+
+GATE CSE – 2015 SET-2 NAT (2-MARKS)
+
+Q9. 
+ The recurrence relation capturing the optimal 
+execution time of the Towers of Hanoi problem with 
+n discs is
+
+Q7. 
+ Consider the C program below
+
+#include <stdio.h> 
+int *A, stkTop; 
+int stkFunc (int opcode, int val) 
+{
+
+(a) 
+T(n) = 2T(n - 2) + 2 
+(b) 
+T(n)= 2T(n - 1) + n 
+(c) 
+T(n)= 2T(n/2) + 1 
+(d) 
+T(n)= 2T(n - 1) + 1
+
+static int size=0, stkTop=0; 
+switch (opcode) {
+
+case -1: size = val; break; 
+case 0: if (stkTop< size ) 
+A[stkTop++]=val; break;
+
+default: if (stkTop) return A[--stkTop]; 
+} 
+return -1; 
+} 
+int main() 
+{ 
+int B[20]; A=B; stkTop = -1; 
+stkFunc (-1, 10); 
+stkFunc (0, 5); 
+stkFunc (0, 10); 
+printf ("%d\n", stkFunc(1, 0)+ stkFunc(1, 0)); 
+} 
+The value printed by the above program is 
+ 
+.
+
+Q10. Suppose a circular queue of capacity (n - 1) elements
+
+GATE CSE – 2013 MCQ (2-MARKS)
+
+GATE CSE – 2012 MCQ (1-MARKS)
+
+GATE CSE – 2012 MCQ (2-MARKS)
+
+is implemented with an array of n elements. Assume 
+that the insertion and deletion operations are carried 
+out using REAR and FRONT as array index 
+variables, respectively. Initially, REAR = FRONT = 
+0. The conditions to detect queue full and queue 
+empty are 
+(a) 
+full: (REAR+1)mod n == FRONT, 
+empty: REAR == FRONT 
+(b) 
+full: (REAR+1)mod n == FRONT, 
+empty: (FRONT+1) mod n == REAR 
+(c) 
+full: REAR == FRONT, 
+empty: (REAR+1) mod n == FRONT 
+(d) 
+full: (FRONT+1)mod n == REAR 
+empty: REAR == FRONT
+
+--- PAGE 63 ---
+GATE CSE – 2007 MCQ (2-MARKS) 
+GATE CSE – 2005 MCQ (1-MARKS)
+
+Q11. The following postfix expression with single digit
+
+Q13. An Abstract Data Type (ADT) is:
+
+operands is evaluated using a stack:
+
+(a) 
+same as an abstract class 
+(b) 
+a data type that cannot be instantiated 
+(c) 
+a data type for which only the operations 
+defined on it can be used, but none else 
+(d) 
+All of the above
+
+8 2 3 ^ / 2 3 * + 5 1 * - 
+Note that is the exponentiation operator. The top 
+two elements of the stack after the first * is 
+evaluated are:
+
+(a) 
+6,1 
+(b) 
+5,7 
+(c) 
+3,2 
+(d) 
+1,5
+
+ANSWER KEY
+
+GATE CSE – 2006 MCQ (2-MARKS)
+
+Q12. An implementation of a queue Q, using two stacks
+
+S1 and S2, is given below:
+
+void insert (Q, x) {
+
+push(S1, x);
+
+}
+
+1. 
+ANSWER : A,B
+
+void delete (Q) {
+
+if (stack-empty(S2)) then { 
+if (stack-empty(S1)) then { 
+print("Q is empty");
+
+return; 
+} 
+else while (!(stack-empty(S1))) {
+
+x = pop(S1); 
+push(S2, x); 
+}
+
+} 
+x = pop(S2); 
+} 
+Let n insert and m (≤ n) delete operations be 
+performed in an arbitrary order on an empty queue 
+Q. Let x and y be the number of push and pop 
+operations performed respectively in the process. 
+Which one of the following is true for all m and n?
+
+(a) 
+n + m ≤ x < 2n and 2m ≤ y ≤ n + m 
+(b) 
+n + m ≤ x < 2n and 2m ≤ y ≤ 2n 
+(c) 
+2m ≤ x < 2n and 2m ≤ y ≤ n + m 
+(d) 
+2m ≤ x < 2n and 2m ≤ y ≤ 2n
+
+1.(a,b) 
+2.(86) 
+3.(b) 
+4.(a) 
+𝟓. (𝟐𝟓𝟔) 
+𝟔. (𝐜) 
+7.(15) 
+𝟖. (𝐜) 
+𝟗. (𝐝) 
+𝟏𝟎. (𝐚) 
+𝟏𝟏. (𝐚) 
+𝟏𝟐. (𝐚) 
+𝟏𝟑. (𝐜)
+
+HINTS & SOLUTION
+
+Explanation : Process Recap
+
+● Elements arrive in order: 1, 2, 3, 4, 5
+
+● Each element assigned to either stack S (LIFO) 
+or 
+queue Q (FIFO)
+
+● Output: first pop all from S (reverse push order), 
+then dequeue all from Q (arrival order)
+
+● Given output: 4 3 1 2 5 
+Check each option: 
+Option A: 1S, 2Q, 3S, 4S, 5Q 
+S push order: 1, 3, 4 → pop: 4, 3, 1 
+Q enqueue order: 2, 5 → dequeue: 2, 5 
+Output: 4 3 1 2 5 
+Option B: 1Q, 2Q, 3S, 4S, 5Q 
+S push order: 3, 4 → pop: 4, 3 
+Q enqueue order: 1, 2, 5 → dequeue: 1, 2, 5 
+Output: 4 3 1 2 5 
+Option C: 1Q, 2Q, 3Q, 4S, 5S 
+S push order: 4, 5 → pop: 5, 4 
+Q enqueue order: 1, 2, 3 → dequeue: 1, 2, 3 
+Output: 5 4 1 2 3 
+Option D: 1S, 2S, 3S, 4Q, 5Q 
+S push order: 1, 2, 3 → pop: 3, 2, 1 
+Q enqueue order: 4, 5 → dequeue: 4, 5 
+Output: 3 2 1 4 5 
+Valid assignments: Options A and B
+
+--- PAGE 64 ---
+Step 2: Now after 3 more while loop iterations, 
+Queue contains 3 and stack contains 1, 2 (TOS = 2). 
+Step 3: After 1 more while loop iteration, push 3 
+onto the stack so queue is empty and stack contains 
+1, 2, 3 {top = 3}. 
+So, total number of iterations will be 5 + 3 + 1 = 9 
+i.e., for 3 it is 9 iterations (3*3) 
+for 4 it is 16 iterations (4*4) 
+Given: 16 numbers, so 16 * 16 = 256
+
+2. 
+Answer: 86 
+Explanation
+
+6. 
+Answer :C 
+Explanation: 
+10 5 + 60 6 / ∗ 8 − 
+We read tokens left to right, using a stack: 
+1.10 → push 10 → Stack: [10] 
+2. 5 → push 5 → Stack: [10, 5] 
+3. + → pop 5, pop 10 → 10 + 5 = 15 → push 15 → 
+Stack: [15] 
+4.60 → push 60 → Stack: [15, 60] 
+5. 6 → push 6 → Stack: [15, 60, 6] 
+6. / → pop 6, pop 60 → 60 / 6 = 10 → push 10 → 
+Stack: [15, 10] 
+7. ∗ → pop 10, pop 15 → 15 ∗ 10 = 150 → push 
+150 → Stack: [150] 
+8. 8 → push 8 → Stack: [150, 8] 
+9 − → pop 8, pop 150 → 150 − 8 = 142 → push 142 
+→ Stack: [142]
+
+3. 
+Answer B
+
+Explanation:
+
+1. Next pointer of front node points to the rear 
+node. 
+2. Next pointer of rear points to the front node. 
+So if we consider circular linked list the next of 44 
+is 11. 
+If you place pointer on next of front node (11) 
+then to reach 44 (last node), we have to traverse 
+the entire list. 
+For delete O(1), for insert O(n). 
+It is clearly known that next pointer of rear node 
+points to the front node. 
+Hence, only II is true.
+
+7. 
+Answer: 15 
+Explanation: The code is pushing 5 and 10 on stack 
+and then popping the top two elements and printing 
+their sum. 
+stkFunc (-1, 10); // Initialize size as 10 
+stkFunc (0, 5); 
+// push 5 
+stkFunc (0, 10); // push 10 
+// print sum of two pop 
+printf ("%d\n", stkFunc(1, 0) + stkFunc(1, 0));
+
+4. 
+Answer: A 
+Explanation: Since it is mentioned in the 
+question that both of the operations are 
+performed efficiently. 
+Hence even the worst case time complexity will be 
+O(1) by the use of the Circular queue there won't be 
+any need of shifting in the array.
+
+8. 
+Answer: C 
+Explanation: (C) is the answer. While ENQUEUE 
+we REVERSE the stack, PUSH the element and then 
+again REVERSE the stack. For DEQUEUE we 
+simply POP the element. 
+(Option (B) can be used to get the first element from 
+the stack by doing a POP after REVERSE for 
+DEQUEUE and PUSH for ENQUEUE. But we have 
+to restore the stack using REVERSE(otherwise next 
+POP won't work) which means DEQUEUE actually 
+needs 3 instructions and not 2)
+
+5. 
+Answer: 256 
+Explanation: The maximum possible number of 
+iterations of the while loop in this algorithm is: 
+Try to solve it for 3 numbers [1. 2, 3]. 
+Step 1: Initially Queue contains 3 elements so 
+after 5 while loop iterations queue contains 3, 2 
+and stack contains 1.
+
+--- PAGE 65 ---
+9. 
+Answer: D 
+Explanation: The recurrence equation for given 
+recurrence function is 
+T(n) = 2T(n – 1) + 1 
+= 2 [2T(n – 2) + 1] + 1 
+= 22 T(n – 2) + 2+1
+
+⋮ 
+= 2k T( n – k) + (2k – 1) 
+Given , n – k = 1 
+= 2n-1 T(1) + (2n-1 – 1) 
+= 2n-1 + 2n-1 – 1 
+= 2n – 1 
+≌ O(2n)
+
+10 
+Answer: A 
+Explanation: 
+We know that (Rear +1 )mod 𝑛 == Front ; Full 
+Rear == Front Empty
+
+To circulate within the queue, we have to write 
+mod n for (Rear + 1). 
+We insert elements using Rear & delete through 
+Front.
+
+Each transferred element → one pop from S1 → at 
+most n pops 
+Minimum pops occur when transfers happen only as 
+needed: 
+Total pops satisfy: 
+2m ≤ y ≤ n + m 
+Therefore correct option is: A. n + m ≤ x < 2n and 
+2m ≤ y ≤ n + m
+
+11 
+ANSWER : 
+A 
+Explanation : Postfix expression: 
+8 2 3 ^ / 2 3 * + 5 1 * − 
+Evaluate step by step using stack. 
+Push 8
+
+13. 
+ANSWER : (C) 
+Explanation : 
+An Abstract Data Type (ADT) defines:
+
+Push 2 
+Push 3 
+^ → 2^3 = 8
+
+Stack: 8, 8 
+/ → 8 / 8 = 1
+
+Stack: 1 
+Push 2
+
+Push 3 
+→ 2 × 3 = 6 ← first * evaluated 
+Stack now: 1, 6 
+Top element = 6
+
+Next element = 1 
+Correct answer: (A) 6, 1
+
+12 
+ANSWER : A. 
+Explanation : Each insert does exactly one push 
+on S1.
+
+So from n inserts → n pushes. 
+Now consider delete operations. 
+Each element can be moved from S1 to S2 at most 
+once.
+
+When this happens: 
+one pop from S1 
+one push to S2 
+So across the whole sequence, total extra pushes due 
+to transfer ≤ n. 
+Also, each delete performs exactly one pop from S2.
+
+So total pops due to delete = m. 
+Additionally, during transfer, each element popped 
+from S1 contributes one pop.
+
+Total such pops ≤ n. 
+Now count pushes (x): 
+Pushes =
+
+n (from insert) 
+at most n (during transfer) 
+So: 
+n ≤ x < 2n 
+But since m deletes must succeed (m ≤ n), at least m 
+transfers must happen overall in worst case 
+arrangement, giving: 
+n + m ≤ x < 2n 
+Now count pops (y): 
+Each delete → one pop from S2 → m pops
+
+• The data 
+• The operations allowed on the data 
+• But not the implementation details 
+It focuses only on what operations can be performed, 
+not how they are implemented. 
+Now check options:
+
+● Not same as an abstract class
+
+● Not necessarily a type that cannot be instantiated
+
+● Correct definition: only the defined operations 
+can be used

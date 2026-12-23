@@ -1,0 +1,2391 @@
+SUBJECT: DATABASE
+CHAPTER: 6 Transaction & Concurrency Control
+PAGE_RANGE: 433-448
+
+--- PAGE 433 ---
+Transaction & 
+Concurrency Control 
+6
+
+Q1. 
+Consider concurrent execution of two transactions T1 
+and T2 in a DBMS, both of which access a data object 
+A. For these two transactions to not conflict on A, which 
+one of the following statements must be true? 
+ 
+ 
+(a) 
+Both T1 and T2 only read A 
+(b) 
+T1 reads A and T2 writes A 
+(c) 
+T1 writes A and T2 reads A 
+(d) 
+Both T1 and T2 write A 
+ 
+ 
+ 
+ 
+ 
+ 
+Q2. 
+Consider the database transactions T1and T2, and data 
+items X and Y. Which of the schedule(s) is/are conflict 
+serializable? 
+ 
+Transaction T1 : R1(X) ; W1(Y) ; R1(X) ; W1(X) ; 
+COMMIT(T1) 
+Transaction T2 : W2(X); W2(Y) ;COMMIT(T2)  
+ 
+ 
+(a) 
+R1(X),W2(X),W1(Y),W2(Y),R1(X), 
+ 
+ 
+W1(X),COM  MIT(T2),COMMIT(T1)  
+ 
+(b) 
+W2(X),R1(X),W2(Y),W1(Y),R1(X),COMMIT 
+ 
+ 
+(T2),W1(X),COMMIT(T1) 
+ 
+(c) 
+R1(X),W1(Y),W2(X),W2(Y),R1(X),W1(X), 
+ 
+ 
+COMMIT(T1),COMMIT(T2) 
+ 
+(d) 
+W2(X),R1(X),W1(Y),W2(Y),R1(X), 
+ 
+ 
+COMMIT(T2),W1(X),COMMIT(T1)
+
+(a) 
+Atomicity 
+ 
+(b) 
+Consistency 
+ 
+(c) 
+Isolation 
+ 
+(d) 
+Durability
+
+GATE CSE-2026  SET-2  MCQ (1-MARKS)
+
+Q4. 
+A schedule of three database transactions T1,T2, andT3 is 
+shown. Ri(A) and Wi (A) denote read and write of data 
+item A by transaction Ti, i=1,2,3 The transaction T1 aborts 
+at the end. Which other transaction(s) will be required to 
+be rolled back? 
+R1(X); W1(Y); R2(X); R2(Y); R3(Y) ;ABORT(T1); 
+ 
+ 
+ 
+(a) 
+Only T2 
+ 
+(b) 
+Only T3 
+ 
+(c) 
+Both T2 and T3 
+ 
+(d) 
+Neither T2 nor T3
+
+GATE CSE-2025  SET-2   MSQ  (2-MARKS)
+
+Q5. 
+Which of the following statements about the Two Phase 
+Locking (2PL) protocol is/are TRUE?  
+ 
+ 
+(a) 
+2PL permits only serializable schedules 
+ 
+(b) 
+With 2PL, a transaction always locks the data item 
+being read or written just before every operation and 
+always releases the lock just after the operation 
+ 
+(c) 
+With 2PL, once a lock is released on any data item 
+inside a transaction, no more locks on any data item 
+can be obtained inside that transaction 
+ 
+(d) 
+A deadlock is possible with 2PL
+
+GATE CSE-2025  SET-2  MSQ  (2-MARKS)
+
+Q6. 
+Once the DBMS informs the user that a transaction has 
+been successfully completed, its effect should persist even 
+if the system crashes before all its changes are reflected 
+on disk. This property is called 
+ 
+ 
+(a) 
+Durability 
+ 
+(b) 
+Atomicity 
+(c) 
+Consistency 
+(d) 
+Isolation
+
+Q3. 
+An audit of a banking transactions system has found that 
+on an earlier occasion, two joint holders of account A 
+attempted simultaneous transfers of Rs. 10000 each from 
+account A to account B. Both transactions read the same 
+value, Rs. 11000, as the initial balance in A and were 
+allowed to go through. B was credited Rs. 10000 twice. 
+A was debited only once and ended up with a balance of 
+Rs. 1000. 
+ 
+Which of the following properties is/are certain to have 
+been violated by the system?
+
+GATE CSE-2025  SET-1  MCQ (1-MARKS)
+
+GATE CSE-2024  SET-2  MSQ (2-MARKS)
+
+GATE CSE-2024  SET-2  MSQ (2-MARKS)
+
+--- PAGE 434 ---
+Q7. 
+Consider the following read-write schedule S over three 
+transactions T1,T2 and T3, where the subscripts in the 
+schedule indicate transaction IDs: 
+ 
+S: r1(z); w1(z);r 2(x); r3(y); w3(y); r2(y); w2(x); 
+w2(y); 
+ 
+Which of the following transaction schedules is/are 
+conflict equivalent to S?  
+ 
+ 
+(a) 
+T1T2T3 
+ 
+(b) 
+T1T3T2 
+ 
+(c) 
+T3T2T1 
+(d) 
+T3T1T2 
+ 
+ 
+ 
+ 
+ 
+ 
+Q8. 
+Let Ri(z) and Wi(z) denote read and write operations on 
+a data element z by a transaction Ti, respectively. 
+Consider the schedule S with four transactions. 
+ 
+S: R4(x) R2(x) R3(x) R1(y) W1(y) W2(x) W3(y) R4(y) 
+ 
+Which one of the following serial schedules is conflict 
+equivalent to S ? 
+ 
+ 
+ 
+(a) 
+T1→T3→T4→T2 
+ 
+(b) 
+T1→T4→T3→T2 
+ 
+(c) 
+T4→T1→T3→T2 
+(d) 
+T3→T1→T4→T2 
+ 
+ 
+ 
+ 
+ 
+ 
+Q9. 
+Suppose a database system crashes again while 
+recovering 
+from 
+a 
+previous 
+crash. 
+Assume 
+checkpointing is not done by the database either during 
+the transactions or during recovery. Which of the 
+following statements is/are correct?  
+ 
+ 
+ 
+(a) 
+The system cannot recover any further. 
+ 
+(b) 
+The same undo and redo list will be used while 
+recovering again. 
+ 
+(c) 
+The database will become inconsistent. 
+ 
+(d)  
+All the transactions that are already undone and 
+redone will not be recovered again.
+
+Q10. Let S be the following schedule of operations of three
+
+GATE CSE-2024  SET-2 MSQ (2-MARKS)
+
+transactions T1, T2 and T3 in a relational database system: 
+ 
+R2(Y), R1(X), R3(Z), R1(Y), W1(X), R2(Z), W2(Y), 
+R3(X), W3(Z)  
+ 
+Consider the statements P and Q below: 
+ 
+P: S is conflict-serializable. 
+ 
+Q: If T3 commits before T1 finishes, then S is recoverable. 
+ 
+Which one of the following choices is correct?    
+ 
+ 
+(a) 
+Both P and Q are true. 
+ 
+(b) 
+P is false and Q is true. 
+ 
+(c) 
+Both P and Q are false. 
+ 
+(d) 
+P is true and Q is false.
+
+Q11. Let ri(z) and wi(z) denote read and write operations
+
+GATE CSE-2022   MCQ (2-MARKS)
+
+respectively on a data item z by a transaction Ti. Consider 
+the following two schedules. 
+ 
+S1 : r1(x) r1(y) r2(x) r2(y) w2(y) w1(x) 
+ 
+S2 : r1(x) r2(x) r2(y) w2(y) r1(y) w1(x) 
+ 
+Which one of the following options is correct?  
+ 
+ 
+ 
+(a) 
+S1 is not conflict serializable, and S2 is conflict 
+serializable. 
+ 
+(b) 
+Both S1 and S2 are conflict serializable. 
+ 
+(c) 
+Neither S1 nor S2 is conflict serializable. 
+ 
+(d) 
+S1 is conflict serializable, and S2 is not conflict 
+serializable.
+
+Q12. Consider the following two statements about database
+
+GATE CSE-2021 SET-1   MCQ (1-MARKS)
+
+transaction schedules: 
+ 
+I. Strict two-phase locking protocol generates conflict 
+serializable schedules that are also recoverable. 
+ 
+II. Timestamp-ordering concurrency control protocol with 
+Thomas write rule can generate view serializable schedules 
+that are not conflict serializable. 
+ 
+Which of the above statements is/are TRUE?  
+ 
+ 
+ 
+(a) 
+Both I and II 
+ 
+(b) 
+Neither I nor II 
+ 
+(c) 
+II only 
+ 
+(d) 
+I only
+
+GATE CSE 2021 SET-2   MCQ (2-MARKS)
+
+GATE CSE-2021 SET-1   MCQ (2-MARKS)
+
+GATE CSE-2019  MCQ (1-MARKS)
+
+--- PAGE 435 ---
+Q13. Consider a schedule of transactions 𝑇1 and 𝑇2 :
+
+(a) 
+The database system is both deadlock-free and 
+starvation-free. 
+ 
+(b) 
+The database system is deadlock-free, but not 
+ 
+starvation-free. 
+ 
+(c) 
+The database system is starvation-free, but not 
+deadlock-free. 
+ 
+(d) 
+The database system is neither deadlock-free nor 
+starvation-free. 
+ 
+ 
+ 
+ 
+ 
+ 
+Q15. Two transactions T1 and T2 are given as: 
+ 
+T1 : r1(X)w1(X)r1(Y)w1(Y) 
+ 
+T2 : r2 (Y)w2(Y)r2(Z)w2(Z) 
+ 
+where r i(V) denotes a read operation by transaction T i on 
+a variable V and w i(V) denotes a write operation  by 
+transaction T i on a variable V. The total number of conflict 
+serializable schedules that can be formed by T1 and T2 is 
+_____. 
+ 
+ 
+ 
+ 
+ 
+ 
+Q16. Suppose a database schedule S involves transactions
+
+GATE CSE-2020 MCQ (2-MARKS)
+
+Here, RX stands for "Read(X)" and WX stands for 
+"Write(X)". Which one of the following schedules is 
+conflit equivalent to the above schedule? 
+(a)
+
+(b)
+
+(c)
+
+(d)
+
+T1,…,Tn. Construct the precedence graph of S  with 
+vertices representing the transactions and edges 
+representing the conflicts. If S is serializable, which one 
+of the following orderings of the vertices of the 
+precedence graph is guaranteed to yield a serial schedule? 
+ 
+ 
+(a) 
+Topological order 
+ 
+(b) 
+Depth-first order 
+ 
+(c) 
+Breadth-first order 
+ 
+(d) 
+Ascending order of the transaction indices.   
+ 
+ 
+ 
+ 
+ 
+ 
+Q17. Which one of the following is NOT a part of the ACID
+
+Q14. In a database system, unique timestamps are assigned to
+
+GATE CSE-2017 SET-1  MCQ  (2-MARKS)
+
+each transaction using Lamport ’s logical clock. Let 
+TS(T1) and TS(T2) be the timestamps of transactions T1 
+and T2 respectively. Besides, T1 holds a lock on the 
+resource R and T2 has requested a conflicting lock on 
+the same resource R. The following algorithm is used to 
+prevent deadlocks in the database system assuming that 
+a killed transaction is restarted with the same timestamp. 
+ 
+if TS(T2) < TS(T1) then       
+ 
+T1 is killed 
+ 
+else T2 waits. 
+ 
+Assume any transaction that is not killed terminates 
+eventually. Which of the following is TURE about the 
+database system that uses the above algorithm to prevent 
+deadlocks?
+
+properties of database transactions? 
+ 
+ 
+(a) 
+Atomicity 
+ 
+(b) 
+Consistency 
+ 
+(c) 
+Isolation 
+ 
+(d) 
+Deadlock-freedom
+
+GATE CSE-2017 SET-2  NAT (2-MARKS)
+
+GATE CSE-2016 SET-2  MCQ  (1-MARKS)
+
+GATE CSE-2016 SET-1  MCQ (1-MARKS)
+
+--- PAGE 436 ---
+Q18. Consider the following two phase locking protocol.
+
+GATE CSE-2016 SET-1  MCQ (2-MARKS)
+
+Q21. Consider the partial Schedule S involving two transactions
+
+Suppose a transaction T accesses (for read or write 
+operations), a certain set of objects {O1,…..Ok}. This is 
+done in the following manner: 
+ 
+Step 1. T acquires exclusive locks to O1,….Ok in 
+increasing order of their addresses.  
+ 
+Step 2. The required operations are performed. 
+ 
+Step 3. All locks are released. 
+ 
+This protocol will ? 
+ 
+ 
+ 
+(a) 
+guarantee serializability and deadlock-freedom 
+ 
+(b) 
+guarantee neither serializability nor deadlock-
+freedom 
+ 
+(c) 
+guarantee serializability but not deadlock-
+freedom 
+ 
+(d) 
+guarantee 
+deadlock-freedom 
+but 
+not 
+serializability 
+ 
+ 
+ 
+ 
+ 
+ 
+Q19. Consider the following database schedule with two
+
+T1 and T2. Only the read and the write operations have 
+been shown. The read operation on data item P is denoted 
+by read(P) and write operation on data item P is denoted by 
+write(P). 
+ 
+Schedule S
+
+GATE CSE-2016 SET-2  MCQ (2-MARKS)
+
+transactions, T1 and T2. 
+ 
+S – r2(X); r1(X); r2(Y); w1(X); r1(Y); w2(X); a1; a2 
+ 
+Where ri(Z) denotes a read operation by transaction Ti 
+on a variable Z, wi(Z) denotes a write operation by Ti on 
+a variable Z and ai denotes an abort by transaction Ti. 
+ 
+Which one of the following statements about the above 
+schedule is TRUE? 
+ 
+ 
+(a) 
+S is non-recoverable 
+ 
+(b) 
+S is recoverable, but has a cascading abort 
+ 
+(c) 
+S does not have a cascading abort 
+ 
+(d) 
+S is strict
+
+Suppose that the transaction T1 fails immediately after 
+time instance 9. Which of the following statements is 
+correct? 
+ 
+ 
+ 
+(a) 
+T2 must be aborted and then both T1 and T2 must 
+be re-started to ensure transaction atomicity 
+ 
+(b) 
+Schedule S is non-recoverable and cannot ensure 
+transaction atomicity 
+ 
+(c) 
+Only T2 must be aborted and then re- started to 
+ensure transaction atomicity 
+ 
+(d) 
+Schedule S is recoverable and can ensure atomicity 
+and nothing else needs to be done. 
+ 
+ 
+ 
+ 
+ 
+Q22. Consider the following transaction involving two bank
+
+GATE CSE-2016 SET-1  NAT (1-MARKS)
+
+Q20. Consider the following directed graph:
+
+accounts x and y. 
+ 
+read (x) ; 
+ 
+x : =x - 50; 
+ 
+write (x) ; 
+ 
+read (y); 
+ 
+y : = y + 50;  
+ 
+write (y) 
+ 
+The constraint that the sum of the accounts x and y should 
+remain constant is that of
+
+The number of different topological ordering of the 
+vertices of the graph is ____ .
+
+GATE CSE-2015 SET-3  MCQ  (2-MARKS)
+
+Time Instance 
+Transaction ID
+
+T1 
+T2
+
+1 
+read(𝐴)
+
+2 
+write (A)
+
+3 
+ 
+read(C)
+
+4 
+ 
+write (C)
+
+5 
+ 
+read(B)
+
+6 
+ 
+write (B)
+
+7 
+ 
+read(A)
+
+8 
+ 
+commit
+
+9 
+read(B)
+
+GATE CSE-2015 SET-2  MCQ (1-MARKS)
+
+--- PAGE 437 ---
+(a) 
+Atomicity 
+ 
+(b) 
+Consistency 
+ 
+(c) 
+Isolation 
+ 
+(d) 
+Durability 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Q23. Consider a simple checkpointing protocol and the
+
+Q25. Consider the following four schedules due to three
+
+transactions (indicated by the subscript) using read and 
+write on a data item x, denoted by r(x) and w(x) 
+respectively. Which one of them is conflict serializable? 
+ 
+ 
+(a) 
+r1 (x); r2 (x);w1 (x); r3 (x); w2 (x) 
+ 
+(b) 
+r2 (x); r1 (x);w2 (x); r3 (x); w1 (x) 
+ 
+(c) 
+r3 (x); r2 (x);r1 (x); w2 (x); w1 (x) 
+(d) 
+r2 (x); w2 (x);r3 (x); r1 (x); w1 (x) 
+ 
+ 
+ 
+ 
+ 
+ 
+Q26. Consider the following schedule S of transactions T1, T2,
+
+GATE CSE-2015 SET-2  MCQ  (2-MARKS)
+
+following set of operations in the log. 
+ 
+(Start, T4); 
+ 
+(write, T4, y, 2, 3); 
+ 
+(Start, T1); 
+ 
+(commit, T4); 
+ 
+(write, T1, z, 5, 7);  
+ 
+(check point); 
+ 
+(Start, T2); 
+ 
+(write, T2, x, 1, 9); 
+ 
+(commit, T2); 
+ 
+(start, T3); 
+ 
+(write, T3, z, 7, 2); 
+ 
+If a crash happens now and the system tries to recover 
+using both undo and redo operations, what are the 
+contents of the undo list and the redo list? 
+ 
+ 
+(a) 
+Undo T3, T1; Redo T2 
+ 
+(b) 
+Undo T3, T1; Redo T2, T4 
+ 
+(c) 
+Undo: none; redo: T2, T4, T3, T1 
+ 
+(d) 
+Undo T3, T1; T4; Redo: T2 
+ 
+ 
+ 
+ 
+ 
+Q24. Consider the transactions T1,T2,andT3 and the
+
+T3, T4:
+
+GATE CSE-2014 SET-3  MCQ (2-MARKS)
+
+Which one of the following statements is CORRECT? 
+ 
+ 
+ 
+(a) 
+S is conflict-serializable but not recoverable 
+ 
+(b) 
+S is not conflict-serializable but is recoverable 
+ 
+(c) 
+S is both conflict-serializable and recoverable 
+ 
+(d) 
+S is neither conflict-serializable nor is it recoverable
+
+schedules S1 and S2  given below.  
+      
+T1:r1(X);r1(Z);w1(X);w1(Z) 
+ 
+T2:r2(Y);r2(Z);w2(Z) 
+ 
+T3:r3(Y);r3(X);w3(Y)
+
+Q27. Consider the following transactions with data items P and
+
+S1:r1(X);r3(Y);r3(X);r2(Y);r2(Z);w3(Y);w2(Z);r1(Z);
+w1(X);w1(Z) 
+ 
+S2:r1(X);r3(Y);r2(Y);r3(X);r1(Z);r2(Z);w3(Y);w1(X);
+w2(Z);w1(Z) 
+ 
+Which one of the following statements about the 
+schedules is TRUE? 
+ 
+ 
+(a) 
+Only S1 is conflict-serializable. 
+ 
+(b) 
+Only S2 is conflict-serializable. 
+ 
+(c) 
+Both S1 and S2 are conflict-serializable 
+ 
+(d) 
+Neither S1 nor S2 is conflict-serializable.
+
+Q initialized to zero:
+
+GATE 2014 SET-1  MCQ  (2-MARKS)
+
+GATE CSE-2014 SET-2  MCQ  (2-MARKS)
+
+T1 
+T3 
+T3 
+T.
+
+Reads 
+(X) 
+Reads 
+(Y) 
+Commit
+
+Read 
+(X) 
+Writes (X) 
+Commit
+
+Writes 
+(Y) 
+Reads (Z) 
+Commit
+
+Writes 
+(X) 
+Commit
+
+GATE CSE-2012  MCQ  (2-MARKS)
+
+T2 : read (Q); 
+       
+read (P) ; 
+     
+  if Q = 0 then 
+P : = P + 1 ; 
+  
+ write (P) ; 
+ 
+Any Non-serial interleaving of T1 and T2 for concurrent 
+execution leads to
+
+T1 : read (P); 
+    
+  read (Q) ; 
+    
+   if P = 0 then 
+Q : = Q + 1 ; 
+  
+ write (Q) ;
+
+--- PAGE 438 ---
+(a)  
+a serializable schedule 
+ 
+(b) 
+a schedule that is not conflict serializable 
+ 
+(c)  
+a conflict serializable schedule 
+ 
+(d)  
+a schedule for which a precedence graph cannot 
+be drawn 
+ 
+ 
+ 
+ 
+ 
+Q28. Which of the following concurrency control protocols
+
+Q30. Consider two transactions T₁ and T₂, and four schedules S₁,
+
+S₂, S₃, S₄ of T₁ and T₂ as given below: 
+ 
+T₁ : R₁[x] W₁[x] W₁[y] 
+ 
+T₂ : R₂[x] R₂[y] W₂[y] 
+ 
+S₁ : R₁[x] R₂[x] R₂[y] W₁[x] W₁[y] W₂[y] 
+S₂ : R₁[x] R₂[x] R₂[y] W₁[x] W₂[y] W₁[y] 
+ S₃ : R₁[x] W₁[x] R₂[x] W₁[y] R₂[y] W₂[y] 
+ S₄ : R₂[x] R₂[y] R₁[x] W₁[x] W₁[y] W₂[y] 
+ 
+Which of the above schedules are conflict-serializable? 
+ 
+ 
+(a) 
+S₁ and S₂ 
+(b) 
+S₂ and S₃ 
+(c) 
+S₃ only 
+(d) 
+S₄ only
+
+GATE CSE-2010  MCQ (1-MARKS)
+
+ensure both conflict serializability and freedom from 
+deadlock? 
+       
+I. 2-phase locking  
+     
+II. Time-stamp ordering  
+ 
+ 
+ 
+(a) 
+I only 
+ 
+(b) 
+II only 
+ 
+(c) 
+Both I and II 
+ 
+(d) 
+Neither I nor II 
+ 
+ 
+ 
+ 
+ 
+ 
+Q29. Consider the following schedule for transactions T1, T2
+
+Q31. Consider the following three schedules of transactions T₁,
+
+GATE CSE-2010  MCQ (2-MARKS)
+
+T₂ and T₃. 
+(Notations: In the following, NYO represents the action Y 
+(R for read, W for write) performed by transaction N on 
+object O.)     
+ 
+S1: 
+2RA 2WA 3RC 2WB 3WA 3WC 
+1RA 1RB 1WA 1WB 
+ 
+S2: 
+3RC 2RA 2WA 2WB 3WA 1RA 
+1RB 1WA 1WB 3WC 
+ 
+S3: 
+2RA 3RC 3WA 2WA 2WB 3WC 
+1RA 1RB 1WA 1WB 
+ 
+Which of the following statements is TRUE? 
+ 
+(a) 
+S1, S2 and S3 are all conflict equivalent to each 
+other 
+ 
+(b) 
+No two of S1, S2 and S3 are conflict equivalent to 
+each other 
+ 
+(c) 
+S2 is conflict equivalent to S3, but not to S1 
+ 
+(d) 
+S1 is conflict equivalent to S2, but not to S3
+
+and T3:  
+ 
+Which one of the schedules below is the correct 
+serialization of the above?
+
+T1 
+T2 
+T3
+
+Read(X)
+
+Read (Y)
+
+Read (Y)
+
+Write (Y)
+
+Write (X)
+
+Write (X)
+
+Read (X)
+
+Write (X)
+
+(a) 
+T1 → T3 → T2 
+(b) 
+T2 → T1 → T3 
+(c) 
+T2 → T3 → T1 
+(d) 
+T3 → T1 → T2
+
+Q32. Consider 
+the 
+following 
+schedules 
+involving 
+two 
+transactions. Which one of the following statements is 
+TRUE? 
+ 
+S₁ : r₁(X); r₁(Y); r₂(X); r₂(Y); w₂(Y); w₁(X) 
+ 
+S₂ : r₁(X); r₂(X); r₂(Y); w₂(Y); r₁(Y); w₁(X)             
+ 
+(a) 
+Both 
+S₁ 
+and 
+S₂ 
+are 
+conflict 
+serializable. 
+(b) 
+S₁ is conflict serializable and S₂ is not conflict  
+ 
+serializable. 
+(c) 
+S₁ is not conflict serializable and S₂ is conflict  
+ 
+ 
+serializable. 
+(d) 
+Both S₁ and S₂ are not conflict serializable.
+
+GATE  CSE-2009 MCQ (2-MARKS)
+
+GATE  CSE-2008 MCQ (2-MARKS)
+
+GATE  CSE-2007 MCQ (2-MARKS)
+
+--- PAGE 439 ---
+Q33. Consider the following two transactions: T₁ and T₂.
+
+(c)
+
+GATE  CSE-2007 MCQ (2-MARKS)
+
+T₂: 
+ read(B); 
+ read(A); 
+ if B ≠ 0 then A ← A − 
+1; 
+ write(A); 
+  
+ 
+ 
+ 
+ 
+ 
+Which of the following schedules, using shared and 
+exclusive locks, satisfy the requirements for strict two-
+phase 
+locking 
+(Strict 
+2PL) 
+for 
+the 
+above 
+transactions?      
+ 
+ 
+ 
+(a) 
+ 
+S1 
+: 
+lock S(A); 
+read (A); 
+lock S(B); 
+read(B); 
+ifA = 0 
+then B ←B + 1; 
+write(B); 
+commit; 
+unlock(A); 
+unlock (B);
+
+T₁:
+
+read(A); 
+ 
+read(B); 
+ 
+if A = 0 then B ← B + 1; 
+ write(B);
+
+(d)
+
+S2 
+: 
+lock 
+S(B); 
+read 
+(B); 
+lock 
+S(A); 
+read(A); 
+if𝐵≠0 
+then A ←A −1; 
+write(A); 
+commit; 
+unlock(B); 
+unlock (A);
+
+Q34. Consider the following log sequence of two transactions on
+
+a bank account, with initial balance 12000, that transfer 
+2000 to a mortgage payment and then apply a 5% interest. 
+  
+1. T1 start 
+ 
+2. T1 B old=12000 new=10000 
+ 
+3. T1 M old=0 new=2000 
+  
+4. T1 commit 
+ 
+5. T2 start 
+ 
+6. T2 B old=10000 new=10500 
+ 
+7. T2 commit 
+ 
+Suppose the database system crashes just before log record 
+7 is written. When the system is restarted, which one 
+statement is true of the recovery procedure? 
+ 
+ 
+ 
+(a) 
+We must redo log record 6 to set B to 10500 
+ 
+(b) 
+We must undo log record 6 to set B to 10000 and 
+then redo log records 2 and 3. 
+ 
+(c) 
+We need not redo log records 2 and 3 because 
+transaction T1 has committed. 
+ 
+(d) 
+We can apply redo and undo operations in arbitrary 
+order because they are idempotent
+
+(b)
+
+S1: 
+ lock 
+X(A); 
+ read(A); 
+ lock 
+X(B); 
+ read(B); 
+ if A = 0 then  
+ 
+B ← B + 1; 
+ write(B); 
+ unlock(A); 
+ commit; 
+ unlock(B);
+
+S2: 
+ lock 
+X(B); 
+ read(B); 
+ lock 
+X(A); 
+ read(A); 
+ if B ≠ 0 then  
+ 
+A ← A − 1; 
+ write(A); 
+ unlock(A); 
+ commit; 
+ unlock(A);
+
+S1: 
+ lock S(A); 
+ read(A); 
+ lock X(B); 
+ read(B); 
+ if A = 0 then  
+ 
+B ← B + 1; 
+ write(B); 
+ unlock(A); 
+ commit; 
+ unlock (B);
+
+S2: 
+ lock S(B); 
+ read(B); 
+ lock 
+X(A); 
+ read(A); 
+ if B ≠ 0 then  
+ 
+A ← A − 1; 
+ write(A); 
+ unlock(A); 
+ commit; 
+ unlock (A);
+
+S1: 
+ lock 
+S(A); 
+ read(A); 
+ lock 
+X(B); 
+ read(B); 
+ if A = 0 then  
+ 
+B ← B + 1; 
+ write(B); 
+ unlock(A); 
+ unlock(B); 
+ commit;
+
+S2: 
+ lock 
+S(B); 
+ read(B); 
+ lock 
+X(A); 
+ read(A); 
+ if B ≠ 0 then  
+ 
+A ← A − 1; 
+ write(A); 
+ unlock(A); 
+ unlock(B); 
+ commit;
+
+GATE  CSE-2006 MCQ (2-MARKS)
+
+--- PAGE 440 ---
+Q35. Amongst the ACID properties of a transaction, the
+
+2. 
+Answer :-B 
+Explanation :-  
+ 
+While taking precedence graph for each options B is the 
+only option which doesn't contain cycles or deadlocks. I.e 
+T2-> T1 which is conflict serializable. 
+ 
+3. 
+Answer :- B, C 
+Explanation :- 
+ 
+Given: 
+Account A has Rs. 11,000. 
+Two simultaneous transfers of Rs. 10,000 each are 
+attempted. 
+Account B is credited twice (total Rs. 20,000). 
+Account A is debited only once (final balance Rs. 1,000). 
+ 
+ 
+ACID Properties: 
+ 
+ 
+1. Atomicity: 
+ 
+Ensures all parts of a transaction are completed or none 
+are.Each transfer individually was complete (money was 
+debited from A and credited to B),so atomicity is likely not 
+violated  
+ 
+Not necessarily violated. 
+ 
+ 
+2. Consistency: 
+Ensures that the database moves from one valid state to 
+another. 
+If Rs. 20,000 was credited to B, Rs. 20,000 should be 
+debited from A. 
+But only Rs. 10,000 was debited. This breaks balance 
+rules. 
+Violated. 
+ 
+3. Isolation: 
+Ensures concurrent transactions do not interfere with each 
+other. 
+Both transactions read the same initial balance (Rs. 
+11,000) 
+and proceeded independently, leading to an incorrect final 
+state. 
+This is a classic lost update / write skew issue. 
+Violated. 
+ 
+4. Durability: 
+Ensures that once a transaction is committed, it remains 
+so, 
+even in case of failure. No crash/rollback problem here. 
+Not violated. 
+ 
+Conclusion: 
+Consistency and Isolation are violated. 
+ 
+4. 
+Answer :- C
+
+GATE  CSE-2005 MCQ (1-MARKS)
+
+'Durability' property requires that the changes made to 
+the database by a successful transaction persist 
+ 
+ 
+ 
+(a) 
+Except in case of an Operating System crash 
+ 
+(b) 
+Except in case of a Disk crash 
+ 
+(c) 
+Except in case of a power failure 
+ 
+(d) 
+Always, even if there is a failure of any kind of 
+failure
+
+ANSWER KEY:
+
+1. (a) 
+2.(b) 
+3.(b, c)
+
+4.(c) 
+5.(a,c,d) 
+6.(a)
+
+7.(b.c,d) 
+8.(a) 
+9.(b)
+
+10.(d) 
+11.(a) 
+12.(a)
+
+13.(b) 
+14.(a) 
+15.(54)
+
+16.(a) 
+17.(d) 
+18.(a)
+
+19.(c) 
+20.(6) 
+21.(b)
+
+22.(b) 
+23.(a) 
+24.(a)
+
+25.(d) 
+26.(c) 
+27.(b)
+
+28.(b) 
+29.(a) 
+30.(b)
+
+31.(d) 
+32.(c) 
+33.(c)
+
+34.(b) 
+35.(d)
+
+HINTS & SOLUTIONS 
+ 
+1. 
+Answer :- A 
+Explanation :-  
+Conflict rules 
+Two operations conflict if: 
+ They belong to different transactions 
+ Access same data item 
+ At least one is write
+
+Check options: 
+ 
+(A) Both T1 and T2 only read A 
+ Read–Read → no write → no conflict (True) 
+(B) T1 reads A and T2 writes A → conflict (False) 
+ (C) T1 writes A and T2 reads A → conflict (False) 
+ (D) Both write A → conflict (False)
+
+T1 
+T2 
+T3
+
+R1(x) 
+W1(y) 
+ 
+ 
+ 
+Abort
+
+R2(x) 
+R2(y)
+
+R3(y)
+
+--- PAGE 441 ---
+As W1(y) is read by both T2 and T3 before it commits 
+aborting T1 required to roll back both T2 and T3. 
+ 
+5. 
+Answer :- A,C,D 
+Explanation :
+
+Note that, Transaction Ti writing data item ‘K’, after that 
+Transaction Tj writing data item ‘P’ are not conflict 
+operations due to those are different data items. 
+ 
+Tabular representation of given schedule is : 
+ 
+S: R4 (×) R2(×)R3(×)R1(y)W1(y)W2(x)W3(y)R4(y)
+
+A. 2PL -> serial schedule 
+ 
+C. Also it's the property of 2pl which states that once a 
+lock is relased no further lock can be taken as the 
+shrinking phase of the transaction starts and you can't 
+acquire any lock in the shrinking phase of a transaction. 
+ 
+D. Deadlock can occur in 2PL as in a schedule 2 
+transaction can wait for each other to release the locks. 
+This is the disadvantage of normal 2PL 
+ 
+6. 
+Answer :- A  
+Explanation :
+
+Atomicity: Either execute all operations of a transaction 
+successfully or none of them 
+Full or None 
+Consistency: Database remains consistent before and 
+after the transaction Isolation: Transactions execute 
+independently without interference 
+Durability: Any change in the database must persist for 
+a long period of time 
+ 
+7. 
+Answer :- B,C,D 
+ 
+Explanation:-
+
+Conflict serializable  
+ 
+< T1 T3 T4 T2  > 
+ 
+ 
+Serializablity order 
+ 
+ 
+Alternate approach 
+ 
+S: R4 (×) R2(×)R3(×)R1(y)W1(y)W2(x)W3(y)R4(y) 
+For data item x: 
+R₄(x) → W₂(x) ⇒ T₄ → T₂ 
+R₂(x) → W₂(x) ⇒ T₂ → T₂ (ignore self-loop) 
+R₃(x) → W₂(x) ⇒ T₃ → T₂ 
+For data item y: 
+R₁(y) → W₃(y) ⇒ T₁ → T₃ 
+W₁(y) → W₃(y) ⇒ T₁ → T₃ 
+W₁(y) → R₄(y) ⇒ T₁ → T₄ 
+W₃(y) → R₄(y) ⇒ T₃ → T₄
+
+The corresponding polygraph for the given transaction. 
+it has three conflict pairs as T3→T2 as 
+r3(y)→w2(y),w3(y)→r2(y),w3(y)→w2(y). 
+Because the graph is acyclic it is conflict serializable 
+schedule and its corresponding conflict equal schedule 
+is based on the topological order of the given graph. 
+ 
+Therefore, the following are possible serial schedules: 
+1. T1,T3,T2 
+2. T3,T1,T2 
+3. T3,T2,T1 
+ 
+Option (B,C,D) are correct. 
+ 
+8. 
+Answer :- A 
+Explanation :- Conflict operations: 
+1. Transaction Ti reading data item K, after that 
+Transaction Tj writing data item K 
+2. Transaction Ti writing data item K, after that 
+Transaction Tj reading data item K 
+3. Transaction Ti writing data item K, after that 
+Transaction Tj writing data item K.
+
+< T1 T3 T4 T2 > 
+ 
+ 
+Serializablity order
+
+T1 
+T2 
+T3 
+T4 
+ 
+ 
+ 
+R(x) 
+ 
+R(x) 
+ 
+ 
+ 
+ 
+R(x) 
+ 
+R(y) 
+ 
+ 
+ 
+W(y) 
+ 
+ 
+ 
+ 
+W(x) 
+ 
+ 
+ 
+ 
+W(y) 
+ 
+ 
+ 
+ 
+R(y)
+
+--- PAGE 442 ---
+9. 
+Answer :- B 
+Explanation :-Assuming undo/redo list are persistent, 
+the answer should be The same undo and redo list will 
+be used while recovering again.. As while recovering 
+from the previous crash also a database system will 
+make use of the same undo and redo list to recover the 
+system. 
+ 
+10. 
+Answer :- D 
+Explanation :-
+
+12. 
+Answer :- A 
+Explanation :- In strict 2PL, we allow only those 
+schedules whose precedence graph is acyclic which 
+means the Schedule is Conflict Serializable .Also here, a 
+transaction T does not release any of its exclusive (write) 
+locks until after it commits or aborts. 
+Hence, no other transaction can read or write an item that 
+is written by T unless T has committed, leading to a strict 
+schedule for recoverability. 
+ 
+Time stamp ordering schedule with Thomas write rule 
+generates View Serializable Schedule having Blind write. 
+So, due to the presence of  Blind write, it would not be 
+Conflict Serial. 
+ 
+13. 
+Answer :-B
+
+𝐓𝟏 
+T2 
+T3
+
+R2(y)
+
+R1(x)
+
+R3(Z)
+
+R1(y)
+
+W1(x)
+
+R2(Z)
+
+W2(y)
+
+R3(x)
+
+W3(Z)
+
+commit
+
+Conflict serialiable s1 : true < T1 , T2 , T3 
+ 
+Irrecoverable or non Recoverable schedule  
+ 
+11. 
+Answer :- A 
+ 
+Explanation :- A
+
+S1 is not conflict serializable. 
+ 
+ 
+ 
+ 
+S2 : Cycle does not exist so it is a serializable.
+
+Both schedules have the same order of conflicting 
+operations, hence they are conflict equivalent.
+
+S2 is conflict serializable.
+
+𝑇1 
+𝑇2
+
+𝑟1( A) 
+𝑟2( B)
+
+𝑤2( B)
+
+r1(C)
+
+𝑤1(D) 
+𝑟2(D)
+
+𝑤1( B) 
+𝑤2(c)
+
+Commit
+
+Commit
+
+𝑇1 
+𝑇2
+
+𝑟2( B)
+
+𝑤2( B)
+
+𝑟2(D)
+
+𝑟1( A)
+
+𝑟1(C)
+
+𝑤1(D)
+
+𝑤1( B)
+
+Commit 
+𝑤2(c)
+
+Commit
+
+--- PAGE 443 ---
+Case II = 20 
+Case III 
+1 × [5C₁ + 5C₂] 
+= 5 + 10 
+Case III = 15 ways 
+T₁ → T₂ = 18 + 20 + 15 = 53 ways 
+T₂ → T₁ 
+= 1 way 
+Final Answer 
+T₂ → T₁ = 53 ways 
+Total Conflict Serializable = 53 + 1 = 54 Ans 
+16. 
+Answer :- A 
+Explanation :-When a precedence graph of a Schedule 
+turns out to be Acyclic, then the Topological ordering of 
+the precedence Graph is guaranteed to yield a serial 
+Schedule. 
+ 
+17. 
+Answer :- D 
+Explanation :-ACID properties of a Database transaction 
+denotes Atomicity, Consistency, Isolation and Durability. 
+So, Deadlock – freedom is not there in the ACID 
+properties. 
+ 
+18. 
+Answer :- A 
+Explanation :-  
+ 
+In case of Conservative 2PLP: 
+ 
+A transaction has to lock all the items before the transaction 
+can begin execution. 
+ 
+So, the Advantages of conservative 2PLP are : 
+ 
+• Deadlock is not possible. 
+ 
+• Serializability is ensured. 
+ 
+The given scenario (Step1, Step2 and Step3) is following 
+the approach of conservative 2PLP. 
+ 
+19. 
+Answer :- C 
+Explanation :-  
+ 
+Given schedule is,
+
+14. 
+Answer :- A 
+Explanation :-  According to the question, it is 
+mentioned that ‘unique time stamps’ are assigned to 
+each transactions. So, there won’t be  any equal 
+timestamps. 
+ 
+In case of Lamport’s logical clock: 
+ 
+Here, timestamps are assigned in increasing order only. 
+ 
+According to the given algorithm, 
+ 
+TS(T2) < TS(T1) 
+ 
+then T1 is killed 
+ 
+else 
+ 
+T2 will wait 
+ 
+So, in both the cases, the database system will  be 
+deadlock free and there will be no starvation. 
+ 
+𝑇1 holds lock on resource 𝑅, 
+𝑇2 requires conflict lock on same resource 𝑅 
+Wait for graph
+
+if 𝑇𝑆(𝑇2) < 𝑇𝑆(𝑇1) 
+Then 𝑇1 killed [restart with same 𝑇𝑆 value] else 𝑇2 
+waits. 
+Avoids both deadlock and starvation. 
+ 
+15. 
+Answer :-54 
+ 
+Explanation :-
+
+From the given transactions between T1 and T2, total 
+number of possible schedules = (4+4)!/4!4! 
+ 
+= 8!/(4×3×2×4×3×2) 
+ 
+= (8×7×6×5×4×3×2×1)/(4×3×2×4×3×2) 
+ 
+= 70 
+ 
+Following two conflict actions are possible : 
+ 
+Number of Permutations = 4 × 3 = 12 
+ 
+Number of permutations = 4 × 1 = 4 
+ 
+Total no. of conflict serial schedules that can be formed 
+by T1 and T2 = 70 - 12 - 4 = 54.
+
+Or 
+ 
+T₁: r₁(x) w₁(x) r₁(y) w₁(y) 
+T₂: r₂(y) w₂(y) r₂(z) w₂(z) 
+How to find Conflict Serializable 
+T₁ → T₂ OR T₂ → T₁ 
+T₁ → T₂ 
+r₁(y) → w₂(y) ⇒ conflict 
+T₁ → T₂ : L 
+Now arrange 
+T₁: r₁(x) w₁(x) r₁(y) w₁(y) 
+Place T₂ ops: w₂(y), r₂(z), w₂(z) 
+w₂(y) after r₁(y) 
+Case I 
+3 × [3C₁ + 3C₂] 
+= 3 × (3 + 3) 
+Case I = 18 ways 
+Case II 
+2 × [4C₁ + 4C₂] 
+= 2 × (4 + 6)
+
+Now let's check statements one by one, 
+ 
+A) False, as there is no dirty read. So, it is recoverable. 
+ 
+B) False, because there is no dirty read. So, it has no 
+cascading aborts. 
+ 
+C) True. 
+ 
+D) False, because there is Transaction T2 which writes the 
+value of x which is written by T1 before T1 has aborted. So, 
+not strict.
+
+𝐓1 
+𝐓2 
+ 
+𝐫1(𝐱)
+
+𝐫2(𝐱)
+
+𝐫2(𝐲)
+
+𝐰1(𝐱) 
+ 
+𝐫1(𝐲) 
+ 
+𝐰2(𝐱)
+
+𝐚1
+
+𝐚2
+
+--- PAGE 444 ---
+20. 
+Answer :- 6 
+Explanation :-
+
+Number of topological orders: 6
+
+23. 
+Answer :- A 
+ 
+Explanation :- As T1& T3 are not yet committed they must 
+be undone, so Undo:T3 and T1. We must redo those 
+transactions which are after the latest checkpoint. So T2 
+must be redone. We don’t need to redo the records which 
+are before the last checkpoint, so T4 need not be redone. 
+ 
+So, Redo: T2 
+ 
+24. 
+Answer :- A 
+Explanation :- On drawing the Precedence Graph for the 
+Schedule given, we get:
+
+a 
+b 
+c 
+d 
+e 
+f
+
+a 
+b 
+d 
+c 
+e 
+f
+
+a 
+b 
+d 
+e 
+c 
+f
+
+a 
+d 
+b 
+c 
+e 
+f
+
+a 
+d 
+b 
+e 
+c 
+f
+
+a 
+d 
+e 
+b 
+c 
+f
+
+21. 
+Answer :-B 
+ 
+Explanation :-As T1 fails after instance 9, so T1 
+would rollback, but as T2 has already committed, so it 
+cannot rollback and also T2 has Dirty Read of A from 
+T1, i.e , T2 is dependent on T1.So, to ensure 
+Recoverability; T1 should commit first and then T2. 
+ 
+ 
+So, option B satisfies as S is non-  recoverable 
+and  cannot ensure transaction  atomicity. 
+ 
+22. 
+Answer :-B 
+ 
+Explanation :-   
+ 
+ 
+Consistency: This property ensures that a 
+transaction can only bring the database from 
+one valid state to another, preserving all 
+predefined database invariants, integrity 
+constraints, and business rules. In this 
+specific scenario, the condition that the total 
+money in the system must be conserved 
+(Account 𝑥+ Account 𝑦= Constant) during 
+a transfer is a classic consistency constraint.
+
+We observe that, S1 has no cycle and is conflict-
+serializable whereas S2 has cycle and is not conflict 
+serializable. 
+ 
+25. 
+Answer :- D 
+Explanation :-  
+ 
+A. r1(x) ; r2(x); w1(x); r3(x) ; w2(x)
+
+T1 
+T2 
+T3 
+r(x) 
+ 
+ 
+ 
+r(x) 
+ 
+w(x) 
+ 
+ 
+ 
+ 
+r(x) 
+ 
+w(x)
+
+Why other options are incorrect:
+
+ (a) Atomicity: Focuses on the "all-or-
+
+nothing" execution of the transaction. It 
+ensures that If the system crashes after 
+debiting 𝑥 but before crediting 𝑦, the entire 
+transaction is rolled back so that money isn't 
+lost.
+
+Cycle, Not conflict serializable  
+ 
+ 
+B. r2(x) ; r1(x); w2(x); r3(x) ; w1(x)
+
+ (c) Isolation: Ensures that concurrent
+
+execution of multiple transactions leaves the 
+database in the same state as if they were 
+executed sequentially.
+
+ (d) Durability: Guarantees that once the
+
+transaction commits, the updates to accounts 𝑥 
+and 𝑦 survive any subsequent system crashes.
+
+--- PAGE 445 ---
+T1 
+T2 
+T3 
+ 
+r(x) 
+ 
+r(x) 
+ 
+ 
+ 
+w(x) 
+ 
+ 
+ 
+r(x) 
+w(x)
+
+Not Cycle, conflict serializable equivalent serial schedule  
+ 
+< T2 T3 T1 > 
+ 
+26. 
+Answer :- C 
+Explanation :- 
+We draw the Precedence Graph for the Schedule of 
+transactions.
+
+Cycle, Not conflict serializable  
+ 
+C. r3(x) ; r2(x); r1(x); w2(x) ; w1(x)
+
+T1 
+T2 
+T3 
+ 
+ 
+r(x) 
+ 
+r(x) 
+ 
+r(x) 
+ 
+ 
+ 
+w(x) 
+ 
+w(x)
+
+As on observing the precedence graph, we have no cycles, 
+so, it is conflict serializable. 
+ 
+Also , the Read(X) in T4 is of Database and not written by 
+any other transaction, so the schedule has no dirty read 
+ 
+27. 
+Answer :- B 
+Explanation :-
+
+𝐓1 
+𝐓2 
+ 
+read (Q) 
+read (P) 
+read (P) 
+read (Q) 
+ 
+write (Q) 
+write (P) 
+ 
+ 
+ 
+The above schedule is not conflict serializable due to the 
+presence 
+of 
+cycle 
+in 
+Precedence 
+cycle, 
+i.e 
+𝑇1 →𝑇2 and 𝑇2 →→𝑇1. 
+ 
+28. 
+Answer :- B 
+Explanation  
+ 
+― Two-phase locking protocol (2PLP) ensures the 
+schedule to be conflict serializable but it may not be free 
+from deadlock. 
+ 
+― Timestamp ordering protocol ensures both conflict 
+serializability and free from deadlock. 
+ 
+ 
+ 
+29. 
+Answer :- A 
+Explanation  
+ 
+Identify conflicting operations:
+
+Cycle, Not conflict serializable 
+ 
+D. r2(x) ; w2(x); r3(x); r1(x) ; w1(x)
+
+T1 
+T2 
+T3 
+ 
+r(x) 
+ 
+ 
+w(x) 
+ 
+ 
+ 
+r(x) 
+r(x) 
+ 
+ 
+w(x)
+
+--- PAGE 446 ---
+ On Y:
+
+W₂(A) – W₃(A) 
+ W₂(A) – R₁(A) 
+ W₂(A) – W₁(A) 
+ W₂(B) – R₁(B) 
+ W₂(B) – W₁(B) 
+ W₃(A) – R₁(A) 
+ W₃(A) – W₁(A) 
+ 
+S2: 3RC 2RA 2WA 2WB 3WA 1RA 1RB 1WA 
+1WB 3WC
+
+T2 writes Y after T3 reads Y 
+ ⇒ T3 → T2 
+ On X:
+
+T1 writes X before T3 writes X 
+ ⇒ T1 → T3 
+ 
+ T3 writes X before T2 reads/writes X 
+ ⇒ T3 → T2 
+ 
+Combine all orders: 
+ T1 → T3 → T2 
+ 
+Graph is acyclic, so schedule is conflict serializable 
+with order: 
+ 
+T1 → T3 → T2 
+  
+30. 
+Answer :- B 
+Explanation:- 
+• S1 has a cycle from T1 → T2 and T2 → T1. 
+• S2 – It is uni-directional and has only T2 → T1. 
+• S3 – It is uni-directional and has only T1 → T2. 
+• S4 – same as S1. 
+ 
+A schedule is conflict serializable if there is no cycle in 
+the directed graph made by the schedules. 
+ 
+In the schedules we check for RW, WR, WW conflicts 
+between the schedules and only these conflicts 
+contribute in the edges of the graph. 
+31. 
+Answer :- D 
+Explanation:- 
+ 
+S1: 2RA 2WA 3RC 2WB 3WA 3WC 1RA 1RB 
+1WA 1WB
+
+T1 
+T2 
+T3 
+ 
+R(A) 
+ 
+ 
+W(A) 
+ 
+ 
+ 
+R(C) 
+ 
+W(R) 
+ 
+ 
+ 
+W(A) 
+ 
+ 
+W(C) 
+R(A) 
+ 
+ 
+R(B) 
+ 
+ 
+W(A) 
+ 
+ 
+W(B)
+
+No cycle conflict serializable  
+ 
+< T2 T3 T1 >  
+Conflict operation pairs 
+ R₂(A) – W₃(A) 
+ R₂(A) – W₁(A) 
+ W₂(A) – W₃(A) 
+ W₂(A) – R₁(A) 
+ W₂(A) – W₁(A) 
+ W₂(B) – R₁(B) 
+ W₂(B) – W₁(B) 
+ W₃(A) – R₁(A) 
+ W₃(A) – W₁(A) 
+ 
+ 
+S3: 2RA 3RC 3WA 2WA 2WB 3WC 1RA 1RB 
+1WA  1WB
+
+Precedence graph
+
+No cycle conflict serializable  
+ 
+< T2 T3 T1 >  
+Conflict operations pair 
+ R₂(A) – W₃(A) 
+ R₂(A) – W₁(A)
+
+T1 
+T2 
+T3 
+ 
+ 
+R(C) 
+ 
+R(A) 
+ 
+ 
+ 
+R(C) 
+ 
+W(A) 
+ 
+ 
+W(B) 
+ 
+ 
+ 
+W(A) 
+R(A) 
+ 
+ 
+R(B) 
+ 
+ 
+W(A) 
+ 
+ 
+W(B) 
+ 
+ 
+ 
+ 
+W(C)
+
+T1 
+T2 
+T3
+
+--- PAGE 447 ---
+34. 
+Answer :- B 
+Explanation :-
+
+R(A) 
+ 
+ 
+ 
+R(C) 
+ 
+ 
+W(A) 
+ 
+W(A) 
+ 
+ 
+W(B) 
+ 
+ 
+ 
+W(C) 
+R(A) 
+ 
+ 
+R(B) 
+ 
+ 
+W(A) 
+ 
+ 
+W(B)
+
+S3 : cycle; so not conflict serializable  
+ 
+R3(A) – W3(A) 
+ 
+R3(A) – W1(A) 
+ 
+ 
+32. 
+Answer :-C 
+Explanation :-  
+Conflicts: 
+ r₂(X) before w₁(X) ⇒ T2 → T1 
+ r₁(Y) before w₂(Y) ⇒ T1 → T2 
+ 
+Cycle exists (T1 ↔ T2). 
+ 
+So S₁ is not conflict serializable. 
+ 
+For S₂ 
+ 
+Conflicts: 
+ r₁(Y) after w₂(Y) ⇒ T2 → T1 
+ r₂(X) before w₁(X) ⇒ T2 → T1 
+ 
+Only T2 → T1 edges, no cycle. 
+ 
+So S₂ is conflict serializable (equivalent to T2 → T1). 
+ 
+Final Answer: C. S₁ is not conflict serializable and S₂ is 
+conflict serializable. 
+ 
+33. 
+Answer :-C 
+Explanation :-  
+According to the 2-phase locking protocol, no new lock 
+can be acquired after the first unlock operation. 
+ 
+According to strict 2PL, all exclusive locks must be 
+held until the commit operation. 
+ 
+In option (c), no exclusive lock is released before 
+commit, and no new lock is acquired after any unlock. 
+ 
+Hence, it satisfies the strict 2PL protocol.
+
+When a database system recovers from a crash 
+using a log file, it classifies transactions into 
+two categories based on their status at the time 
+of the crash:
+
+1. Committed Transactions (REDO): If a 
+transaction has both a <start> and a <commit> 
+record in the log, its changes must be 
+preserved.
+
+ Transaction T1 has a T1 commit (record 4)
+
+before the crash. Thus, T1 must be redone (log 
+records 2 and 3) to ensure durability.
+
+2. Uncommitted Transactions (UNDO): If a 
+transaction has a <start> record but lacks a 
+<commit> record in the log, its changes must 
+be rolled back to maintain atomicity and 
+consistency.
+
+ Transaction T2 crashes before writing its
+
+commit record (record 7). Thus, T2 must be 
+undone (log record 6) to revert any partial 
+modifications.
+
+(a) Incorrect: Log record 6 belongs to T2. 
+Since T2 did not commit, its changes cannot 
+be redone. 
+(b) Correct: To restore consistency, we roll 
+back the uncommitted change from T2 
+(undoing log record 6 to reset B to 10000) and 
+re-apply the committed changes from T1 
+(redoing log records 2 and 3). 
+(c) Incorrect: Even though T1 committed, 
+standard recovery requires redoing its log 
+records to ensure those changes are safely 
+written to the physical disk (durability). 
+(d) Incorrect: Redo and undo operations 
+cannot be applied in an arbitrary order; they 
+must follow strict ordering (typically, undoing 
+active transactions backward and redoing 
+committed transactions forward) to avoid 
+corrupting data states.
+
+--- PAGE 448 ---
+35. 
+Answer :- D 
+Explanation :- 
+ACID properties: 
+ 
+Atomicity: 
+By this, we mean that either the entire transaction takes 
+place at once or doesn’t happen at all. 
+ 
+Consistency: 
+ 
+This means that integrity constraints must be 
+maintained so that the database is consistent before and 
+after the transaction. 
+ 
+Isolation: 
+ 
+This property ensures that multiple transactions can 
+occur concurrently without leading to inconsistency of 
+database state. 
+ 
+Durability: 
+ 
+This property ensures that once the transaction has 
+completed execution, the updates and modifications to 
+the database are stored in and written to disk and they 
+persist even if system failure occurs no matter which 
+type of failure.

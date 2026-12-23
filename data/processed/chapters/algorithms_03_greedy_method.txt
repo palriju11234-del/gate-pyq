@@ -1,0 +1,1792 @@
+SUBJECT: ALGORITHMS
+CHAPTER: 3 GREEDY METHOD
+PAGE_RANGE: 113-129
+
+--- PAGE 113 ---
+GREEDY METHOD
+
+3
+
+3
+
+GATE CSE – 2026 SET-1 MCQ (2-MARKS) 
+GATE CSE – 2026 SET-2 MCQ (2-MARKS)
+
+Q3. 
+Let G be a weighted directed acyclic graph with m 
+edges and n vertices. Given G and a source vertex s 
+in G, which one of the following options gives the 
+worst case time complexity of the fastest algorithm 
+to find the lengths of shortest paths from s to all 
+vertices that are reachable from s in G?
+
+Q1. Let 𝐺(𝑉,𝐸) be an undirected, edge-weighted graph
+
+with integer weights. The weight of a path is the 
+sum of the weights of the edges in that path. The 
+length of a path is the number of edges in that path. 
+Let 𝑠∈𝑉 be a vertex in 𝐺. For every 𝑢∈𝑉 and for 
+every 𝑘 ≥0, let 𝑑𝑘(𝑢) denote the weight of a shortest 
+path (in terms of weight) from 𝑠 to 𝑢 of length at 
+most 𝑘. If there is no path from 𝑠 to 𝑢 of length at 
+most 𝑘, then 𝑑𝑘(𝑢)=∞.Consider the statements: 
+S1: For every 𝑘 ≥0 and 𝑢 ∈𝑉, 𝑑𝑘+1(𝑢)≤𝑑𝑘(𝑢). 
+S2: For every (𝑢,𝑣)∈𝐸, if (𝑢,𝑣) is part of a shortest 
+path (in terms of weight) from 𝑠 to 𝑣, then for every 
+𝑘≥ 0,𝑑𝑘(𝑢)≤𝑑𝑘(𝑣). 
+Which one of the following options is correct?
+
+a) 
+Θ(m + n) 
+b) 
+Θ(m + n log(n)) 
+c) 
+Θ(nm) 
+d) 
+Θ(n³)
+
+Q4. Let G be any undirected graph with positive edge
+
+a) 
+Only S1 is true 
+b) 
+Only S2 is true 
+c) 
+Both S1 and S2 are true 
+d) 
+Neither S1 nor S2 is true
+
+GATE CSE – 2026 SET-1 MSQ (2-MARKS)
+
+Q2. 
+Let 𝐺(𝑉,𝐸) be a simple, undirected, edge-weighted 
+graph with unique edge weights. Which of the 
+following statements about the minimum spanning 
+trees (MST) of 𝐺 is/are true? 
+a) 
+In every cycle 𝐶 of 𝐺, the edge with the 
+largest weight in 𝐶 is not in any MST 
+b) 
+In every cycle 𝐶 of 𝐺, the edge with the 
+smallest weight in 𝐶 is in every MST 
+c) 
+For every vertex 𝑣 ∈𝑉, the edge with the 
+largest weight incident on 𝑣 is not in any 
+MST 
+d) 
+For every vertex 𝑣 ∈𝑉, the edge with the 
+smallest weight incident on 𝑣 is in every 
+MST
+
+Q5. 
+Let G be an edge-weighted undirected graph with 
+positive edge weights. Suppose a positive constant α 
+is added to the weight of every edge. Which ONE of 
+the following statements is TRUE about the 
+minimum spanning trees (MSTs) and shortest paths 
+(SPs) in G before and after the edge weight update?
+
+GATE CSE – 2025 SET-1 MCQ (1-MARKS)
+
+weights, and T be a minimum spanning tree of G. 
+For any two vertices, u and v, let d1(u,v) and d2(u,v) 
+be the shortest distances between u and v in G and 
+T, respectively. Which ONE of the options is 
+CORRECT for all possible G, T, u and v? 
+a) 
+d1 (u, v) = d2 (u, v) 
+b) d1 (u, v) ≤ d2 (u, v) 
+c) 
+d1 (u, v) ≥ d2 (u, v) 
+d) d1 (u, v) != d2 (u, v)
+
+GATE CSE – 2025 SET-2 MCQ (2-MARKS)
+
+a) 
+Every MST remains an MST, and every SP 
+remains an SP. 
+b) 
+MSTs need not remain MSTs, and every SP 
+remains an SP. 
+c) 
+Every MST remains an MST, and SPs need 
+not remain SPs. 
+d) 
+MSTs need not remain MSTs, and SPs need 
+not remain SPs.
+
+--- PAGE 114 ---
+GATE CSE – 2025 SET-1 NAT (2-MARKS) 
+GATE CSE – 2024 SET-2 NAT (2-MARKS)
+
+Q10. The number of distinct minimum-weight spanning
+
+Q6. 
+The maximum value of x such that the edge 
+between the nodes B and C is included in every 
+minimum spanning tree of the given graph is 
+ 
+. (Answer in integer)
+
+trees of the following graph is  
+.
+
+GATE CSE – 2025 SET-1 MCQ (2-MARKS)
+
+Q11. "Let G(V, E) be a directed graph, where V = {1, 2,
+
+Q7. 
+Let G(V, E) be an undirected and unweighted 
+graph with 100 vertices. Let d(u, v) denote the 
+number of edges in a shortest path between 
+vertices u and v in V. Let the maximum value of 
+d(u, v), u, v ∈⁡V such that u ≠ v, be 30. Let T be 
+any breadth-first-search tree of G. Which ONE of 
+the given options is CORRECT for every such 
+graph G? 
+a) 
+The height of T is exactly 15. 
+b) 
+The height of T is exactly 30. 
+c) 
+The height of T is at least 15. 
+d) 
+The height of T is at least 30.
+
+GATE CSE – 2024 SET-1 NAT (1-MARKS)
+
+Q12. 
+Consider a simple undirected weighted graph G, 
+all of whose edge weights are distinct. 
+Which of the following statements about the 
+minimum spanning trees of G is/are TRUE?
+
+Q8. The number of spanning tree in complete labelled
+
+graph of 4 vertices labelled A, B, C, and D is……
+
+GATE CSE – 2024 SET-2 MCQ (2-MARKS)
+
+Q9. Let G be an undirected connected graph in which
+
+every edge has a positive integer weight. Suppose 
+that every spanning tree in G has even weight. 
+Which of the following statements is/are TRUE 
+for every such graph G? 
+a) 
+All edges in G have even weight. 
+b) 
+In each cycle C in G, all edges in C have 
+even weight. 
+c) 
+All edges in G have even weight or all 
+edges in G have odd weight. 
+d) 
+In each cycle C in G, either all edges in C 
+have even weight OR all edges in C have 
+odd weight.
+
+GATE CSE – 2022 NAT (1-MARKS)
+
+3, 4, 5} is the set of vertices and E is the set of 
+directed edges, as defined by the following 
+adjacency matrix A.
+
+"A[i][j] = 1 indicates a directed edge from node i 
+to node j."A directed spanning tree of G, rooted at 
+r ∈⁡V, is defined as "a subgraph T of G such that 
+the undirected version of T is a tree, and T 
+contains a directed path from r to every other 
+vertex in V." The number of such directed 
+spanning trees rooted at vertex 5 is  
+.
+
+GATE CSE – 2022 MSQ (2-MARKS)
+
+a) 
+The edge with the second smallest weight is 
+always part of any minimum spanning tree of G. 
+b) 
+One or both of the edges with the third 
+smallest and the fourth smallest weights are 
+part of any minimum spanning tree of G 
+c) 
+Suppose S⊆V be such that S != ϕ and S != 
+V. Consider the edge with the minimum 
+weight such that one of its vertices is in S 
+and the other in V∖S. Such an edge will 
+always be part of any minimum spanning 
+tree of G 
+d) 
+G can have multiple minimum spanning 
+trees.
+
+--- PAGE 115 ---
+GATE CSE – 2021 SET-1 NAT (1-MARKS) 
+GATE CSE – 2020 MCQ (2-MARKS)
+
+Q13. 
+Consider the following undirected graph with 
+edge weights as shown:
+
+Q16. Let G = (V, E) be a directed, weighed graph with
+
+weight function w : E -> R. For some function f : V - 
+> R, for each edge (u, v) in E, define w'(u, v) as w(u, 
+v) + f(u) - f(v). 
+Which one of the options completes the following 
+sentence so that it is TRUE? 
+"The shortest paths in G under w are shortest paths 
+under w' too, 
+".
+
+a) 
+for every f : V -> R 
+b) 
+if and only if for all u in V, f(u) is positive 
+c) 
+if and only if for all u in V, f(u) is negative 
+d) 
+if and only if f(u) is the distance from s to u in 
+the graph obtained by adding a new vertex s to 
+G and edges of zero weight from s to every 
+vertex of G
+
+The number of minimum-spanning trees of the 
+graph is  
+.
+
+GATE CSE – 2021 SET-2 (2-MARKS)
+
+Q14. 
+Consider the string abbccddeee. Each letter in 
+the string must be assigned a binary code 
+satisfying the following properties: 
+For any two letters, the code assigned to one 
+letter must not be a prefix of the code assigned 
+to the other letter. 
+For any two letters of the same frequency, the 
+letter which occurs earlier in the dictionary order 
+is assigned a code whose length is at most the 
+length of the code assigned to the other letter. 
+Among the set of all binary code assignments 
+which satisfy the above two properties, what is 
+the minimum length of the encoded string?
+
+Q17. Let G = (V, E) be a weighted undirected graph and
+
+let T be a Minimum Spanning Tree (MST) of G 
+maintained using adjacency lists. Suppose a new 
+weighted edge (u,v) ∈ V × V is added to G. The 
+worst case time complexity determining if T is still 
+an MST of the resultant graph is
+
+(a) 
+21 
+(b) 
+23 
+(c) 
+25 
+(d) 
+30
+
+GATE CSE – 2021 SET-2 MCQ (2-MARKS)
+
+Q18.  Consider a graph G = (V, E), where V = {v 1 , v 2 ,
+
+Q15. 
+Let G be a connected undirected weighted graph. 
+Consider the following two statements. 
+S1 : There exists a minimum weight edge in G 
+which is present in every minimum spanning 
+tree of G. 
+S2 : If every edge in G has distinct weight, then 
+G has a unique minimum spanning tree. 
+Which one of the following options is correct? 
+a) 
+S 1 is true and S 2 is false. 
+b) 
+S 1 is false and S 2 is true. 
+c) 
+Both S 1 and S 2 are true. 
+d) 
+Both S 1 and S 2 are false.
+
+GATE CSE – 2020 MCQ (2-MARKS)
+
+a) 
+θ(|E| log |V|) 
+b) 
+θ(|E| + |V|) 
+c) 
+θ(|E| |V|) 
+d) 
+θ (|V|)
+
+GATE CSE – 2020 NAT (2-MARKS)
+
+…, v 100 }, E = {(v i , v j ) | 1 <= i <= j <= 100}, and 
+weight of the edge (v i , v j ) is |i – j|. The weight of 
+the minimum spanning tree of G is   .
+
+--- PAGE 116 ---
+GATE CSE – 2019 MCQ (2-MARKS) 
+GATE CSE – 2016 SET-1 MCQ (1-MARKS)
+
+Q22. Let G be a weighted connected undirected graph
+
+Q19. 
+Let G be any connected, weighted, undirected 
+graph. 
+I. G has a unique minimum spanning tree, if no 
+two edges of G have the same weight. 
+II. G has a unique minimum spanning tree, if, for 
+every cut of G, there is a unique minimum-
+weight edge crossing the cut. 
+Which of the above two statements is/are 
+TRUE?
+
+with distinct positive edge weights. If every edge 
+weight is increased by the same value, then which 
+of the following statements is/are TRUE?
+
+a) P only 
+b) Q only 
+c) Neither P nor Q 
+d) Both P and Q
+
+a) 
+I only 
+b) II only 
+c) 
+Both I and II 
+d) Neither I nor II
+
+Q23. G = (V, E) is an undirected simple graph in which
+
+GATE CSE – 2018 NAT (2-MARKS)
+
+each edge has a distinct weight, and e is a particular 
+edge of G. Which of the following statements about 
+the minimum spanning trees (MSTs) of G is/are 
+TRUE? 
+I. If e is the lightest edge of some cycle in G, then 
+every MST of G includes e 
+II. If e is the heaviest edge of some cycle in G, then 
+every MST of G excludes e
+
+Q20. 
+Consider the following undirected graph G:
+
+5
+
+Choose a value of x that will maximize the 
+number of minimum weight spanning trees 
+(MWSTs) of G. The number of MWSTs of G for 
+this value of x is  
+.
+
+Q24. Consider the weighted undirected graph with 4
+
+vertices, where the weight of edge {i, j} is given by 
+the entry W ij in the matrix W.
+
+GATE CSE – 2016 SET-1 MCQ (2-MARKS)
+
+Q21. Let G be a complete undirected graph on 4
+
+vertices having 6 edges with weights being 1,2
+
+a minimum weight spanning tree of G can have
+
+is 
+.
+
+a) 
+4 
+b) 5 
+c) 
+6 
+d) 7
+
+P: Minimum spanning tree of G does not change 
+Q: Shortest path between any pair of vertices does 
+not change
+
+GATE CSE – 2016 SET-1 MCQ (2-MARKS)
+
+a) 
+i only 
+b) ii only 
+c) 
+both i and ii 
+d) neither i and ii
+
+GATE CSE – 2016 SET-1 NAT (2-MARKS)
+
+0
+2
+8
+5
+2
+0
+5
+8
+8
+5
+0
+x
+5
+8
+x
+0
+
+]
+
+𝑊= [
+
+The largest possible integer value of x, for which at 
+least one shortest path between some pair of vertices 
+will contain the edge with weight x is 
+.
+
+--- PAGE 117 ---
+GATE CSE – 2017 SET-2 NAT (2-MARKS) 
+GATE CSE – 2013 MCQ (1-MARKS)
+
+Q25. A message is made up entirely of characters from
+
+Q28. What is the time complexity of Bellman-Ford
+
+the set X = {P,Q,R,S,T} . The table of 
+probabilities of each character is shown below :
+
+single-source shortest path algorithm on a complete 
+graph of n vertices?
+
+Character 
+Probability 
+P 
+0.22 
+Q 
+0.17 
+R 
+0.34 
+S 
+0.19 
+T 
+0.08 
+Total 
+1.00
+
+a) 
+Θ(n2) 
+b) Θ(n2log n) 
+c) 
+Θ(n3) 
+d) Θ(n3log n)
+
+A message of 100 characters over X is encoded 
+using Huffman coding. Then the excepted length 
+of the encoded message in bits is
+
+Q29. Let G be a weighted graph with edge weights
+
+greater than one and G' be the graph constructed by 
+squaring the weights of edges in G. Let T and T' be 
+the minimum spanning trees of G and G' , 
+respectively, with total weights t and t' . Which of 
+the following statements is TRUE?
+
+GATE CSE – 2015 SET-1 NAT (2-MARKS)
+
+Q26. The graph shown below has 8 edges with distinct
+
+integer edge weights. The minimum spanning 
+tree (MST) is of weight 36 and contains the edges: 
+{(A, C), (B, C), (B, E), (E, F), (D, F)}. The edge 
+weights of only those edges which are in the MST 
+are given in the figure shown below. The 
+minimum possible sum of weights of all 8 edges 
+of this graph is
+
+Q30. Consider the directed graph shown in the figure
+
+GATE CSE – 2015 SET-3 NAT (2-MARKS)
+
+Q27. Let G be a connected undirected graph of 100
+
+vertices and 300 edges. The weight of a minimum 
+spanning tree of G is 500. When the weight of 
+each edge of G is increased by five, the weight of 
+a minimum spanning tree becomes  
+.
+
+GATE CSE – 2012 MCQ (2-MARKS)
+
+a) 
+T' = T with total weight t' = t 2 
+b) T' = T with total weight t' < t 2 
+c) 
+T' ≠ T but total weight t' = t2 
+d) None of the above
+
+GATE CSE – 2012 MCQ (2-MARKS)
+
+below. There are multiple shortest paths between 
+vertices S and T. Which one will be reported by 
+Dijkstra’s shortest path algorithm? Assume that, in 
+any iteration, the shortest path to a vertex v is 
+updated only when a strictly shorter path to v is 
+discovered.
+
+4
+
+a) 
+SDT 
+b) 
+SBDT 
+c) 
+SACDT 
+d) 
+SACET
+
+--- PAGE 118 ---
+GATE CSE – 2011 MCQ (2-MARKS) 
+GATE CSE – 2010 MCQ (2-MARKS)
+
+Q33. Consider a complete undirected graph with vertex
+
+Q31. An undirected graph G(V,E) contains n (n > 2)
+
+nodes named v1, v2... vn. Two nodes vi , vj are 
+connected if and only if 0 < | i- j | < = 2 . Each 
+edge ( vi, vj )is assigned a weight i + j. A sample 
+graph with n = 4 is shown below.
+
+What will be the cost of the minimum spanning 
+tree (MST) of such a graph with 11 nodes?
+
+a) 
+1 / 11 ( 11 n2 - 5n ) 
+b) n2 - n + 1 
+c) 
+6n – 11 
+d) 2n + 1
+
+Q34. 
+Consider the following graph:
+
+GATE CSE – 2011 MCQ (2-MARKS)
+
+Q32. An undirected graph G(V, E) contains n (n > 2)
+
+nodes named v₁, v₂, . . . , vₙ. Two nodes vᵢ, vⱼ are 
+connected if and only if 0 < |i − j| ≤ 2. Each edge 
+(vᵢ, vⱼ) is assigned a weight i + j. A sample graph 
+with n = 4 is shown below.
+
+Which one of the following is NOT the 
+sequence of edges added to the minimum 
+spanning tree using Kruskal's algorithm?
+
+The length of the path from v5 to v6 in the 
+MST of previous question with n = 10 is
+
+a) 
+11 
+b) 25 
+c) 
+31 
+d) 41
+
+set {0, 1, 2, 3, 4}. Entry Wij in the matrix W below 
+is the weight of the edge {i, j}.
+
+0 
+1 
+8 
+1 4 
+l1 
+0 
+12 
+4 9 
+W = ⎪8 12 
+0 
+7 3⎪ 
+1 
+4 
+7 
+0 2 
+𝗁4 
+9 
+3 
+2 0)
+
+What is the minimum possible weight of a spanning 
+tree T in this graph such that vertex 0 is a leaf node 
+in the tree T?
+
+a) 
+7 
+b) 8 
+c) 
+9 
+d) 10
+
+GATE CSE – 2009 MCQ (2-MARKS)
+
+a) 
+(b,e) (e,f) (a,c) (b,c) (f,g) (c,d) 
+b) 
+(b,e) (e,f) (a,c) (f,g) (b,c) (c,d) 
+c) 
+(b,e) (a,c) (e,f) (b,c) (f,g) (c,d) 
+d) 
+(b,e) (e,f) (b,c) (a,c) (f,g) (c,d)
+
+--- PAGE 119 ---
+GATE CSE – 2009 MCQ (1-MARKS) 
+GATE IT – 2007 MCQ (1-MARKS)
+
+Q38. Consider a weighted, undirected graph with positive
+
+Q35. Which of the following statement(s) is/are
+
+correct regarding Bellman-Ford 
+shortest path algorithm? 
+P. Always finds a negative weighted cycle, if 
+one exists. 
+Q. Finds whether any negative weighted cycle 
+is reachable from the source.
+
+a) 
+P only 
+b) 
+Q only 
+c) 
+Both P and Q 
+d) 
+Neither P nor Q
+
+GATE IT – 2008 MCQ (2-MARKS)
+
+Q39. Let w be the minimum weight among all edge
+
+weights in an undirected connected graph. Let e be a 
+specific edge of weight w. Which of the following is 
+False ?
+
+Q36. For the undirected, weighted graph given below,
+
+which of the following sequences of edges 
+represents a correct execution of Prim's algorithm 
+to construct a Minimum Spanning Tree?
+
+(A) (a, b), (d, f), (f, c), (g, i), (d, a), (g, h), (c, e), (f, h) 
+(B) (c, e), (c, f), (f, d), (d, a), (a, b), (g, h), (h, f), (g, i) 
+(C) (d, f), (f, c), (d, a), (a, b), (c, e), (f, h), (g, h), (g, i) 
+(D) (ℎ, 𝑔), (𝑔, 𝑖), (ℎ, 𝑓), (𝑓, 𝑐), (𝑓, 𝑑), (𝑑, 𝑎), (𝑎, 𝑏), (𝑐, 𝑒)
+
+Q40. Suppose the letters a, b, c, d, e, f have probabilities
+
+GATE CSE – 2008 MCQ (2-MARKS)
+
+Q37. Dijkstra's single source shortest path algorithm
+
+when run from vertex a in the above graph, 
+computes the correct shortest path distance to
+
+Q41. 
+Suppose the letters a, b, c, d, e, f have probabilities 
+1/2, 1/4, 1/8, 1/16, 1/32, 1/32 respectively. 
+Which of the following is the Huffman code for 
+the letter a, b, c, d, e, f? 
+a) 
+0, 10, 110, 1110, 11110, 11111 
+b) 11, 10, 011, 010, 001, 000 
+c) 
+11, 10, 01, 001, 0001, 0000 
+d) 110, 100, 010, 000, 001, 111
+
+a) 
+only vertex a 
+b) 
+only vertices a, e, f, g, h 
+c) 
+only vertices a, b, c, d 
+d) 
+all the vertices
+
+edge weights and let u v be an edge in the graph. It is 
+known that the shortest path from the source vertex s 
+to u has weight 53 and the shortest path from s to v 
+has weight 65. Which one of the following statements 
+?
+
+a) Weight(u,v)≤12 
+b) Weight(u,v)=12 
+c) Weight(u,v)≥12 
+d) Weight(u,v)>12
+
+GATE CSE – 2007 MCQ (1-MARKS)
+
+a) 
+There is a minimum spanning tree containing e. 
+b) If e is not in a minimum spanning tree T, then
+
+in the cycle formed by adding e to T, all edges 
+have the same weight. 
+c) 
+Every minimum spanning tree has an edge of 
+weight w. 
+d) 
+e is present in every minimum spanning tree.
+
+GATE CSE – 2007 MCQ (1-MARKS)
+
+1/2, 1/4, 1/8, 1/16, 1/32, 1/32 respectively. 
+What is the average length of the Huffman code for 
+the letters a,b,c,d,e,f?
+
+a) 3 
+b) 2.1875 
+c) 2.25 
+d) 1.9375
+
+GATE CSE – 2007 MCQ (1-MARKS)
+
+--- PAGE 120 ---
+GATE CSE – 2006 MCQ (1-MARKS) 
+GATE CSE – 2005 MCQ (1-MARKS)
+
+Q45. 
+An undirected graph G has n nodes. Its adjacency 
+matrix is given by an nxn square matrix whose 
+(i) diagonal elements are 0's and 
+(ii) non-diagonal elements are 1's. 
+which one of the following is TRUE?
+
+Q42. 
+The characters a to h have the set of frequencies 
+based on the first 8 Fibonacci numbers as 
+follows 
+a:1, b:1, c:2, d:3, e:5, f:8, g:13, h:21 
+A Huffman code is used to represent the 
+characters. What is the sequence of characters 
+corresponding to the following code? 
+110111100111010
+
+a) 
+fdheg 
+b) ecgdf 
+c) 
+dchfg 
+d) fehdg
+
+GATE CSE – 2006 MCQ (1-MARKS)
+
+Q46. 
+Let G(V,E) be an undirected graph with positive 
+edge weights. Dijkstra's single source shortest path 
+algorithm can be implemented using the binary 
+heap data structure with time complexity:
+
+Q43. 
+Consider the following graph:
+
+Which one of the following cannot be the sequence of 
+edges added, in that order, to a minimum spanning 
+tree using Kruskal's algorithm?
+
+a) 
+(a - b), (d - f), (b - f), (d - c), (d - e) 
+b) 
+(a - b), (d - f), (d - c), (b - f), (d - e) 
+c) 
+(d - f), (a - b), (d - c), (b - f), (d - e) 
+d) 
+(d - f), (a - b), (b - f), (d - e), (d - c)
+
+GATE CSE – 2005 MCQ (1-MARKS)
+
+Q44. 
+Let s and t be two vertices in a undirected graph 
+G=(V, E) having distinct positive edge weights. 
+Let [X, Y] be a partition of V such that s∈ X and 
+t∈⁡Y. Consider the edge e having the minimum 
+weight amongst all those edges that have one 
+vertex in X and one vertex in Y. 
+The edge e must definitely belong to:
+
+a) 
+the minimum weighted spanning tree of G 
+b) 
+the weighted shortest path from s to t 
+c) 
+each path from s to t 
+d) 
+the weighted longest path from s to t
+
+a) 
+Graph G has no minimum spanning tree 
+(MST) 
+b) Graph G has a unique MST of cost n-1 
+c) 
+Graph G has multiple distinct MSTs, each of 
+cost n-1 
+d) Graph G has multiple spanning trees of
+
+different costs
+
+GATE CSE – 2005 MCQ (1-MARKS)
+
+a) 
+O(|V|2) 
+b) O(|E| + |V| log |V|) 
+c) 
+O(|V| log |V|) 
+d) O((|E| + |V|) log |V|)
+
+--- PAGE 121 ---
+GATE IT– 2005 NAT (1-MARKS)
+
+Q47. Let G be a directed graph whose vertex set is the
+
+set of numbers from 1 to 100. There is an edge 
+from a vertex i to a vertex j iff either j = i + 1 or j 
+= 3i. The minimum number of edges in a path in G 
+from vertex 1 to vertex 100 is:
+
+a) 
+4 
+b) 
+7 
+c) 
+23 
+d) 
+99
+
+GATE CSE – 2005 MCQ (1-MARKS)
+
+Q48.  We are given 9 tasks T1, T2... T9. The execution
+
+of each task requires one unit of time. We can 
+execute one task at a time. Each task Ti has a 
+profit Pi and a deadline di Profit Pi is earned if the 
+task is completed before the end of the d th unit of 
+time.
+
+i
+
+What is the maximum profit earned?
+
+a) 
+147 
+b) 165 
+c) 
+167 
+d) 175
+
+GATE CSE – 2005 MCQ (1-MARKS)
+
+Q49.  We are given 9 tasks T1, T2... T9. The execution
+
+of each task requires one unit of time. We can 
+execute one task at a time. Each task Ti has a 
+profit Pi and a deadline di Profit Pi is earned if the 
+task is completed before the end of the d th unit of 
+time.
+
+i
+
+Are all tasks completed in the schedule that 
+gives maximum profit?
+
+a) 
+All tasks are completed 
+b) 
+T1 and T6 are left out 
+c) 
+T1 and T8 are left out
+
+d) 
+T4 and T6 are left out
+
+ANSWER KEY
+
+1.(a) 
+2.(a,d) 
+3.(a)
+
+4.(b) 
+5.(c) 
+6.(5)
+
+7.(c) 
+8.(16) 
+9.(d)
+
+10.(9) 
+11.(24) 
+12.(a,b,c)
+
+13.(3) 
+14.(b) 
+15.(b)
+
+16.(a) 
+17.(d) 
+18.(99)
+
+19.(c) 
+20.(4) 
+21.(d)
+
+22.(a) 
+23.(b) 
+24.(12)
+
+25.(225) 
+26.(69) 
+27.(995)
+
+28.(c) 
+29.(d) 
+30.(d)
+
+31.(b) 
+32.(c) 
+33.(d)
+
+34.(d) 
+35.(b) 
+36.(c)
+
+37.(d) 
+38.(c) 
+39.(d)
+
+40.(d) 
+41.(a) 
+42.(a)
+
+43.(d) 
+44.(a) 
+45.(c)
+
+46.(d) 
+47.(b) 
+48.(a)
+
+49.(d)
+
+--- PAGE 122 ---
+3. 
+Answer : A 
+Answer: (A) Θ(m + n) 
+Since the graph is a Directed Acyclic Graph 
+(DAG), the shortest paths from source s can be 
+found using:
+
+HINTS & SOLUTIONS
+
+1. 
+Answer : A 
+When we increase k to k+1, we allow more 
+paths (paths of length ≤ k are a subset of paths of 
+length ≤ k+1). 
+Taking minimum over a larger set cannot 
+increase the value. 
+So,
+
+1. Topological sorting of the graph → Θ(m + 
+n) 
+2. Relaxing all edges once in topological 
+order → Θ(m) 
+Total time complexity = Θ(m + n).No priority 
+queue is needed (unlike Dijkstra’s algorithm), 
+because the graph has no cycles and the 
+topological order guarantees correct relaxation 
+order.Therefore, the worst-case time complexity of 
+the fastest algorithm is: 
+Θ(m + n)
+
+dₖ₊₁(u) ≤ dₖ(u). 
+Suppose edge (u, v) is part of a shortest path 
+from s to v.
+
+That does not guarantee dₖ(u) ≤ dₖ(v) for every 
+k. 
+Counterexample (with negative weight): 
+s — u has weight 100
+
+4. 
+Answer : (B) 
+MST distance from u to v may not be the shortest 
+path distance from u to v.Shortest path distance 
+from u to v i.e. d1 (u, v) ≤ MST path distance from 
+u to v i.e. d2(u, v)
+
+u — v has weight −200 
+Shortest path to v is:
+
+s → u → v = −100 
+For k = 2:
+
+d₂(u) = 100 
+d₂(v) = −100 
+So,
+
+5. 
+Answer : C 
+Every MST will remain an MST because if we use 
+Kruskal's Algorithm, adding alpha to each edge 
+weight will not change the ordering of the edges, 
+and the tree will be formed as it is. 
+for shortest paths, consider an undirected graph of 4 
+vertices v1, v2, v3, v4. The edge set of this graph is 
+defined as {[v1,v2], [v2,v3], [v3,v4] and [v1,v4]}. 
+Let edge weight of [v1,v2], [v2,v3], [v3,v4] and 
+[v1,v4] be x1, x2, x3 and x4 respectively with the 
+condition: x1+x2+x3 = x4 - 1. Thus originally the 
+shortest path between v1 and v4 is x1+x2+x3. 
+However after adding positive constant to each 
+edge, the shortest path between v1 and v4 is x4 + 
+alpha.
+
+d₂(u) ≤ d₂(v) becomes 
+100 ≤ −100 → FALSE. 
+Hence S2 is not always true.
+
+2. 
+Answer : A,D 
+(A) True
+
+By the Cycle Property: in any cycle, the 
+maximum-weight edge cannot be in the MST. 
+(B) False
+
+Cycle property does not say the minimum edge 
+in a cycle must be included. It only excludes the 
+maximum.An edge that is the minimum in one 
+cycle may simultaneously belong to another 
+cycle where it is the maximum-weight edge. 
+By the Cycle Property, the maximum-weight 
+edge of a cycle cannot be in the MST. 
+Hence, being the minimum in one cycle does not 
+guarantee inclusion in the MST. 
+(C) False
+
+6. 
+Answer : 5 
+The value of 'x' should be less than 6,7,and 8. So, x 
+can be atmost 5. 
+Therefore, maximum value of x can be 5.
+
+An edge can be the largest incident on a vertex 
+and still be required to connect that vertex (e.g., 
+if it’s the only connection). 
+(D) True
+
+By the Cut Property: for the cut {v} and V−{v}, 
+the minimum-weight edge crossing it (i.e., 
+smallest edge incident on v) must be in the MST.
+
+--- PAGE 123 ---
+Step 2: Use theorem, "For any cycle in G, the 
+heaviest edge on that cycle cannot be in the MST 
+"Edge bc and fe can't be in MST as it creates cycle 
+with max edge weight in the graph
+
+7. 
+Answer: C 
+BFS traversal on unweighted graph always give 
+the shortest path. 
+Now comes if we start the BFS traversal from 
+vertex u and to go atleast to v we will have the 
+height 30. 
+if we start it from middle in between from u and 
+v ,we will get the left most tree which will go to 
+u and the rightmost tree will go to v.Thus the tree 
+of height in case 1 will be divided into two of 
+height 15 each. 
+Hence the option height atleast 15 is correct. 
+8. 
+Answer : 16 
+The number of spanning trees in a complete 
+graph with 4 vertices (A, B, C, D) is given by 
+Cayley's formula: 
+Number of spanning trees=nn-2 
+For n=4: 
+44−2 = 42 = 16 
+So, the number of spanning trees is 16.
+
+Step 3: Now here comes the intution, for each 
+edge i.e edge bg, ba, bf we have 3 choices i.e gc, 
+gd, ge so 3*3 = 9 distinct MSTs possible
+
+9. 
+Answer (D) 
+The question asks about spanning tree, not MST. 
+Counter example for option-A, option-B, and 
+option-C:
+
+11. 
+Answer : 24 
+For a graph defined by the adjacency matrix 
+A[i][j]=1 (if 1≤j≤i≤5), and considering directed 
+spanning trees rooted at vertex 5: 
+From 5, you can directly go to 4 in only 1 way. 
+To each of the next lower vertices, there are 
+multiple possible parents among higher 
+numbered vertices already included in the tree. 
+For 3: Choose parent from (5,4) ⇒⁡2 ways. 
+For 2: Choose parent from (5,4,3) ⇒ 3 ways. 
+For 1: Choose parent from (5,4,3,2) ⇒ 4 ways. 
+So, total count = 1×2×3×4 = 24. 
+Alternatively, the tree rooted at 5 is essentially a 
+permutation of the 4 remaining vertices, 
+resulting in 4!=24 directed spanning trees rooted 
+at 5. 
+The number of such directed spanning trees 
+rooted at vertex 5 is 24.
+
+Every spanning tree of this graph has even 
+weight, but does not satisfy option-A, option-B, 
+and option-C. 
+Only option-D remains.
+
+Hence option-D is correct.
+
+10. 
+Answer : 9 
+Explanation 
+Counter Example : 
+Step 1: Apply Kruskal's algorithm where 
+minimum weighted edge gets selected
+
+--- PAGE 124 ---
+12. 
+Answer: A,B,C 
+Why A is true? The edge with the smallest 
+weight is always included, and the second 
+smallest edge will also be included unless it 
+creates a cycle. For a simple connected graph, it 
+cannot form a cycle at the stage where only the 
+first edge is present, so the second smallest edge 
+is always added. 
+Why B is true? By the cut property: for any cut, 
+the unique lightest edge crossing that cut must be 
+in every MST; edges ranked third or fourth 
+globally need not be in any MST unless they are 
+the lightest for some cut, so “one or both” being 
+in every MST is not guaranteed and thus the 
+statement as written is false if it claims necessity 
+for those ranks; however, interpreted as “may be 
+part” it’s trivial—so the strict cut-property 
+guarantee applies only to the single lightest edge 
+per cut. Hence option 2, which claims necessity 
+for specific ranks, is false. 
+Why C is true? For any nonempty proper subset 
+S of V, the minimum-weight edge with one 
+endpoint in S and the other in V \ S must be in 
+every MST by the cut property, since edge 
+weights are distinct and thus the lightest crossing 
+edge is unique. 
+Why D is false? With all edge weights 
+distinct, the MST is unique; therefore the 
+graph 
+cannot 
+have 
+multiple 
+minimum 
+spanning trees under the given condition.
+
+The final Huffman tree looks like:
+
+13. Answer : 3
+
+15. 
+Answer: (B) 
+S1 : consider the graph.
+
+14. 
+Answer: B 
+𝑎 has the least frequency and should be 
+the leaf of the tree. 𝑏, 𝑐 and 𝑑 have the 
+same frequency but as per Condition 2 in 
+the questions 𝑑 should be taken first, 
+followed by 𝑐 and then 𝑏, 𝑒 has the highest 
+frequency and so must be taken last.
+
+Alphabet 
+Frequency 
+𝑎 
+1 
+𝑏 
+2 
+𝑐 
+2 
+𝑑 
+2 
+𝑒 
+3
+
+Prefix Code 
+Code Length
+
+a = 000 
+3
+
+b = 10 
+2
+
+c = 11 
+2
+
+d = 001 
+3
+
+e = 01 
+2
+
+Therefore, Minimum length of encoded string: (1 * 
+3) + (2 * 2) + (2 * 2) + (3 * 2) + (2 * 3) = 23
+
+But the minimum weight edge BC in G is not 
+present. So, the S 1 is a false statement. 
+S2 : In any undirected graph G, distinct edge 
+weights means Unique MST. 
+So, the S1 is false and S2 is true.
+
+--- PAGE 125 ---
+20. 
+Answer : 4 
+Edges with weights 1 and 3 will be selected first, 
+Now bottom edge with weight 4 will not be selected 
+as will cause cycle on MST, both corner vertices 
+have two-two choices to select the vertices, so these 
+corner edges with weights 4 and 5 will resultant 2 * 
+2 = 4 MSTs. So, total number of MSTs are 2 * 2 = 
+4, which is answer.
+
+16 
+Answer : A 
+For any mapping of vertices to real values, the 
+shortest paths won't change. All intermediate 
+nodes values get canceled on any path you take 
+and what you're left with is only the source and 
+destination node values which would add up to 
+cost on any path. Hence, the shortest paths would 
+still be the same. 
+Option D is wrong because of the "if and only if" 
+clause in it. If it were "if", it would be correct. The 
+condition given is sufficient but not necessary. 
+Hence, "only if" is incorrect in the option. 
+Basically it is saying f(u) would be 0 for all 
+vertices since they're connected to a new vertex s 
+with zero weighted edge. Similarly options B and 
+C are also wrong for the same reason. 
+17 
+Answer : (D) 
+We can accomplish this in O(∣V∣) time as 
+follows: 
+1. Perform a BFS in T from node u to node v to 
+identify the edge with the highest weight 
+along that path — this takes O(∣V∣) time. 
+2. If the weight of that edge is larger than the 
+weight of the new edge being considered, 
+replace the old edge with the new one. 
+3. Otherwise, leave the tree unchanged, since 
+the new edge would not result in a better 
+MST. This step is O(1). 
+The reasoning for this method is that inserting a 
+new edge into T creates exactly one cycle. To 
+maintain the MST property, we must remove the 
+heaviest edge from that cycle.
+
+21. 
+Answer : D 
+One graph that has maximum possible weight of 
+spanning tree
+
+An MST on 4 vertices has 3 edges, and by 
+Kruskal’s order the two smallest edges 1 and 2 can 
+always be included without forming a cycle. 
+ 
+To maximize the MST weight, arrange the 
+graph so that edge 3 would create a cycle with 
+1 and 2 and hence is skipped; the next feasible 
+edge is 4, giving total 1 + 2 + 4 = 7. 
+ 
+This is the maximum possible MST weight 
+under the given multiset of edge weights.
+
+22. 
+Answer : (A) 
+The shortest path may change. The reason is, there 
+may be different number of edges in different paths 
+from s to t. For example, let shortest path be of 
+weight 15 and has 5 edges. Let there be another path 
+with 2 edges and total weight 25. The weight of the 
+shortest path is increased by 5*10 and becomes 15 
++ 50. Weight of the other path is increased by 2*10 
+and becomes 25 + 20. So the shortest path changes 
+to the other path with weight as 45. The Minimum 
+Spanning Tree doesn’t change. Remember the 
+Kruskal’s algorithm where we sort the edges first. 
+If we increase all weights, then order of edges won’t 
+change.
+
+18. 
+Answer : 99 
+There are 100 vertices numbered from 1 to 100. 
+Edges are presents in this graphs E={ (vi, vj) | 
+1≤i1, v2), (v2, v3), ..... (v99, v100) will have 
+minimum weight, i.e., 1 for each edge. As we 
+know that, there are 99 edges are possible in 
+minimum spanning tree of 100-vertices graph. 
+Therefore, these edges (v1, v2), (v2, v3),  (v99,
+
+v100) will be spanning tree for given graph. These 
+are 99 edges with 1 cost of each. The weight of 
+minimum spanning tree of G is 99*1 = 99. 
+Option (A) is correct.
+
+19. 
+Answer: C 
+If no two edges of G have same weight surely G 
+will have unique spanning tree is true. So I is true 
+Also if, for every cut of G, there is a unique 
+minimum weight edge crossing the cut then G 
+will have unique spanning tree . So II is also true 
+[Note: The converse of II is not true, but that is 
+not relevant to this question] So, both I and II are 
+true. Option (C) is correct.
+
+--- PAGE 126 ---
+26. 
+Answer : 69 
+Consider the cycle ABC. AC and BC and are part 
+of minimum spanning tree. So, AB should be 
+greater than max(AC, BC) (greater and not equal as 
+edge weights are given to be distinct), as otherwise 
+we could add AB to the minimum spanning tree and 
+removed the greater of AC, BC and we could have 
+got another minimum spanning tree. So, AB > 9. 
+Similarly, for the cycle DEF, ED > 6. 
+And for the cycle BCDE, CD > 15. 
+So, minimum possible sum of these will be 10 + 7 
++ 16 = 33. Adding the weight of spanning tree, we 
+get the total sum of edge weights. 
+= 33 + 36 = 69
+
+23. 
+Answer : B 
+Here in below Graph G in (Cycle 3, 4, 5) 3 is the 
+lightest edge and still it is not included in MST.
+
+Statement 2:- True by[ Cycle property of MST] 
+: (in above Graph G 1 - 2- 3 is a cycle and 3 is 
+the heaviest edge) If heaviest edge is in cycle then 
+we will always exclude that because cycle is there 
+means, we can have other choice of low cost 
+edges. (If edge weights are not distinct even the 
+heaviest edge can be part of the MST and here in 
+question 
+distinct 
+edge 
+weight 
+is 
+clearly 
+mentioned)
+
+27. 
+Answer: 995 
+Since there are 100 vertices, there must be 99 edges 
+in Minimum Spanning Tree (MST). When weight 
+of every edge is increased by 5, the increment in 
+weight of MST is = 99 * 5 = 495 so new weight of 
+MST is 500 + 495 which is 995.
+
+24. 
+Answer : 12
+
+28. 
+Answer : C 
+A complete graph with n vertices. 
+To Find: Time complexity of the Bellman-Ford 
+Single Source Shortest Path (SSSP) algorithm. 
+Analysis: 
+For a general graph with n vertices and m edges, the 
+time complexity of the Bellman-Ford algorithm is 
+O(n·m) 
+For a complete graph, every pair of vertices is 
+connected by an edge. 
+Hence, the total number of edges is: 
+m = (nC2) = n(n − 1) / 2 = O(n²) 
+Substituting  this  value  in  the  general  time 
+complexity formula: 
+O(n · m) = O(n · n²) = O(n³) 
+∴ Final Time Complexity: 
+O(n³)
+
+If x = 12 then the shortest path between d & c 
+will contain edge with label ‘x’.
+
+25. 
+Answer : 225 
+In Huffman coding, we pick the least two frequent 
+(or probable) character, combine them and create 
+a new node.
+
+29. 
+Answer : D 
+When edge weights are squared, the minimum 
+spanning tree does not change. 
+This happens because squaring positive weights 
+keeps their order the same. If one weight was 
+smaller than another before squaring, it remains 
+smaller after squaring. 
+The sum of squared weights is less than the square 
+of the sum of weights, except when there is only one 
+edge.So option B is generally correct, and option A 
+is only true for single-edge graphs. In GATE 2012, 
+marks were given to all.
+
+Looking at above tree structure, Number of bits 
+required by each: 
+P – 2,Q – 2,R – 
+3,S – 2,T – 3 
+Therefore, excepted length of the encoded 
+message: 
+= 3*0.8 + 3*0.17 + 2*0.19 + 2 *0.22 + 2*0.34 
+= 2.25 
+For 100 characters, 2.25*100 = 225
+
+--- PAGE 127 ---
+30. 
+Answer : D 
+Relaxation at every vertex is as follows: 
+Note that the next picked vertex corresponds to 
+the next row in Table
+
+34. 
+Answer : D 
+In Option D b-c with weight, 4 is added before 
+a-c with weight 3 is added. In 
+Kruskal's algorithm, edges should be added in 
+non-decreasing order of 
+weight.
+
+35. 
+Answer : B 
+Statement P: Always finds a negative 
+weighted cycle, if one exists. 
+This statement is incorrect. Bellman-Ford can only 
+detect a negative cycle if it is reachable from the 
+source node. If a graph contains a negative cycle in 
+a "disconnected" component that the source cannot 
+get to, the algorithm will finish its iterations without 
+ever seeing the decreasing path weights that signal 
+a cycle.Statement Q: Finds whether any negative 
+weighted cycle is reachable from the source. 
+This statement is correct. This is the specific 
+utility of the Nth relaxation step in Bellman-
+Ford. If, after relaxing all edges V-1 times, we 
+can still relax an edge one more time, it proves 
+that a shorter path exists—which is only 
+possible if there is a negative cycle on a path 
+starting from the source
+
+31. 
+Answer: B 
+We observe a pattern in the weight of MST 
+being formed 
+For n = 3 (1 + 2 + 3) + (1) 
+For n = 4 (1 + 2 + 3 + 4) + (1 + 2) 
+For n = 5 (1 + 2 + 3 + 4 + 5) + (1 + 2 + 3) 
+These can be obtained by drawing graphs for 
+these graphs. 
+∴ Total weight of MST is:
+
+36. 
+Answer : C 
+Prim's algorithm starts with from any vertex 
+𝑖−1
+
+∑𝑛  𝑖 + ∑𝑛−2𝑖 = 𝑛2 − 𝑛 + 1
+
+𝑖−1
+
+32. 
+Answer : C
+
+step). 
+(D): (f,c) is chosen but at that point (f,d) is close to 
+the intermediate MST 
+37. 
+Answer : D 
+Misconception : (these are statements most of 
+people think): 
+Dijkstra Doesn’t work on Negative cycles. 
+Dijkstra will work on if G has Negative Edges and 
+Non-Negative cycles. 
+But above are not true. 
+correct statements are: 
+1) Dijkstra Doesn’t work on Negative cycles. 
+Hence Dijkstra won’t detect negative edge cycles. 
+2) Dijkstra may or may not work on Negative 
+Edge cycles it depends on the fact if the negative 
+weight cycle is reachable from the source.
+
+⇒8+4+3+6+10 = 31
+
+33. 
+Answer : D
+
+V0 V1 V2 V3 V4
+
+For minimum cost, we go to The edges of the 
+spanning tree are: 
+0−1, 1−3, 3−4, 4−2. 
+∴ Total cost = 10
+
+and expands the MST by adding one vertex in 
+each step which is close to the Intermediate 
+MST(made till previous step). 
+Therefore, correct answer would be (C). 
+(A) : (d,f) is chosen but neither d nor f vertices are 
+part of the previous MST(MST made till previous 
+step). 
+(B) : (g,h) is chosen but neither g or h vertices are 
+part of the previous MST(MST made till previous
+
+--- PAGE 128 ---
+38. 
+Answer : C 
+If weight (u, v) < 12, then the min. weight of (s, 
+v) = weight of (s, u) + weight of (u, v) = 53 + 
+(<12) will be less than 65. 
+39. 
+Answer : D 
+D is the false statement. 
+A minimum spanning tree must have the edge 
+with the smallest weight (In Kruskal's algorithm 
+we start from the smallest weight edge). So, C is 
+TRUE. 
+If e is not part of a minimum spanning tree, then 
+all edges which are part of a cycle with e, must 
+have weight <=e, as otherwise we can 
+interchange that edge with e and get another 
+minimum spanning tree of lower weight. So, B 
+and A are also TRUE. 
+D is false because, suppose a cycle is there with 
+all edges having the same minimum weight w. 
+Now, any one of them can be avoided in any 
+minimum spanning tree.
+
+42. 
+Answer A: 
+Huffman's tree is as follows. The two least frequent 
+characters are taken as the children of a newly made 
+node and the frequency of the newly made node is 
+made equal to the sum of those two child nodes. 
+Then the same procedure is repeated till all nodes 
+are finished.
+
+110111100111010 = 110111100111010 =fdheg 
+43. 
+Answer : D 
+In Kruskal's algo the edges are added in non 
+decreasing order of their weight. But in Option D 
+edge d-e with weight 3 is added before edge d-c 
+with weight 2. Hence, option D is wrong option. 
+Q) Let G be a directed graph whose vertex set is the 
+set of numbers from 1 to 100. There is an edge from 
+a vertex i to a vertex j iff either j = i + 1 or j = 3i. 
+The minimum number of edges in a path in G from 
+vertex 1 to vertex 100 is: 
+44. 
+Answer : A 
+According to the Cut Property of Minimum 
+Spanning Trees (MST): If the vertices of a graph are 
+edge with the minimum weight that crosses this cut 
+(i.e., connects a vertex in one set to a vertex in the 
+other) must be included in the Minimum Spanning Tree. 
+Here, [X, Y] is a partition (cut) of the graph's 
+vertices. The edge e is given as the minimum weight 
+edge crossing this cut. Since all edge weights are 
+positive and distinct, the graph has a unique MST. 
+Therefore, this minimum weight edge e must 
+strictly belong to the minimum weighted spanning 
+tree of G. 
+It does not necessarily belong to the shortest path 
+between s and t, because the shortest path might 
+cross the cut through a different, slightly heavier 
+edge if the paths leading to that edge are 
+significantly shorter. 
+Therefore, the correct answer is A.
+
+40. 
+Answer : D
+
+Prefix Code 
+Code Length 
+𝑎 = 0 
+1 
+𝑏 = 10 
+2 
+𝑐 = 110 
+3 
+𝑑 = 1110 
+4 
+𝑒 = 11110 
+5 
+𝑓 = 11111 
+5
+
+Letter 
+Probability 
+𝑎 
+1/2 
+𝑏 
+1/4 
+𝑐 
+1/8 
+𝑑 
+1/16 
+𝑒 
+1/32 
+𝑓 
+1/32
+
+1 
+1 
+1 
+1 
+1 
+1 
+Avg length =  × 1 +  × 2 +  × 3 + 
+ × 4 + 
+ × 5 + 
+ × 5 
+2 
+4 
+8 
+16 
+32 
+32 
+16 + 16 + 12 + 8 + 5 + 5 
+=
+
+32 
+= 1.9375
+
+41 Answer :A 
+Optimal Huffman code lengths for probabilities 
+that are exact powers of 1/2 are calculated as - 
+log2(p). 
+a: -log2(1/2) = 1 bit 
+b: -log2(1/4) = 2 bits 
+c: -log2(1/8) = 3 bits 
+d: -log2(1/16) = 4 bits 
+e: -log2(1/32) = 5 bits 
+f: -log2(1/32) = 5 bits 
+Option A is the only choice with code lengths of 
+1, 2, 3, 4, 5, 5 respectively (0, 10, 110, 1110, 
+11110, 11111). the correct answer is A.
+
+--- PAGE 129 ---
+45. 
+Answer : C 
+Solution: 
+Based on the given adjacency matrix: 
+ 
+Diagonal elements are 0: There are no self-
+loops. 
+ 
+Non-diagonal elements are 1: There is an edge 
+between every pair of distinct vertices, and every 
+edge has a weight of 1. 
+This describes a complete graph (Kn) where all 
+edge weights are equal to 1. 
+A spanning tree for a graph with n vertices must 
+contain exactly n-1 edges. Since every edge in 
+this graph has a weight of 1, the cost of any 
+spanning tree will be exactly (n- 1)*1 = n-1. 
+Because all edges have the exact same weight, 
+any valid tree that connects all $n$ nodes is a 
+Minimum Spanning Tree. According to Cayley's 
+formula, a complete graph with n vertices has nn-
+
+47. 
+Answer : B 
+Edge set consists of edges from i to j using either
+
+1. j = i + 1 
+2. j = 3i. 
+Second option will help us reach from 1 to 100 
+rapidly. The trick to solve this question is to think 
+in reverse way. Instead of finding a path from 1 to 
+100, try to find a path from 100 to 1. 
+1->3->9->10->11->33->99->100.  The answer is 
+option (B).
+
+48. 
+Answer : A
+
+We are given 9 tasks T1, T2... T9. The execution of 
+each task requires one unit of time. We can execute 
+one task at a time. Each task Ti has a profit Pi and a 
+deadline di Profit Pi is earned if the task is 
+completed before the end of the dith unit of time. 
+The best task would be the one with maximum 
+profit. Thus we can sort the tasks based on 
+deadline and then profit as follows:
+
+2 distinct spanning trees. As long as n > 2, there 
+will be multiple distinct spanning trees. 
+Therefore, there are multiple distinct MSTs, and 
+every single one of them has a cost of n-1. 
+The correct answer is C. 
+46 
+Answer : D 
+Explanation: When using a Binary Heap for 
+Dijkstra's algorithm: 
+1. Extract Min: This is done once for each vertex. 
+Total: |V| log |V|. 
+2. Decrease Key: In the worst case, this is done for 
+every edge when relaxing them. Total: |E| log 
+|V|. 
+Combining these, you get O((|V| + |E|) log |V|). 
+Note: Option B, O(|E| + |V| log |V|), is only 
+possible if you use a Fibonacci Heap, which 
+wasn't what the question asked for.
+
+maximum profit will not include those of T4 and 
+T6 and will be 
+=15 + 20 + 30 + 18 + 16 + 23 + 25 = 147
+
+49. 
+Answer : D 
+The best task would be the one with maximum profit. 
+Thus we can sort the tasks based on deadline and then 
+profit as follows:
+
+Task 
+𝑇7 𝑇2 𝑇9 𝑇4 𝑇5 𝑇3 𝑇6 𝑇8 𝑇1
+
+Deadline 
+2 
+2 
+3 
+3 
+4 
+5 
+5 
+7 
+7
+
+maximum profit will not include those of T4 and T6 .

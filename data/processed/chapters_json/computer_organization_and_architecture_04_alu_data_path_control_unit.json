@@ -1,0 +1,200 @@
+[
+  {
+    "question_id": "computer_organization_and_architecture__alu_data_path_control_unit__q01",
+    "subject": "Computer Organization And Architecture",
+    "chapter": "ALU Data Path & Control Unit",
+    "topic": "ALU Data Path & Control Unit",
+    "question_number": 1,
+    "question_type": "MSQ",
+    "question_text": "A partial data path of a processor is given in the figure, where RA, RB, and RZ are 32-bit registers. Which option(s) is/are CORRECT related to arithmetic operations using the data path as shown?",
+    "options": {
+      "A": "The data path can implement arithmetic operations involving two registers.",
+      "B": "The data path can implement arithmetic operations involving one register and one immediate value.",
+      "C": "The data path can implement arithmetic operations involving two immediate values.",
+      "D": "The data path can only implement arithmetic operations involving one register and one immediate value."
+    },
+    "source_exam": "GATE CSE",
+    "exam_year": 2025,
+    "marks": 1,
+    "answer_key": "A, B, C",
+    "explanation": "We can choose any input from MUX and we have different select lines for MUX A & MUX B. Hence we can have both registers as input, 1 register and 1 immediate value as input, or both immediate values as input. Hence, there is no compulsion of 1 input as immediate value and other from register, so option D is false.",
+    "has_visual_dependency": true,
+    "content_hash": "da98ba0fa00d5af1527dcd2829a74fe5b2a317ad568b077cb174266bee8bf3fc"
+  },
+  {
+    "question_id": "computer_organization_and_architecture__alu_data_path_control_unit__q02",
+    "subject": "Computer Organization And Architecture",
+    "chapter": "ALU Data Path & Control Unit",
+    "topic": "ALU Data Path & Control Unit",
+    "question_number": 2,
+    "question_type": "MCQ",
+    "question_text": "Consider the following data path diagram\n\nConsider an instruction: R0 ← R1 + R2. The following steps are used to execute it over the given data path. Assume that the PC is incremented appropriately. The subscripts r and w indicate read and write operations, respectively.\n1. R2r TEMP1r, ALUadd, TEMP2w\n2. R1r TEMP1w,\n3. PCr, MARw, MEMr\n4. TEMP2r, R0w\n5. MDRr, IRw\n\nWhich one of the following is the correct order of execution of the above steps?",
+    "options": {
+      "A": "2,1,4,5,3",
+      "B": "1,2,4,3,5",
+      "C": "3,5,2,1,4",
+      "D": "3,5,1,2,4"
+    },
+    "source_exam": "GATE CSE",
+    "exam_year": 2020,
+    "marks": 1,
+    "answer_key": "C",
+    "explanation": "3rd followed by 5th are instruction fetch cycle micro-operations: t1: MARw ← PCr, t2: MDRw ← Memory, t3: IRw ← MDRr. Next, perform execute cycle micro-operations: 2nd moves R1 content to TEMP1 register. After loading operand 1 in TEMP1, step 1 performs ALU operation with R2 and stores the result in TEMP2. Step 4 writes the result from TEMP2 to R0. Thus, the order is 3, 5, 2, 1, 4.",
+    "has_visual_dependency": true,
+    "content_hash": "ab719110c86c70dcc288c4c284e1ed7c9d3550a168d5b87763e7f9ac0047bc7c"
+  },
+  {
+    "question_id": "computer_organization_and_architecture__alu_data_path_control_unit__q03",
+    "subject": "Computer Organization And Architecture",
+    "chapter": "ALU Data Path & Control Unit",
+    "topic": "ALU Data Path & Control Unit",
+    "question_number": 3,
+    "question_type": "MCQ",
+    "question_text": "Consider the following processor design characteristics:\n\nI. Register-to-register arithmetic operations only\nII. Fixed-length instruction format\nIII. Hardwired control unit\n\nWhich of the characteristics above are used in the design of a RISC processor?",
+    "options": {
+      "A": "I and II only",
+      "B": "II and III only",
+      "C": "I and III only",
+      "D": "I, II and III"
+    },
+    "source_exam": "GATE CSE",
+    "exam_year": 2018,
+    "marks": 1,
+    "answer_key": "D",
+    "explanation": "RISC processors use register-to-register operations, fixed-length instruction format, and hardwired control unit. Therefore, all three characteristics I, II, and III are used.",
+    "has_visual_dependency": false,
+    "content_hash": "0f1afbebd58f23c2ecfc1e762dcc28e1f9b34e36a4afa6b1e2c5b0af80e3f936"
+  },
+  {
+    "question_id": "computer_organization_and_architecture__alu_data_path_control_unit__q04",
+    "subject": "Computer Organization And Architecture",
+    "chapter": "ALU Data Path & Control Unit",
+    "topic": "ALU Data Path & Control Unit",
+    "question_number": 4,
+    "question_type": "MCQ",
+    "question_text": "Consider the following sequence of micro-operations.\nMBR ← PC\nMAR ← X\nPC ← Y\nMemory ← MBR\nWhich one of the following is a possible operation performed by this sequence?",
+    "options": {
+      "A": "Instruction fetch",
+      "B": "Operand fetch",
+      "C": "Conditional fetch",
+      "D": "Initiation of interrupt service"
+    },
+    "source_exam": "GATE CSE",
+    "exam_year": 2013,
+    "marks": 2,
+    "answer_key": "D",
+    "explanation": "MBR ← PC saves the return address (current PC). MAR ← X selects a memory location X (stack or fixed location). PC ← Y loads the PC with the interrupt service routine start address. Memory ← MBR stores the old PC into memory. This sequence represents initiation of interrupt service.",
+    "has_visual_dependency": false,
+    "content_hash": "0d806ef66ae20a8fd07ec68c92aa04baca291b892380875da9729090e5bba68a"
+  },
+  {
+    "question_id": "computer_organization_and_architecture__alu_data_path_control_unit__q05",
+    "subject": "Computer Organization And Architecture",
+    "chapter": "ALU Data Path & Control Unit",
+    "topic": "ALU Data Path & Control Unit",
+    "question_number": 5,
+    "question_type": "MCQ",
+    "question_text": "Consider a CPU where all the instructions require 7 clock cycles to complete execution. There are 140 instructions in the instruction set. It is found that 125 control signals are needed to be generated by the control unit. While designing the horizontal micro-programmed control unit, single address field format is used for branch control logic. What is the minimum size of the control word and control address register?",
+    "options": {
+      "A": "125, 7",
+      "B": "125, 10",
+      "C": "135, 9",
+      "D": "135, 10"
+    },
+    "source_exam": "GATE CSE",
+    "exam_year": 2008,
+    "marks": 2,
+    "answer_key": "D",
+    "explanation": "Number of control addresses = Number of instructions × Number of clock cycles = 140 × 7 = 980.\nSize of Control Address Register (CAR) = ⌈log2(980)⌉ = 10 bits.\nFor horizontal microprogramming, Control signals field = 125 bits.\nControl word size = Control signals + Address field = 125 + 10 = 135 bits.",
+    "has_visual_dependency": false,
+    "content_hash": "b64d6aee9a90958dc734cd9f62849c66ecdc1779bf883886edc89305cff47997"
+  },
+  {
+    "question_id": "computer_organization_and_architecture__alu_data_path_control_unit__q06",
+    "subject": "Computer Organization And Architecture",
+    "chapter": "ALU Data Path & Control Unit",
+    "topic": "ALU Data Path & Control Unit",
+    "question_number": 6,
+    "question_type": "MCQ",
+    "question_text": "The following data path of a CPU. The ALU, the bus and all the registers in the data path are of identical size. All operations including incrementation of the PC and the GPRs are to be carried out in the ALU. Two clock cycles are needed for memory read operation—the first one for loading addresses in the MAR and the next one for loading data from the memory bus into the MDR.\nThe instruction “add R0, R1” has the register transfer interpretation R0 ← R0 + R1.\nThe minimum number of cycles needed for execution cycle of this instruction is",
+    "options": {
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "5"
+    },
+    "source_exam": "GATE CSE",
+    "exam_year": 2005,
+    "marks": 2,
+    "answer_key": "B",
+    "explanation": "For execution cycle:\n1st cycle: R0out, Sin (S ← R0)\n2nd cycle: R1out, Tin (T ← R1)\n3rd cycle: Sout, Tout, Add R0in (R0 ← R0 + R1)\nThus, 3 cycles are required for the execution cycle.",
+    "has_visual_dependency": true,
+    "content_hash": "ec68e82ffd8f047f7dc48f81be9f9d77e154d271144bd287a32effd9dd033efa"
+  },
+  {
+    "question_id": "computer_organization_and_architecture__alu_data_path_control_unit__q07",
+    "subject": "Computer Organization And Architecture",
+    "chapter": "ALU Data Path & Control Unit",
+    "topic": "ALU Data Path & Control Unit",
+    "question_number": 7,
+    "question_type": "MCQ",
+    "question_text": "Consider the following data path of a CPU. The ALU, the bus and all the registers in the data path are of identical size. All operations including incrementation of the PC and the GPRs are to be carried out in the ALU. Two clock cycles are needed for memory read operation - the first one for loading address in the MAR and the next one for loading data from the memory bus into the MDR.\nThe instruction \"call Rn, sub\" is a two word instruction. Assuming that PC is incremented during the fetch cycle of the first word of the instruction, its register transfer interpretation is:\nRn ← PC + 1\nPC ← M[PC]\nThe minimum number of CPU clock cycles needed during the execution cycle of this instruction is:",
+    "options": {
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "5"
+    },
+    "source_exam": "GATE CSE",
+    "exam_year": 2005,
+    "marks": 2,
+    "answer_key": "B",
+    "explanation": "Execution steps:\nCycle 1: PCout, Sin, MARin\nCycle 2: Sout, ALU increment, Rnin\nCycle 3: MDRout, PCin\nTherefore, 3 cycles are required.",
+    "has_visual_dependency": true,
+    "content_hash": "b340fd914265efca8a41bc88382c6c0394a4ede5204d8d016fbaed943f5f27dd"
+  },
+  {
+    "question_id": "computer_organization_and_architecture__alu_data_path_control_unit__q08",
+    "subject": "Computer Organization And Architecture",
+    "chapter": "ALU Data Path & Control Unit",
+    "topic": "ALU Data Path & Control Unit",
+    "question_number": 8,
+    "question_type": "MCQ",
+    "question_text": "An instruction set of a processor has 125 signals which can be divided into 5 groups of mutually exclusive signals as follows:\nGroup 1: 20 signals,\nGroup 2: 70 signals,\nGroup 3: 2 signals,\nGroup 4: 10 signals,\nGroup 5: 23 signals.\nHow many bits of the control words can be saved by using vertical microprogramming over horizontal microprogramming?",
+    "options": {
+      "A": "0",
+      "B": "103",
+      "C": "22",
+      "D": "55"
+    },
+    "source_exam": "GATE CSE",
+    "exam_year": 2005,
+    "marks": 2,
+    "answer_key": "B",
+    "explanation": "In horizontal microprogramming: total bits = 20 + 70 + 2 + 10 + 23 = 125 bits.\nIn vertical microprogramming, each group is encoded:\nGroup 1: ⌈log2(20)⌉ = 5 bits\nGroup 2: ⌈log2(70)⌉ = 7 bits\nGroup 3: ⌈log2(2)⌉ = 1 bit\nGroup 4: ⌈log2(10)⌉ = 4 bits\nGroup 5: ⌈log2(23)⌉ = 5 bits\nTotal vertical bits = 5 + 7 + 1 + 4 + 5 = 22 bits.\nBits saved = 125 - 22 = 103 bits.",
+    "has_visual_dependency": false,
+    "content_hash": "eaf220da368a61d8dae3b0de4671c753452db3ceebe677f7033b7c86b570652b"
+  },
+  {
+    "question_id": "computer_organization_and_architecture__alu_data_path_control_unit__q09",
+    "subject": "Computer Organization And Architecture",
+    "chapter": "ALU Data Path & Control Unit",
+    "topic": "ALU Data Path & Control Unit",
+    "question_number": 9,
+    "question_type": "MCQ",
+    "question_text": "A hardwired CPU uses 10 control signals S1 to S10, in various time steps T1 to T5, to implement 4 instructions I1 to I4 as shown below:\n\n| Instruction | T1 | T2 | T3 | T4 | T5 |\n|---|---|---|---|---|---|\n| I1 | S1, S3, S5 | S2, S4, S6 | S1, S7 | S10 | S3, S8 |\n| I2 | S1, S3, S5 | S8, S9, S10 | S5, S6, S7 | S6 | S10 |\n| I3 | S1, S3, S5 | S7, S8, S10 | S2, S6, S9 | S10 | S1, S3 |\n| I4 | S1, S3, S5 | S2, S6, S7 | S5, S10 | S6, S9 | S10 |\n\nWhich of the following pairs of expressions represent the circuit for generating control signals S5 and S10 respectively?\n((Ij + Ik)Tn indicates that the control signal should be generated in time step Tn if the instruction being executed is Ij or Ik)",
+    "options": {
+      "A": "S5 = T1 + I2 ⋅ T3 and S10 = (I2 + I3) ⋅ T2 + I4 ⋅ T3 + (I1 + I3) ⋅ T4 + (I2 + I4) ⋅ T5",
+      "B": "S5 = T1 + (I2 + I4) ⋅ T3 and S10 = (I1 + I3) ⋅ T4 + (I2 + I4) ⋅ T5",
+      "C": "S5 = T1 + (I2 + I4) ⋅ T3 and S10 = (I2 + I3 + I4) ⋅ T2 + (I1 + I3) ⋅ T4 + (I2 + I4) ⋅ T5",
+      "D": "S5 = T1 + (I2 + I4) ⋅ T3 and S10 = (I2 + I3) ⋅ T2 + I4 ⋅ T3 + (I1 + I3) ⋅ T4 + (I2 + I4) ⋅ T5"
+    },
+    "source_exam": "GATE IT",
+    "exam_year": 2005,
+    "marks": 2,
+    "answer_key": "D",
+    "explanation": "For control signal S5:\nActive at T1 for I1, I2, I3, I4 → T1(I1 + I2 + I3 + I4) = T1.\nActive at T3 for I2 and I4 → (I2 + I4) ⋅ T3.\nThus, S5 = T1 + (I2 + I4) ⋅ T3.\n\nFor control signal S10:\nActive at T2 for I2, I3 → (I2 + I3) ⋅ T2.\nActive at T3 for I4 → I4 ⋅ T3.\nActive at T4 for I1, I3 → (I1 + I3) ⋅ T4.\nActive at T5 for I2, I4 → (I2 + I4) ⋅ T5.\nThus, S10 = (I2 + I3) ⋅ T2 + I4 ⋅ T3 + (I1 + I3) ⋅ T4 + (I2 + I4) ⋅ T5.",
+    "has_visual_dependency": false,
+    "content_hash": "c58b13e7803bf61c2c536c22094e4846275d85a4d54354939cef2b273b8d5dae"
+  }
+]

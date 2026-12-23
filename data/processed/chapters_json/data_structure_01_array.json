@@ -1,0 +1,58 @@
+[
+  {
+    "question_id": "data_structure__array__q01",
+    "subject": "Data Structure",
+    "chapter": "Array",
+    "topic": "Array",
+    "question_number": 1,
+    "question_type": "NAT",
+    "question_text": "A Young tableau is a 2D array of integers increasing from left to right and from top to bottom. Any unfilled entries are marked with ∞, and hence there cannot be any entry to the right of, or below a ∞. The following Young tableau consists of unique entries.\n\nWhen an element is removed from a Young tableau, other elements should be moved into its place so that the resulting table is still a Young tableau (unfilled entries may be filled with a ∞). The minimum number of entries (other than 1) to be shifted, to remove 1 from the given Young tableau is ________.",
+    "options": null,
+    "source_exam": "GATE CSE",
+    "exam_year": 2015,
+    "marks": 2,
+    "answer_key": "5",
+    "explanation": "Replace 1 with 2 (keep 5 and 14 unchanged).\nShift 4 upward next to 2 (column order maintained).\nMove 6 left in the second row.\nShift 18 upward to the second row.\nMove 25 left to the third column.\nTotal shifts = 5",
+    "has_visual_dependency": true,
+    "content_hash": "e5686fc35caf7a86d0a46c1e0d0a6550183ce55303cc3de9918b7246b364730d"
+  },
+  {
+    "question_id": "data_structure__array__q02",
+    "subject": "Data Structure",
+    "chapter": "Array",
+    "topic": "Array",
+    "question_number": 2,
+    "question_type": "MCQ",
+    "question_text": "Consider the following two C code segments. Y and X are one and two dimensional arrays of size n and n×n respectively, where 2 ≤ n ≤ 10. Assume that in both code segments, elements of Y are initialized to 0 and each element X[i][j] of array X is initialized to i+j. Further assume that when stored in main memory all elements of X are in same main memory page frame.\n\nCode segment 1:\n// initialize elements of Y to 0\n// initialize elements of X[i][j] of X to i+j\nfor (i=0; i<n; i++)\n    Y[i] += X[0][i];\n\nCode segment 2:\n// initialize elements of Y to 0\n// initialize elements of X[i][j] of X to i+j\nfor (i=0; i<n; i++)\n    Y[i] += X[i][0];\n\nWhich of the following statements is/are correct?\nS1: Final contents of array Y will be same in both code segments\nS2: Elements of array X accessed inside the for loop shown in code segment 1 are contiguous in main memory\nS3: Elements of array X accessed inside the for loop shown in code segment 2 are contiguous in main memory",
+    "options": {
+      "A": "Only S2 is correct",
+      "B": "Only S3 is correct",
+      "C": "Only S1 and S2 are correct",
+      "D": "Only S1 and S3 are correct"
+    },
+    "source_exam": "GATE CSE",
+    "exam_year": 2015,
+    "marks": 2,
+    "answer_key": "C",
+    "explanation": "S1: Code 1: Y[i] = X[0][i] = 0 + i = i\nCode 2: Y[i] = X[i][0] = i + 0 = i\nSame final Y → True\n\nS2: Code 1 accesses X[0][0], X[0][1], … → contiguous in memory → True\n\nS3: Code 2 accesses X[0][0], X[1][0], … → stride = n, not contiguous → False\n\nAnswer: S1 and S2 are correct.",
+    "has_visual_dependency": false,
+    "content_hash": "d9293712f1ae1c35c0ddc42063704b94113701cf5484ed7c7e856078716bf944"
+  },
+  {
+    "question_id": "data_structure__array__q03",
+    "subject": "Data Structure",
+    "chapter": "Array",
+    "topic": "Array",
+    "question_number": 3,
+    "question_type": "NAT",
+    "question_text": "Suppose c = ⟨c[0], …, c[k−1]⟩ is an array of length k, where all the entries are from the set {0,1}. For any positive integers a and n, consider the following pseudocode.\n\nDOSOMETHING (c, a, n)\nz ← 1\nfor i ← 0 to k−1\n    do z ← z^2 mod n\n    if c[i] = 1\n        then z ← (z × a) mod n\nreturn z\n\nIf k = 4, c = ⟨1, 0, 1, 1⟩, a = 2, and n = 8 then the output of DO SOMETHING (c, a, n) is ________.",
+    "options": null,
+    "source_exam": "GATE CSE",
+    "exam_year": 2015,
+    "marks": 2,
+    "answer_key": "0",
+    "explanation": "Now let's iterate through the function step by step :\n\nz=1 (at the start of do-something)\ni=0 (start of external for loop)\nIn the do loop\nz=1∗1 (non-zero value so considered as true and continue)\nc[0]=1 so in the if clause, z=1∗2%8=2\nIn the do loop\nz = 2 ∗2 % 8 = 4 (since now z = 2 z = 2) (non-zero value so considered as true and continue)\nc[0]=1, so in the if clause, z = 4 ∗2% 8 = 0\nNow no need to check further :\nReason : All the operations that update Z are multiplicative operations and hence the value of Z will never change from 0.",
+    "has_visual_dependency": false,
+    "content_hash": "28d553c730999381758cf60b3c49390200c6911ee59059919ddf055fb9f5ff73"
+  }
+]

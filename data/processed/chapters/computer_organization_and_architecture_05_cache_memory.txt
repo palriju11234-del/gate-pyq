@@ -1,0 +1,3133 @@
+SUBJECT: COMPUTER ORGANIZATION AND ARCHITECTURE
+CHAPTER: 5 CACHE MEMORY
+PAGE_RANGE: 495-521
+
+--- PAGE 495 ---
+CACHE MEMORY
+
+5
+
+5
+
+GATE CSE – 2026 MCQ SET – 1 (2-MARKS)
+
+Q3. 
+Consider a system with 1 MB physical memory and 
+a word length of 1 byte. The system uses a direct 
+mapped cache, with block numbers starting from 0. 
+The word with physical address 0XA2C28 is 
+mapped to the cache block number (176)10. The 
+maximum possible size of the cache (in KB) for this 
+configuration is  
+. (answer in integer) 
+Note: 1K = 210 and 1M = 220
+
+Q1. 
+The size of the physical address space of a 
+processor is 232 bytes. The capacity of a cache 
+memory unit is 223 bytes. The cache block size is 
+128 bytes. The cache memory unit can be built as 
+a direct mapped cache or as a K-way set-
+associative cache, where K = 2L and L ∈ {1, 2, 3}. 
+Let the length of the TAG field be M bits for the 
+direct mapped cache, and N bits for the set-
+associative cache.
+
+Nte: 1K = 2^10 and 1M = 2^20 
+GATE CSE – 2025 NAT SET – 2 (2-MARKS)
+
+Which one of the following options is true?
+
+Q4. Given a computing system with two levels of cache
+
+(a) 
+N = M + L 
+(b) 
+N = M - L 
+(c) 
+N = M + K 
+(d) 
+N = M – K
+
+(L1 and L2) and a main memory. The first level (L1) 
+cache access time is 1 nanosecond (ns) and the "hit 
+rate" for L1 cache is 90% while the processor is 
+accessing the data from L1 cache. Whereas, for the 
+second level (L2) cache, the "hit rate" is 80% and the 
+"miss penalty" for transferring data from L2 cache to 
+L1 cache is 10 ns. The "miss penalty" for the data to 
+be transferred from main memory to L2 cache is 100 
+ns. 
+Then the average memory access time in this system 
+in nanoseconds is  
+. (rounded off to one 
+decimal place)
+
+GATE CSE – 2026 MSQ SET – 2 (2-MARKS)
+
+Q2. 
+Consider a system with a processor and a 4 KB 
+direct mapped cache with block size of 16 bytes. 
+The system has a 16 MB physical memory. Four 
+words P, Q, R, and S are accessed by the 
+processor in the same order 10 times. That is, 
+there are a total of 40 memory references in the 
+sequence P, Q, R, S, P, Q, R, S,... Assume that the 
+cache memory is initially empty. The physical 
+addresses of the words are given below (1 word = 
+1 byte).
+
+Q5. For a direct-mapped cache, 4 bits are used for the tag
+
+P: 0X845B32, Q: 0X845B26, R: 0X845B36, 
+S: 0X846B32 
+Which of the following statements is/are true? 
+Note: 1 K = 210 and 1M = 220
+
+(a) 
+Every access to P results in a cache miss 
+(b) 
+Every access to R results in a cache hit 
+(c) 
+Every access to Q results in a cache miss 
+(d) 
+Except the first access to S, all subsequent 
+accesses to S result in cache hits
+
+GATE CSE – 2026 NAT SET – 2 (2-MARKS)
+
+GATE CSE – 2025 MCQ SET – 2 (2-MARKS)
+
+field and 12 bits are used to index into a cache block. 
+The size of each cache block is one byte. Assume that 
+there is no other information stored for each cache 
+block. 
+Which ONE of the following is the CORRECT option 
+for the sizes of the main memory and the cache 
+memory 
+in 
+this 
+system 
+(byte 
+addressable), 
+respectively?
+
+(a) 
+64 KB and 4 KB 
+(b) 
+128 KB and 16 KB 
+(c) 
+64 KB and 8 KB 
+(d) 
+128 KB and 6 KB
+
+--- PAGE 496 ---
+GATE CSE – 2025 NAT SET – 1 (2-MARKS) 
+GATE CSE – 2024 NAT SET-1 (2-MARKS)
+
+Q8. 
+A given program has 25% load/store instructions. 
+Suppose the ideal CPI (cycles per instruction) 
+without any memory stalls is 2. The program 
+exhibits 2% miss rate on instruction cache and 8% 
+miss rate on data cache. The miss penalty is 100 
+cycles. The speedup (rounded off to two decimal 
+places) achieved with a perfect cache (i.e., with NO 
+data or instruction cache misses) is
+
+Q6. A computer has a memory hierarchy consisting of
+
+two-level cache (L1 and L2) and a main memory. 
+If the processor needs to access data from memory, 
+it first looks into L1 cache. If the data is not found 
+in L1 cache, it goes to L2 cache. If it fails to get the 
+data from L2 cache, it goes to main memory, where 
+the data is definitely available. Hit rates and access 
+times of various memory units are shown in the 
+figure. The average memory access time in 
+nanoseconds (ns) is  
+. (rounded off to two 
+decimal places)
+
+Q9. 
+Consider 
+two 
+set-associative 
+cache 
+memory 
+architectures: WBC, which uses the write back 
+policy, and WTC, which uses the write through 
+policy. Both of them use the LRU (Least Recently 
+Used) block replacement policy. The cache memory 
+is connected to the main memory. Which of the 
+following statements is/are TRUE?
+
+GATE CSE – 2025 MCQ SET – 1 (2-MARKS)
+
+Q7. Consider a memory system with 1M bytes of main
+
+Q10. An 8-way set associative cache of size 64 KB (1 KB
+
+memory and 16K bytes of cache memory. Assume 
+that the processor generates a 20-bit memory 
+address, and the cache block size is 16 bytes. If the 
+cache uses direct mapping, how many bits will be 
+required to store all the tag values? [Assume 
+memory is byte addressable, 1K = 210, 1M = 220.]
+
+(a) 
+6 × 210 
+(b) 
+8 × 210 
+(c) 
+212 
+(d) 
+214
+
+Q11. Consider a system with a 2 KB direct-mapped data
+
+GATE CSE – 2024 MSQ SET – 1 (2-MARKS)
+
+(a) 
+A read miss in WBC never evicts a dirty block 
+(b) 
+A read miss in WTC never triggers a write back 
+operation of a cache block to main memory 
+(c) 
+A write hit in WBC can modify the value of the 
+dirty bit of a cache block 
+(d) 
+A write miss in WTC always writes the victim 
+cache block to main memory before loading the 
+missed block to the cache
+
+GATE CSE – 2023 NAT (2-MARKS)
+
+= 1024 bytes) is used in a system with a 32-bit 
+address. The address is sub-divided into TAG, 
+INDEX, and BLOCK OFFSET. 
+The number of bits in the TAG is  
+.
+
+GATE CSE – 2022 MSQ (2-MARKS)
+
+cache with a block size of 64 bytes. The system has a 
+physical address space of 64 KB and a word length of 
+16 bits. During the execution of a program, four data 
+words P, Q, R, and S are accessed in that order 10 
+times (i.e., PQRS…). Hence, there are 40 accesses to
+
+--- PAGE 497 ---
+the data cache altogether. Assume that the data 
+cache is initially empty and no other data words are 
+accessed by the program. The addresses of the first 
+bytes of P, Q, R, and S are 0XA248, 0XC28A, 
+0XCA8A, and 0XA262, respectively. For the 
+execution of the above program, which of the 
+following statements is/are TRUE with respect to 
+the data cache?
+
+Q14. Assume a two-level inclusive cache hierarchy, L1
+
+and L2, where L2 is the larger of the two. Consider 
+the following statements. 
+S1: Read misses in a write through L1 cache do not 
+result in writebacks of dirty lines to the L2 
+S2: Write allocate policy must be used in 
+conjunction with write through caches and no-write 
+allocate policy is used with writeback caches. 
+Which of the following statements is correct?
+
+(a) 
+Every access to S is a hit. 
+(b) 
+Once P is brought to the cache it is never 
+evicted. 
+(c) 
+At the end of the execution-only R and S 
+reside in the cache. 
+(d) 
+Every access to R evicts Q from the 
+cache.
+
+(a) 
+S1 is true and S2 is false 
+(b) 
+S1 is false and S2 is true 
+(c) 
+S1 is true and S2 is true 
+(d) 
+S1 is false and S2 is false
+
+GATE CSE – 2022 NAT (1-MARKS)
+
+Q12. A cache memory that has a hit rate of 0.8 has an
+
+Q15. Consider a set-associative cache of size 2KB
+
+access latency 10 ns and miss penalty 100 ns. 
+Optimization is done on the cache to reduce the 
+miss rate. However, the optimization results in an 
+increase of cache access latency to 15 ns, whereas 
+the miss penalty is not affected The minimum hit 
+rate (rounded off to two decimal places) needed 
+after the optimization such that it should not 
+increase the average memory access time 
+is 
+.
+
+GATE CSE – 2022 MSQ (1-MARKS)
+
+Q16. Consider a computer system with a byte-addressable
+
+Q13. Let WB and WT be two set associative cache
+
+organizations that use LRU algorithm for cache 
+block replacement. WB is a write back cache and 
+WT is a write through cache. Which of the 
+following statements is/are FALSE?
+
+(a) 
+Each cache block in WB and WT has a dirty 
+bit. 
+(b) 
+Every write hit in WB leads to a data transfer 
+from cache to main memory. 
+(c) 
+Eviction of a block from WT will not lead to 
+data transfer from cache to main memory. 
+(d) 
+A read miss in WB will never lead to eviction 
+of a dirty block from WB.
+
+Q17. A computer system with a word length of 32 bits has
+
+GATE CSE – 2021 MCQ SET – 2 (2-MARKS)
+
+GATE CSE – 2021 NAT SET- 2 (1-MARKS)
+
+(1KB=210 bytes) with cache block size of 64 bytes. 
+Assume that the cache is byte-addressable and a 32 - 
+bit address is used for accessing the cache. If the 
+width of the tag field is 22 bits, the associativity of 
+the cache is  
+.
+
+GATE CSE – 2021 NAT SET-1 (1-MARKS)
+
+primary memory of size 2³² bytes. Assume the 
+computer system has a direct-mapped cache of size 
+32 KB (1 KB = 2¹⁰ bytes), and each cache block is of 
+size 64 bytes. 
+The size of the tag field is  
+bits.
+
+GATE CSE – 2020 MCQ (2-MARKS)
+
+a 16 MB byte- addressable main memory and a 64 
+KB, 4-way set associative cache memory with a 
+block size of 256 bytes. Consider the following four 
+physical addresses represented in hexadecimal 
+notation. 
+A1=0x42C8A4, 
+A2=0x546888, 
+A3=0x6A289C, 
+A4=0x5E4880 
+Which one of the following is TRUE?
+
+--- PAGE 498 ---
+(a) 
+A1 and A4 are mapped to different cache 
+sets 
+(b) 
+A2 and A3 are mapped to the same cache 
+set. 
+(c) 
+A3 and A4 are mapped to the same cache 
+set. 
+(d) 
+A1 and A3 are mapped to the same cache 
+set.
+
+Q21. The size of the physical address space of a processor
+
+is 2P bytes. The word length is 2W bytes. The 
+capacity of cache memory is 2N bytes. The size of 
+each cache block is 2M words. For a K-way set-
+associative cache memory, the length (in number of 
+bits) of the tag field is
+
+GATE CSE – 2020 NAT (1-MARKS)
+
+Q18. 
+A direct mapped cache memory of 1 MB has a 
+block size of 256 bytes. The cache has an access 
+time of 3 ns and a hit rate of 94%. During a cache 
+miss, it takes 20 ns to bring the first word of a 
+block from the main memory, while each 
+subsequent word takes 5 ns. The word size is 64 
+bits. The average memory access time in ns (round 
+off to 1 decimal place) is 
+.
+
+Q22. Consider a machine with a byte addressable main
+
+GATE CSE – 2019 NAT (2-MARKS)
+
+Q19. A certain processor deploys a single-level cache.
+
+The cache block size is 8 words and the word size 
+is 4 bytes. The memory system uses a 60-MHz 
+clock. To service a cache-miss, the memory 
+controller first takes 1 cycle to accept the starting 
+address of the block, it then takes 3 cycles to fetch 
+all the eight words of the block, and finally 
+transmits the words of the requested block at the 
+rate of 1 word per cycle. The maximum bandwidth 
+for the memory system when the program running 
+on the processor issues a series of read operations 
+is  
+× 10⁶ bytes/sec.
+
+Q23. The read access times and the hit ratios for different
+
+GATE CSE – 2019 MCQ (1-MARKS)
+
+Q20. A certain processor uses a fully associative cache
+
+of size 16 kB. The cache block size is 16 bytes. 
+Assume that the main memory is byte addressable 
+and uses a 32-bit address. How many bits are 
+required for the Tag and the Index fields 
+respectively in the addresses generated by the 
+processor?
+
+(a) 
+24 bits and 0 bits 
+(b) 
+28 bits and 4 bits 
+(c) 
+24 bits and 4 bits 
+(d) 
+28 bits and 0 bits
+
+GATE CSE – 2018 MCQ (2-MARKS)
+
+(a) 
+P − N − log₂K 
+(b) 
+P − N + log₂K 
+(c) 
+P − N − M − W − log₂K 
+(d) 
+P − N − M − W + log₂K
+
+GATE CSE – 2017 NAT SET-2 (2-MARKS)
+
+memory of 2³² bytes divided into blocks of size 32 
+bytes. Assume that a direct mapped cache having 
+512 cache lines is used with this machine. The size 
+of the tag field in bits is  
+.
+
+GATE CSE – 2017 NAT SET-2 (2-MARKS)
+
+caches in a memory hierarchy are as given below.
+
+Cache 
+Read access 
+time (in 
+nanoseconds)
+
+Ht ratio
+
+I-cache 
+2 
+0.8 
+D-cache 
+2 
+0.9 
+L2-cache 
+8 
+0.9 
+The read access time of main memory is 90 
+nanoseconds. Assume that the caches use the 
+referred word-first read policy and the write back 
+policy. Assume that all the caches are direct mapped 
+caches. Assume that the dirty bit is always 0 for all 
+the blocks in the caches. In execution of a program, 
+60% of memory reads are for instruction fetch and 
+40% are for memory operand fetch. The average 
+read access time in nanoseconds (up to 2 decimal 
+places) is 
+.
+
+--- PAGE 499 ---
+cache experiences, on average, 7 misses per 1000 
+instructions. The miss rate of L2 expressed correct to 
+two decimal places is  
+.
+
+GATE CSE – 2017 MCQ SET-2 (2 MARKS)
+
+Q24. In a two-level cache system, the access times of L1
+
+and L2 1 and 8 clock cycles, respectively. The 
+miss penalty from the L2 cache to main memory is 
+18 clock cycles. The miss rate of L1 cache is twice 
+that of L2. The average memory access 
+time(AMAT) of this cache system is 2 cycles. The 
+miss rates of L1 and L2 respectively are:
+
+Q28. A file system uses an in-memory cache to cache disk
+
+(a) 
+0.111 and 0.056 
+(b) 
+0.056 and 0.111 
+(c) 
+0.0892 and 0.1784 
+(d) 
+0.1784 and 0.0892
+
+GATE CSE – 2017 NAT SET-1 (2-MARKS)
+
+Q25. A cache memory unit with capacity of N words
+
+and block size of B words is to be designed. If it is 
+designed as a direct mapped cache, the length of 
+the TAG field is 10 bits. If the cache unit is now 
+designed as a 16-way set-associative cache, the 
+length of the TAG field is  
+bits.
+
+GATE CSE – 2017 NAT SET-1 (2-MARKS)
+
+Q26. Consider a 2-way set associative cache with 256
+
+blocks and use LRU replacement, initially the 
+cache is empty. Conflict misses are those misses 
+which occur due to the contention of multiple 
+blocks for the same cache set. Compulsory misses 
+occur due to first time access to the block. The 
+following sequence of accesses to memory blocks.
+
+{0,128,256,128,0,128,256,128,1,129,257,129,1,12 
+9,257,129}
+
+Q29. The width of the physical address on a machine is 40
+
+is repeated 10 times. The number of conflict 
+misses experienced by the cache is  
+.
+
+GATE CSE – 2017 NAT SET-1 (1-MARKS)
+
+Q30. Consider a machine with a byte addressable main
+
+Q27. Consider a two-level cache hierarchy with L1 and
+
+L2 caches. An application incurs 1.4 memory 
+accesses per instruction on average. For this 
+application, the miss rate of L1 cache 0.1, the L2
+
+GATE CSE – 2016 NAT SET-2 (2-MARKS)
+
+blocks. The miss rate of the cache is shown in the 
+figure. The latency to read a block from the cache is 
+1 ms and to read a block from the disk is 10 ms. 
+Assume that the cost of checking whether a block 
+exists in the cache is negligible. Available cache 
+sizes are in multiples of 10 MB.
+
+The smallest cache size required to ensure an 
+average read latency of less than 6 ms is  
+ 
+MB.
+
+GATE CSE – 2016 NAT SET-2 (2-MARKS)
+
+bits. The width of the tag field in a 512KB 8-way set 
+associative cache is  
+bits.
+
+GATE CSE – 2015 MCQ SET-3 (1-MARKS)
+
+memory of 220 bytes, block size of 16 bytes and a 
+direct mapped cache having 212 cache lines. Let the 
+addresses of two consecutive bytes in main memory 
+be (E201F)16 and (E2020)16. What are the tag and
+
+--- PAGE 500 ---
+cache line address (in hex) for main memory 
+address (E201F)16?
+
+(a) 
+E, 201 
+(b) 
+F, 201 
+(c) 
+E, E20 
+(d) 
+2, 01F
+
+Q34. In designing a computer's cache system, the cache
+
+block (or cache line) size is an important parameter. 
+Which one of the following statements is correct in 
+this context?
+
+(a) 
+A smaller block size implies better spatial 
+locality 
+(b) 
+A smaller block size implies a smaller cache 
+tag and hence lower cache tag overhead 
+(c) 
+A smaller block size implies a larger cache tag 
+and hence lower cache hit time 
+(d) 
+A smaller block size incurs a lower cache 
+miss penalty
+
+GATE CSE – 2015 NAT SET-2 (1-MARKS)
+
+Q31. Assume that for a certain processor, a read request
+
+takes 50 nanoseconds on a cache miss and 5 
+nanoseconds on a cache hit. Suppose while 
+running a program, it was observed that 80% of 
+the processor's read requests result in a cache hit. 
+The average read access time in nanoseconds is 
+ 
+.
+
+GATE CSE – 2014 NAT SET 3 (2-MARKS)
+
+Q35. A 4-way set-associative cache memory unit with a
+
+capacity of 16 KB is built using a block size of 8 
+words. The word length is 32 bits. The size of the 
+physical address space is 4 GB. The number of bits 
+for the TAG field is  
+.
+
+Q32. The memory access time is 1 nanosecond for a
+
+read operation with a hit in cache, 5 nanoseconds 
+for a read operation with a miss in cache, 2 
+nanoseconds for a write operation with a hit in 
+cache and 10 nanoseconds for a write operation 
+with a miss in cache. Execution of a sequence of 
+instructions involves 100 instruction fetch 
+operations, 60 memory operand read operations 
+and 40 memory operand write operations. The 
+cache hit-ratio is 0.9. The average memory access 
+time (in nanoseconds) in executing the sequence 
+of instructions is
+
+Q36. Consider a main memory system that consists of 8
+
+.
+
+GATE CSE – 2014 MCQ SET – 2 (2-MARKS)
+
+Q33. If the associativity of a processor cache is doubled
+
+while keeping the capacity and block size 
+unchanged, which one of the following is 
+guaranteed to be NOT affected?
+
+Q37. An access sequence of cache block addresses is of
+
+(a) 
+Width of tag comparator 
+(b) 
+Width of set index decoder 
+(c) 
+Width of way selection multiplexor 
+(d) 
+Width of processor to main memory data 
+bus
+
+GATE CSE – 2014 MCQ SET – 2 (MARKS)
+
+GATE CSE – 2014 NAT SET 2 (1-MARKS)
+
+GATE CSE – 2014 NAT SET 2 (2-MARKS)
+
+memory modules attached to the system bus, which 
+is one word wide. When a write request is made, the 
+bus is occupied for 100 nanoseconds (ns) by the 
+data, address, and control signals. During the same 
+100 ns, and for 500 ns thereafter, the addressed 
+memory module executes one cycle accepting and 
+storing the data. The (internal) operation of different 
+memory modules may overlap in time, but only one 
+request can be on the bus at any time. The maximum 
+number of stores (of one word each) that can be 
+initiated in 1 millisecond is  
+.
+
+GATE CSE – 2014 MCQ SET – 1 (2-MARKS)
+
+length N and contains n unique block addresses. The 
+number of unique block addresses between two 
+consecutive accesses to the same block address is 
+bounded above K. What is the miss ratio if the 
+access sequence is passed through a cache of 
+associativity A≥k exercising least-recently-used
+
+--- PAGE 501 ---
+replacement policy? 
+The number of bits in the tag field of an address is
+
+a) n/N
+
+(a) 
+n/N 
+(a) 
+11 
+(b) 
+1/N 
+(b) 
+14 
+(c) 
+1/A 
+(c) 
+16 
+(d) 
+k/n 
+(d) 
+27
+
+b)1/N 
+c)1/A 
+d)k/n
+
+GATE CSE – 2013 MCQ (1-MARKS) 
+GATE CSE – 2011 MCQ (2-MARKS)
+
+Q38. In a k-way set associative cache, the cache is
+
+Q41. An 8KB direct mapped write-back cache is organized
+
+divided into v sets, each of which consists of k 
+lines. The lines of a set are placed in sequence one 
+after another. The lines in set s are sequenced 
+before the lines in set (s+1). The main memory 
+blocks are numbered 0 onwards. The main 
+memory block numbered j must be mapped to any 
+one of the cache lines from
+
+as multiple blocks, each of size 32-bytes. The 
+processor generates 32-bit addresses. The cache 
+controller maintains the tag information for each 
+cache block consisting of the following. 
+1 Valid bit, 1 Modified bit as many bits as the 
+minimum needed to identify the memory block 
+mapped in the cache. 
+What is the total size of memory needed at the cache 
+controller to store metadata (tags) for the cache?
+
+(a) 
+(j mod v) *k to (j mod v) *k + (k-1) 
+(b) 
+(j mod v) to (j mod v) +(k-1) 
+(c) 
+(j mod k) to (j mod k) +(v-1) 
+(d) 
+(j mod k) *v to (j mod k) *v + (v-1)
+
+GATE CSE – 2012 MCQ (2-MARKS)
+
+Q39. A computer has a 256 -KByte, 4 -way set
+
+associative, write back data cache with block size 
+of 32 Bytes. The processor sends 32 bit addresses 
+to the cache controller. Each cache tag directory 
+entry contains, in addition to address tag, 2 valid 
+bits, 1 modified bit and 1 replacement bit. 
+The size of the cache tag directory is:
+
+Q42. A computer system has an L1 cache, an L2 cache,
+
+and a main memory unit connected as shown below. 
+The block size in L1 cache is 4 words. The block 
+size in L2 cache is 16 words. The memory access 
+times are 2 nanoseconds. 20 nanoseconds and 200 
+nanoseconds for L1 cache, L2 cache and main 
+memory unit respectively.
+
+(a) 
+160 Kbits 
+(b) 
+136 Kbits 
+(c) 
+40 Kbits 
+(d) 
+32 Kbits
+
+When there is a miss in both 𝐿1 cache and 𝐿2 cache, 
+first a block is transferred from main memory 
+to 𝐿2 cache, and then a block is transferred 
+from 𝐿2 cache to 𝐿1 cache. What is the total time 
+taken for these transfers?
+
+GATE CSE – 2012 MCQ (2-MARKS)
+
+Q40. A computer has a 256-KByte, 4-way set
+
+associative, write back data cache with block size 
+of 32-Bytes. The processor sends 32-bit addresses 
+to the cache controller. Each cache tag directory 
+entry contains, in addition to address tag, 2 valid 
+bits, 1 modified bit and 1 replacement bit.
+
+a) 11 
+b) 14 
+c) 16 
+d) 27
+
+(a) 
+4864 bits 
+(b) 
+6144 bits 
+(c) 
+6656 bits 
+(d) 
+5376 bits
+
+GATE CSE – 2010 MCQ (2-MARKS)
+
+(a) 
+222 nanoseconds 
+(b) 
+888 nanoseconds 
+(c) 
+902 nanoseconds 
+(d) 
+968 nanoseconds
+
+--- PAGE 502 ---
+GATE CSE – 2010 MCQ (2-MARKS)
+
+Q43. A computer system has an L1 cache, an L2 cache,
+
+and a main memory unit connected as shown 
+below. The block size in L1 cache is 4 words. The 
+block size in L2 cache is 16 words. The memory 
+access times are 2 nanoseconds. 20 nanoseconds 
+and 200 nanoseconds for L1 cache, L2 cache and 
+main memory unit respectively.
+
+cache
+
+(a) 
+4 only 
+(b) 
+1 and 2 only 
+(c) 
+1, 2 and 4 only 
+(d) 
+1, 2, 3 and 4
+
+When there is a miss in L1 cache and a hit in L2 
+cache, a block is transferred from L2 cache to L1 
+cache. What is the time taken for this transfer?
+
+Q46 Consider a machine with a 2 -way set associative data
+
+cache of size 64 Kbytes and block size 16 bytes. The 
+cache is managed using 32 bit virtual addresses and 
+the page size is 4 Kbytes . A program to be run on 
+this machine begins as follows: 
+ 
+ 
+double ARR[1024][1024]; 
+int i, j;
+
+(a) 
+2 nanoseconds 
+(b) 
+20 nanoseconds 
+(c) 
+22 nanoseconds 
+(d) 
+88 nanoseconds
+
+GATE CSE – 2009 MCQ (2-MARKS)
+
+Q44 Consider a 4-way set associative cache (initially
+
+for(j= 0; j < 1024; j++) 
+ARR[i][j] = 0.0;
+
+empty) with total 16 cache blocks. The main 
+memory consists of 256 blocks and the request 
+for memory blocks are in the following order:
+
+The size of double is 8Bytes. Array ARR is located 
+in memory starting at the beginning of virtual page 
+0 xFF000 and stored in row major order. The 
+cache is initially empty and no pre-fetching is 
+done. The only data memory references made by 
+the program are those to array ARR. 
+The total size of the tags in the cache directory is:
+
+0,255,1,4,3,8,133,159,216,129,63,8,48,32,73,92,155.
+
+Which one of the following memory block will 
+NOT be in cache if LRU replacement policy is 
+used?
+
+(a) 
+3 
+(b) 
+8 
+(c) 
+129 
+(d) 
+216
+
+GATE CSE – 2008 MCQ (2- MARKS)
+
+Q45. For inclusion to hold between two cache levels L1
+
+and L2 in a multilevel cache hierarchy, which of 
+the following are necessary? 
+1. L1 must be a write-through cache
+
+2. L2 must be a write-through cache
+
+3. The associativity of L2 must be greater than that 
+of L1
+
+4. The L2 cache must be at least as large as the L1
+
+GATE CSE – 2008 MCQ (2-MARKS)
+
+for(i = 0; i < 1024; i++)
+
+(a) 32 Kbits 
+(b) 34 Kbits 
+(c) 64 Kbits 
+(d) 68 Kbits
+
+--- PAGE 503 ---
+GATE CSE – 2008 MCQ (2-MARKS)
+
+The size of double is 8 bytes. Array ARR is 
+located in memory starting at the beginning of 
+virtual page 0 xFF000 and stored in row major 
+order. The cache is initially empty and no pre-
+fetching is done. The only data memory references 
+made by the program are those to array ARR. 
+The cache hit ratio for this initialization loop is:
+
+Q47. Consider a machine with a 2 -way set associative
+
+data cache of size 64 Kbytes and block size 16 
+bytes. The cache is managed using 32 bit virtual 
+addresses and the page size is 4 Kbytes . A 
+program to be run on this machine begins as 
+follows: 
+double ARR[1024][1024]; 
+int i, j;
+
+(a) 0% 
+(b) 25% 
+(c) 50% 
+(d) 75%
+
+for(i = 0; i < 1024; i++)
+
+for(j= 0; j < 1024; j++) 
+ARR[i][j] = 0.0;
+
+The size of double is 8Bytes. Array ARR is 
+located in memory starting at the beginning of 
+virtual page 0 xFF000 and stored in row major 
+order. The cache is initially empty and no pre-
+fetching is done. The only data memory 
+references made by the program are those to 
+array ARR. 
+Which of the following array elements have the 
+same cache index as ARR[0][0] ?
+
+Q49. Consider a computer with a 4-ways set-associative
+
+(a) ARR[0][4] 
+(b) ARR[4][0] 
+(c) ARR[0][5] 
+(d) ARR[5][0]
+
+GATE CSE – 2008 MCQ (2-MARKS)
+
+Q48. Consider a machine with a 2 -way set associative
+
+data cache of size 64 Kbytes and block size 16 
+bytes. The cache is managed using 32 bit virtual 
+addresses and the page size is 4 Kbytes . A 
+program to be run on this machine begins as 
+follows:
+
+Q50. Consider a computer with a 4-ways set-associative
+
+mapped cache of the following characteristics: a 
+total of 1 MB of main memory, a word size of 1 
+byte, a block size of 128 words and a cache size of 8 
+KB. While accessing the memory location 0C795H 
+by the CPU, the contents of the TAG field of the 
+corresponding cache line is:
+
+double ARR[1024][1024]; 
+int i, j; 
+for(i = 0; i < 1024; i++)
+
+for( = 0; j < 1024; j++)
+
+ARR[i][j] = 0.0;
+
+GATE CSE – 2008 MCQ (2-MARKS)
+
+mapped cache of the following characteristics: a 
+total of 1 MB of main memory, a word size of 1 
+byte, a block size of 128 words and a cache size of 8 
+KB.
+
+The number of bits in the TAG, SET and WORD 
+fields, respectively are:
+
+(a) 
+7, 6, 7 
+(b) 
+8, 5, 7 
+(c) 
+8, 6, 6 
+(d) 
+9, 4, 7
+
+GATE CSE – 2008 MCQ (2-MARKS)
+
+(a) 
+000011000 
+(b) 
+110001111 
+(c) 
+00011000 
+(d) 
+110010101
+
+--- PAGE 504 ---
+GATE CSE – 2007 MCQ (2-MARKS)
+
+(a) 
+48 
+(b) 
+50 
+(c) 
+56 
+(d) 
+59
+
+Q51. Consider a machine with a byte addressable main
+
+memory of 216 bytes. Assume that a direct 
+mapped data cache consisting of 32 lines of 64 
+bytes each is used in the system. A 50 × 50 two-
+dimensional array of bytes is stored in the main 
+memory starting from memory location 1100 H . 
+Assume that the data cache is initially empty. The 
+complete array is accessed twice. Assume that the 
+contents of the data cache do not change in 
+between the two accesses. 
+Which of the following lines of the data cache will 
+be replaced by new blocks in accessing the array 
+for the second time?
+
+Q54. A CPU has a cache with block size 64 bytes. The
+
+(a) 
+line 4 to line 11 
+(b) 
+line 4 to line 12 
+(c) 
+line 0 to line 7 
+(d) 
+line 0 to line 8
+
+GATE CSE – 2007 MCQ (1-MARKS)
+
+(a) 
+92 ns 
+(b) 
+104 ns 
+(c) 
+172 ns 
+(d) 
+184 ns
+
+Q52. Consider a 4-way set associative cache consisting
+
+of 128 lines with a line size of 64 words. The CPU 
+generates a 20-bit address of a word in main 
+memory. The numbers of bits in the TAG, SET, 
+and WORD fields are respectively:
+
+Q55. Consider two cache organizations: The first one is a
+
+(a) 
+9, 6, 5 
+(b) 
+7, 7, 6 
+(c) 
+7, 5, 8 
+(d) 
+9, 5, 6
+
+GATE CSE – 2007 MCQ (2-MARKS)
+
+Q53. Consider a machine with a byte addressable main
+
+memory of 216 bytes. Assume that a direct mapped 
+data cache consisting of 32 lines of 64 bytes each 
+is used in the system. A 50 × 50 two-dimensional 
+array of 1 byte is stored in the main memory 
+starting from memory location 1100H. The data 
+cache is initially empty. 
+The complete array is accessed twice. Assume that 
+the contents of the data cache do not change in 
+between the two accesses.
+
+How many data cache misses will occur in total?
+
+GATE CSE – 2006 MCQ (2-MARKS)
+
+main memory has k banks, each bank being c bytes 
+wide. Consecutive c-byte chunks are mapped on 
+consecutive banks, with wrap-around All the k 
+banks can be accessed in parallel, but two accesses 
+to the same bank must be serialized. A cache block 
+access may involve multiple iterations of parallel 
+bank accesses depending on the amount of data 
+obtained by accessing all the k banks in parallel. 
+Each iteration requires decoding the bank numbers 
+to be accessed in parallel and this takes k/2 ns. The 
+latency of one bank access is 80 ns. 
+If c = 2 and k = 24, then the latency of retrieving a 
+cache block starting at address zero from main 
+memory is:
+
+GATE CSE – 2006 MCQ (2-MARKS)
+
+32 KB 2-way set associative with 32-byte block size. 
+The second one is of the same size but directly 
+mapped. The size of an address is 32 bits in both 
+cases. A 2-to-1 multiplexer has latency of 0.6 ns 
+while a k-bit comparator has a latency of k/10 ns. 
+The hit latency of the set associative organization is 
+h₁ while that of the direct mapped one is h₂. 
+The value of h1 is :
+
+(a) 
+2.4 ns 
+(b) 
+2.3 ns 
+(c) 
+1.8 ns 
+(d) 
+1.7 ns
+
+--- PAGE 505 ---
+GATE CSE – 2006 MCQ (2-MARKS)
+
+Q56. Consider two cache organizations: The first one is
+
+a 32 KB 2-way set associative with 32-byte block 
+size. The second one is of the same size but 
+directly mapped. The size of an address is 32 bits 
+in both cases. A 2-to-1 multiplexer has latency of 
+0.6 ns while a k-bit comparator has a latency of 
+k/10 ns. The hit latency of the set associative 
+organization is h₁ while that of the direct mapped 
+one is h₂. 
+The value of h2 is :
+
+𝑀2
+
+(a) 
+2.4 ns 
+(b) 
+2.3 ns 
+(c) 
+1.8 ns 
+(d) 
+1.7 ns
+
+GATE CSE – 2006 MCQ (2-MARKS)
+
+Q57. 
+A CPU has a 32𝐾𝐵 direct mapped cache with 
+128 byte－block size．Suppose 𝐴 is two 
+dimensional array of size 512 × 512 with 
+elements that occupy 8 －bytes each．Consider
+
+Q58. A CPU has a 32𝐾𝐵 direct mapped cache with 128
+
+the following two 𝐶 code segments， 𝑃1 and 𝑃2
+
+．
+
+P1：
+
+for(i=0; i<512 ; i++)
+
+for(i=0; i<512 ; i++)
+
+{
+
+for (j=0;j<512; j++) 
+}
+
+x +=A[i][j] 
+}
+
+P2:
+
+for(i=0; i<512 ; i++)
+
+for(i=0; i<512 ; i++)
+
+{
+
+{
+
+for ( j=0:j<512:j++ )
+
+{
+
+x +=A[j][i] 
+1
+
+𝑃1 and 𝑃2 are executed independently with the 
+same initial state，namely，the array 𝐴 is not in
+
+the cache and 𝑖, 𝑗 ， 𝑥 are in registers．Let the 
+number of cache misses experienced by 𝑃1 be 𝑀1 
+and that for 𝑃2 be 𝑀2 ． 
+The value of the ratio 𝑀1 ：
+
+(a) 
+0
+
+(b) 
+ 1  
+16
+
+(c) 
+1 
+8 
+(d) 
+16
+
+GATE CSE – 2006 MCQ (2-MARKS)
+
+byte－block size．Suppose 𝐴 is two dimensional 
+array of size 512 × 512 with elements that occupy 
+8 －bytes each．Consider the following two 𝐶
+
+code segments， 𝑃1 and 𝑃2 ．
+
+P1：
+
+{
+
+for (j=0;j<512; j++) 
+}
+
+x +=A[i][j] 
+}
+
+P2：
+
+for ( j=0:j<512:j++ )
+
+{
+
+x +=A[j][i] 
+1
+
+--- PAGE 506 ---
+𝑃1 and 𝑃2 are executed independently with the 
+same initial state，namely，the array 𝐴 is not in
+
+Q61. A computer system has a level-1 instruction cache
+
+the cache and 𝑖, 𝑗 ， 𝑥 are in registers．Let the 
+number of cache misses experienced by 𝑃1 be
+
+(I-cache), a level-1 data cache (D-cache) and a level-
+2 cache (L2-cache) with the following 
+specifications:
+
+𝑀1 and that for 𝑃2 be 𝑀2 ． 
+The value of M1： 
+(a) 0 
+(b) 2048 
+(c) 16384 
+(d) 262144
+
+GATE CSE – 2005 MCQ (2-MARKS)
+
+Q59. Consider a direct mapped cache of size 32 KB
+
+with block size 32 bytes. The CPU generates 32-
+bit addresses. The number of bits needed for cache 
+indexing and the number of tag bits are 
+respectively:
+
+Capacity Mapping method Block size I-cache 4K 
+words Direct mapping 4 Words D-cache 4K words 
+2-way set-associative mapping 4 Words L2-cache 
+64K words 4-way set-associative mapping 16 Words
+
+(a) 
+10, 17 
+(b) 
+10, 22 
+(c) 
+15, 17 
+(d) 
+5, 17
+
+The length of the physical address of a word in the 
+main memory is 30 bits. The capacity of the tag 
+memory in the I-cache, D-cache and L2-cache is, 
+respectively,
+
+GATE IT – 2005 MCQ (2-MARKS)
+
+Q60. Consider a 2-way set associative cache memory
+
+with 4 sets and total 8 cache blocks (0–7) and 
+main memory with 128 blocks (0–127). Which 
+memory blocks will be present in the cache after 
+the following sequence of memory block 
+references if LRU policy is used for cache block 
+replacement? If initially the cache did not have 
+any memory block from the current job?
+
+0 5 3 9 7 0 16 55
+
+(a) 
+0 3 5 7 16 55 
+(b) 
+0 3 5 7 9 16 55 
+(c) 
+0 5 7 9 16 55 
+(d) 
+3 5 7 9 16 55
+
+GATE IT – 2005 MCQ (2-MARKS)
+
+Cache 
+Capacity 
+Mapping
+
+Block
+
+size 
+I-cache 
+4K words 
+Direct mapping 
+4 Words 
+D-cache 
+4K words 
+2-way set- 
+associative 
+mapping
+
+method
+
+4 Words
+
+L2-cache 
+64K 
+words
+
+16 Words
+
+4-way set-
+associative 
+mapping
+
+(a) 
+1K × 18-bit, 1K × 19-bit, 4K × 16-bit 
+(b) 
+1K × 16-bit, 1K × 19-bit, 4K × 18-bit 
+(c) 
+1K × 16-bit, 512 × 18-bit, 1K × 16-bit 
+(d) 
+1K × 18-bit, 512 × 18-bit, 1K × 18-bit
+
+--- PAGE 507 ---
+ANSWER KEY
+
+1. (a) 
+2. (a, b) 
+3. (128)
+
+4. (4 to 4) 
+5. (a) 
+6. (11.85)
+
+7. (a) 
+8. (3) 
+9. (b, c)
+
+10. (19) 
+11. (a, b, d) 
+12. (0.85)
+
+13. (a, b, d) 
+14. (a) 
+15.(2)
+
+16. (17) 
+17. (b) 
+18. (13.3-13.5)
+
+19. (160) 
+20. (d) 
+21. (b)
+
+22. (18) 
+23. (4.72) 
+24. (a)
+
+2. 
+ANSWER:- (A, B)
+
+25. (14) 
+26. (76) 
+27. (0.05)
+
+28. (30) 
+29. (24) 
+30. (a)
+
+31. (14) 
+32. (1.68) 
+33. (d)
+
+34. (d) 
+35. (20) 
+36. (10000)
+
+37. (a) 
+38. (a) 
+39. (a)
+
+40. (c) 
+41. (d) 
+42. (c)
+
+43. (c) 
+44. (d) 
+45. (a)
+
+46.(d) 
+47. (b) 
+48. (c)
+
+49. (d) 
+50. (a) 
+51. (a)
+
+52. (d) 
+53. (c) 
+54. (d)
+
+55. (a) 
+56. (d) 
+57. (b)
+
+58. (c) 
+59. (a) 
+60. (c)
+
+61. (a)
+
+HINTS & SOLUTIONS
+
+1. 
+ANSWER:- A
+
+Direct cache address format:
+
+| tag | LO | WO |
+
+m-bit
+
+Set associative cache address format:
+
+| tag | SO | WO |
+
+n-bit
+
+Here, N-value increases depend on the associativity 
+of a cache.
+
+i.e., S = Number of lines / P-way = Number of lines 
+/ 2L = 2(LO-L)
+
+So, index value decreases w.r.t. P-value. ∴ Tag 
+space increases w.r.t. associativity. Hence, N = (M + 
+L).
+
+CACHE SIZE = 4 KB = 212 B.
+
+CACHE BLOCK SIZE = 16 B = 24 B.
+
+NUMBER OF CACHE LINES SINCE IT IS 
+DIRECT MAPPED = CACHE SIZE / CACHE 
+BLOCK SIZE = 212 / 24 = 28 = 256 CACHE LINES.
+
+CACHE LINE BITS = log (base 2) 28 = 8 bits.
+
+BLOCK OFFSET = log (base 2) 24 = 4 bits.
+
+P: 1000 0100 0101 1011 0011 0010
+
+Q: 1000 0100 0101 1011 0010 0110
+
+R: 1000 0100 0101 1011 0011 0110
+
+S: 1000 0100 0110 1011 0011 0010
+
+as you can see . when you access P . since it is 
+initially empty . the entire block is placed in the 
+cache . R is also present in the block .
+
+when you access R eventually it will be hit every 
+time because its block offset is different from P and 
+for Q it is an entirely different line of cache . so it 
+will not be a problem for R .
+
+since P and S have the same cache line bits and 
+offset bits . it will result in tag mismatch every time 
+you access S. It will replace P. So S and P are 
+always a miss .
+
+SO , the answer is : A , B .
+
+--- PAGE 508 ---
+(1 − H₁) = 0.1 
+(1 − H₂) = 0.2
+
+3. 
+ANSWER:- 128
+
+(A2C28)H : 1010 0010 1100 00 101000
+
+Formula:
+
+(176)₁₀ 
+WO
+
+T_avg = T₁ + (1 − H₁)T₂ + (1 − H₁)(1 − H₂)Tₘ
+
+Here (176)₁₀ = 00010110000 - 11 bit
+
+Word offset = 6 bit
+
+Substitution:
+
+∴ Cache address = LO + WO = 11 + 6 = 17 bit
+
+= 1 + 0.1 [ 10 + 0.2(100) ]
+
+So, Cache size = 217 B = 128 KB
+
+= 1 + 0.1 (10 + 20)
+
+4. 
+ANSWER:- 4 TO 4 
+To calculate the average memory access time for a 
+computing system with two levels of cache (L1 and 
+L2) and a main memory, we consider the cache hit 
+and miss rates along with their respective penalties. 
+Here’s the breakdown: 
+L1 Cache: 
+Access time: 1 nanosecond (ns)
+
+= 1 + 0.1 (30)
+
+= 4 µsec
+
+5. 
+ANSWER:- A 
+For the direct-mapped cache, 4 bits are used for the 
+tag field, and 12 bits are used to index into a cache 
+block. The block size is 1 byte. 
+To find the size of the main memory and the cache, 
+we use: 
+The total number of blocks in the cache is determined 
+by the 12 bits for indexing, which means there are 212 
+= 4096 blocks. 
+The size of each block is 1 byte. 
+So, the cache size is 4096 bytes, or 4 Kb 
+The address field consists of 4 bits for the tag and 12 
+bits for the index, making the total address size 16 
+bits. This implies the main memory is 216 = 65536 
+bytes, or 64 Kb
+
+Hit rate: 90% or 0.9 
+L2 Cache: 
+Hit rate: 80% or 0.8 
+Miss penalty (L2 to L1): 10 ns 
+Main Memory: 
+Miss penalty (Memory to L2): 100 ns 
+The formula to compute average memory access 
+time (T_avg) is: 
+T_avg = H1·T1 + (1 − H1)·H2·(T2 + T1) + (1 − 
+H1)·(1 − H2)·(T3 + T2 + T1) 
+Where: 
+H1 is the hit rate for L1 cache.
+
+T1 is the access time for L1 cache. 
+H2 is the hit rate for L2 cache. 
+T2 includes the miss penalty for L2 cache. 
+T3 includes the miss penalty for main memory. 
+Substituting the given values: 
+T_avg = (0.9 · 1) + (1 − 0.9) · 0.8 · (10 + 1) + (1 − 
+0.9) · (1 − 0.8) · (100 + 10 + 1) 
+= 0.9 + 0.08 · 11 + 0.02 · 111 
+= 0.9 + 0.88 + 2.22 
+= 4 ns 
+Thus, the average memory access time is 4 
+nanoseconds. 
+Alternate Solution:
+
+T₁ = 1 µsec, H₁ = 90% 
+T₂ = 10 µsec,  H₂ = 80% 
+Tₘ = 100 µsec
+
+= T₁ + (1 − H₁) [ T₂ + (1 − H₂)Tₘ ]
+
+= 1 + 3
+
+Alternate Solution : 
+Tag bits = 4 bits 
+Cache has 16 blocks 
+Block size = 1 Byte = 8 bits 
+Mapping type = Direct Mapped Cache
+
+1. Address Format: 
+Address is divided into three parts: 
+TAG | Line (Index) | Word Offset 
+TAG = 4 bits 
+Remaining bits (Line + Offset) = 12 bits 
+Total address size = 16 bits
+
+2. Cache Size (CM): 
+Number of blocks = 16 = 24 
+Block size = 1 Byte
+
+--- PAGE 509 ---
+Cache size = 24 × 1 Byte = 16 Bytes
+
+T1 is the access time for L1 cache. 
+H2 is the hit rate for L2 cache. 
+T2 is the access time for L2 cache (including L1 
+miss penalty). 
+T3 is the access time for main memory (including 
+L1 and L2 miss penalties). 
+Calculation: 
+Using the given values: 
+AMAT=0.95 × 10 + (1 − 0.95) × 0.85 × 20 + (1 − 
+0.95) × (1 − 0.85) × 200 
+Breaking this down: 
+1. L1 hit case: 0.95 × 10 = 9.5 ns 
+2. L1 miss and L2 hit case: (1 − 0.95) × 0.85 × 20 
+= 0.05 × 0.85 × 20 = 0.85 ns 
+3. L1 miss and L2 miss case: (1 − 0.95) × (1 − 
+0.85) × 200 = 0.05 × 0.15 × 200 = 1.5 ns 
+Now, adding them together: 
+AMAT = 9.5 + 0.85 + 1.5 = 11.85 ns
+
+3. Main Memory Size (MM): 
+Total address bits = 16 
+Main memory size = 216 Bytes = 64 KB
+
+4. Direct Mapping Formula: 
+Number of tags = MM size / CM size 
+= (64 KB) / (16 B) 
+= (216) / (24) 
+= 212
+
+5. Tag Bits Calculation: 
+Tag bits = log2(Number of tags) 
+= log2(212) 
+= 12 bits
+
+6. General Formula: 
+Tag bits = log2(MM size / CM size)
+
+7. 
+ANSWER:- A
+
+7. Additional Examples: 
+Case 1: 
+MM size = 64 KB 
+CM size = 4 KB 
+Number of tags = 64 KB / 4 KB = 16 = 24 
+Tag bits = 4 bits
+
+6 
+10 
+4 
+(20 bits total) 
+Cache block size = 16B = 2⁴ B 
+lines = Cache Mem Size / block size 
+= 16KB / 2⁴ B 
+= 2¹⁴ B / 2⁴ B 
+= 2¹⁰ lines 
+TAG = 20 − (10 + 4) = 6 
+bits required to store all tag values 
+= TAG bits × # lines 
+= 6 × 2¹⁰
+
+Case 2: 
+MM size = 128 KB 
+CM size = 1 KB 
+Number of tags = 128 KB / 1 KB = 128 = 27 
+Tag bits = 7 bits
+
+Final Answer: 
+Tag bits = 4 bits
+
+8. 
+ANSWER:- 3
+
+CPI with a Perfect Cache: 2
+
+6. 
+ANSWER:- 11.85 
+Given Information: 
+L1 cache hit rate (H1) = 95% = 0.95 
+L1 cache access time (T1) = 10 ns 
+L2 cache hit rate (H2) = 85% = 0.85 
+L2 cache access time (T2) (including the L1 
+cache miss penalty) = 20 ns 
+Main memory access time (T3) (including L1 
+and L2 cache miss penalties) = 200 ns 
+Formula for Average Memory Access Time 
+(AMAT): 
+The formula for the AMAT for this hierarchical 
+memory system is: 
+AMAT = H1 × T1 + (1 − H1) × H2 × T2 + (1 − H1) 
+× (1 − H2) × T3 
+Where: 
+H1 is the hit rate for L1 cache.
+
+CPI with the Actual Cache: 2 (ideally) +0.02 × 
+100 (stall cycles for instruction cache miss) 
++0.25 × 0.08 × 100 (stall cycles for data cache 
+miss) = 6 
+Speedup with a perfect cache = 6/2 = 3.
+
+Speedup with a perfect cache = 5.4 / 1.8 = 3.
+
+9. 
+ANSWER:- B,C 
+In Write-Through Cache WTC, data is immediately 
+written to the main memory on a write, so there are 
+no dirty blocks. A read miss only fetches data without 
+requiring a write-back. 
+(b) A read miss in WTC never triggers a write back 
+operation of a cache block to main memory is TRUE. 
+In WBC, a write hit updates the cache block and sets
+
+TAG | line | offset
+
+--- PAGE 510 ---
+the dirty bit if it wasn't already set, indicating the 
+block has been modified. 
+Hence, (c) A write hit in WBC can modify the value
+
+of the dirty bit of a cache block is also TRUE.
+
+10. 
+ANSWER:- 19 
+S1  Given that for set associative mapping 
+technique: 
+Cache memory(CM's)=64KB=216 bytes 
+Main memory size=32 bits 
+P=8 way SAM 
+Tag bit size (y) =? 
+Since block size is not given we assume it is 2x 
+byte. 
+Number 
+of 
+cache 
+block(N)=Cache 
+memory 
+size/Block size=216-x 
+Number of sets(S)=N/P=213-x 
+as we know for set associative mapping technique: 
+TAG+SLO+B'S=MM 
+y+13-x+x=32 bits 
+y=19 bits
+
+12. 
+ANSWER:- 0.85 
+Given: 
+Cache Hit Rate (h) = 0.8 
+Cache Access Time (tₙ or tc) = 10 ns 
+Miss Penalty (MP) = 100 ns 
+1. Average Access Time Formula: 
+Tavg = h × tc + (1 − h) × (MP + tc) 
+2. Substitution: 
+Tavg = 0.8 × 10 + (1 − 0.8)(100 + 10) 
+= 0.8 × 10 + 0.2 × 110 
+= 8 + 22 
+= 30 ns 
+Alternative Simplified Formula: 
+Tavg = tc + (1 − h) × MP 
+= 10 + (1 − 0.8) × 100 
+= 10 + 0.2 × 100 
+= 10 + 20 
+= 30 ns 
+Final Answer: 
+Average Access Time = 30 ns 
+3. Optimization Case 
+Goal: Reduce miss rate (i.e., increase hit rate) 
+Given: 
+New cache access time (tnew) = 15 ns 
+Miss penalty (MP) = 100 ns (unchanged) 
+Target average time (Tavg) = 30 ns
+
+11. 
+ANSWER:- A, B, D 
+Physical memory = 64 𝐾𝐵 ===> 16 bits 
+required to represent Physical memory 
+Cache memory = 2KB ===> 11 bits for cache 
+memory 
+Block size = 64 𝐵 = 32 words ==> 6 bits because 
+the system is Byte addressable.
+
+Tag = 16 − 11 = 5 bits 
+Cache index = 11-6 = 5 bits 
+Block offset = 6 bits
+
+P = 0 × A248 = 1010001001001000 
+=1010001001001000(Tag- cache index - Block 
+offset)
+
+Q = 0 × C28A = 1100001010001010 = 
+110000101000101010
+
+R = 0 × CA8A = 1100101010001010 = 
+1100101010001010
+
+S = 0 × A262 = 1010001001100010 = 
+10100010011000010
+
+Given that, Direct mapped cache. 
+If we observe, 𝑃 and 𝑆 belong to the same Block ( 
+Tag and cache bits are the same ). Therefore every 
+access of 𝑆 should result in a hit due to neither 𝑄
+
+nor 𝑅 competing for the same cache block and once 
+P brought to the cache, it is never evicted.
+
+If we observe 𝑄 and 𝑅, those are competing for the 
+same cache block. So at the end 𝑅 only present in 
+the cache due to 𝑅 is accessed at last. ( Comparing 
+to 𝑄 ) and every access to 𝑅 evicts 𝑄 from the 
+Cache.
+
+Therefore at the end, P,R and S in the Cache.
+
+Options A,B and D are true.
+
+Formula: 
+Tavg = tnew + (1 − hnew) × MP 
+Substitution: 
+30 = 15 + (1 − hnew) × 100 
+30 = 15 + 100 − 100h_new 
+30 = 115 − 100h_new 
+Solving: 
+100h_new = 115 − 30 
+100h_new = 85 
+hnew = 85 / 100
+
+--- PAGE 511 ---
+L1, reducing costly L2 accesses.
+
+hnew = 0.85 
+Final Answer: 
+Required new hit rate = 0.85 (or 85%)
+
+15. 
+ANSWER:- 2 
+Number of lines in Cache 
+Cache size / Block Size 
+So number of lines 
+211/26
+
+13. 
+ANSWER:- A, B, D 
+WB Cache: Updates to the cache block don’t result 
+in Updates to the Main Memory immediately. Burst 
+Writes are preferred for higher throughput and 
+those needing higher write performance. 
+WT Cache: Updates to the Cache block are 
+reflected on Main Memory before carrying out 
+other processes. Consistency is preferred 
+A. WB must necessarily have a dirty bit to avoid 
+redundant writes to Main Memory. Whereas a WT 
+cache needn’t as the change is reflected after a 
+write. False 
+B. WB cache’s primary use is to increase 
+throughput or useful work. Multiple writes to the 
+same cache block will not be reflected 
+immediately, avoiding unnecessary data transfer 
+time. False 
+C. WT cache’s main goal is to prefer consistency 
+over write performance, and a cache block is made 
+to reflect the current main memory. True 
+D. LRU doesn’t have specific replacement 
+strategies for dirty and regular blocks. Hence a 
+read miss might evict a dirty block. False
+
+No of sets = Number of lines/ Number of lines in 
+one set 
+Total bits = Tag bits + Set bits + Offset bits 
+Set bits = 32-22-6 = 4 
+24 = 25 / Number of lines in one set 
+On solving we get associativity = 2.
+
+16. 
+ANSWER:- 17 
+Tag bits = PAS_bits − log₂(Cache Size) + log₂(K) 
+(where K is associativity) 
+= 32 − 15 + 0 = 17 bits.
+
+17. 
+ANSWER:- B
+
+14. 
+ANSWER:- A 
+S₁ : A Read Miss in a write-through L1 cache 
+results in read allocate. No write back is required 
+here, because in a write-through L1 cache, both L1
+
+Set Index Field = 6 bits First, calculate the 
+total number of blocks in the cache: 
+and L2 are updated on every write (no dirty blocks 
+64 KB Cache Size 
+216
+
+are maintained as in a write-back cache). 
+Therefore, during a Read Miss, the missed block is 
+fetched from L2 into L1, possibly replacing an 
+existing block in L1. The replaced block does not 
+require a write back since it is already consistent 
+with L2. Hence, S₁ is TRUE. 
+S₂ : This statement is FALSE. Both write-through 
+and write-back cache policies can technically use 
+either write-allocate or no-write-allocate on a 
+write miss, although they are commonly paired in 
+a typical manner. 
+• In write-through policy, no-write-allocate is 
+generally preferred since every write updates both 
+L1 and L2. Allocating the block on a write miss 
+offers little benefit because each write still 
+accesses L2. 
+• In write-back policy, write-allocate is usually 
+used so that after the first write miss, the block is 
+brought into L1. Subsequent writes can then hit in
+
+4 blocks per set 
+= 64 sets = 26 sets
+
+25
+
+Total Physical Address Size = 24 bits Main 
+Memory is 16MB = 224 bytes. Therefore, any 
+direct pointer or address is 24 bits long 
+(represented by 6 hexadecimal digits). 
+Block Offset Field = 8 bits The block size is 
+256 bytes = 28 bytes. This means the lower 8 
+bits are reserved to locate a specific byte 
+within a cache block.
+
+Total Cache Blocks = 256 bytes Block Size = 28 =
+
+256 blocks 
+Since it is a 4-way set associative cache, we 
+divide these blocks into sets:
+
+256 blocks 
+Total Sets =
+
+This requires 6 bits to index into the correct 
+set.
+
+2. 
+Identifying the Target Set for A2 and A3
+
+An address maps to a cache set based 
+entirely on the 6 bits of the Set Index field 
+(bits 8 to 13).
+
+--- PAGE 512 ---
+Let's inspect the lower 16 bits (the last 4 hex digits) 
+of both addresses in binary:
+
+⇒ Index bits = 0 
+Given that memory is byte addressable and uses a 
+32-bit address. 
+Cache Block size is 16 Bytes ⇒ Number of bits 
+required for Block Offset = ⌊log₂ 16⌋ = 4 bits 
+∴ Number of Tag bits = 32 − 4 = 28.
+
+ 
+For A2 ( 0 × 546888 ): Focus on the lower 
+hex digits 6888 → 0110100010001000
+
+ 
+Block Offset (lowest 8 bits): 10001000
+
+ 
+Set Index (next 6 bits): 011010 (Decimal 26)
+
+ 
+For A3 ( 0x6A289C ): Focus on the lower 
+hex digits 289C → 0010100010011100
+
+ 
+Block Offset (lowest 8 bits): 10011100
+
+ 
+Set Index (next 6 bits): 011010 (Decimal 26)
+
+Because both A2 and A3 share the exact same 
+binary pattern ( 011010 ) in their set index fields, 
+they are routed to the exact same cache set (Set 
+26). This makes statement (b) definitively true.
+
+18. 
+ANSWER:- 13.3 – 13.5 
+Block size is 256 Bytes, word size is 64 bits or 8 
+bytes. So block size in words is 32 words. 
+Number of words per block = 32 
+Time to fetch a block from main memory to 
+cache:
+
+The first word takes 20 ns and the remaining 31 
+words take 5 ns each. 
+Total time = 20 + (31 × 5)
+
+= P - W - N + M + W + logk - M 
+x = P - N + logk
+
+= 20 + 155 
+= 175 ns 
+So average memory access time (AMAT) is: 
+AMAT = 0.94(3) + 0.06(3 + 175)
+
+22. 
+ANSWER:- 18 
+No. of blocks of main Memory = 2³² / 2⁵ = 2²⁷ 
+And there are 512 = 2⁹ lines in Cache Memory. 
+Tag bits tell us how many blocks does 1 line in 
+Cache memory points to 
+1 cache line points to 2²⁷ / 2⁹ = 2¹⁸ lines 
+So, 18 bits are required as TAG bits.
+
+= 2.82 + 10.68 
+= 13.5 ns
+
+19. 
+ANSWER:- 160 
+Time to transfer a cache block = 1 + 3 + 8 = 12 
+cycles. 
+i.e., 4 bytes × 8 = 32 bytes in 12 cycles. 
+So, memory bandwidth = 32 / (12 cycle time)
+
+23. 
+ANSWER:- 4.72 
+L2 cache is shared between Instruction and Data (is 
+it always? see below) 
+So, average read time 
+= Fraction of Instruction Fetch * Average Instruction 
+fetch time 
+Fraction of Data Fetch * Average Data Fetch Time
+
+= 32 / (12 / (60 × 10⁶)) 
+= 160 × 10⁶ bytes/s
+
+20. 
+ANSWER:- D 
+Given that cache is Fully Associative.
+
+Tag Bits 
+Block Offset 
+28 
+4
+
+There are no index bits in fully associative cache 
+because every main memory block can go to any
+
+location in the cache
+
+21. ANSWER:- B 
+Physical Address Space = 2P Bytes. Word Length is 
+2W bytes, which means each word is of size 2W 
+bytes. 
+Cache memory size = 2N Bytes and Tag Size = 2X 
+Bytes. 
+Physical address is P - W bits 
+Number of blocks in cache = 2(N-W-M)
+
+It is a K-way set associative cache memory, each set 
+in cache will have K-blocks. 
+So, Number of sets = 2(N-W-M)/ K 
+SET bits will be N-W-M-logk 
+Offset bits will be M
+
+We know, 
+TAG bits = Main memory bits - SET bits - offset 
+bits 
+So, TAG bits(x) = P - W - (N-M-W-logk)- M
+
+Average Instruction fetch Time
+
+= L1 access time + L1 miss rate * L2 access time 
+L1 miss rate * L2 miss rate * Memory access time
+
+= 2 + 0.2 × 8 + 0.2 × 0.1 × 90
+
+= 5.4 ns 
+Average Data fetch Time
+
+--- PAGE 513 ---
+= L1 access time + L1 miss rate * L2 access time 
+L1 miss rate * L2 miss rate * Memory access time
+
+= 2 + 0.1 × 8 + 0.1 × 0.1 × 90 
+= 3.7 ns 
+So, average memory access time 
+= 0.6 × 5.4 + 0.4 × 3.7 = 4.72 ns
+
+Iteration 1
+
+24. 
+ANSWER:- A 
+Access time of L1 = 1 
+Access Time of L2 = 8 
+Let miss rate of L2 cache =a
+
+miss rate of L1 cache (2*L2) = 2*a 
+AMAT (average memory access time) =2 
+Miss penalty of L2 cache = 18 
+AMAT = Access time of L1 + (MissRate L1 * 
+miss penalty L 
+where miss penalty L1 = Access time of L2 + 
+(MissRate L2 * miss penalty L2) 
+2 = 1+ 2*a *(8 + a* 18) 
+Solving the equation, a=0.111 
+Hence option A is correct 
+25. 
+ANSWER:- 14
+
+Total Conflict Misses = 4 + 72 = 76
+
+In set-associative 1 set = 16 lines. So the number 
+of index bits will be 4 less than the direct mapped 
+case. 
+So, Tag bits increased to 14 bits.
+
+27. 
+ANSWER:- 0.05 
+Assuming there are 1000 instructions for the ease of 
+calculation, which means there are 7 memory 
+reference misses from the L2 cache. 
+A cache experiences misses with memory 
+references. Thus, it is essential to determine the 
+counts of incoming memory references and the 
+counts of memory references hitting or missing in 
+order to calculate the cache hit rate or miss rate. 
+Upon reading the question, it becomes apparent that
+
+26. 
+ANSWER:- 76
+
+Total Sets: The cache has 256 blocks and is 
+2 -way set-associative, giving 256 = 128 sets. 
+2 
+Mapping Rule: A memory block maps to a set 
+using Set = Block Number (mod 128). 
+king at the sequence:
+
+Set 0 handles blocks 0,128 , and 256 (since 
+they all equal 0(mod128)). 
+Set 1 handles blocks 1,129 , and 257 (since 
+they all equal 1(mod128) ).
+
+ 
+0, 128, 256 are accessed for the first time → 3 
+Compulsory Misses.
+
+ 
+Accessing 256 evicts 0 from the cache.
+
+ 
+When the sequence loops back to access 0 and 
+256 again later in the string, they have already 
+been kicked out → 2 Conflict Misses.
+
+ 
+The iteration ends with the cache holding 
+[256, 128] .
+
+Iterations 2 to 10 (Next 9 loops) 
+Because the cache starts full but contains the 
+wrong combination of blocks, every time the 
+sequence asks for 0 or 256 , it results in a 
+miss that evicts the other.
+
+ 
+This causes exactly 𝟒 Conflict Misses per 
+iteration for Set 𝟎.
+
+3. Total Calculation
+
+Summing the conflict misses across both 
+independent sets:
+
+ 
+Iteration 1: 2 misses (Set 0) + 2 misses (Set 
+1) = 4 conflict misses
+
+ 
+Iterations 2-10 (9 loops):9 loops × (4 misses 
+from Set 0 + 4 misses from Set 1) = 9 × 8 = 
+72 conflict misses
+
+--- PAGE 514 ---
+the incoming memory references to the L2 cache 
+are unknown, and we must derive this information 
+using the provided L1 cache information.
+
+i.e., 40 - 16 = 24 
+The answer is 24 bits
+
+30. 
+ANSWER:- A 
+Block Size = 16 bytes 
+Block Offset = 4 
+No. of sets or cache lines = 212 
+Number of index bits = 12 
+Size of main memory = 220 
+Number of tag bits = 20 - 12 - 4 = 4 
+Let us consider the hex address E201F 
+Tag lines = First 4 bits = E (in hex) 
+Cache lines = Next 12 bits = 201 (In Hex)
+
+31. 
+ANSWER:- 14 
+The average read access time in nanoseconds = 0.8 * 
+5 + 0.2*50 = 14
+
+28. 
+ANSWER:- 30 
+When the CPU needs to search for data, and finds 
+it in cache, it's called a HIT, else wise MISS. If 
+data is not found in the cache, then the CPU 
+searches it in main memory. Consider x to be 
+MISS ratio, then (1-x) would be HIT ratio. 
+Whenever there is a hit, latency is 1ms and 10ms 
+upon miss. Time to read from main memory(disk) 
+for all misses = x * 10 ms Time to read for all hits 
+from cache = (1-x)*1 ms Average time: 10x + 1 -x 
+= 9x + 1 As asked in the question, average read 
+latency should be less than 6 ms. 
+9x +1 < 6 
+9x < 5 
+x < 0.5556 
+For 20 MB, miss rate is 60% and for 30 MB, it is
+
+32. 
+ANSWER:- 1.68
+
+Step A: Find Cost per Operation Type
+
+= 1.4 ns
+
+2. Operand Write Cost: 
+40%. Thus, the smallest cache size required to 
+ensure an average read latency of less than 6 ms is 
+30 MB
+
+Step B: Compute Total System Time 
+Multiply the cost of each operation by the frequency it 
+occurs in the sequence:
+
+29. 
+ANSWER:- 24 
+An easy approach would be we know that physical 
+address is 40 bytes 
+We know cache-size = no.of.sets + lines-per-set +
+
+block-size 
+Let us assume no of sets = 2x 
+And block size= 2y 
+So applying it in formulas. 
+219 = 2x + 8 + 2y; 
+So x + y = 16 
+Now we know that to address block size and 
+set number we need 16 bits so remaining bits 
+must be for tag
+
+Total Time = 140 + 84 + 112 = 336 ns
+
+To calculate the Average Memory Access 
+Time (AMAT), we evaluate the cost per 
+operation type based on the 90% hit rate (0.9) 
+and 10% miss rate (0.1).
+
+1. Instruction Fetch & Operand Read Cost (both 
+are read operations):
+
+Cost read = (0.9 × 1 ns) + (0.1 × 5 ns) = 0.9 + 0.5
+
+Cost
+
+write = (0.9 × 2 ns) + (0.1 × 10 ns) = 1.8 + 1.0
+
+= 2.8 ns
+
+ 
+Instruction Fetches(100 operations): 100 × 
+1.4 ns = 140 ns
+
+ 
+Operand Reads ( 60 operations): 60 × 
+1.4 ns = 84 ns
+
+ 
+Operand Writes( 40 operations): 40 × 2.8 ns = 
+112 ns
+
+--- PAGE 515 ---
+penalty. 
+Hence option D is correct.
+
+Step C: Calculate AMAT 
+Divide the accumulated time by the 200 total 
+memory access operations:
+
+35. 
+ANSWER:- 20 
+Number of sets = cache size / size of a set 
+Size of a set = block size × number of blocks in a set
+
+336 ns 
+AMAT = 
+= 1.68 ns 
+200 operations
+
+33. 
+ANSWER:- D 
+If associativity is doubled, keeping the capacity 
+and block size constant, then the number of sets 
+gets halved So, the width of the set index decoder 
+can surely decrease - 
+(b) is false. The width of the way-selection
+
+So, the number of bytes each set can access = 4 GB 
+/ 128 
+= 32 MB 
+= 32 / 4 = 8 M words = 1 M blocks (220 blocks) 
+So, we need 20 tag bits to identify these 220 blocks.
+
+multiplexer must be increased as we have to 
+double the ways to choose from- 
+(c) is false As the number of sets gets decreased,
+
+the number of possible cache block entries that a 
+set maps to gets increased So, we need more tag 
+bits to identify the correct entry. So, (a) is also 
+false. 
+(d) is the correct answer- main memory data bus
+
+36. 
+Answer : (10000)
+
+has nothing to do with cache associativity- this can 
+be answered without even looking at other 
+options.
+
+34. 
+ANSWER:- D 
+Block : The memory is divided into equal size 
+segments. Each segment is called a block. Data in 
+cache is retrieved in the form of blocks. The idea is 
+to use Spatial Locality (Once a location is retrieved, 
+it is highly probable that the nearby locations would 
+be retrieved in near future). 
+TAG bits : Each cache block is given a set of TAG 
+bits to identify which main memory block is present 
+in that cache block. 
+Option A : If the block size is small, there would 
+be less number of near-by addresses for future 
+references by CPU to be present in that block. 
+Hence this is not a better spatial locality. 
+Option B : If the block size is smaller, no of 
+blocks would be more in cache, hence more cache 
+tag bits would be needed, not less. 
+Option C : Cache tag bits are more ( because more 
+no of blocks due to smaller block size ), but more 
+cache tag bits can't lower the hit time ( even if it 
+will increase ). 
+Option D : If there is a miss at cache memory ( i.e. 
+the needed block by the CPU is not present in the 
+cache memory ), then that block has to be moved 
+from next lower level of memory ( lets say main 
+memory ) in the memory hierarchy, and if the 
+block size is lower, then it takes less time to be 
+placed into cache memory, hence less miss
+
+37. 
+ANSWER:- A 
+There are N accesses to cache. 
+Out of these n are unique block addresses. 
+Now, we need to find the number of misses. 
+(Minimum n misses are guaranteed whatever be the 
+access sequence due to n unique block addresses). 
+We are given that between two consecutive accesses 
+to the same block, there can be only k unique block 
+addresses. So, for a block to get replaced we can 
+assume that all the next k block addresses go to the 
+same set (given cache is set-associative) which will 
+be the worst case scenario (they may also go to a 
+different set but then there is less chance of a 
+replacement). Now, if associativity size ≥ k, and if 
+we use LRU (Least Recently Used) replacement 
+policy, we can guarantee that these k accesses won't 
+throw out our previously accessed cache entry (for
+
+= 8 words × 4 (4-way set-associative) 
+= 8 × 4 × 4 (since a word is 32 bits = 4 bytes) 
+= 128 bytes 
+So, number of sets = 16 KB / 128 B = 128 
+Now, we can divide the physical address space 
+equally between these 128 sets.
+
+0 to 100 → Module 0 ⇒ 100 ns + 500 = 600 ns 
+100 to 200 → Module 1 ⇒ 200 + 500 = 700 ns 
+200 to 300 → Module 2 ⇒ 300 + 500 = 800 ns 
+300 to 400 → Module 3 ⇒ 400 + 500 = 900 ns 
+400 to 500 → Module 4 ⇒ 500 + 500 = 1000 ns 
+500 to 600 → Module 5 ⇒ 600 + 500 = 1100 ns 
+600 to 700 → Module 6 ⇒ 700 + 500 = 1200 ns 
+700 to 800 → Module 7 ⇒ 800 + 500 = 1300 ns 
+bus → initiate request (1 word request) 
+In every 100 ns, initiate 1 word data to the 
+bus. 
+for 1 milli second, #words we can initiate 
+⇒ 1 milli sec / 100 nsec = 10⁻³ / (100 × 10⁻⁹) 
+= 10⁴ = 10,000 words
+
+--- PAGE 516 ---
+that we need at least k accesses). So, this means 
+we are at the best-cache scenario for cache 
+replacement — out of N accesses we miss only n 
+(which are unique and cannot be helped from 
+getting missed and there is no block replacement 
+in cache). So, the miss ratio is n/N.
+
+Set number = j mod V 
+Cache line range = (j mod V) × K to (j mod V) × K 
++ (K − 1)
+
+38. 
+ANSWER:- A 
+Number of sets in cache = v. So, main memory 
+block j will be mapped to set (j mod v), which will 
+be any one of the cache lines from (j mod v) * k to 
+(j mod v) * k + (k-1). 
+(Associativity plays no role in mapping- k-way 
+associativity means there are k spaces for a block 
+and hence reduces the chances of replacement.)
+
+39. 
+ANSWER: A 
+Cache = 256 KB = 218bytes 
+Block size = 32 B = 25 
+4-way set associative 
+Address = 32 bits 
+Number of blocks:
+
+Alternate Solution:
+
+ 
+Number of sets = V 
+ 
+Each set contains K lines 
+ 
+Mapping type = Set Associative Mapping
+
+1. Mapping Function: 
+Set number = (Main Memory Block Number) mod 
+V
+
+2. Example: (V = 4 sets) 
+Set assignment:
+
+Set 0 → Blocks: 0, 4, 8, 12, ... 
+Set 1 → Blocks: 1, 5, 9, 13, ... 
+Set 2 → Blocks: 2, 6, 10, 14, ... 
+Set 3 → Blocks: 3, 7, 11, 15, ...
+
+3. General Representation: 
+For any memory block j: 
+Set number = j mod V 
+Blocks in a set follow the pattern: 
+j, j + V, j + 2V, j + 3V, ...
+
+Total size: 
+213 × 20 = 163840bits = 160 Kbits 
+Answer: 
+160 Kbits
+
+4. Cache Organization: 
+Each set contains K lines 
+Total cache lines = V × K
+
+40. 
+ANSWER:- C 
+Total cache size = 256 KB
+
+5. Cache Line Range for a Set: 
+Each set occupies K consecutive cache lines 
+For set number s: 
+Start line = s × K 
+End line = (s × K) + (K − 1)
+
+6. Example: (K = 8 lines per set) 
+Set 0 → Lines 0 to 7 
+Set 1 → Lines 8 to 15 
+Set 2 → Lines 16 to 23 
+Set 3 → Lines 24 to 31
+
+7. General Formula: 
+For block j:
+
+218/25 = 213
+
+Number of sets:
+
+213/4 = 211 
+Address split: 
+Block offset = 5 bits 
+Index = 11 bits 
+Tag = 32 − (11 + 5) = 16bits 
+Bits per entry: 
+Tag = 16
+
+2 valid bits
+
+1 modified bit
+
+1 replacement bit 
+= 20 bits
+
+Entries: 
+Each set has 4 entries ⇒ total entries = 211 × 4 = 
+213
+
+Cache block size = 32 Bytes 
+So, number of cache entries = 256K / 32 = 8K 
+Number of sets in cache = 8K / 4 = 2K as cache is 4-
+way associative. 
+So, log₂(2048) = 11 bits are needed for accessing a 
+set. Inside a set we need to identify the cache entry. 
+No. of memory block possible = Memory size / 
+Cache block size 
+= 2³² / 32 = 2²⁷ 
+So, no. of memory block that can go to a single
+
+--- PAGE 517 ---
+Set 0 (capacity 4): 
+Final → 8, 48, 32, 92 
+Set 1: 
+Final → 1, 133, 129, 73 
+Set 3 (capacity 4): 
+Sequence → 255, 3, 159, 63 → full 
+Next 155 → evicts LRU (255) 
+Final → 3, 159, 63, 155 
+Check options: 
+3 → present 
+8 → present 
+129 → present 
+216 → NOT present 
+Answer: 
+216
+
+cache set 
+= 2²⁷ / 2¹¹
+
+= 2¹⁶ 
+So, we need 16 tag bits along with each cache 
+entry to identify which of the possible 2¹⁶ blocks is 
+being mapped there.
+
+41. 
+ANSWER:- D 
+Number of cache blocks = cache size / size of a 
+block 
+= 8 KB / 32 B 
+= 256 
+So, we need 8-bits for indexing the 256 blocks of 
+the cache. And since a block is 32 bytes we need 5 
+WORD bits to address each byte. So, out of the 
+remaining 19-bits (32 - 8 - 5) should be tag bits. 
+So, a tag entry size = 19 + 1 (valid bit) + 1 
+(modified bit) = 21 bits. 
+Total size of metadata = 21 × Number of cache 
+blocks 
+= 21 × 256 
+= 5376 bits
+
+45. 
+ANSWER:- A 
+1st is not correct as data need not be exactly the 
+same at the same point of time and so write-back 
+policy can be used in this. 
+2nd is not needed when talking only about L1 and 
+L2. 
+For 3rd, associativity can be equal. 
+So, only the 4th statement is necessarily true
+
+42. 
+ANSWER:- C 
+Since the block size of L2 cache is 16 words and 
+the bandwidth of mainmem->L2 cache is 4 words, 
+it requires a transfer of 4 words 4 times and then a 
+transfer of required 4 words from L2 cache to L1 
+cache. 
+So total time is 4*(200 + 20) + 1*(20 + 2) = 902 
+nanoseconds.
+
+46. 
+ANSWER: D 
+Total Cache Size: 64 KB = 64 × 1024 Bytes = 216 
+Bytes 
+Block Size: 16 Bytes = 24 Bytes 
+Total Blocks (Lines) in Cache:
+
+43. 
+ANSWER:- C 
+A block to access in L2 cache requires 20
+
+nanoseconds, and 2 nanoseconds to place in L1-
+cache. 
+Total Blocks =
+
+= 4096 blocks
+
+The block size in L1 cache is 4 words, so total time is = 
+time to access L2 + time to place in L1 = 20+2 = 22 ns..
+
+44. 
+ANSWER: D 
+Total blocks in cache = 16 4-
+way ⇒ sets = 16/4 = 4 
+Set index = block number mod 4
+
+1. Block Offset Field: The number of bits needed to 
+address individual bytes inside a single 16-byte 
+block. 
+Group requests by set: 
+Set 0 → (block % 4 = 0): 
+Block Offset bits = log 
+2(16) = 4 bits
+
+0, 4, 8, 216, 8, 48, 32, 92 
+Set 1 → 1, 133, 129, 73 
+Set 2 → 2-type none 
+Set 3 → 255, 3, 159, 63, 155 
+Apply LRU (only final content matters):
+
+Cache Size
+
+21
+6 
+= 24
+
+= 2
+
+Block Size
+
+Since the cache configuration is 2-way set-
+associative, every set contains 
+exactly 2 parallel blocks;
+
+2. Set Index Field: The number of bits needed to 
+uniquely select one of the 2048 sets.
+
+Set Index bits = log2(2048) = 11 bits
+
+--- PAGE 518 ---
+48. 
+ANSWER: C 
+Block size = 16 B 
+double = 8 B ⇒ 1 block holds 2 elements 
+Access pattern: 
+Row-major ⇒ sequential access 
+So access sequence: 
+Element 0 → miss (block loaded) 
+Element 1 → hit (same block) 
+Element 2 → miss 
+Element 3 → hit 
+… continues 
+Thus: 
+For every 2 accesses → 1 miss + 1 hit 
+Hit ratio:
+
+3. Tag Field: The remaining bits of the address 
+structure used to distinguish different 
+memory blocks mapping to the same set. 
+Given the 32 -bit address space width:
+
+Tag bits = Total Address Width - (Set Index bits 
++ Block Offset bits) 
+Tag bits = 32 − (11 + 4) = 32 − 15 = 17 bits 
+Total Tag Size = Total Blocks × Tag bits per 
+block
+
+Total Tag Size = 4096 × 17 = 69,632 bits
+
+To convert the raw bit capacity into kilobits 
+(Kbits), divide the value by 1024:
+
+69,632 bits 
+Total Tag Size in Kbits = 
+= 
+1024
+
+68Kbits
+
+47. 
+ANSWER: B 
+Block size = 16 B ⇒ offset = 4 bits 
+Cache = 64 KB, 2-way ⇒ sets = 211⇒ index = 
+11 bits 
+Key idea: 
+Same cache index ⇒ same (index bits) ⇒ 
+addresses differ only in tag or offset, not index 
+Array: row-major 
+Address of ARR[i][j] = base + (𝑖 × 1024 + 𝑗) × 
+8 
+Check differences from ARR[0][0]: 
+ARR[0][4]: 
+offset = 4 × 8 = 32bytes ⇒ crosses 2 blocks ⇒ 
+index changes 
+ARR[4][0]: 
+offset = 4 × 1024 × 8 = 32768 = 215 
+This changes tag, not index 
+ARR[0][5]: 
+offset = 40 bytes ⇒ different block ⇒ index 
+changes 
+ARR[5][0]: 
+offset = 5 × 1024 × 8 = 40960⇒ affects index 
+Answer: 
+ARR[4][0] (Option B)
+
+49. Answer :(D) 
+Main memory = 1 MB = 2²⁰ bytes
+
+Word size = 1 byte ⇒ byte-addressable 
+Block size = 128 words = 128 bytes = 2⁷ bytes 
+Cache size = 8 KB = 2¹³ bytes 
+Cache type = 4-way set associative
+
+1 
+ = 50% 
+2 
+Cache size/associativity doesn’t matter here 
+because no reuse beyond block 
+Answer: 
+50% (Option C)
+
+Step 1: Word (Block Offset) bits 
+Block size = 2⁷ ⇒ 
+Word bits = 7 
+Step 2: Number of cache lines 
+Cache size / Block size = 
+2¹³ / 2⁷ = 2⁶ = 64 lines 
+Step 3: Number of sets 
+4-way set associative ⇒ 
+Number of sets = 64 / 4 = 16 = 2⁴ 
+⇒ Set bits = 4 
+Step 4: Tag bits 
+Total address bits = 20 
+Tag = Total − (Set + Word) 
+= 20 − (4 + 7) 
+= 9 bits
+
+--- PAGE 519 ---
+53. 
+ANSWER:- C 
+Bits to represent the address = log₂(2¹⁶) = 16Each cache line 
+size = 64 bytes → offset = 6 bits Total number of cache 
+lines = 32 → index = 5 bits Tag bits = 16 − 6 − 5 = 5 bits 
+We have a 2D array, each element size = 1 byte 
+Total array size = 50 × 50 × 1 = 2500 bytes 
+Number of cache lines required = 2500 / 64 ≈ 
+39.0625 ≈ 40 lines 
+Starting address = 1100H = 0001 0001 0000 0000 
+Index bits indicate cache line number 4 → first array 
+block maps to line 4 
+Since 40 memory blocks map into 32 cache lines, 
+some blocks map to the same cache line. 
+Mapping pattern: 
+0 → A28 
+1 → A29 
+2 → A30 
+3 → A31 
+4 → A0, A32 
+5 → A1, A33 
+6 → A2, A34 
+7 → A3, A35 
+8 → A4, A36 
+9 → A5, A37 
+10 → A6, A38 
+11 → A7, A39 
+12 → A8 
+... 
+30 → A26 
+31 → A27 
+Accessing the complete array twice: 
+First pass: 40 compulsory misses
+
+50. 
+Answer : (A)
+
+Given address 
+= 0C795H
+
+Hex → Binary: 
+0 = 0000 
+C = 1100 
+7 = 0111 
+9 = 1001 
+5 = 0101 
+So, 
+0C795H = 0000 1100 0111 1001 0101 (20 bits) 
+Step 2: Split into TAG | SET | WORD 
+Structure: 
+TAG = first 9 bits 
+SET = next 4 bits 
+WORD = last 7 bits
+
+Binary: 
+000011000 | 1111 | 0010101 
+Step 3: Extract TAG 
+TAG = 000011000
+
+51. 
+ANSWER: A 
+Line index = (address/64)mod 32 
+Starting address = 1100H = 4352 
+Starting line: 
+4352/64 = 68 
+68mod 32 = 4⇒ first block maps to line 4 
+Total blocks = 40 
+So blocks map to lines: 
+4,5,6,...,31,0,1,2,3,4,5,6,7,8,9,10,11 
+After first pass: 
+Lines 4 to 11 contain the last 8 blocks 
+Second pass: 
+When we restart, first 8 blocks again map to 
+lines 4 to 11, replacing those blocks 
+Answer: 
+line 4 to line 11
+
+Second pass: 16 conflict misses (because 8 cache 
+lines from index 4 to 11 are replaced 
+Total misses = 40 + 16 = 56 misses 
+Hence, the answer is option (c).
+
+54. 
+ANSWER:- D 
+According to the original question, there are k banks 
+with k = 24, and each bank has c bytes where c = 2. 
+So in one iteration, the total data transferred is: 
+2 × 24 = 48 bytes 
+Now we calculate the latency for one iteration. 
+Decoding time per iteration = k / 2 = 24 / 2 = 12 ns 
+Each bank latency = 80 ns 
+Total time for one iteration = decoding latency + 
+bank latency
+
+52. 
+ANSWER:- D 
+Number of sets = cache size / (block size × 
+number of blocks per set) 
+= (128 × 64) / (64 × 4)
+
+= 32 sets 
+Number of index (line) bits = log₂(32) = 5 
+Number of word (block offset) bits = log₂(64) = 6 
+Total address bits = 20 
+Tag bits = 20 − 5 − 6
+
+= 9
+
+= 12 ns + 80 ns 
+= 92 ns 
+Since one iteration transfers 48 bytes and the cache 
+block size is 64 bytes, we need 2 iterations. 
+Total transfer time = 2 × 92 ns
+
+= 184 ns
+
+--- PAGE 520 ---
+55. 
+ANSWER:- A 
+Cache size is 32 KB and cache block size is 32 B 
+So,
+
+Number of sets = 
+𝑐𝑎𝑐ℎ𝑒 𝑠𝑖𝑧𝑒 
+= 
+𝑛𝑜.𝑜𝑓 𝑏𝑙𝑜𝑐𝑘𝑠 𝑖𝑛 𝑎 𝑠𝑒𝑡× 𝑏𝑙𝑜𝑐𝑘 𝑠𝑖𝑧𝑒
+
+𝑀1 = 16384 
+1 
+= 
+32 
+𝐾𝐵 
+2 × 32 𝐵 − 512 
+𝑀2 
+262144 
+16
+
+Answer: 
+1/16 (Option B)
+
+So, the number of index bits needed = 9 (since 29 
+= 512).
+
+Number of offset bits = 5 (since 25 = 32; B is the 
+block size and assuming byte addressing).
+
+58. 
+ANSWER: C 
+Block size = 128 B ⇒ elements per block = 
+128/8 = 16 
+Array = 512 × 512, row-major 
+P1 (row-wise): 
+Sequential access ⇒ every 16 elements → 1 miss 
+Total elements = 512 × 512
+
+So, the number of tag bits = 32 − 9 − 5 = 18 (as 
+the memory address is 32 bits). 
+So, time for comparing the data = Time to 
+compare the data + Time to select the block in set
+
+= 0.6 + 18/10 ns 
+= 2.4 ns.
+
+56. 
+ANSWER: D
+
+512 × 512 
+Number of blocks: 
+= 2¹⁵ / 2⁵ = 2¹⁰ blocks
+
+Index bits: 
+= log₂(2¹⁰) = 10 
+Block offset bits: 
+= 5 
+Tag bits: 
+= 32 − (10 + 5) = 17 bits 
+Hit latency components (Direct Mapped):
+
+Cache size doesn’t cause extra misses because no 
+conflict within a row 
+Answer: 
+16384 (Option C) 
+59. 
+ANSWER:- A 
+Number of blocks = cache size / block size = 32 KB 
+/ 32 B = 1024 
+So, indexing requires 10 bits. 
+Number of OFFSET bits required to access 32-byte
+
+Tag comparison latency = k/10 = 17/10 = 1.7 
+ns 
+No multiplexer needed (only one block per 
+index) 
+So, 
+h₂ = 1.7 ns
+
+block = 5. 
+So, the number of TAG bits = 32 − 10 − 5 = 17.
+
+60. 
+ANSWER : (C)
+
+57. 
+ANSWER: B 
+Cache = 32 KB, block = 128 B ⇒ elements per 
+block = 128/8 = 16 
+Array = 512 × 512, row-major 
+P1 (row-wise access): 
+A[i][j] → contiguous access 
+Every 16 elements → 1 miss 
+Total elements = 512 × 512
+
+Set number = (Block number) mod 4
+
+512 × 512
+
+𝑀1 = 
+= 16384 
+16 
+0, 5, 3, 9, 7, 0, 16, 55
+
+P2 (column-wise access): 
+A[j][i] → stride = 512 × 8 = 4096bytes 
+Each access goes to a different block ⇒ no reuse 
+Every access = miss
+
+𝑀2 = 512 × 512 = 262144
+
+Ratio:
+
+𝑀1 = 
+= 16384 
+16
+
+ 2-way set associative cache 
+ Total cache blocks = 8 ⇒ Number of sets = 8 / 2 =
+
+4 sets 
+ Main memory blocks = 128 
+ Mapping:
+
+Reference string:
+
+Step-by-step simulation (LRU): 
+Set mapping:
+
+ Set = Block mod 4
+
+--- PAGE 521 ---
+Block 
+Set 
+0 
+0 
+5 
+1 
+3 
+3 
+9 
+1 
+7 
+3 
+0 
+0 
+16 
+0 
+55 
+3
+
+Now simulate each set (2-way, LRU): 
+Set 0: (blocks → 0, 0, 16)
+
+ Insert 0 → [0] 
+ Access 0 → hit 
+ Insert 16 → [0,16] (no eviction yet) 
+Final Set 0 → 0, 16
+
+Set 1: (blocks → 5, 9)
+
+ Insert 5 → [5] 
+ Insert 9 → [5,9] 
+Final Set 1 → 5, 9
+
+Set 3: (blocks → 3, 7, 55)
+
+ Insert 3 → [3] 
+ Insert 7 → [3,7] 
+ Insert 55 → LRU = 3 ⇒ replace
+
+→ [7,55] 
+Final Set 3 → 7, 55
+
+Set 2:
+
+ No blocks mapped → empty
+
+Final cache contents: 
+All blocks present:
+
+0, 16, 5, 9, 7, 55 
+Sorted:
+
+0, 5, 7, 9, 16, 55
+
+61. 
+Answer : (A)
+
+ Physical address size = 30 bits 
+ I-cache: 4K words, Direct mapping, Block size =
+
+4 words 
+ D-cache: 4K words, 2-way set associative, Block
+
+size = 4 words 
+ L2-cache: 64K words, 4-way set associative,
+
+Block size = 16 words
+
+1. I-Cache (Direct Mapping)
+
+Capacity = 4K words = 2¹² words 
+Block size = 4 words = 2² 
+Number of cache lines = 2¹² / 2² = 2¹⁰ = 1K 
+Word offset = log₂(4) = 2 bits 
+Index = log₂(1K) = 10 bits 
+Tag bits = 30 − (10 + 2) = 18 bits 
+Tag memory = 1K × 18 bits
+
+2. D-Cache (2-way Set Associative) 
+Capacity = 4K words = 2¹² words 
+Block size = 4 words = 2² 
+Total blocks = 2¹² / 2² = 2¹⁰ 
+Number of sets = 2¹⁰ / 2 = 2⁹ = 512 
+Word offset = 2 bits 
+Set index = log₂(512) = 9 bits 
+Tag bits = 30 − (9 + 2) = 19 bits 
+Total entries = total blocks = 2¹⁰ = 1K 
+Tag memory = 1K × 19 bits
+
+3. L2-Cache (4-way Set Associative) 
+Capacity = 64K words = 2¹⁶ words 
+Block size = 16 words = 2⁴ 
+Total blocks = 2¹⁶ / 2⁴ = 2¹² 
+Number of sets = 2¹² / 4 = 2¹⁰ = 1K 
+Word offset = 4 bits 
+Set index = 10 bits 
+Tag bits = 30 − (10 + 4) = 16 bits 
+Total entries = total blocks = 2¹² = 4K 
+Tag memory = 4K × 16 bits

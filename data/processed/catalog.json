@@ -1,0 +1,571 @@
+{
+  "total_subjects": 13,
+  "total_chapters": 59,
+  "total_questions": 1950,
+  "total_eligible_references": 1710,
+  "subjects": [
+    {
+      "subject": "Algorithms",
+      "subject_slug": "algorithms",
+      "eligible_reference_count": 125,
+      "chapters": [
+        {
+          "chapter": "Analysis Of Algorithms",
+          "topic": "Analysis Of Algorithms",
+          "chapter_slug": "analysis_of_algorithms",
+          "total_questions": 40,
+          "eligible_reference_count": 39,
+          "visual_dependent_count": 1
+        },
+        {
+          "chapter": "Divide And Conquer",
+          "topic": "Divide And Conquer",
+          "chapter_slug": "divide_and_conquer",
+          "total_questions": 16,
+          "eligible_reference_count": 16,
+          "visual_dependent_count": 0
+        },
+        {
+          "chapter": "Dynamic Programming",
+          "topic": "Dynamic Programming",
+          "chapter_slug": "dynamic_programming",
+          "total_questions": 12,
+          "eligible_reference_count": 11,
+          "visual_dependent_count": 1
+        },
+        {
+          "chapter": "Graph Techniques",
+          "topic": "Graph Techniques",
+          "chapter_slug": "graph_techniques",
+          "total_questions": 8,
+          "eligible_reference_count": 7,
+          "visual_dependent_count": 1
+        },
+        {
+          "chapter": "Greedy Method",
+          "topic": "Greedy Method",
+          "chapter_slug": "greedy_method",
+          "total_questions": 49,
+          "eligible_reference_count": 36,
+          "visual_dependent_count": 13
+        },
+        {
+          "chapter": "Heaps And Miscellaneous",
+          "topic": "Heaps And Miscellaneous",
+          "chapter_slug": "heaps_and_miscellaneous",
+          "total_questions": 10,
+          "eligible_reference_count": 10,
+          "visual_dependent_count": 0
+        },
+        {
+          "chapter": "Searching And Sorting",
+          "topic": "Searching And Sorting",
+          "chapter_slug": "searching_and_sorting",
+          "total_questions": 6,
+          "eligible_reference_count": 6,
+          "visual_dependent_count": 0
+        }
+      ]
+    },
+    {
+      "subject": "C Programming",
+      "subject_slug": "c_programming",
+      "eligible_reference_count": 88,
+      "chapters": [
+        {
+          "chapter": "Array, Pointer And String , Structure",
+          "topic": "Array, Pointer And String , Structure",
+          "chapter_slug": "array_pointer_and_string_structure",
+          "total_questions": 27,
+          "eligible_reference_count": 27,
+          "visual_dependent_count": 0
+        },
+        {
+          "chapter": "Control Flow Statement",
+          "topic": "Control Flow Statement",
+          "chapter_slug": "control_flow_statement",
+          "total_questions": 15,
+          "eligible_reference_count": 15,
+          "visual_dependent_count": 0
+        },
+        {
+          "chapter": "Data Type And Operator",
+          "topic": "Data Type And Operator",
+          "chapter_slug": "data_type_and_operator",
+          "total_questions": 4,
+          "eligible_reference_count": 4,
+          "visual_dependent_count": 0
+        },
+        {
+          "chapter": "Function, Storage Class And Recursion",
+          "topic": "Function, Storage Class And Recursion",
+          "chapter_slug": "function_storage_class_and_recursion",
+          "total_questions": 44,
+          "eligible_reference_count": 42,
+          "visual_dependent_count": 2
+        }
+      ]
+    },
+    {
+      "subject": "Compiler Design",
+      "subject_slug": "compiler_design",
+      "eligible_reference_count": 91,
+      "chapters": [
+        {
+          "chapter": "Intermediate Code Generation",
+          "topic": "Intermediate Code Generation",
+          "chapter_slug": "intermediate_code_generation",
+          "total_questions": 30,
+          "eligible_reference_count": 29,
+          "visual_dependent_count": 1
+        },
+        {
+          "chapter": "Lexical Analysis",
+          "topic": "Lexical Analysis",
+          "chapter_slug": "lexical_analysis",
+          "total_questions": 12,
+          "eligible_reference_count": 12,
+          "visual_dependent_count": 0
+        },
+        {
+          "chapter": "Syntax Analyzer",
+          "topic": "Syntax Analyzer",
+          "chapter_slug": "syntax_analyzer",
+          "total_questions": 40,
+          "eligible_reference_count": 37,
+          "visual_dependent_count": 3
+        },
+        {
+          "chapter": "Syntax Directed Tree",
+          "topic": "Syntax Directed Tree",
+          "chapter_slug": "syntax_directed_tree",
+          "total_questions": 13,
+          "eligible_reference_count": 13,
+          "visual_dependent_count": 0
+        }
+      ]
+    },
+    {
+      "subject": "Computer Network",
+      "subject_slug": "computer_network",
+      "eligible_reference_count": 145,
+      "chapters": [
+        {
+          "chapter": "Application Layer",
+          "topic": "Application Layer",
+          "chapter_slug": "application_layer",
+          "total_questions": 20,
+          "eligible_reference_count": 20,
+          "visual_dependent_count": 0
+        },
+        {
+          "chapter": "Data Link Layer",
+          "topic": "Data Link Layer",
+          "chapter_slug": "data_link_layer",
+          "total_questions": 44,
+          "eligible_reference_count": 41,
+          "visual_dependent_count": 3
+        },
+        {
+          "chapter": "Osi Stack And Physical Layer",
+          "topic": "Osi Stack And Physical Layer",
+          "chapter_slug": "osi_stack_and_physical_layer",
+          "total_questions": 4,
+          "eligible_reference_count": 4,
+          "visual_dependent_count": 0
+        },
+        {
+          "chapter": "TCP Udp And IP",
+          "topic": "TCP Udp And IP",
+          "chapter_slug": "tcp_udp_and_ip",
+          "total_questions": 93,
+          "eligible_reference_count": 80,
+          "visual_dependent_count": 13
+        }
+      ]
+    },
+    {
+      "subject": "Computer Organization And Architecture",
+      "subject_slug": "computer_organization_and_architecture",
+      "eligible_reference_count": 155,
+      "chapters": [
+        {
+          "chapter": "ALU Data Path & Control Unit",
+          "topic": "ALU Data Path & Control Unit",
+          "chapter_slug": "alu_data_path_control_unit",
+          "total_questions": 9,
+          "eligible_reference_count": 4,
+          "visual_dependent_count": 5
+        },
+        {
+          "chapter": "Cache Memory",
+          "topic": "Cache Memory",
+          "chapter_slug": "cache_memory",
+          "total_questions": 61,
+          "eligible_reference_count": 57,
+          "visual_dependent_count": 4
+        },
+        {
+          "chapter": "Introduction Of COA",
+          "topic": "Introduction Of COA",
+          "chapter_slug": "introduction_of_coa",
+          "total_questions": 6,
+          "eligible_reference_count": 4,
+          "visual_dependent_count": 2
+        },
+        {
+          "chapter": "Machine Instructions And Addressing Modes",
+          "topic": "Machine Instructions And Addressing Modes",
+          "chapter_slug": "machine_instructions_and_addressing_modes",
+          "total_questions": 35,
+          "eligible_reference_count": 34,
+          "visual_dependent_count": 1
+        },
+        {
+          "chapter": "Pipelining",
+          "topic": "Pipelining",
+          "chapter_slug": "pipelining",
+          "total_questions": 42,
+          "eligible_reference_count": 39,
+          "visual_dependent_count": 3
+        },
+        {
+          "chapter": "Secondary Memory & I/o Organization",
+          "topic": "Secondary Memory & I/o Organization",
+          "chapter_slug": "secondary_memory_i_o_organization",
+          "total_questions": 17,
+          "eligible_reference_count": 17,
+          "visual_dependent_count": 0
+        }
+      ]
+    },
+    {
+      "subject": "Data Structure",
+      "subject_slug": "data_structure",
+      "eligible_reference_count": 86,
+      "chapters": [
+        {
+          "chapter": "Array",
+          "topic": "Array",
+          "chapter_slug": "array",
+          "total_questions": 3,
+          "eligible_reference_count": 2,
+          "visual_dependent_count": 1
+        },
+        {
+          "chapter": "Hashing",
+          "topic": "Hashing",
+          "chapter_slug": "hashing",
+          "total_questions": 14,
+          "eligible_reference_count": 11,
+          "visual_dependent_count": 3
+        },
+        {
+          "chapter": "Linked List",
+          "topic": "Linked List",
+          "chapter_slug": "linked_list",
+          "total_questions": 12,
+          "eligible_reference_count": 11,
+          "visual_dependent_count": 1
+        },
+        {
+          "chapter": "Stack & Queue",
+          "topic": "Stack & Queue",
+          "chapter_slug": "stack_queue",
+          "total_questions": 13,
+          "eligible_reference_count": 12,
+          "visual_dependent_count": 1
+        },
+        {
+          "chapter": "Tree & Heap",
+          "topic": "Tree & Heap",
+          "chapter_slug": "tree_heap",
+          "total_questions": 53,
+          "eligible_reference_count": 50,
+          "visual_dependent_count": 3
+        }
+      ]
+    },
+    {
+      "subject": "Database",
+      "subject_slug": "database",
+      "eligible_reference_count": 158,
+      "chapters": [
+        {
+          "chapter": "Er Model",
+          "topic": "Er Model",
+          "chapter_slug": "er_model",
+          "total_questions": 12,
+          "eligible_reference_count": 5,
+          "visual_dependent_count": 7
+        },
+        {
+          "chapter": "Functional Dependency And Normalization",
+          "topic": "Functional Dependency And Normalization",
+          "chapter_slug": "functional_dependency_and_normalization",
+          "total_questions": 41,
+          "eligible_reference_count": 39,
+          "visual_dependent_count": 2
+        },
+        {
+          "chapter": "Indexing File Organization &",
+          "topic": "Indexing File Organization &",
+          "chapter_slug": "indexing_file_organization",
+          "total_questions": 29,
+          "eligible_reference_count": 24,
+          "visual_dependent_count": 5
+        },
+        {
+          "chapter": "Relational Algebra",
+          "topic": "Relational Algebra",
+          "chapter_slug": "relational_algebra",
+          "total_questions": 31,
+          "eligible_reference_count": 31,
+          "visual_dependent_count": 0
+        },
+        {
+          "chapter": "Structured Query Language",
+          "topic": "Structured Query Language",
+          "chapter_slug": "structured_query_language",
+          "total_questions": 36,
+          "eligible_reference_count": 30,
+          "visual_dependent_count": 6
+        },
+        {
+          "chapter": "Transaction & Concurrency Control",
+          "topic": "Transaction & Concurrency Control",
+          "chapter_slug": "transaction_concurrency_control",
+          "total_questions": 35,
+          "eligible_reference_count": 29,
+          "visual_dependent_count": 6
+        }
+      ]
+    },
+    {
+      "subject": "Digital Logic",
+      "subject_slug": "digital_logic",
+      "eligible_reference_count": 75,
+      "chapters": [
+        {
+          "chapter": "Combinational Circuit",
+          "topic": "Combinational Circuit",
+          "chapter_slug": "combinational_circuit",
+          "total_questions": 21,
+          "eligible_reference_count": 10,
+          "visual_dependent_count": 11
+        },
+        {
+          "chapter": "Logic Gates",
+          "topic": "Logic Gates",
+          "chapter_slug": "logic_gates",
+          "total_questions": 29,
+          "eligible_reference_count": 25,
+          "visual_dependent_count": 4
+        },
+        {
+          "chapter": "Number System",
+          "topic": "Number System",
+          "chapter_slug": "number_system",
+          "total_questions": 35,
+          "eligible_reference_count": 35,
+          "visual_dependent_count": 0
+        },
+        {
+          "chapter": "Sequential Circuit",
+          "topic": "Sequential Circuit",
+          "chapter_slug": "sequential_circuit",
+          "total_questions": 24,
+          "eligible_reference_count": 5,
+          "visual_dependent_count": 19
+        }
+      ]
+    },
+    {
+      "subject": "Discrete Mathematics",
+      "subject_slug": "discrete_mathematics",
+      "eligible_reference_count": 155,
+      "chapters": [
+        {
+          "chapter": "Combinators",
+          "topic": "Combinators",
+          "chapter_slug": "combinators",
+          "total_questions": 15,
+          "eligible_reference_count": 15,
+          "visual_dependent_count": 0
+        },
+        {
+          "chapter": "Graph Theory",
+          "topic": "Graph Theory",
+          "chapter_slug": "graph_theory",
+          "total_questions": 47,
+          "eligible_reference_count": 37,
+          "visual_dependent_count": 10
+        },
+        {
+          "chapter": "Mathematical Logics",
+          "topic": "Mathematical Logics",
+          "chapter_slug": "mathematical_logics",
+          "total_questions": 50,
+          "eligible_reference_count": 50,
+          "visual_dependent_count": 0
+        },
+        {
+          "chapter": "Set Theory",
+          "topic": "Set Theory",
+          "chapter_slug": "set_theory",
+          "total_questions": 59,
+          "eligible_reference_count": 53,
+          "visual_dependent_count": 6
+        }
+      ]
+    },
+    {
+      "subject": "Engineering Mathematics",
+      "subject_slug": "engineering_mathematics",
+      "eligible_reference_count": 122,
+      "chapters": [
+        {
+          "chapter": "Calculus",
+          "topic": "Calculus",
+          "chapter_slug": "calculus",
+          "total_questions": 28,
+          "eligible_reference_count": 28,
+          "visual_dependent_count": 0
+        },
+        {
+          "chapter": "Linear Algebra",
+          "topic": "Linear Algebra",
+          "chapter_slug": "linear_algebra",
+          "total_questions": 51,
+          "eligible_reference_count": 44,
+          "visual_dependent_count": 7
+        },
+        {
+          "chapter": "Probability & Statistics",
+          "topic": "Probability & Statistics",
+          "chapter_slug": "probability_statistics",
+          "total_questions": 50,
+          "eligible_reference_count": 50,
+          "visual_dependent_count": 0
+        }
+      ]
+    },
+    {
+      "subject": "General Aptitude",
+      "subject_slug": "general_aptitude",
+      "eligible_reference_count": 223,
+      "chapters": [
+        {
+          "chapter": "Analytical Aptitude",
+          "topic": "Analytical Aptitude",
+          "chapter_slug": "analytical_aptitude",
+          "total_questions": 51,
+          "eligible_reference_count": 40,
+          "visual_dependent_count": 11
+        },
+        {
+          "chapter": "Quantitative Aptitude",
+          "topic": "Quantitative Aptitude",
+          "chapter_slug": "quantitative_aptitude",
+          "total_questions": 102,
+          "eligible_reference_count": 85,
+          "visual_dependent_count": 17
+        },
+        {
+          "chapter": "Spatial Aptitude",
+          "topic": "Spatial Aptitude",
+          "chapter_slug": "spatial_aptitude",
+          "total_questions": 21,
+          "eligible_reference_count": 4,
+          "visual_dependent_count": 17
+        },
+        {
+          "chapter": "Verbal Aptitude",
+          "topic": "Verbal Aptitude",
+          "chapter_slug": "verbal_aptitude",
+          "total_questions": 95,
+          "eligible_reference_count": 94,
+          "visual_dependent_count": 1
+        }
+      ]
+    },
+    {
+      "subject": "Operating Systems",
+      "subject_slug": "operating_systems",
+      "eligible_reference_count": 164,
+      "chapters": [
+        {
+          "chapter": "Deadlocks",
+          "topic": "Deadlocks",
+          "chapter_slug": "deadlocks",
+          "total_questions": 20,
+          "eligible_reference_count": 16,
+          "visual_dependent_count": 4
+        },
+        {
+          "chapter": "File System And Io Scheduling",
+          "topic": "File System And Io Scheduling",
+          "chapter_slug": "file_system_and_io_scheduling",
+          "total_questions": 30,
+          "eligible_reference_count": 30,
+          "visual_dependent_count": 0
+        },
+        {
+          "chapter": "Memory Management And Virtual Memory",
+          "topic": "Memory Management And Virtual Memory",
+          "chapter_slug": "memory_management_and_virtual_memory",
+          "total_questions": 49,
+          "eligible_reference_count": 48,
+          "visual_dependent_count": 1
+        },
+        {
+          "chapter": "Process Synchronization And Concurrency",
+          "topic": "Process Synchronization And Concurrency",
+          "chapter_slug": "process_synchronization_and_concurrency",
+          "total_questions": 26,
+          "eligible_reference_count": 20,
+          "visual_dependent_count": 6
+        },
+        {
+          "chapter": "Processes And Threads",
+          "topic": "Processes And Threads",
+          "chapter_slug": "processes_and_threads",
+          "total_questions": 53,
+          "eligible_reference_count": 50,
+          "visual_dependent_count": 3
+        }
+      ]
+    },
+    {
+      "subject": "Theory Of Computation",
+      "subject_slug": "theory_of_computation",
+      "eligible_reference_count": 123,
+      "chapters": [
+        {
+          "chapter": "Context Free Grammar",
+          "topic": "Context Free Grammar",
+          "chapter_slug": "context_free_grammar",
+          "total_questions": 51,
+          "eligible_reference_count": 49,
+          "visual_dependent_count": 2
+        },
+        {
+          "chapter": "Regular Language And Finite Automata",
+          "topic": "Regular Language And Finite Automata",
+          "chapter_slug": "regular_language_and_finite_automata",
+          "total_questions": 79,
+          "eligible_reference_count": 46,
+          "visual_dependent_count": 33
+        },
+        {
+          "chapter": "Undecidability",
+          "topic": "Undecidability",
+          "chapter_slug": "undecidability",
+          "total_questions": 28,
+          "eligible_reference_count": 28,
+          "visual_dependent_count": 0
+        }
+      ]
+    }
+  ]
+}

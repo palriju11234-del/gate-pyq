@@ -1,0 +1,1464 @@
+SUBJECT: OPERATING SYSTEMS
+CHAPTER: 3 DEADLOCKS
+PAGE_RANGE: 330-339
+
+--- PAGE 330 ---
+DEADLOCKS  
+3
+
+Q1. With respect to deadlocks in an operating system,
+
+Q3. 𝑃 = {𝑃1, 𝑃2, 𝑃3, 𝑃4} consists of all active processes
+
+GATE CSE - 2026 MSQ SET - 1(1-MARKS)
+
+which of the following statements is/are FALSE? 
+ 
+(a) 
+Banker’s algorithm is used to prevent 
+deadlocks 
+ 
+(b) 
+Deadlock formation can be prevented by 
+ensuring that the hold and wait condition is 
+not allowed 
+ 
+(c) 
+An assignment edge in a resource allocation 
+graph is marked from a process to a resource 
+ 
+(d) 
+A safe state guarantees that all processes can 
+finish without formation of a deadlock 
+ 
+ 
+ 
+Q2. Consider a system consisting of k instances of a
+
+in an operating system. 𝑅 = {𝑅1, 𝑅2, 𝑅3, 𝑅4} consists 
+of single instances of distinct types of resources in the 
+system.  
+ 
+The resource allocation graph has the following 
+assignment and claim edges.  
+ 
+Assignment edges: 𝑅1 → 𝑃1, 𝑅2 → 𝑃2, 𝑅3 → 𝑃3, 𝑅4 
+→ 𝑃4 (the assignment edge 𝑅1 → 𝑃1 means resource 
+𝑅1 is assigned to process 𝑃1 , and so on for others)  
+ 
+Claim edges: 𝑃1 → 𝑅2, 𝑃2 → 𝑅3, 𝑃3 → 𝑅1, 𝑃2 → 
+𝑅4, 𝑃4 → 𝑅2 (the claim edge 𝑃1 → 𝑅2 means process 
+𝑃1 is waiting for resource 𝑅2 , and so on for others)  
+ 
+Which 
+of 
+the 
+following 
+statement(s) 
+is/are 
+CORRECT?  
+ 
+ 
+ 
+(a) 
+Aborting 𝑃1 makes the system deadlock free. 
+ 
+(b) 
+Aborting 𝑃3 makes the system deadlock free 
+ 
+(c) 
+Aborting 𝑃2 makes the system deadlock free 
+ 
+(d) 
+Aborting 𝑃1 and 𝑃4 makes the system 
+deadlock free. 
+ 
+ 
+ 
+ 
+Q4. Which of the following statements is/are TRUE with
+
+GATE CSE - 2026 NAT SET - 1(1-MARKS)
+
+resource R, being shared by 5 processes. 
+ 
+Assume:
+
+● Each process requires a maximum of two 
+instances of resource R.
+
+● A process can request or release only one 
+instance at a time.
+
+● A process can request the second instance only 
+after acquiring the first instance. 
+ 
+The minimum value of k for the system to be 
+deadlock-free is ______.
+
+respect to deadlocks? 
+ 
+ 
+(a) 
+The circular wait is a necessary condition for 
+the formation of deadlock 
+ 
+(b) 
+In a system where each resource has more than 
+one instance, a cycle in its wait-for graph 
+indicates the presence of a deadlock. 
+ 
+(c) 
+If the current allocation of resources to 
+processes leads the system to an unsafe state, 
+then deadlock will necessarily occur. 
+ 
+(d) 
+In the resource-allocation graph of a system, if 
+every edge is an assignment edge, then the 
+system is not in a deadlock state.
+
+GATE CSE - 2025 MCQ SET - 2(2-MARKS)
+
+GATE CSE - 2022 MSQ (1-MARKS)
+
+--- PAGE 331 ---
+GATE CSE - 2019 MCQ SET - 2(2-MARKS)
+
+Q5. Consider the following snapshot of a system
+
+running  n concurrent processes. Process i is 
+holding Xi instances of a resource R, 1 ≤ i ≤ n. 
+Assume that all instances of R are currently in use. 
+Further, for all i process i can place a request for at 
+most Yi additional instances of R while holding the 
+Xi instances it already has. Of the n processes, there 
+are exactly two processes p and q such that Yp = Yq 
+= 0. Which one of the following conditions 
+guarantees that no other process apart from p and q 
+can complete execution? 
+ 
+(a) 
+Min (Xp, Xq) ≥ Min {Yk | 1 ≤ k ≤ n, k ≠ p, k ≠ q} 
+ 
+(b) 
+Xp + Xq< Max {Yk | 1 ≤ k ≤ n, k ≠ p, k ≠ q 
+ 
+(c) 
+Min (Xp, Xq) ≤ Max {Yk | 1 ≤ k ≤ n, k ≠ p, k ≠ q} 
+ 
+(d) 
+Xp + Xq< Min {Yk | 1 ≤ k ≤ n, k ≠ p, k ≠ q} 
+ 
+ 
+ 
+ 
+Q6. In a system, there are three types of resources: E, F
+
+From the perspective of deadlock avoidance, which 
+one of the following is true? 
+ 
+ 
+(a) 
+The system is in safe state. 
+ 
+(b) 
+The system is not in safe state, but would be 
+safe if one more instance of E were available. 
+ 
+(c) 
+The system is not in safe state, but would be 
+safe if one more instance of F were available. 
+ 
+(d) 
+The system is not in safe state, but would be 
+safe if one more instance of G were available.
+
+GATE CSE - 2018 MCQ (1-MARKS)
+
+and G. Four processes P0, P1, P2 and P3 execute 
+concurrently. At the outset, the processes have 
+declared their maximum resource requirements 
+using a matrix named Max as given below. For 
+example, Max [P2, F] is the maximum number of 
+instances of F that P2 would require. The number of 
+instances of the resources allocated to the various 
+processes at any given state is given by a matrix 
+named Allocation. 
+ 
+Consider a state of the system with the Allocation 
+matrix as shown below, and in which 3 instances of 
+E and 3 instances of F are the only resources 
+available.
+
+Q7. Consider a system with 3 processes that share 4
+
+instances of the same resource type. Each process can 
+request a maximum of K instances. Resource 
+instances can be requested and released only one at a 
+time. The largest value of K that will always avoid 
+deadlock is _________.
+
+Q8. A multithreaded program P executes with x number
+
+of threads and used y number of locks for ensuring 
+mutual exclusion while operating on shared memory 
+locations. All locks in the program are non-reentrant, 
+i.e., if a thread holds a lock l, then it cannot re-acquire 
+lock l without releasing it. If a thread is unable to 
+acquire a lock, it blocks until the lock becomes 
+available. The minimum value of x and the minimum 
+value of y together for which execution of P can result 
+in a deadlock are: 
+ 
+(a) 
+x = 1, y = 2 
+ 
+(b) 
+ x = 2, y = 1 
+ 
+(c) 
+x = 2, y = 2 
+ 
+(d) 
+x = 1, y = 1
+
+Allocation
+
+E 
+F 
+G
+
+𝑃0 
+1 
+0 
+1
+
+𝑃1 
+1 
+1 
+2
+
+𝑃2 
+1 
+0 
+3
+
+𝑃3 
+2 
+0 
+0
+
+Max
+
+E 
+F 
+G
+
+𝑃0 
+4 
+3 
+1
+
+𝑃1 
+2 
+1 
+4
+
+𝑃2 
+1 
+3 
+3
+
+𝑃3 
+5 
+4 
+1
+
+GATE CSE - 2018 NAT (2-MARKS)
+
+GATE CSE - 2017 MCQ SET 1 (2-MARKS)
+
+--- PAGE 332 ---
+III. The resources are numbered uniquely, and 
+processes are allowed to request for resources only in 
+decreasing resource numbers. 
+ 
+IV. The resources are numbered uniquely. A process 
+is allowed to request only for a resource with resource 
+number larger than its currently held resources. 
+ 
+Which of the above policies can be used for 
+preventing deadlock? 
+ 
+ 
+ 
+(a) 
+Any one of I and III but not II or IV 
+ 
+(b) 
+Any one of I, III, and IV but not II 
+ 
+(c) 
+Any one of II and III but not I or IV 
+ 
+(d) 
+Any one of I, II, III, and IV
+
+GATE CSE - 2017 MCQ SET 2 (2-MARKS)
+
+Q9. A system shares 9 tape drives. The current
+
+allocation and maximum requirement of tape drives 
+for three processes are shown below:
+
+Proces 
+s
+
+Current 
+Allocation
+
+Maximum 
+Requirement
+
+P1 
+3 
+7
+
+P2 
+1 
+6
+
+P3 
+3 
+5
+
+Which of the following best describes the current 
+state of the system? 
+ 
+ 
+(a) 
+Safe, Deadlocked 
+ 
+(b) 
+Safe, Not Deadlocked 
+ 
+(c) 
+Not Safe, Deadlocked 
+ 
+(d) 
+Not Safe,Not Deadlocked  
+ 
+ 
+ 
+Q10. A system has 6 identical resources and N processes
+
+Q12. A system contains three programs and each requires
+
+three tape units for its operation. The minimum 
+number of tape units which the system must have 
+such that deadlocks never arise is _________.
+
+GATE CSE - 2015 MCQ SET 2 (1-MARKS)
+
+Q13. An operating system uses the Banker’s algorithm for
+
+competing for them. Each process can request at 
+most 2 resources. Which one of the following 
+values of N could lead to a deadlock? 
+ 
+(a) 
+1 
+ 
+(b) 
+2 
+ 
+(c) 
+3 
+ 
+(d) 
+6
+
+GATE CSE - 2015 MCQ SET 3 (2-MARKS)
+
+Q11. Consider the following policies for preventing
+
+deadlock in a system with mutually exclusive 
+resources. 
+ 
+I. Processes should acquire all their resources at the 
+beginning of execution.  If any resource is not 
+available, all resources acquired so far are released. 
+ 
+II. The resources are numbered uniquely, and 
+processes are allowed to request for resources only 
+in increasing resource numbers.
+
+There are 3 units of type X, 2 units of type Y and 2 
+units of type Z still available. The system is currently 
+in a safe state. Consider the following independent 
+requests for additional resources in the current state: 
+ 
+REQ1: P0 requests 0 units of X,   
+       
+0 units of Y and 2 units of Z
+
+GATE CSE - 2014 MCQ SET 3 (2-MARKS)
+
+GATE CSE - 2014 MCQ SET 1 (2-MARKS)
+
+deadlock avoidance when managing the allocation 
+of three resource types X, Y, and Z to three 
+processes P0, P1, and P2. The table given below 
+presents the current system state. Here, the 
+Allocation matrix shows the current number of 
+resources of each type allocated to each process and 
+the Max matrix shows the maximum number of 
+resources of each type required by each process 
+during its execution.
+
+Allocation 
+Max
+
+X 
+Y 
+Z 
+X 
+Y 
+Z
+
+P 0 
+0 
+0 
+1 
+8 
+4 
+3
+
+P 1 
+3 
+2 
+0 
+6 
+2 
+0
+
+P 2 
+2 
+1 
+1 
+3 
+3 
+3
+
+--- PAGE 333 ---
+REQ2: P1 requests 2 units of X,  
+       
+0 units of Y and 0 units of Z 
+ 
+Which one of the following is TRUE? 
+ 
+(a) 
+Only REQ1 can be permitted. 
+  
+(b) 
+Only REQ2 can be permitted. 
+  
+(c) 
+Both REQ1 and REQ2 can be permitted. 
+ 
+(d) 
+Neither REQ1 nor REQ2 can be permitted. 
+ 
+ 
+ 
+Q14. Three concurrent processes X, Y, and Z execute
+
+In which one of the following situations is a deadlock 
+possible? 
+ 
+ 
+(a) 
+n = 40, k = 26 
+ 
+(b) 
+n = 21, k = 12 
+ 
+(c) 
+n = 20, k = 10 
+ 
+(d) 
+n = 41, k = 19 
+ 
+ 
+ 
+ 
+Q16 Consider a system with 4 types of resources R1 (3
+
+GATE CSE - 2013  MCQ (1-MARKS)
+
+three different code segments that access and 
+update certain shared variables. Process X executes 
+the P operation (i.e., wait) on semaphores a, b, and 
+c; process Y executes the P operation on 
+semaphores b, c, and d; process Z executes the P 
+operation on semaphores c, d, and a before entering 
+the respective code segments. After completing the 
+execution of its code segment, each process 
+invokes the V operation (i.e., signal) on its three 
+semaphores. 
+All 
+semaphores 
+are 
+binary 
+semaphores initialized to one. Which one of the 
+following represents a deadlock-free order of 
+invoking the P operations by the processes? 
+ 
+ 
+(a) 
+X: P(a) P(b) P(c)Y: P(b) P(c) P(d) Z: P(c)  
+ 
+P(d) P(a) 
+(b) 
+ X: P(b) P(a) P(c) Y: P(b) P(c) P(d) Z: 
+P(a) P(c) P(d) 
+(c) 
+ X: P(b) P(a) P(c) Y: P(c) P(b) P(d) Z: 
+P(a) P(c) P(d) 
+(d) 
+ X: P(a) P(b) P(c) Y: P(c) P(b) P(d) Z: 
+P(c) P(d) P(a)
+
+GATE CSE - 2010  MCQ (2-MARKS)
+
+Q15. A system has n resources R0...,Rn-1, and k processes
+
+P0....Pk-1. The implementation of the resource 
+request logic of each process Pi is as follows: 
+ 
+if (i % 2 == 0) { 
+       
+ 
+if (i < n) request Ri 
+       
+ 
+if (i+2 < n) request Ri+2 
+ 
+} 
+ 
+else { 
+       
+ 
+if (i < n) request Rn-i 
+       
+ 
+if (i+2 < n) request Rn-i-2 
+ 
+}
+
+Which one of the following statements is TRUE if all 
+three processes run concurrently starting at time t = 0 
+?
+
+GATE CSE - 2009 MCQ (2-MARKS)
+
+units), R2 (2 units), R3 (3 units), R4 (2 units). A non-
+preemptive resource allocation policy is used. At any 
+given instance, a request is not entertained if it cannot 
+be completely satisfied. Three processes P1, P2, P3 
+request the resources as follows if executed 
+independently.
+
+Process P1: 
+𝑡= 0 : requests
+
+2 units of 
+R2 
+𝑡= 1 : requests
+
+Process P3: 
+𝑡= 0 : requests
+
+Process P2: 
+𝑡= 0 : requests
+
+1 unit of 
+R4 
+𝑡= 2 : requests
+
+1 unit of 
+R3 
+𝑡= 3 : requests
+
+2 units of 
+R3 
+𝑡= 2 : requests
+
+2 units of 
+R1 
+𝑡= 5 : releases
+
+2 units of 
+R1 
+𝑡= 5 : releases
+
+1 unit of 
+R4 
+𝑡= 4 : requests
+
+2 units of 
+R1 
+𝑡= 7 : requests
+
+1 unit of 
+R2 and 1 
+unit 
+of 
+R1 
+𝑡= 7 : releases
+
+1 unit of 
+R1 
+𝑡= 6 : releases
+
+1 unit of 
+R2 
+𝑡= 8 : requests
+
+1 unit of 
+R3 
+𝑡= 8 : Finishes
+
+1 unit of 
+R3 
+𝑡= 8 : requests
+
+1 unit of 
+R3 
+𝑡= 9 
+: 
+Finishes
+
+2 units of 
+R4 
+𝑡= 10 
+: 
+Finishes
+
+--- PAGE 334 ---
+(a)     All processes will finish without any
+
+Q19. Consider the following snapshot of a system running
+
+deadlock. 
+ 
+(b) 
+Only P1 and P2 will be in deadlock. 
+(c) 
+Only P1 and P3 will be in deadlock. 
+(d) 
+All three processes will be in deadlock.
+
+n processes. Process i is holding xᵢ instances of a 
+resource R, for 1 ≤ i ≤ n. Currently, all instances of R 
+are occupied. Further, for all i, process i has placed a 
+request for an additional yᵢ instances while holding 
+the xᵢ instances it already has. There are exactly two 
+processes p and q such that yₚ = y_q = 0. 
+ 
+Which one of the following can serve as a necessary 
+condition to guarantee that the system is not 
+approaching a deadlock? 
+ 
+(a) 
+min(𝑥𝑝, 𝑥𝑞) < max𝑘≠𝑝,𝑞 𝑦𝑘 
+(b) 
+𝑥𝑝+ 𝑥𝑞≥min𝑘≠𝑝,𝑞 𝑦𝑘
+
+GATE CSE - 2008 MCQ (2-MARKS)
+
+Q17. Which of the following is NOT true of deadlock
+
+prevention and deadlock avoidance schemes? 
+ 
+ 
+ 
+(a) 
+In deadlock prevention, the request for 
+resources is always granted if the resulting 
+state is safe 
+ 
+(b) 
+In deadlock avoidance, the request for 
+resources is always granted if the resulting 
+state is safe 
+ 
+(c) 
+Deadlock avoidance is less restrictive than 
+deadlock prevention 
+ 
+(d) 
+Deadlock avoidance requires knowledge of 
+resource requirements a priori 
+ 
+ 
+ 
+ 
+Q18. A single processor system has three resource types
+
+Q20. Suppose n processes, P1,…,Pn, share m identical
+
+GATE CSE - 2007 MCQ (2-MARKS)
+
+resource units, which can be reserved and released 
+one at a time. The maximum resource requirement of 
+process Pi is si, where si>0. 
+ 
+Which one of the following is a sufficient condition 
+for ensuring that deadlock does not occur? 
+ 
+ 
+ 
+(a) 
+∀i, si < 𝑚 
+ 
+(b) 
+∀i, si < 𝑛 
+(c) 
+∑
+   si < (m + n)
+𝑛
+𝑖=1
+ 
+(d) 
+∑
+si < (m × n)
+𝑛
+𝑖=1
+
+X, Y, and Z, which are shared by three processes. 
+There are 5 units of each resource type. 
+ 
+The column alloc denotes the number of units of 
+each resource type allocated to each process, and 
+the column request denotes the number of units of 
+each resource type requested by a process in order 
+to complete execution. 
+ 
+Which of these processes will finish LAST?
+
+alloc (X Y Z) 
+request (X Y Z) 
+P0 
+1 2 1 
+1 0 3 
+P1 
+2 0 1 
+0 1 2 
+P2 
+2 2 1 
+1 2 0 
+ 
+ 
+ 
+(a) 
+P0 
+(b) 
+P1 
+(c) 
+P2 
+(d) 
+None of the above, since the system is in a  
+ 
+ 
+deadlock.
+
+GATE CSE - 2006 MCQ (2-MARKS)
+
+(c) 
+max(𝑥𝑝, 𝑥𝑞) > 1
+
+(d) 
+min(𝑥𝑝, 𝑥𝑞) > 1
+
+GATE CSE - 2005 MCQ (2-MARKS)
+
+--- PAGE 335 ---
+4. 
+ANSWER:- A, D  
+ 
+A. Circular wait is one of the necessary conditions for 
+the formation of deadlock hence it is true.  
+ 
+B. If the resource has more than one instance then 
+cycle is just a necessary condition but not the 
+sufficient condition, hence it is false.  
+ 
+C. Unsafe state will not always lead to deadlock, 
+because it depends on behaviour of the processes, 
+hence it is false.  
+ 
+D. If every edge is only allocation, it means there is 
+no requirement of the resources, so deadlock is not 
+possible, hence it is true.
+
+Answer key
+
+𝟏. (𝐚, 𝐜) 
+𝟐. (𝟔) 
+𝟑. (𝐜, 𝐝) 
+𝟒. (𝐚, 𝐝)
+
+𝟓. (𝐝) 
+𝟔. (𝐚) 
+𝟕. (𝟐) 
+𝟖. (𝐝)
+
+𝟗. (𝐛) 
+𝟏𝟎. (𝐝) 
+𝟏𝟏. (𝐝) 
+𝟏𝟐. (𝟕)
+
+𝟏𝟑. (𝐛) 
+𝟏𝟒. (𝐛) 
+𝟏𝟓. (𝐛) 
+𝟏𝟔. (𝐜)
+
+𝟏𝟕. (𝐚) 
+𝟏𝟖. (𝐜) 
+𝟏𝟗. (𝐛) 
+𝟐𝟎. (𝐜)
+
+HINTS & SOLUTIONS
+
+5. 
+ANSWER:- D  
+ 
+{P1, P2, ..., Pn} 
+ 
+Pi holds Xi instances. 
+ 
+Pi can request additional Yi instances. 
+ 
+Given two processes p & q such that their additional 
+requests are zero. 
+ 
+Yp = Yq = 0 
+ 
+{Yk | 1 ≤ k ≤ n, k ≠ p, k ≠ q} means that out of 'n' 
+processes, we are left with (n-2) process (except 
+p&q), i.e., Yk indicates additional request of all the 
+processes (n-2) except p & q. 
+ 
+For p & q to complete first, accordingly 
+ 
+Xp + Xq < Min {Yk} 
+ 
+Option D is correct. 
+ 
+There are exactly two processes p and q which do not 
+need any additional instances of resources. 
+ 
+So, p and q will complete their execution and will 
+release Xp and Xq instances of resources. 
+ 
+Now to guarantee that no other process apart from p 
+and q can complete execution, the no. of instances of 
+resources available must be less than the minimum 
+no. of instances of resources required by any other 
+process, i.e., 
+ 
+Xp + Xq < Min {Yk | 1 ≤ k ≤ n, k ≠ p, k ≠ q}
+
+1. 
+ANSWER:- A, C  
+ 
+(A): False — Banker’s algorithm is used for 
+deadlock avoidance, not prevention. 
+ 
+(B): True — Removing hold and wait prevents 
+deadlock. 
+ 
+(C): False — Assignment edge is Resource → 
+Process, not Process → Resource. 
+ 
+(D): True — Safe state means no deadlock will 
+occur. 
+ 
+2. 
+ANSWER:- 6 
+ 
+For n processes, each requiring maximum m 
+instances of a single resource: 
+ 
+Minimum resources to guarantee deadlock freedom 
+ 
+k ≥ n(m − 1) + 1 
+ 
+Substitute values: 
+ 
+n = 5 
+m = 2 
+ 
+k ≥ 5(2 − 1) + 1 
+ 
+k ≥ 5 + 1 
+ 
+k ≥ 6 
+ 
+3. 
+ANSWER:- C, D  
+ 
+Aborting P2 releases R1, R4, and R3, breaking the 
+circular wait and making the system deadlock-free. 
+ 
+(D): Aborting P1 and P4 releases all their resources, 
+breaking the deadlock. 
+ 
+Thus, both (C) and (D) make the system deadlock-
+free.
+
+--- PAGE 336 ---
+process cannot claim the lock multiple times without 
+releasing it. So, if a thread/process is unable to 
+acquire a lock, it blocks until the lock becomes 
+available. This situation is deadlocked. 
+ 
+Here a non-reentrant process can’t own the same lock 
+multiple times, so if the process tries to acquire an 
+already owned lock, it will get blocked, and deadlock 
+will happen. 
+ 
+From the above options x=1 (a single thread) and y=1 
+(a single lock) deadlock is possible when we consider 
+the given situations in question.
+
+6. 
+ANSWER:- A  
+ 
+ 
+ 
+Max 
+Allocation 
+Need=max-
+
+allocation 
+ 
+E 
+F 
+G 
+E 
+F 
+G 
+E 
+F 
+G 
+𝑃0 
+4 
+3 
+1 
+1 
+0 
+1 
+3 
+3 
+0 
+𝑃1 
+2 
+1 
+4 
+1 
+1 
+2 
+1 
+0 
+2 
+𝑃2 
+1 
+3 
+3 
+1 
+0 
+3 
+0 
+3 
+0 
+𝑃3 
+5 
+4 
+1 
+2 
+0 
+0 
+3 
+4 
+1 
+ 
+ 
+〈E, F, G〉 = 〈3, 3, 0〉 
+ 
+Safe sequence: 
+ 
+〈P0, P2, P1, P3〉 
+ 
+P0: P0 can be allotted 〈3,3,0〉. 
+ 
+After completion Available = 〈4,3,1〉 
+ 
+P2: P2 can be allotted 〈0,3,0〉. 
+ 
+After completion: Available = 〈5,3,4〉 
+ 
+P1: P1 can be allotted 〈1,0,2〉. 
+ 
+After completion: Available = 〈6,4,6〉 
+ 
+P3: P3 can be allotted 〈3,4,1〉. 
+ 
+After completion: Available = 〈8,4,6〉
+
+Available: Given there are total 9 tape drives, 
+ 
+So, according to the above table we can see we have 
+currently allocated (7 tape drive), so currently 
+Available tape drives =(9 - (3 + 1 + 3)) = 2,  
+ 
+So, P3 can use it and after using it will release it 3 
+resources New available = 3 + 2 = 5 
+ 
+Now, P2 can be satisfied. 
+ 
+New available: 5 + 1 = 6 
+ 
+Now, P1 can be satisfied. Thus safe sequence: P3 → 
+P2 → P1 
+ 
+That is not deadlocked.
+
+7. 
+ANSWER:- 2 
+ 
+No. of process = 3 
+ 
+No. of resources = 4 
+ 
+Let’s distribute each process one less than 
+maximum demands i.e., (k-1) resources. 
+ 
+So, for three processes, 3(k – 1) resources. 
+ 
+For deadlock avoidance provide an additional 
+resource to any one of the processes. 
+ 
+∴ Total resources required to avoid deadlock in any 
+case is 3(k – 1) + 1 = 3k – 2 
+ 
+Now this 3k – 2 should be less than equal to 
+available no. of resources, i.e., 
+ 
+3k – 2 ≤ 4 
+ 
+k ≤ 2 
+ 
+So maximum value of k = 2 
+ 
+8. 
+ANSWER:- D  
+ 
+Re-entrant (recursive) locks allow a thread to 
+reacquire the lock. That means the same process 
+can claim the lock multiple times without blocking 
+on itself. This prevents the thread from deadlocking 
+itself. This is the main advantage of re-entrant locks 
+over non-re-entrant locks. 
+ 
+Non-reentrant (Non-recursive) locks do not allow a 
+thread to reacquire the lock. That means the same
+
+9. 
+ANSWER:- B
+
+Maximum 
+Requirement 
+Need
+
+Process 
+Current 
+Allocation
+
+P1 
+3 
+7 
+4
+
+P2 
+1 
+6 
+5
+
+P3 
+3 
+5 
+2
+
+--- PAGE 337 ---
+10. ANSWER:- D  
+ 
+The system has 6 identical resources and N 
+processes, each requesting at most 2 resources. 
+Deadlock Condition Analysis:
+
+● Hence, having 7 tape units ensures that deadlock 
+will never arise in this system. 
+ 
+Thus, the minimum number of tape units required is 
+7. 
+ 
+13. 
+ANSWER:- B  
+ 
+Lets take 1st case, After allowing Req 1,
+
+● Maximum demand per process = 2 resources.
+
+● For deadlock to occur, the system must not be 
+able to allocate resources such that at least one 
+process can proceed.
+
+● Using the "Deadlock necessary condition" for 
+identical resources, deadlock can occur if: 
+ 
+N × (max demand per process−1) ≥ total resources 
+ 
+Substitute values: 
+N ×(2−1) ≥ 6 ⟹ N × 1 ≥ 6 ⟹ N ≥ 6
+
+Thus, deadlock can occur if N≥6. 
+ 
+Conclusion:
+
+Available: X=3, Y=2, Z=0 With this we can satisfy 
+P1's requirement. So available becomes: X=6, Y=4, 
+Z=0. Since Z is not available, neither P0's nor P2's 
+requirement can be satisfied. So, it is an unsafe state. 
+Let’s take 2nd case, After allowing Req 2,
+
+● The smallest values of N that can lead to 
+deadlock is 6.
+
+● For N<6, deadlock will not occur. 
+ 
+11. 
+ANSWER:- D  
+ 
+A deadlock will not occur if any one of the below 
+four conditions are prevented: 
+ 
+- hold and wait 
+ 
+- mutual exclusion 
+ 
+- circular wait 
+ 
+- no-preemption 
+ 
+Now, 
+ 
+Option-1 if implemented violates 1 so deadlock 
+cannot occur. 
+ 
+Option-2 if implemented violates circular wait 
+(making the dependency graph acyclic) 
+ 
+Option-3 if implemented violates circular wait 
+(making the dependency graph acyclic) 
+ 
+Option-4 it is equivalent to options 2 and 3 
+ 
+So, the correct option is 4 as all of them are methods 
+to prevent deadlock. 
+ 
+12. 
+ANSWER:- 7  
+ 
+Number of programs = 3
+
+Available: X=1, Y=2, Z=2  
+ 
+With this we can satisfy any one of P1's or P2's 
+requirement. Let us first satisfy P1's requirement. So 
+Available now becomes:  
+ 
+X=6, Y=4, Z=2 
+ 
+Now with the availability we can satisfy P2's 
+requirement. So,s Available now becomes, 
+ 
+X=8, Y=5, Z=3 
+ 
+With this availability P0 can also be satisfied. So, 
+hence it is in safe state. 
+ 
+So from above two cases Req 1 cannot be permitted 
+but Req 2 can be permitted.
+
+● Tape units required per program = 3
+
+● Applying the deadlock avoidance formula for 
+minimum 
+resources 
+to 
+avoid 
+deadlock: 
+Minimum tape units=(Number of programs×Tape 
+units per program)−(Number of programs−1)Mini
+
+mum tape units=(Number of programs×Tape units p
+er program)−(Number of programs−1)Substituting,
+
+● =(3×3)−(3−1)=9−2=7
+
+Allocated 
+Max 
+Requirement
+
+P0 
+0 
+0 
+3 
+8 
+4 
+3 
+8 
+4 
+0
+
+P1 
+3 
+2 
+0 
+6 
+2 
+0 
+3 
+0 
+0
+
+P2 
+2 
+1 
+1 
+3 
+3 
+3 
+1 
+2 
+2
+
+Allocated 
+Max 
+Requirement
+
+P0 
+0 
+0 
+1 
+8 
+4 
+3 
+8 
+4 
+2
+
+P1 
+5 
+2 
+0 
+6 
+2 
+0 
+1 
+0 
+0
+
+P2 
+2 
+1 
+1 
+3 
+3 
+3 
+1 
+2 
+2
+
+--- PAGE 338 ---
+14. ANSWER:- B 
+      
+Three concurrent processes X, Y, and Z execute 
+code segments using semaphores a, b, c, d (all 
+initialized to 1). Each process performs P 
+operations before its code and V operations after. 
+         X needs a, b,  
+ 
+Y needs b, c, d 
+ Z needs c, d, a 
+      
+To avoid deadlock, all processes must acquire   
+resources      
+     
+in a consistent global order. 
+       
+Option (b): 
+      X: P(b) P(a) P(c) 
+      Y: P(b) P(c) P(d) 
+      Z: P(a) P(c) P(d) 
+ 
+Order followed is consistent (b → a → c and a → c 
+→ d align without circular wait), so no cycle forms. 
+ 
+15. ANSWER:- B  
+From the resource allocation logic, it's clear that 
+even numbered processes are taking even 
+numbered resources and all even numbered 
+processes share no more than 1 resource. Now, if 
+we make sure that all odd numbered processes take 
+odd numbered resources without a cycle, then 
+deadlock cannot occur. The "else" case of the 
+resource allocation logic, is trying to do that. But, 
+if n is odd, Rn and Rn-i-2 will be even and there is 
+a possibility of deadlock, when two processes 
+request the same R, and R.;. So, only B and D are 
+the possible answers. 
+Now, in D, we can see that Po requests Ro and R2, 
+P2 requests R2 and R4, so on until P18 requests 
+R18 and R20. At the same time P₁ requests R40 and 
+R38. P3 requests R38 and R36, so on until, P17 
+requests R24 and R22. i.e.; there are no two 
+processes requesting the same two resources and 
+hence there can't be a cycle of dependencies which 
+means, no deadlock is possible. 
+But for B. Ps requests Rg and R10 and P11 also 
+requests R10 and Rs. Hence, a deadlock is possible. 
+(Suppose Ps comes first and occupies Rs. Then P11 
+comes and occupies R10. Now, if Ps requests R10 
+and P11 requests R8, there will be deadlock)
+
+16. 
+ANSWER:- A 
+1.  
+Early Resource Distribution (𝑡= 0 to 𝑡=
+2) : All processes successfully grab their initial 
+allocations. At 𝑡= 2, the system resources are 
+almost entirely exhausted, leaving only 1 unit 
+of 𝑅1 free.
+
+17. 
+ANSWER:- A  
+ 
+Deadlock Prevention: 
+Prevention works by structurally denying one of the 
+four necessary conditions (mutual exclusion, hold-
+and-wait, no preemption, circular wait). 
+It does not check for safe states dynamically. 
+Therefore, a request is not granted based on a safety 
+check — it follows strict rules regardless of safety. 
+ 
+So statement (A) is false. 
+ 
+Deadlock Avoidance: 
+Avoidance (e.g., Banker's Algorithm) checks 
+whether granting a request keeps the system in a safe 
+state. 
+If the resulting state is safe → request is granted. 
+Hence, (B) is true. 
+ 
+Avoidance is less restrictive than prevention because 
+it allows more flexibility → (C) is true. 
+ 
+Avoidance requires advance knowledge of maximum 
+resource needs → (D) is true. 
+ 
+Therefore, the statement that is NOT true is (A).
+
+2. The Temporarily Paused Process (𝑡= 3): 𝑃1 
+asks for 2 units of 𝑅1, but since only 1 is free, 
+it safely blocks (pauses) without causing any 
+harm.
+
+3. The Unlocking Release (𝑡= 5): 𝑃3 finishes its 
+first phase and releases 2 units of 𝑅1. This 
+immediately wakes up the blocked 𝑃1.
+
+4. Smooth Sequential Completion: With 𝑅1 freed, 
+𝑃1 goes on to release its held units of 𝑅2 and 
+𝑅1, which provides exactly what 𝑃3 needs to 
+finish. 𝑃2 also finishes completely at 𝑡= 8, 
+releasing its remaining pool back to the 
+system.
+
+--- PAGE 339 ---
+18. 
+ANSWER:- C  
+ 
+only possible safe sequence is P1,P0,P2 
+ 
+hence P2 finishes last.
+
+19. 
+ANSWER:- B  
+ 
+To avoid deadlock, after either p or q finishes and 
+releases its resources, at least one waiting process 
+must be able to get all its requested resources and 
+complete. 
+ 
+So, the released resources must be at least as large 
+as some pending requests. 
+ 
+Since p and q are the only processes that can release 
+resources, the maximum available resources after 
+they finish would be: xₚ + xq 
+ 
+For the system to avoid deadlock, 
+ 
+𝑥𝑝+ 𝑥𝑞≥𝑦𝑘
+
+20. 
+ANSWER:- C  
+ 
+For n processes with maximum requirement is and 
+m identical resources, a sufficient condition to 
+avoid deadlock  
+ 
+ 
+𝑚≥ ∑𝑛
+
+𝑖=1 
+(𝑠𝑖−1) + 1 
+ 
+ 
+𝑚≥ ∑𝑛
+
+𝑖=1 
+𝑠𝑖−𝑛+ 1 
+ 
+ 
+∑𝑛
+
+𝑖=1 
+𝑠𝑖≤𝑚+ 𝑛−1 
+ 
+Thus a sufficient condition is  
+ 
+ 
+∑𝑛
+
+𝑖=1 
+𝑠𝑖< 𝑚+ 𝑛 
+ 
+Correct answer . c) ∑𝑛
+
+𝑖=1 
+𝑠𝑖< (𝑚+ 𝑛)

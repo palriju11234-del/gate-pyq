@@ -1,0 +1,4329 @@
+SUBJECT: COMPUTER NETWORK
+CHAPTER: 3 TCP UDP AND IP
+PAGE_RANGE: 547-576
+
+--- PAGE 547 ---
+TCP UDP AND IP 
+3
+
+Q1. If an IP network uses a subnet mask of
+
+Q4. With respect to a TCP connection between a client
+
+GATE CSE – 2026 NAT SET - 2(1-MARKS)
+
+255.255.240.0, the maximum number of IP 
+addresses that can be assigned to network interfaces 
+is ______. (answer in integer) 
+ 
+ 
+ 
+ 
+ 
+Q2. An ISP having an address block 202.16.0.0/15
+
+and a server, which one of the following statements is 
+true? 
+ 
+ 
+(a) 
+The client and server use a two-way handshake 
+mechanism 
+before 
+the 
+start 
+of 
+data 
+transmission 
+ 
+(b) 
+The server cannot initiate closing of the 
+connection before the client initiates closing of 
+the connection 
+ 
+(c) 
+The TCP connection is half-duplex 
+ 
+(d) 
+The client and server can initiate closing of the 
+connection at the same time 
+ 
+ 
+ 
+ 
+ 
+Q5. It is necessary to design a link-layer protocol between
+
+GATE CSE – 2026 MSQ (2-MARKS)
+
+assigns a block of 6000 IP addresses to a client 
+using the Classless Internet Domain Routing 
+(CIDR) supernetting approach. 
+ 
+Which of the following address blocks can be 
+assigned by the ISP? 
+ 
+ 
+(a) 
+202.16.0.0/19 
+(b) 
+202.17.64.0/19 
+(c) 
+202.16.32.0/19 
+(d) 
+202.17.24.0/19 
+ 
+ 
+ 
+ 
+ 
+ 
+Q3. A TCP sender successfully establishes a connection
+
+two hosts that are directly connected over a lossless 
+link of length 3000 km. The link bandwidth is 10⁸ bits 
+per second, and the propagation delay is 5 ns per 
+meter. Every transmitted data byte is assigned a 
+unique sequence number. 
+ 
+Let N be the minimum number of bits needed for the 
+sequence number field such that: 
+ 
+i. the sequence numbers do not wrap around before 
+60 seconds, and 
+ii. the maximum utilization of the link is achieved. 
+ 
+Find N. (answer in integer) 
+ 
+ 
+ 
+ 
+Q6. Consider a new TCP connection between a sender
+
+GATE CSE – 2026 MCQ SET - 1(1-MARKS)
+
+with a TCP receiver and starts the transmission of 
+segments. 
+The 
+TCP 
+congestion 
+control 
+mechanism’s slow-start threshold is set to 10000 
+segments. Assume that the round-trip time is fixed 
+at 1 millisecond. Assume that the sender always has 
+data to send, the segments are numbered from 1, 
+and no segment is lost. 
+ 
+Let t denote the time (in milliseconds) at which the 
+transmission of segment number 2000 starts. 
+ 
+Which one of the following options is correct? 
+ 
+ 
+(a) 
+9 ≤ t < 10 
+(b) 
+10 ≤ t < 11  
+(c) 
+11 ≤ t < 12  
+(d) 
+12 ≤ t < 13
+
+and a receiver. The receiver advertised window is 
+constant at 48 KB, the maximum segment size (MSS) 
+is 2 KB, and the slow start threshold (ssthresh) is 16 
+KB. 
+ 
+Assume there are no timeouts or duplicate 
+acknowledgements. The number of rounds of 
+transmission required for the congestion control
+
+GATE CSE – 2026 MCQ SET - 1(1-MARKS)
+
+GATE CSE - 2026 NAT SET - 2(2-MARKS)
+
+GATE CSE – 2026 NAT SET - 2(2-MARKS)
+
+--- PAGE 548 ---
+algorithm to reach the congestion avoidance phase 
+is ______. 
+ 
+Note: 1K = 2¹⁰ 
+ 
+ 
+ 
+ 
+ 
+Q7. Consider a network that uses Ethernet and IPv4.
+
+GATE CSE – 2025 MCQ SET – 2 (1-MARKS)
+
+Q10. A 
+packet 
+with 
+the 
+destination 
+IP 
+address 
+145.36.109.70 arrives at a router whose routing table 
+is shown. Which interface will the packet be 
+forwarded to?
+
+Assume that IPv4 headers do not use any options 
+field. Each Ethernet frame can carry a maximum of 
+1500 bytes in its data field. A UDP segment is 
+transmitted. The payload (data) in the UDP 
+segment 
+is 
+7488 
+bytes. 
+Which ONE of the following choices has the 
+CORRECT total number of fragments transmitted 
+and the size of the last fragment including IPv4 
+header?  
+ 
+ 
+(a) 
+5 fragments, 1488 bytes 
+ 
+(b) 
+6 fragments, 88 bytes 
+ 
+(c) 
+6 fragments, 108 bytes 
+ 
+(d) 
+6 fragments, 116 bytes 
+ 
+ 
+ 
+ 
+ 
+Q8. Consider the following statements:
+
+GATE CSE – 2025 MCQ SET – 2 (1-MARKS)
+
+(a) 
+E3 
+ 
+(b) 
+E1 
+ 
+(c) 
+E2 
+ 
+(d) 
+E5 
+ 
+ 
+ 
+ 
+ 
+Q11. Consider the routing protocols given in List-I and the
+
+ (i) Address Resolution Protocol (ARP) provides
+
+a mapping from an IP address to the 
+corresponding hardware (link-layer) address. 
+ (ii) A single TCP segment from a sender S to a
+
+receiver R cannot carry both data from S to R 
+and acknowledgment for a segment from R to S. 
+ 
+Which ONE of the following is CORRECT?  
+(a) 
+Both (i) and (ii) are TRUE 
+(b) (i) is TRUE and (ii) is FALSE 
+(c) 
+(i) is FALSE and (ii) is TRUE 
+(d) 
+Both (i) and (ii) are FALSE 
+ 
+ 
+ 
+ 
+ 
+Q9. Suppose a message of size 15000 bytes is
+
+names given in List-II:
+
+GATE CSE – 2025 NAT SET – 1 (2-MARKS)
+
+For matching of items in List-I with those in List-II, 
+which ONE of the following options is CORRECT?  
+ 
+ 
+ 
+(a) 
+(i) – (a) and (ii) – (b) 
+ 
+(b) 
+(i) – (a) and (ii) – (a) 
+ 
+(c) 
+(i) – (b) and (ii) – (a) 
+ 
+(d) 
+(i) – (b) and (ii) – (b)
+
+transmitted from a source to a destination using 
+IPv4 protocol via two routers as shown in the 
+figure. Each router has a defined maximum 
+transmission unit (MTU) as shown in the figure, 
+including the IP header. The number of fragments
+
+that will be delivered to the destination is ________.
+
+GATE CSE – 2025 MCQ SET – 1 (2-MARKS)
+
+Subnet 
+Address
+
+Subnet Mask 
+(in 
+CIDR 
+notation)
+
+Interface
+
+145.36.0.0 
+/16 
+E1
+
+145.36.128.0 
+/17 
+E2
+
+145.36.64.0 
+/18 
+E3
+
+145.36.255.0 
+/24 
+E4
+
+Default 
+-- 
+E5
+
+GATE CSE – 2025 MCQ SET – 2 (1-MARKS)
+
+List-I 
+List-II
+
+(i) Distance vector routing (a) Bellman-Ford
+
+(ii) Link state routing 
+(b) Dijkstra
+
+--- PAGE 549 ---
+Q12. A machine receives an IPv4 datagram. The
+
+(a) 
+16.000 
+ 
+(b) 
+8.000 
+ 
+(c) 
+8.008 
+ 
+(d) 
+15.992 
+ 
+ 
+ 
+ 
+ 
+Q15. Which one of the following CIDR prefixes exactly
+
+GATE CSE – 2025 MCQ SET – 2 (1-MARKS)
+
+protocol field of the IPv4 header has the protocol 
+number of a protocol X. 
+Which ONE of the following is NOT a possible 
+candidate for X?  
+ 
+(a) 
+Internet Control Message Protocol (ICMP) 
+ 
+(b) 
+Internet 
+Group 
+Management 
+Protocol 
+(IGMP) 
+ 
+(c) 
+Open Shortest Path First (OSPF) 
+ 
+(d) 
+Routing Information Protocol (RIP) 
+ 
+ 
+ 
+ 
+ 
+Q13. Consider the 3-way handshaking protocol for TCP
+
+represents the range of IP address 10.12.2.0 to 
+10.12.3.255?  
+ 
+ 
+(a) 
+10.12.2.0/24 
+ 
+(b) 
+10.12.2.0/22 
+ 
+(c) 
+10.12.0.0/22 
+ 
+(d) 
+10.12.2.0/23 
+ 
+ 
+ 
+ 
+ 
+Q16. Consider a TCP connection operating at a point of
+
+GATE CSE – 2025 MSQ SET – 1 (1-MARKS)
+
+connection establishment. Let the three packets 
+exchanged during the connection establishment be 
+denoted as P1, P2, and P3, in order. Which of the 
+following option(s) is/are TRUE with respect to 
+TCP header flags that are set in the packets?  
+ 
+ 
+(a) 
+P3: SYN = 1, ACK = 1 
+ 
+(b) 
+ P2: SYN = 1, ACK = 1 
+ 
+(c) 
+P2: SYN = 0, ACK = 1 
+ 
+(d) 
+P1: SYN = 1 
+ 
+ 
+ 
+ 
+ 
+Q14. Consider a network path P → Q → R between
+
+time with the congestion window of size 12 MSS 
+(Maximum Segment Size), when a timeout occurs 
+due to packet loss. Assuming that all the segments 
+transmitted in the next two RTTs (Round Trip Time) 
+are acknowledged correctly, the congestion window 
+size (in MSS) during the third RTT will be 
+___________.  
+ 
+ 
+ 
+Q17. Consider the entries shown below in the forwarding
+
+GATE CSE – 2024 MCQ SET – 1 (2-MARKS)
+
+table of an IP router. Each entry consists of an IP 
+prefix and the corresponding next hop router for 
+packets whose destination IP address matches the 
+prefix. The notation “/N” in a prefix indicates a 
+subnet mask with the most significant N bits set to 1.
+
+nodes P and R via router Q. Node P sends a file of 
+size 10⁶ bytes to R via this path, splitting the file 
+into chunks one after the other, each of size 10³ 
+bytes. Node P sends these chunks without any wait 
+time between the successive chunk transmissions. 
+Assume that the size of the extra headers added to 
+these chunks is negligible, and that the chunk size 
+is less than the MTU. Each of the links P → Q and 
+Q → R has a bandwidth of 10⁶ bits/sec, and 
+negligible 
+propagation 
+latency. 
+Router 
+Q 
+immediately transmits every packet it receives 
+from P to R, with negligible processing and 
+queuing delays. 
+ 
+Assume P starts transmitting the chunks at time t = 
+0. Which one of the following options gives the 
+time (in seconds, rounded off to 3 decimal places) 
+at which R receives all the chunks of the file?
+
+Prefix 
+Next hop router 
+10.1.1.0/24 
+R1 
+10.1.1.128/25 R2 
+10.1.1.64/26 
+R3 
+10.1.1.192/26 R4 
+ 
+ 
+This router forwards 20 packets each to 5 hosts. The 
+IP addresses of the hosts are 10.1.1.16, 10.1.1.72, 
+10.1.1.132, 
+10.1.1.191, 
+and 
+10.1.1.205. 
+The number of packets forwarded via the next hop 
+router R2 is ________.
+
+GATE CSE – 2024 MCQ SET – 2 (2-MARKS)
+
+GATE CSE – 2024 NAT SET – 2 (2-MARKS)
+
+GATE CSE – 2024 NAT SET – 1 (2-MARKS)
+
+--- PAGE 550 ---
+Q18. Consider sending an IP datagram of size 1420 bytes
+
+Q21. Which of the following fields is/are modified in the
+
+GATE CSE – 2024 NAT SET – 1 (2-MARKS)
+
+IP header of a packet going out of a network address 
+translation (NAT) device from an internal network to 
+an external network?  
+ 
+ 
+(a) 
+Total Length 
+ 
+(b) 
+Source IP 
+ 
+(c) 
+Destination IP 
+ 
+(d) 
+Header Checksum 
+ 
+ 
+ 
+ 
+ 
+Q22. TCP client P successfully establishes a connection to
+
+(including 20 bytes of IP header) from a sender to 
+a receiver over a path of two links with a router 
+between them. The first link (sender to router) has 
+an MTU (Maximum Transmission Unit) size of 542 
+bytes, while the second link (router to receiver) has 
+an MTU size of 360 bytes. The number of 
+fragments that would be delivered at the receiver is 
+______. 
+ 
+ 
+ 
+ 
+ 
+Q19. Which of the following statements about IPv4
+
+GATE CSE – 2024 MSQ SET – 2 (1-MARKS)
+
+TCP server Q. Let NP denote the sequence number in 
+the SYN sent from P to Q. Let NQ denote the 
+acknowledgment number in the SYN ACK from Q to 
+P. Which of the following statements is/are 
+CORRECT?  
+ 
+ 
+(a) 
+The acknowledgment number NQ is equal to NP 
+ 
+(b) 
+The sequence number NP is always 0 for a new 
+connection 
+ 
+(c) 
+The acknowledgment number NQ is equal to 
+ 
+ 
+ NP + 1 
+ 
+(d) 
+The sequence number NP is chosen randomly 
+by P 
+ 
+ 
+ 
+ 
+ 
+Q23. Node X has a TCP connection open to node Y. The
+
+fragmentation is/are TRUE?  
+ 
+ 
+(a) 
+The fragmentation of an IP datagram is 
+performed only at the source of the datagram. 
+ 
+(b) 
+The reassembly of fragments is performed at 
+all intermediate routers along the path from 
+the source to the destination. 
+ 
+(c) 
+The reassembly of fragments is performed 
+only at the destination of the datagram. 
+ 
+(d) 
+The fragmentation of an IP datagram is 
+performed at any IP router which finds that 
+the size of the datagram to be transmitted 
+exceeds the MTU. 
+ 
+ 
+ 
+ 
+ 
+Q20. Which of the following fields of an IP header is/are
+
+GATE CSE – 2024 MSQ SET – 2 (1-MARKS)
+
+packets from X to Y go through an intermediate IP 
+router R. Ethernet switch S is the first switch on the 
+network path between X and R. Consider a packet 
+sent 
+from 
+X 
+to 
+Y 
+over 
+this 
+connection. 
+Which of the following statements is/are TRUE about 
+the destination IP and MAC addresses on this packet 
+at the time it leaves X?  
+ 
+ 
+(a) 
+The destination IP address is the IP address of 
+Y 
+ 
+(b) 
+The destination MAC address is the MAC 
+address of Y 
+ 
+(c) 
+The destination MAC address is the MAC 
+address of S 
+ 
+(d) 
+The destination IP address is the IP address of 
+R
+
+always modified by any router before it forwards 
+the IP packet?  
+ 
+ 
+(a) 
+Time to Live (TTL) 
+ 
+(b) 
+Header Checksum 
+ 
+(c) 
+Protocol 
+ 
+(d) 
+Source IP Address
+
+GATE CSE – 2024 MSQ SET – 2 (1-MARKS)
+
+GATE CSE – 2024 MSQ SET – 1 (1-MARKS)
+
+GATE CSE – 2024 MCQ SET - 2(1-MARKS)
+
+--- PAGE 551 ---
+Q24. Which 
+of 
+the 
+following 
+statements 
+is/are 
+INCORRECT about the OSPF (Open Shortest Path 
+First) routing protocol used in the Internet?  
+ 
+ 
+(a) 
+OSPF implements Bellman-Ford algorithm 
+to find shortest paths. 
+ 
+(b) 
+OSPF uses Dijkstra’s shortest path algorithm 
+to implement least-cost path routing. 
+ 
+(c) 
+OSPF is used as an inter-domain routing 
+protocol. 
+ 
+(d) 
+OSPF implements hierarchical routing. 
+ 
+ 
+ 
+ 
+ 
+Q25. The forwarding table of a router is shown below:
+
+Q27. Consider a network with three routers P, Q, R shown
+
+GATE CSE – 2023 MSQ  (1-MARKS)
+
+in the figure below. All the links have cost of unity. 
+ 
+The routers exchange distance vector routing 
+information and have converged on the routing tables, 
+after which the link Q-R fails. Assume that P and Q 
+send out routing updates at random times, each at the 
+same average rate. The probability of a routing loop 
+formation (rounded off to one decimal place) between 
+P and Q, leading to the count-to-infinity problem, is 
+___________.
+
+Q28. Consider the routing table of an organization's router
+
+GATE CSE – 2023 NAT  (2-MARKS)
+
+Subnet 
+Number
+
+Subnet mask 
+Interface 
+ID 
+200.150.0.0 
+255.250.0.0 
+1 
+200.150.64.0 
+255.255.224.0 
+2 
+200.150.68.0 
+255.255.255.0 
+3
+
+shown below:
+
+200.150.68.64 255.255.255.224 4 
+Default 
+ 
+0 
+ 
+ 
+ 
+A packet addressed to a destination address 
+200.150.68.118 
+ 
+arrives at the router. It will be forwarded to the 
+interface 
+ 
+with ID ________. 
+ 
+ 
+ 
+ 
+ 
+Q26. Suppose You are asked to design a new reliable
+
+Which of the following prefixes in CIDR notation can 
+be collectively used to correctly aggregate all of the 
+subnets in the routing table?  
+ 
+ 
+(a) 
+12.20.164.0/20 
+ 
+(b) 
+12.20.164.0/22 
+ 
+(c) 
+12.20.164.0/21 
+ 
+(d) 
+12.20.168.0/22 
+ 
+ 
+ 
+ 
+ 
+Q29. Consider an enterprise network with two Ethernet
+
+GATE CSE – 2023 MSQ  (2-MARKS)
+
+byte-stream transport protocol like TCP, named 
+myTCP, which runs over a 100 Mbps network 
+with a Round Trip Time (RTT) of 150 
+milliseconds and a maximum segment lifetime of 
+2 minutes. 
+Which of the following is/are valid lengths of the 
+Sequence Number field in the myTCP header?  
+ 
+ 
+(a) 
+30 bits 
+ 
+(b) 
+32 bits 
+ 
+(c) 
+34 bits 
+ 
+(d) 
+36 bits
+
+GATE CSE – 2022 NAT (2-MARKS)
+
+GATE CSE – 2022 MSQ (2-MARKS)
+
+Subnet number 
+Subnet mask 
+Next hop
+
+12.20.164.0 
+255.255.252.0 
+R1
+
+12.20.170.0 
+255.255.254.0 
+R2
+
+12.20.168.0 
+255.255.254.0 
+Interface 0
+
+12.20.166.0 
+255.255.254.0 
+Interface 1
+
+default 
+ 
+R3
+
+GATE CSE – 2022 MCQ (1-MARKS)
+
+segments, a web server and a firewall, connected via
+
+--- PAGE 552 ---
+three routers as shown below:
+
+What is the number of subnets inside the enterprise 
+network?  
+ 
+ 
+(a) 
+3 
+ 
+(b) 
+12  
+ 
+(c) 
+6 
+ 
+(d) 
+8  
+ 
+ 
+ 
+ 
+ 
+Q30. Consider the data transfer using TCP over a 1 Gbps
+
+(a) 
+The distance from R to Q will be stored as 7. 
+ 
+(b) 
+The distance from R to P will be stored as 10. 
+ 
+(c) 
+ The next hop router for a packet from R to Q 
+is Z. 
+ 
+(d) 
+The next hop router for a packet from R to P is 
+Y. 
+ 
+ 
+ 
+ 
+Q32. Consider two hosts P and Q connected through a
+
+GATE CSE – 2022 NAT (2-MARKS)
+
+link. Assuming that the maximum segment lifetime 
+(MSL) is set to 60 seconds, the minimum number 
+of bits required for the sequence number field of the 
+TCP header, to prevent the sequence number space 
+from wrapping around during the MSL is 
+___________.  
+ 
+ 
+ 
+ 
+ 
+Q31. Consider a computer network using the distance
+
+router R. The maximum transfer unit (MTU) value of 
+the link between P and R is 1500 bytes, and between 
+R and Q is 820 bytes. 
+ 
+A TCP segment of size 1400 bytes was transferred 
+from P to Q through R, with IP identification value as 
+0x1234. Assume that the IP header size is 20 bytes. 
+Further, the packet is allowed to be fragmented, i.e., 
+Don't Fragment (DF) flag in the IP header is not set 
+by P. 
+ 
+Which of the following statements is/are correct?  
+ 
+ 
+(a) 
+Two fragments are created at R and the IP 
+datagram size carrying the second fragment is 
+620 bytes. 
+ 
+(b) 
+If the second fragment is lost, P is required to 
+resend the whole TCP segment. 
+ 
+(c) 
+TCP destination port can be determined by 
+analyzing only the second fragment. 
+ 
+(d) 
+If the second fragment is lost, R will resend the 
+fragment with the IP identification value 
+0x1234.
+
+GATE CSE – 2021 MSQ SET – 2 (2-MARKS)
+
+vector routing algorithm in its network layer. The 
+partial topology of the network is as shown below. 
+ 
+The objective is to find the shortest-cost path from 
+the router R to routers P and Q.  
+ 
+Assume that R does not initially know the shortest 
+routes to P and Q.  
+ 
+Assume that R has three neighbouring routers 
+denoted as X, Y, and Z.  
+ 
+During one iteration, R measures its distance to its 
+neighbours X, Y, and Z as 3, 2, and 5, respectively. 
+Router R gets routing vectors from its neighbours 
+that indicate that the distance to router P from 
+routers X, Y, and Z are 7, 6, and 5, respectively. 
+The routing vector also indicates that the distance
+
+to router Q from routers X, Y, and Z are 4, 6, and 8, 
+respectively. Which of the following statement(s) 
+is/are correct with respect to the new routing table of 
+R, after update during this iteration?
+
+GATE CSE – 2021 MSQ (2-MARKS)
+
+--- PAGE 553 ---
+Q33. A TCP server application is programmed to listen
+
+Q35. Consider the following two statements:
+
+GATE CSE – 2021 MSQ SET – 1 (2-MARKS)
+
+on port number P on host S. A TCP client is 
+connected to the TCP server over the network. 
+Consider that while the TCP connection was active, 
+the server machine S crashed and rebooted. 
+Assume that the client does not use the TCP 
+keepalive timer. 
+ 
+Which of the following behaviors is/are possible?  
+ 
+ 
+(a) 
+If the client sends a packet after the server 
+reboot, it will receive a FIN segment. 
+ 
+(b) 
+If the client was waiting to receive a packet, 
+it may wait indefinitely. 
+ 
+(c) 
+The TCP server application on S can listen 
+on P after reboot. 
+ 
+(d) 
+If the client sends a packet after the server 
+reboot, it will receive a RST segment. 
+ 
+ 
+ 
+ 
+ 
+ 
+Q34. Consider the three-way handshake mechanism
+
+is a broadcast address. 
+ 
+Which one of the following choices is correct?  
+ 
+ 
+(a) 
+S1 is false and S2 is true. 
+ 
+(b) 
+Both S1 and S2 are false. 
+ 
+(c) 
+Both S1 and S2 are true. 
+ 
+(d) 
+S1 is true and S2 is false. 
+ 
+ 
+ 
+ 
+ 
+Q36. Consider the following statements about the
+
+functionality of an IP-based router. 
+I. A router does not modify the IP packets during 
+forwarding. 
+II. It is not necessary for a router to implement any 
+routing protocol. 
+III. A router should reassemble IP fragments if the 
+MTU of the outgoing link is larger than the size of 
+the incoming IP packet. 
+ 
+Which of the above statements is/are TRUE?  
+ 
+ 
+(a) 
+I only 
+ 
+(b) 
+I and II only 
+ 
+(c) 
+II and III only 
+ 
+(d) 
+II only 
+ 
+ 
+ 
+ 
+ 
+Q37. Consider a TCP connection between a client and a
+
+GATE CSE – 2021 MCQ SET – 2 (1-MARKS)
+
+followed during TCP connection establishment 
+between hosts P and Q. Let X and Y be two random 
+32-bit starting sequence numbers chosen by P and 
+Q respectively. Suppose P sends a TCP connection 
+request message to Q with a TCP segment having 
+SYN bit = 1, SEQ number = X, and ACK bit = 0. 
+Suppose Q accepts the connection request. Which 
+one of the following choices represents the 
+information present in the TCP segment header that 
+is sent by Q to P?  
+ 
+ 
+(a) 
+SYN bit = 1, SEQ number = Y, ACK bit = 1, 
+ACK number = X + 1, FIN bit = 0 
+ 
+(b) 
+SYN bit = 1, SEQ number = Y, ACK bit = 1, 
+ACK number = X, FIN bit = 0 
+ 
+(c) 
+SYN bit = 0, SEQ number = X + 1, ACK bit 
+= 0, ACK number = Y, FIN bit = 1 
+ 
+(d) 
+SYN bit = 1, SEQ number = X + 1, ACK bit 
+= 1, ACK number = Y, FIN bit = 0
+
+server with the following specifications: the round 
+trip time is 6 ms, the size of the receiver advertised 
+window is 50 KB, slow-start threshold at the client is 
+32 KB, and the maximum segment size is 2 KB. The 
+connection is established at time t = 0. Assume that 
+there are no timeouts and errors during transmission. 
+Then the size of the congestion window (in KB) at 
+time t + 60 ms after all acknowledgments are 
+processed is __________.
+
+GATE CSE – 2021 MCQ (1-MARKS)
+
+ S1: Destination MAC address of an ARP reply is
+
+a broadcast address. 
+ S2: Destination MAC address of an ARP request
+
+GATE CSE – 2020 MSQ (1-MARKS)
+
+GATE CSE – 2020 NAT (2-MARKS)
+
+--- PAGE 554 ---
+ports. The minimum number of switches needed is 
+_______.  
+ 
+ 
+ 
+ 
+ 
+Q41. Consider three machines M, N, and P with IP
+
+GATE CSE – 2020 MCQ (2-MARKS)
+
+Q38. An organization requires a range of IP addresses to
+
+assign one to each of its 1500 computers. The 
+organization has approached an Internet Service 
+Provider (ISP) for this task. The ISP uses CIDR and 
+serves the requests from the available IP address 
+space 202.61.0.0/17. The ISP wants to assign an 
+address space to the organization which will 
+minimize the number of routing entries in the ISP’s 
+router using route aggregation. Which of the 
+following address spaces are potential candidates 
+from which the ISP can allot any one to the 
+organization?  
+ 
+I. 202.61.84.0/21 
+II. 202.61.104.0/21 
+III. 202.61.64.0/21 
+IV. 202.61.144.0/21 
+ 
+ 
+(a) 
+I and IV only 
+ 
+(b) 
+III and IV only 
+ 
+(c) 
+I and II only 
+ 
+(d) 
+II and III only 
+ 
+ 
+ 
+ 
+ 
+Q39. Suppose that in an IP-over-Ethernet network, a
+
+addresses 100.10.5.2, 100.10.5.5, and 100.10.5.6 
+respectively. 
+The 
+subnet 
+mask 
+is 
+set 
+to 
+255.255.255.252 for all the three machines. Which 
+one of the following is true?  
+ 
+ 
+(a) 
+M, N and P all belong to the same subnet 
+ 
+(b) 
+Only N and P belong to the same subnet 
+ 
+(c) 
+M, N, and P belong to three different subnets 
+ 
+(d) 
+Only M and N belong to the same subnet 
+ 
+ 
+ 
+ 
+Q42. Consider an IP packet with a length of 4500 bytes that
+
+includes a 20-byte IPv4 header and a 40-byte TCP 
+header. The packet is forwarded to an IPv4 router that 
+supports a Maximum Transmission Unit (MTU) of 
+600 bytes. Assume that the length of the IP header in 
+all the outgoing fragments of this packet is 20 bytes. 
+Assume that the fragmentation offset value stored in 
+the first fragment is 0. 
+ 
+The fragmentation offset value stored in the third 
+fragment is __________. 
+ 
+ 
+ 
+ 
+Q43. Consider a long-lived TCP session with an end-to-end
+
+GATE CSE – 2019 MCQ (2-MARKS)
+
+machine X wishes to find the MAC address of 
+another machine Y in its subnet. Which one of the 
+following techniques can be used for this?  
+ 
+ 
+(a) 
+X sends an ARP request packet with 
+broadcast IP address in its local subnet 
+ 
+(b) 
+X sends an ARP request packet to the local 
+gateway’s MAC address which then finds 
+the MAC address of Y and sends to X 
+ 
+(c) 
+X sends an ARP request packet with 
+broadcast MAC address in its local subnet 
+ 
+(d) 
+X sends an ARP request packet to the local 
+gateway’s IP address which then finds the 
+MAC address of Y and sends to X 
+ 
+ 
+ 
+ 
+ 
+Q40. Consider that 15 machines need to be connected in
+
+bandwidth of 1 Gbps = (109 bits per second). The 
+session starts with a sequence number of 1234. The 
+minimum time (in seconds, rounded to the closest 
+integer) before this sequence number can be used 
+again is  
+ 
+ 
+ 
+ 
+Q44. Match the following:
+
+GATE CSE – 2019 NAT (2-MARKS)
+
+a LAN using 8-port Ethernet switches. Assume that 
+these switches do not have any separate uplink
+
+GATE CSE – 2019 MCQ (2-MARKS)
+
+GATE CSE – 2018 NAT (2-MARKS)
+
+GATE CSE – 2018 NAT (1-MARKS)
+
+GATE CSE – 2018 MCQ (1-MARKS)
+
+Field 
+Length (bits) 
+P. UDP Header’s Port Number 
+i. 48 
+Q. Ethernet MAC Address 
+ii. 8 
+R. IPv6 Next Header 
+iii. 32 
+S. TCP Header’s Sequence Number iv. 16
+
+--- PAGE 555 ---
+(a) 
+P-III, Q-IV, R-II, S-I 
+ 
+(b) 
+P-II, Q-I, R-IV, S-III 
+ 
+(c) 
+P-IV, Q-I, R-II, S-III 
+ 
+(d) 
+P-IV, Q-I, R-III, S-II 
+ 
+ 
+ 
+ 
+Q45. Consider the following statements regarding the
+
+(RIP) and Open Shortest Path First (OSPF) in an IPv4 
+network. 
+ 
+I. RIP uses distance vector routing 
+II. RIP packets are sent using UDP 
+III. OSPF packets are sent using TCP 
+IV. OSPF operation is based on link-state routing 
+protocol 
+ 
+Which of the statements above are CORRECT?  
+ 
+ 
+(a) 
+I and IV only 
+ 
+(b) 
+I, II and III only 
+ 
+(c) 
+I, II and IV only 
+ 
+(d) 
+II, III and IV only
+
+GATE CSE – 2018 MCQ (1-MARKS)
+
+slow start phase of the TCP congestion control 
+algorithm. Note the cwnd stands for the TCP 
+congestion window and MSS denotes the 
+Maximum Segment Size. 
+ 
+(i) The cwnd increases by 2 MSS on every 
+successful acknowledgment. 
+(ii) The cwnd approximately doubles on every 
+successful acknowledgment. 
+(iii) The cwnd increases by 1 MSS every round 
+trip time. 
+(iv) The cwnd approximately doubles every round 
+trip time. 
+ 
+Which one of the following is correct?  
+ 
+ 
+(a) 
+Only (ii) and (iii) are true 
+ 
+(b) 
+Only (i) and (iii) are true 
+ 
+(c) 
+Only (iv) is true 
+ 
+(d) 
+Only (i) and (iv) are true 
+ 
+ 
+ 
+ 
+Q46. Consider a TCP client and a TCP server running on
+
+Q48. Consider socket API on a Linux machine that
+
+supports connected UDP sockets. A connected UDP 
+socket is a UDP socket on which connect function has 
+already been called. Which of the following 
+statements is/are CORRECT? 
+ 
+I. A connected UDP socket can be used to 
+communicate with multiple peers simultaneously. 
+II. A process can successfully call connect function 
+again for an already connected UDP socket. 
+ 
+ 
+(a) 
+I only 
+ 
+(b) 
+II only 
+ 
+(c) 
+Both I and II 
+ 
+(d) 
+Neither I nor II 
+ 
+ 
+ 
+ 
+ 
+Q49. The maximum number of IPv4 router addresses that
+
+GATE CSE – 2017 MCQ (1-MARKS)
+
+two different machines. After completing data 
+transfer, the TCP client calls close to terminate the 
+connection and a FIN segment is sent to the TCP 
+server. Server-side TCP responds by sending an 
+ACK, which is received by the client-side TCP. As 
+per the TCP connection state diagram (RFC 793), 
+in which state does the client-side TCP connection 
+wait for the FIN from the server-side TCP?  
+ 
+ 
+(a) 
+LAST-ACK 
+ 
+(b) 
+TIME-WAIT 
+ 
+(c) 
+FIN-WAIT-1 
+ 
+(d) 
+FIN-WAIT-2 
+ 
+ 
+ 
+ 
+ 
+Q47. Consider the following statements about the
+
+can be listed in the record route (RR) option field of 
+an IPv4 header is __________.  
+ 
+ 
+ 
+ 
+ 
+Q50. For a host machine that uses the token bucket
+
+GATE CSE – 2017 MCQ SET - 2(1-MARKS)
+
+routing protocols, Routing Information Protocol
+
+GATE CSE – 2017 MCQ SET - 2(1-MARKS)
+
+GATE CSE – 2017 NAT SET - 2 (1-MARKS)
+
+GATE CSE – 2016 NAT SET - 1 (2-MARKS)
+
+algorithm for congestion control, the token bucket has 
+a capacity of 1 megabyte and the maximum output 
+rate is 20 megabytes per second. Tokens arrive at a 
+rate to sustain output at a rate of 10 megabytes per 
+second. The token bucket is currently full and the 
+machine needs to send 12 megabytes of data. The
+
+--- PAGE 556 ---
+minimum time required to transmit the data is 
+______ seconds.  
+ 
+ 
+ 
+ 
+ 
+Q51. An IP datagram of size 1000 bytes arrives at a
+
+Q55. Assume that the bandwidth for a TCP connection is
+
+1048560 bits/sec. Let α be the value of RTT in 
+milliseconds (rounded off to the nearest integer) after 
+which the TCP window scale option is needed. Let β 
+be the maximum possible window size with window 
+scale option. Then the values of α and β are:  
+ 
+ 
+(a) 
+63 milliseconds 65535 × 214 
+ 
+(b) 
+63 milliseconds 65535 × 216 
+ 
+(c) 
+500 milliseconds 65535 × 214 
+ 
+(d) 
+500 milliseconds 65535 × 216 
+ 
+ 
+ 
+ 
+ 
+Q56. Consider the following statements:
+
+GATE CSE – 2016 NAT SET - 1 (2-MARKS)
+
+router. The router has to forward this packet on a 
+link whose MTU (maximum transmission unit) is 
+100 bytes. Assume that the size of the IP header is 
+20 bytes. The number of fragments that the IP 
+datagram will be divided into for transmission is 
+______.  
+ 
+ 
+ 
+ 
+ 
+Q52.  Which one of the following protocols is NOT used
+
+GATE CSE - 2016 MCQ SET - 1(2-MARKS)
+
+to resolve one form of address to another one?  
+ 
+ 
+ 
+(a) 
+DNS 
+ 
+(b) 
+ARP 
+ 
+(c) 
+DHCP 
+ 
+(d) 
+RARP 
+ 
+ 
+ 
+ 
+ 
+Q53. In the network 200.10.11.144/27, the fourth octet
+
+I. TCP connections are full duplex. 
+II. TCP has no option for selective acknowledgment. 
+III. TCP connections are message streams.  
+ 
+ 
+(a) 
+Only I is correct 
+ 
+(b) 
+Only I and II are correct 
+ 
+(c) 
+Only II and III are correct 
+ 
+(d) 
+All of I, II, and III are correct 
+ 
+ 
+ 
+ 
+ 
+Q57. Which one of the following fields of an IP header is
+
+GATE CSE – 2015 NAT SET - 3 (2-MARKS)
+
+(in decimal) of the last IP address of the network 
+which can be assigned to a host is ______.
+
+NOT modified by a typical IP router?  
+ 
+ 
+(a) 
+Checksum 
+ 
+(b) 
+Source address 
+ 
+(c) 
+Time to Live(TTL) 
+ 
+(d) 
+Length
+
+Q54. Host A sends a UDP datagram containing 8880
+
+GATE CSE – 2015 MCQ SET - 2 (2-MARKS)
+
+bytes of user data to host B over an Ethernet LAN. 
+Ethernet frames may carry data up to 1500 bytes 
+(i.e., MTU = 1500 bytes). Size of UDP header is 8 
+bytes and size of IP header is 20 bytes. There is no 
+option field in the IP header. How many total 
+number of IP fragments will be transmitted and 
+what will be the contents of the offset field in the 
+last fragment?  
+ 
+ 
+(a) 
+6 and 925 
+ 
+(b) 
+6 and 7400 
+ 
+(c) 
+7 and 1110 
+ 
+(d) 
+7 and 8880
+
+Q58. Identify the correct order in which a server process
+
+must invoke the function calls accept, bind, listen, and 
+recv according to UNIX socket API.  
+ 
+ 
+(a) 
+listen, accept, bind, recv 
+ 
+(b) 
+bind, listen, accept, recv 
+ 
+(c) 
+bind, accept, listen, recv 
+ 
+(d) 
+accept, listen, bind, recv
+
+GATE CSE – 2015 MCQ SET - 2 (2-MARKS)
+
+GATE CSE – 2015 MCQ SET - 3 (1-MARKS)
+
+GATE CSE – 2015 MCQ SET - 1 (1-MARKS)
+
+GATE CSE – 2015 MCQ SET - 2 (1-MARKS)
+
+--- PAGE 557 ---
+Q59. Suppose two hosts use a TCP connection to transfer
+
+GATE CSE – 2015 MCQ SET - 1 (1-MARKS)
+
+a large file. Which of the following statements 
+is/are FALSE with respect to the TCP connection? 
+1. If the sequence number of a segment is m, then 
+the sequence number of the subsequent segment 
+is always m+1. 
+2. If the estimated round trip time at any given 
+point of time is t sec, the value of the 
+retransmission timeout is always set to greater 
+than or equal to t sec. 
+3. The size of the advertised window never 
+changes during the course of the TCP 
+connection. 
+4. The number of unacknowledged bytes at the 
+sender is always less than or equal to the 
+advertised window. 
+ 
+ 
+(a) 
+3 only 
+ 
+(b) 
+1 and 3 only 
+ 
+(c) 
+1 and 4 only 
+ 
+(d) 
+2 and 4 only 
+ 
+ 
+ 
+ 
+ 
+Q60. 
+Consider the following routing table at an IP 
+router:
+
+A. i-a, ii-c, iii-e, iv-d 
+B. i-a, ii-d, iii-b, iv-e 
+c, j-b, ii-c, iii-d, iv-e 
+D. j-b, ij-c, iii-e. iv-d
+
+Q61. Which one of the following is TRUE about the
+
+interior gateway routing protocols - Routing 
+Information Protocol (RIP) and Open Shortest Path 
+First (OSPF)?  
+ 
+ 
+(a) 
+RIP uses distance vector routing and OSPF 
+uses link state routing. 
+ 
+(b) 
+OSPF uses distance vector routing and RIP 
+uses link state routing. 
+ 
+(c) 
+Both RIP and OSPF use link state routing. 
+ 
+(d) 
+Both RIP and OSPF use distance vector 
+routing.
+
+GATE CSE – 2015 MCQ SET - 2 (2-MARKS)
+
+Network No 
+Net Mask 
+Next Hop
+
+Q62. Consider the following three statements about link
+
+128.96 .170 .0 
+255.255 .254 .0 
+Interface 0
+
+128.96 .168 .0 
+255.255 .254 .0 
+Interface 1
+
+128.96 .166 .0 
+255.255 .254 .0 
+R2
+
+state and distance vector routing protocols for a large 
+network with 500 network nodes and 4000 links. 
+ 
+S1: The computational overhead in link state 
+protocols is higher than in distance vector protocols. 
+S2: A distance vector protocol (with split horizon) 
+avoids persistent routing loops, but not a link state 
+protocol. 
+S3: After a topology change, a link state protocol will 
+converge faster than a distance vector protocol. 
+ 
+Which one of the following is correct about S1, S2, 
+and S3? 
+ 
+ 
+(a) 
+S1, S2, and S3 are all true. 
+ 
+(b) 
+S1, S2, and S3 are all false. 
+ 
+(c) 
+S1 and S2 are true, but S3 is false. 
+ 
+(d) 
+S1 and S3 are true, but S2 is false
+
+128.96 .164 .0 
+255.255 .252 .0 
+R3
+
+0.0 .0 .0 
+Default 
+R4
+
+For each IP address in Group I Identify the 
+correct choice of the next hop from Group II 
+using the entries from the routing table above.
+
+Group I 
+Group II
+
+i) 128.96 .171 .92 
+a) Interface 0
+
+ii) 128.96 .167 .151 
+b) Interface 1
+
+iii) 128.96 .163 .151 
+c) R2
+
+iv) 128.96 .164 .121 
+d) R3
+
+e) R4
+
+GATE CSE – 2014 MCQ SET - 2 (1-MARKS)
+
+GATE CSE – 2014 MCQ SET - 1 (1-MARKS)
+
+--- PAGE 558 ---
+Q63. An IP router with a Maximum Transmission Unit
+
+Q66. Which one of the following socket API functions
+
+GATE CSE – 2014 MCQ SET - 3 (2-MARKS)
+
+(MTU) of 1500 bytes has received an IP packet of 
+size 4404 bytes with an IP header of length 20 
+bytes. The values of the relevant fields in the header 
+of the third IP fragment generated by the router for 
+this packet are:  
+ 
+ 
+(a) 
+MF bit: 0, Datagram Length: 1444; Offset: 370 
+ 
+(b) 
+MF bit: 1, Datagram Length: 1424; Offset: 185 
+ 
+(c) 
+MF bit: 1, Datagram Length: 1500; Offset: 370 
+ 
+(d) 
+MF bit: 0, Datagram Length: 1424; Offset: 2960 
+ 
+ 
+ 
+ 
+ 
+Q64. In the diagram shown below, L1 is an Ethernet
+
+converts an unconnected active TCP socket into a 
+passive socket?  
+ 
+(a) 
+connect 
+ 
+(b) 
+bind 
+ 
+(c) 
+listen 
+ 
+(d) 
+accept 
+ 
+ 
+ 
+ 
+ 
+Q67. Every host in an IPv4 network has a 1-second
+
+resolution real-time clock with battery backup. Each 
+host needs to generate up to 1000 unique identifiers 
+per second. Assume that each host has a globally 
+unique IPv4 address. Design a 50-bit globally unique 
+ID for this purpose. After what period (in seconds) 
+will the identifiers generated by a host wrap around? 
+ 
+ 
+ 
+ 
+ 
+Q68. An IP router implementing Classless Interdomain
+
+GATE CSE – 2014 NAT SET - 2 (1-MARKS)
+
+LAN and L2 is a Token-Ring LAN. An IP packet 
+originates from sender S and traverses to R, as 
+shown. The links within each ISP and across the 
+two ISPs, are all point-to-point optical links. The 
+initial value of the TTL field is 32. The maximum 
+possible value of the TTL field when R receives the 
+datagram is __________.
+
+Routing (CIDR) receives a packet with address 
+131.23.151.76. The router’s routing table has the 
+following entries:
+
+Q65. Host A (on TCP/IP v4 network A) sends an IP
+
+131.16.0/12 
+3 
+131.28.0.0/4 
+5 
+131.19.0.0/16 
+2 
+131.22.0.0/15 
+1
+
+GATE CSE – 2014 MCQ SET - 3 (1-MARKS)
+
+The identifier of the output interface on which this 
+packet will be forwarded is ______.
+
+datagram D to host B (also on TCP/IP v4 network 
+B). Assume that no error occurred during the 
+transmission of D. When D reaches B, which of 
+the following IP header field(s) may be different 
+from that of the original datagram D? 
+(i) TTL 
+(ii) Checksum 
+(iii) Fragment Offset  
+ 
+ 
+(a) 
+(i) only 
+ 
+(b) 
+(i) and (ii) only 
+ 
+(c) 
+(ii) and (iii) only 
+ 
+(d) 
+(i),(ii) and (iii)
+
+GATE CSE – 2014 MCQ SET - 2 (1-MARKS)
+
+GATE CSE – 2014 MCQ SET - 3 (2-MARKS)
+
+GATE CSE – 2014 NAT SET - 3 (2-MARKS)
+
+Prefix 
+Output Interface Identifier
+
+--- PAGE 559 ---
+Q69. Consider a selective repeat sliding window
+
+Q73. An Internet Service Provider (ISP) has the following
+
+GATE CSE – 2014 MCQ SET - 1 (2-MARKS)
+
+protocol that uses a frame size of 1 KB to send data 
+on a 1.5 Mbps link with a one-way latency of 50 
+msec. To achieve a link utilization of 60%, the 
+minimum number of bits required to represent the 
+sequence number field is __________.  
+ 
+ 
+ 
+ 
+ 
+Q70. Let the size of the congestion window of a TCP
+
+chunk of CIDR-based IP addresses available with it: 
+245.248.128.0/20. The ISP wants to give half of this 
+chunk of addresses to Organization A, and a quarter 
+to Organization B, while retaining the remaining with 
+itself. Which of the following is a valid allocation of 
+addresses to A and B?  
+ 
+ 
+(a) 
+245.248.136.0/21 and 245.248.128.0/22 
+ 
+(b) 
+245.248.128.0/21 and 245.248.128.0/22 
+ 
+(c) 
+245.248.136.0/22 and 245.248.132.0/21 
+ 
+(d) 
+245.248.136.0/24 and 245.248.132.0/21 
+ 
+ 
+ 
+ 
+ 
+Q74. In the IPv4 addressing format, the number of
+
+GATE CSE – 2014 NAT SET - 1 (2-MARKS)
+
+connection be 32 KB when a timeout occurs. The 
+round trip time of the connection is 100 msec and 
+the maximum segment size used is 2 KB. The time 
+taken (in msec) by the TCP connection to get back 
+to 32 KB congestion window is __________.
+
+Q71. In an IPv4 datagram, the M bit is 0, the value of
+
+networks allowed under Class C addresses is  
+ 
+ 
+(a) 
+214 
+ 
+(b) 
+27 
+ 
+(c) 
+221 
+ 
+(d) 
+ 224
+
+GATE CSE – 2013 MCQ (2-MARKS)
+
+HLEN is 10, the value of total length is 400 and the 
+fragment offset value is 300. The position of the 
+first fragment in the datagram, the sequence 
+numbers of the payload, and the last bytes of the 
+payload, respectively, are  
+ 
+ 
+(a) 
+Last fragment, 2400 and 2789 
+ 
+(b) 
+First fragment, 2400 and 2759 
+ 
+(c) 
+Last fragment, 2400 and 2759 
+ 
+(d) 
+Middle fragment, 300 and 689 
+ 
+ 
+ 
+ 
+ 
+Q72. Consider an instance of TCP's Additive Increase
+
+Q75.  Consider a network with five nodes, 𝑁1 to 𝑁5, as
+
+GATE CSE – 2012 MCQ (1-MARKS)
+
+Multiplicative Decrease (AIMD) algorithm where 
+the windows size at the start of the slow start phase 
+is 2 MSS and the threshold at the start of the first 
+transmission is 8 MSS. Assume that a time-out 
+occurs during the fifth transmission. Find the 
+congestion window size at the end of the tenth 
+transmission.  
+ 
+ 
+(a) 
+8 MSS 
+ 
+(b) 
+14 MSS 
+ 
+(c) 
+7 MSS 
+ 
+(d) 
+12 MSS
+
+The network uses a Distance Vector Routing 
+protocol. Once the routes have been stabilized, the 
+distance vectors at different nodes are as follows. 
+N1: ( 0,1,7,8,4 ) 
+N2: ( 1,0,6,7,3 ) 
+N3: (7,6,0,2,6) 
+N4: (8, 7, 2, 0,4) 
+N5: (4, 3, 6, 4, 0) 
+Each distance vector is the distance of the best 
+known path at that instance to nodes, 𝑁1 to 𝑁5,
+
+GATE CSE – 2012 MCQ (2-MARKS)
+
+GATE CSE – 2012 MCQ (1-MARKS)
+
+GATE CSE – 2011 MCQ (2-MARKS)
+
+shown as below.
+
+--- PAGE 560 ---
+where the distance to itself is 0 . Also, all links are 
+symmetric and the cost is identical in both 
+directions. In each round, all nodes exchange their 
+distance vectors with their respective neighbors. 
+Then all nodes update their distance vectors. In 
+between two rounds, any change in cost of a link 
+will cause the two incident nodes to change only 
+that entry in their distance vectors. 
+The cost of link 𝑁2 −𝑁3 reduces to 2 (in both 
+directions). After the next round of updates, what 
+will be the new distance vector at node, 𝑁3 ? 
+ 
+ 
+(a) 
+(3,2,0,2,5) 
+(b) 
+(3,2,0,2,6) 
+(c) 
+(7,2,0,2,5) 
+(d) 
+(7,2,0,2,6) 
+ 
+ 
+ 
+ 
+ 
+Q76  Consider a network with five nodes, 𝑁1 to     
+                     𝑁5, as shown as below.
+
+link N1 −N2 goes down. 𝑁2 will reflect this 
+change immediately in its distance vector as cost, 
+∞. After the NEXT ROUND of update, what will 
+be the cost to 𝑁1 in the distance vector of 𝑁3 ? 
+ 
+(a) 
+3 
+(b) 
+9 
+(c) 
+10 
+(d) 
+∞ 
+ 
+ 
+ 
+ 
+ 
+Q77.   
+Consider a network with 6 routers R1 to R6 
+connected with links having weights as shown 
+in the following diagram.
+
+GATE CSE – 2011 MCQ (2-MARKS)
+
+All the routers use the distance vector based 
+routing algorithm to update their routing 
+tables. Each router starts with its routing table 
+initialized to contain an entry for each 
+neighbor with the weight of the respective 
+connecting link. After all the routing tables 
+stabilize, how many links in the network will 
+never be used for carrying any data? 
+ 
+(a) 
+4 
+(b) 
+3 
+(c) 
+2 
+(d) 
+1
+
+The network uses a Distance Vector Routing 
+protocol. Once the routes have been stabilized, the 
+distance vectors at different nodes are as follows. 
+ 
+N1: ( 0,1,7,8,4 ) 
+ 
+N2: (1,0,6,7,3) 
+ 
+N3: (7,6,0,2,6) 
+ 
+N4: (8,7,2,0,4) 
+ 
+N5: (4, 3, 6, 4, 0) 
+Each distance vector is the distance of the best 
+known path at that instance to nodes, N1 to N5, 
+where the distance to itself is 0 . Also, all links 
+are symmetric and the cost is identical in both 
+directions. In each round, all nodes exchange 
+their distance vectors with their respective 
+neighbors. Then all nodes update their distance 
+vectors. In between two rounds, any change in 
+cost of a link will cause the two incident nodes 
+to change only that entry in their distance 
+vectors. 
+The cost of link N2 −N3 reduces to 2 (in both 
+directions). After the next round of updates, the
+
+Q78   
+Consider a network with 6 routers 𝑅1 to 𝑅6 
+connected with links having weights as shown in 
+the following diagram.
+
+GATE CSE – 2010 MCQ (2-MARKS)
+
+GATE CSE – 2010 MCQ (2-MARKS)
+
+--- PAGE 561 ---
+host is down. The low order 32 bits of the counter of 
+the ToD clock is to be used for the initial sequence 
+numbers. The clock counter increments once per 
+millisecond. The maximum packet lifetime is given 
+to be 64 s. 
+ 
+Which one of the choices given below is closest to the 
+minimum permissible rate at which sequence 
+numbers used for packets of a connection can 
+increase? 
+ 
+ 
+(a) 
+0.015/s 
+(b) 
+0.064/s 
+(c) 
+0.135/s 
+(d) 
+0.327/s
+
+Suppose the weights of all unused links are 
+changed to 2 and the distance vector algorithm is 
+used again until all routing tables stabilize. How 
+many links will now remain unused? 
+ 
+(a) 
+0 
+(b) 
+1 
+(c) 
+2 
+(d) 
+3 
+ 
+ 
+ 
+ 
+ 
+Q79. Suppose computers A and B have IP addresses
+
+Q82. In the slow start phase of the TCP congestion control
+
+GATE CSE – 2010 MCQ (2-MARKS)
+
+algorithm, the size of the congestion window 
+ 
+ 
+(a) 
+does not increase 
+(b) 
+increases linearly 
+(c) 
+increases quadratically 
+(d) 
+increases exponentially 
+ 
+ 
+ 
+ 
+ 
+Q83. If a class B network on the Internet has a subnet mask
+
+10.105.1.113 and 10.105.1.91 respectively. They 
+both use the same netmask N. Which of the values 
+of N given below should not be used if A and B 
+should belong to the same network?  
+ 
+ 
+(a) 
+255.255.255.0 
+ 
+(b) 
+255.255.255.128 
+ 
+(c) 
+255.255.255.192 
+ 
+(d) 
+255.255.255.224 
+ 
+ 
+ 
+ 
+ 
+Q80. One of the header fields in an IP datagram is the
+
+of 255.255.248.0, what is the maximum number of 
+hosts per subnet? 
+ 
+ 
+(a) 
+1022 
+(b) 
+1023 
+(c) 
+2046 
+(d) 
+2047
+
+GATE CSE – 2010 MCQ (1-MARKS)
+
+Time-to-Live (TTL) field. Which of the following 
+statements best explains the need for this field?  
+ 
+ 
+(a) 
+It can be used to prioritize packets 
+ 
+(b) 
+It can be used to reduce delays 
+ 
+(c) 
+It can be used to optimize throughput 
+ 
+(d) 
+It can be used to prevent packet looping 
+ 
+ 
+ 
+ 
+ 
+Q81. While opening a TCP connection, the initial
+
+Q84. A computer on a 10 Mbps network is regulated by a
+
+token bucket. The token bucket is filled at a rate of 2 
+Mbps. It is initially filled to capacity with 16 
+Megabits. What is the maximum duration for which 
+the computer can transmit at the full 10 Mbps? 
+ 
+ 
+(a) 
+1.6 seconds 
+(b) 
+2 seconds 
+(c) 
+5 seconds 
+(d) 
+8 seconds
+
+GATE CSE – 2009 MCQ (2-MARKS)
+
+sequence number is to be derived using a time-of-
+day (ToD) clock that keeps running even when the
+
+GATE CSE – 2008 MCQ (2-MARKS)
+
+GATE CSE – 2008 MCQ (2-MARKS)
+
+GATE CSE – 2008 MCQ (2-MARKS)
+
+--- PAGE 562 ---
+Q85. A client process P needs to make a TCP connection
+
+(a) 
+Ensure packets reach destination within that 
+time 
+ 
+(b) 
+Discard packets that reach later than that time 
+ 
+(c) 
+Prevent packets from looping indefinitely 
+ 
+(d) 
+Limit the time for which a packet gets queued 
+in intermediate routers 
+ 
+ 
+ 
+ 
+ 
+Q89. Two computers C1 and C2 are configured as follows:
+
+GATE CSE – 2008 MCQ (2-MARKS)
+
+to a server process S. Consider the following 
+situation: the server process S executes a socket(), 
+a bind() and a listen() system call in that order, 
+following which it is preempted. Subsequently, the 
+client process P executes a socket() system call 
+followed by connect() system call to connect to the 
+server process S. The server process has not 
+executed any accept() system call. Which one of the 
+following events could take place? 
+ 
+(a) 
+connect() system call returns successfully 
+(b) 
+connect() system call blocks 
+(c) 
+connect() system call returns an error 
+(d) 
+connect() system call results in a core dump 
+ 
+ 
+ 
+ 
+ 
+Q86. Which of the following system calls results in the
+
+C1 → IP: 203.197.2.53, Mask: 255.255.128.0 
+C2 → IP: 203.197.75.201, Mask: 255.255.192.0 
+ 
+Which statement is true? 
+ 
+ 
+(a) 
+C1 and C2 both assume they are on the same 
+network 
+ 
+(b) 
+C2 assumes C1 is on same network, but C1 
+assumes C2 is on a different network 
+ 
+(c) 
+C1 assumes C2 is on same network, but C2 
+assumes C1 is on a different network 
+ 
+(d) 
+C1 and C2 both assume they are on different 
+networks 
+ 
+ 
+ 
+ 
+ 
+Q90. Packets of the same session may be routed through
+
+GATE CSE – 2008 MCQ (1-MARKS)
+
+sending of SYN packets? 
+ 
+ 
+(a) 
+socket 
+(b) 
+bind 
+(c) 
+listen 
+(d) 
+connect
+
+Q87. The address of a class B host is to be split into
+
+different paths in: 
+ 
+ 
+(a) 
+TCP, but not UDP 
+(b) 
+TCP and UDP 
+(c) 
+UDP, but not TCP 
+(d) 
+Neither TCP nor UDP 
+ 
+ 
+ 
+ 
+ 
+Q91. An organization has a class B network and wishes to
+
+GATE CSE – 2007 MCQ (2-MARKS)
+
+subnets with a 6-bit subnet number. What is the 
+maximum number of subnets and the maximum 
+number of hosts in each subnet? 
+ 
+ 
+(a) 
+62 subnets and 262142 hosts 
+(b) 
+64 subnets and 262142 hosts 
+(c) 
+62 subnets and 1022 hosts 
+(d) 
+64 subnets and 1024 hosts 
+ 
+ 
+ 
+ 
+ 
+Q88. For which one of the following reasons does
+
+form subnets for 64 departments. The subnet mask 
+would be: 
+ 
+ 
+(a) 
+255.255.0.0 
+(b) 
+255.255.64.0 
+(c) 
+255.255.128.0 
+(d) 
+255.255.252.0
+
+GATE CSE – 2006 MCQ (1-MARKS)
+
+Internet Protocol (IP) use the time-to-live (TTL) 
+field in the IP datagram header?
+
+GATE CSE – 2006 MCQ (2-MARKS)
+
+GATE CSE – 2005 MCQ (1-MARKS)
+
+GATE CSE – 2005 MCQ (1-MARKS)
+
+--- PAGE 563 ---
+Q92. In a packet switching network, packets are routed
+
+GATE CSE – 2005 MCQ (2-MARKS)
+
+Answer key
+
+1. (4094) 
+2. (a, b, c) 
+3. (b) 
+4. (d) 
+5. (30) 
+6. (4) 
+7. (d) 
+8. (b) 
+9. (7) 
+10. (a) 
+11. (a) 
+12. (d) 
+13. (b; d) 
+14. (c) 
+15. (d) 
+16.(4) 
+17. (40) 
+18. (6) 
+19. (c, d) 
+20. (a, b) 
+21. (b, d) 
+22. (c, d) 
+23.(a) 
+24. (a, c) 
+25. (3) 
+26. (b, c, d) 27. (0.5) 
+28. (b, d) 
+29. (c) 
+30. (33) 
+31. (a.d) 
+32. (a.b) 
+33. (b, c, d) 
+34. (a) 
+35.(a) 
+36. (d) 
+37. (44) 
+38. (d) 
+39.(c) 
+40.(3) 
+41. (b) 
+42. (144) 
+43. (34-35) 44. (c) 
+45. (c) 
+46. (d) 
+47. (c) 
+48. (b) 
+49. (9) 
+50. (1.1) 
+51. (13) 
+52.(c) 
+53. (158) 
+54. (c) 
+55. (c) 
+56. (a) 
+57. (b) 
+58. (b) 
+59 (b) 
+60.(a) 
+61.(a) 
+62. (d) 
+63. (a) 
+64. (26) 
+65. (d) 
+66. (c) 
+67. (256) 
+68. (1) 
+69. (5) 
+70. (1100) 
+71. (c) 
+72. (c) 
+73. (a) 
+74. (c) 
+75.(a) 
+76.(c) 
+77.(c) 
+78.(c) 
+79. (d) 
+80. (d) 
+81. (a) 
+82. (d) 
+83. (c) 
+84. (b) 
+85. (c) 
+86.(d) 
+87.(c) 
+88. (c) 
+89. (c) 
+90.(b) 
+91. (d) 
+92. (d) 
+93. (d)
+
+from source to destination along a single path 
+having two intermediate nodes. If the message size 
+is 24 bytes and each packet contains a header of 3 
+bytes, then the optimum packet size is:  
+ 
+ 
+(a) 
+ 4 
+(b) 
+ 6 
+(c) 
+ 7 
+(d) 
+ 9 
+ 
+ 
+ 
+ 
+ 
+Q93. The address resolution protocol (ARP) is used for: 
+ 
+ 
+(a) 
+Finding the IP address from the DNS 
+(b) 
+Finding the IP address of the default gateway 
+(c) 
+Finding the IP address that corresponds to a  
+ 
+ 
+MAC address 
+(d) 
+Finding the MAC address that corresponds  
+ 
+ 
+to an IP address
+
+GATE CSE – 2005 MCQ (1-MARKS)
+
+--- PAGE 564 ---
+Cumulative segments sent 
+ 
+After RTT 0: 1 
+After RTT 1: 3 
+After RTT 2: 7 
+After RTT 3: 15 
+After RTT 4: 31 
+After RTT 5: 63 
+After RTT 6: 127 
+After RTT 7: 255 
+After RTT 8: 511 
+After RTT 9: 1023 
+After RTT 10: 2047 
+ 
+Segment 2000 lies between 1024 and 2047, which are 
+sent during RTT 10. 
+ 
+Since each RTT = 1 ms 
+ 
+10 ≤ t < 11 
+ 
+4. 
+ANSWER:- D 
+ 
+(A): False 
+TCP uses a three-way handshake, not a two-way 
+handshake. 
+ 
+(B): False 
+Either the client or the server can initiate connection 
+termination. 
+ 
+(C): False 
+TCP is full-duplex, not half-duplex. 
+ 
+(D): True 
+Both sides can initiate closing simultaneously, called 
+simultaneous TCP close. 
+ 
+5. 
+ANSWER:- 30 
+ 
+Bandwidth = 10⁸ bits/sec 
+= (10⁸ / 8) bytes/sec 
+= 1.25 × 10⁷ bytes/sec 
+ 
+Bytes sent in 60 sec: 
+ 
+1.25 × 10⁷ × 60 
+= 7.5 × 10⁸ bytes 
+ 
+Sequence space must be ≥ 7.5 × 10⁸ 
+ 
+2ᴺ ≥ 7.5 × 10⁸ 
+ 
+log₂(7.5 × 10⁸) ≈ 29.5 
+ 
+So, 
+ 
+N ≥ 30 
+ 
+Condition 2: Full link utilization 
+ 
+Distance = 3000 km = 3 × 10⁶ m 
+ 
+Propagation delay: 
+ 
+3 × 10⁶ × 5 ns 
+= 15 × 10⁶ ns 
+= 0.015 sec 
+ 
+RTT = 2 × 0.015 = 0.03 sec 
+ 
+Bandwidth–delay product: 
+ 
+10⁸ × 0.03 
+= 3 × 10⁶ bits 
+= 3.75 × 10⁵ bytes
+
+HINTS & SOLUTIONS 
+ 
+1. 
+ANSWER:- 4094 
+ 
+Subnet mask in binary: 
+255.255.240.0 
+ 
+255 → 11111111 
+255 → 11111111 
+240 → 11110000 
+0 → 00000000 
+ 
+Total network bits = 20 
+ 
+Host bits: 
+32 − 20 = 12 
+ 
+Total host addresses: 
+2¹² = 4096 
+ 
+Assignable addresses: 
+4096 − 2 
+= 4094 
+ 
+2. 
+ANSWER:- A; B; C 
+ 
+Number of addresses required = 6000 
+ 
+CIDR blocks must be power of 2. 
+ 
+2¹² = 4096 (not enough) 
+2¹³ = 8192 (sufficient) 
+ 
+So the ISP must allocate a block of 8192 
+addresses. 
+ 
+Prefix length: 
+ 
+8192 = 2¹³ 
+ 
+32 − 13 = /19 
+Thus the client must receive a /19 block. 
+All bits in HID must be zero. 
+(A) 202.16.0.0/19
+
+Valid boundary and inside ISP range  
+(B) 202.17.64.0/19
+
+Valid boundary and inside ISP range  
+(C) 202.16.32.0/19
+
+Valid boundary and inside ISP range  
+(D) 202.17.24.0/19
+
+Not valid /19 boundary 
+ 
+3. 
+ANSWER:- B 
+ 
+Segments sent per RTT: 
+ 
+RTT 0: 1 
+RTT 1: 2 
+RTT 2: 4 
+RTT 3: 8 
+RTT 4: 16 
+RTT 5: 32 
+RTT 6: 64 
+RTT 7: 128 
+RTT 8: 256 
+RTT 9: 512 
+RTT 10: 1024
+
+--- PAGE 565 ---
+Sequence numbers needed ≥ 375000 
+ 
+ 
+2ᴺ ≥ 375000 → N ≥ 19 
+ 
+Final N:
+
+Must satisfy both conditions: 
+ 
+max(30, 19) = 30 
+ 
+6. 
+ANSWER:- 4 
+ 
+Initial congestion window: 
+In TCP, initial cwnd = 1 MSS = 2 KB 
+ 
+Slow start phase: 
+cwnd doubles every round until it reaches 
+ssthresh = 16 KB 
+ 
+Round 1: 
+cwnd = 2 KB 
+ 
+Round 2: 
+cwnd = 4 KB 
+ 
+Round 3: 
+cwnd = 8 KB 
+ 
+Round 4: 
+cwnd = 16 KB 
+ 
+At 16 KB, cwnd reaches ssthresh, so TCP enters 
+congestion avoidance. 
+ 
+Number of rounds: 4 
+ 
+7. 
+ANSWER:- D 
+ 
+MTU = 1500 B 
+It is given that IPv4 headers do not use any options field, that 
+means IPv4 Header Size is 20 B. 
+ IP Header Size = 20 B
+
+8. 
+ANSWER:- B 
+ 
+ARP is a network protocol used to find the MAC 
+(Media Access Control) address corresponding to a 
+given IP address. So, (i) is true. 
+ 
+TCP uses piggybacking to send an acknowledgment 
+(ACK) along with data in the same segment. So, (ii) 
+is false. 
+ 
+9. 
+ANSWER:- 7
+
+So, MTU without IP Header = (1500 −20) Bytes = 1480 Bytes
+
+10. 
+ANSWER:- A
+
+Now, Payload for UDP Segment is 7488 Bytes. 
+UDP Header is of 8 Bytes. 
+So, 
+Payload for IP datagram = Payload for UDP segment + UDP 
+Header.
+
+= 7488 + 8 = 7496
+
+Now, fragmenting this Payload for IP Datagram using MTU 
+without IP Header
+
+Total Fragments = 6 
+Last packet data without header = 96 Bytes 
+Last packet size with IP Header = 96 + 20 = 116 Bytes. 
+So, Total no of fragments are 6 and size of last packet 
+including IP Header is 116 Bytes.
+
+Since the first two octets ( 145.36 ) match 
+everywhere, we evaluate the third octet ( 109 , 
+which is 01101101 in binary):
+
+ 
+Interface E1( /16 mask): * Mask leaves the first two 
+octets unchanged → 145.36.0.0 .
+
+ 
+Result: MATCH (Prefix length = 16)
+
+ 
+Interface E2 ( /17 mask): *3rd octet mask is 
+10000000 .
+
+ 
+01101101(109) AND 16000000 = 06000000(0) →
+145.36.0.0.
+
+ 
+Result: MISMATCH (Table expects 145.36.128.0 )
+
+--- PAGE 566 ---
+ 
+Interface E3 ( / 18 mask): *3rd octet mask is 
+11000000 . 
+o 01101101(109) AND 11000000 =
+01000000(64) →145.36.64.0.
+
+13. 
+ANSWER:- B, D
+
+ 
+Result: MATCH (Prefix length = 18)
+
+ 
+Interface E4 ( / 24 mask): * Mask leaves the first 
+three octets unchanged → 145.36.109.0.
+
+ 
+Result: MISMATCH (Table expects 
+145.36.255.0 )
+
+Final Decision 
+Both E1 (16) and E3 (18) are valid matches. 
+Under the Longest Prefix Match rule, the router 
+selects the more specific route (18 > 16).
+
+The packet is forwarded to interface E3.
+
+11. 
+ANSWER:- A 
+ DVR algorithm uses Bellman-Ford Algorithm
+
+to find out the optimal path. 
+ Link State Routing algorithm uses Dijkstra's
+
+Algorithm to construct the SPT. 
+ 
+ 
+12. 
+ANSWER:- D 
+ 
+ 
+Multiplexing and multiplexing using the value of the 
+protocol field
+
+14. 
+ANSWER:- C 
+ 
+The network has three nodes P,Q,R connected as P-
+Q-R. P sends 1000 packets each of size 1000 bytes.  
+ 
+The transmission time of one packet between two 
+nodes is packet size / Bandwidth.  
+ 
+we are given bandwitdth is 1 mega bits per second.  
+ 
+hence we have 8000 /  106 = 8 milliseconds.  
+ 
+The total transmission time = ( Number of packets + n ) 
+* Tt  | here n is the number of nodes on the path in 
+between source and destination.  
+ 
+Hence total time taken = (1000+1)* 8ms = 8008ms = 
+8.008s  
+ 
+15. 
+ANSWER:- D 
+As per the given data, 
+Range of IP Address = 10 ⋅12 ⋅2 ⋅0 to 10.12.3.255 
+Expanding the last two octets of these IP Addresses:
+
+P1: SYN = 1, ACK = 0 
+P2: SYN = 1, ACK = 1 
+P3: SYN = 0, ACK = 1
+
+10.12.00000010.00000000
+10.12.00000011.11111111
+
+As you can see above, the 23 -bit common prefix 
+and the last 9 bits are all zeros to all ones. 
+10.12.2.0/23
+
+--- PAGE 567 ---
+16. 
+ANSWER:- 4 
+ 
+Given cwnd = 12 MSS 
+Now timeout occurs which makes, 
+cwnd=1 and ssthreshold = 12/2= 6 MSS 
+Again slow start phase will begin, 
+After 1 RTT, cwnd = 2MSS 
+After 2 RTT, cwnd = 4MSS 
+During 3rd RTT cwnd will be 4 MSS 
+ 
+17. 
+ANSWER:- 40 
+ 
+Forwarding Table
+
+336 bytes(D) + 20 bytes (H) 
+184 bytes(D) +20 bytes(H) 
+ 
+The 2nd fragment of 520 Bytes of data is fragmented 
+to  
+           336 bytes(D) + 20 bytes (H) 
+ 
+184 bytes(D) +20 bytes(H) 
+ 
+The 3rd fragment of 360 Bytes of data is fragmented 
+to  
+ 
+336 bytes(D) + 20 bytes (H) 
+24 bytes(D) +20 bytes(H) 
+ 
+ so, the final total fragments at the receiver is  6 
+fragment 
+ 
+19. 
+ANSWER:- C,D 
+ 
+Option C : True 
+ 
+Reassembly of fragmented Datagrams is done only 
+after reaching the destination . It cannot take place at 
+any intermediary place because :  
+1. All fragments may not meet at a router . 
+2. Further fragmentation of fragmented packets can 
+take place . 
+3. fragmented datagrams may reach destination via 
+an independent path . 
+ 
+Option D: True 
+4. Fragmentation is done by intermediary devices 
+such as Routers . 
+5. When a packet needs to be fragmented because it 
+exceeds the Maximum Transmission Unit (MTU) 
+of a network segment, the original packet is 
+divided into smaller fragments that fit within the 
+MTU limits. The original packet's data is split into 
+pieces, each typically including an IP header with 
+appropriate fragmentation information. 
+ 
+20. 
+ANSWER:- A; B 
+ 
+Source IP address remains unchanged as it identifies 
+the original sender and is used for sending 
+acknowledgement by destination or an ICMP 
+message by router/destination. 
+ 
+Protocol indicates 
+the 
+type 
+of 
+data 
+carried 
+(e.g., TCP, UDP) and isn't altered by routers. 
+ 
+Time to Live(TTL) value is decremented by 1 by each 
+router that forwards the packet. 
+ 
+As TTL value of IP header is changed by every 
+router, 
+corresponding Header 
+Checksum is 
+recalculated based on the new value of TTL.
+
+IPs 
+For Understanding 
+10.1.1.16 
+10.1.1.0001 0000 (maximum matches 
+with R1) 
+10.1.1.72 
+10.1.1.0100 1000 (maximum matches 
+with R3) 
+10.1.1.132 10.1.1.1000 0100 (maximum matches 
+with R2) 
+10.1.1.191 10.1.1.1011 1111 (maximum matches 
+with R2) 
+10.1.1.205 10.1.1.1100 1101 (maximum matches 
+with R4) 
+ 
+Given 5 IPs represented in the table below
+
+For 
+understanding 
+IPs 
+(BOLD FIXED FOR NET 
+ID) 
+10.1.1.0/24 
+R1 
+10.1.1.0000 0000 
+10.1.1.128/25 R2 
+10.1.1.1000 0000 
+10.1.1.64/26 
+R3 
+10.1.1.0100 0000 
+10.1.1.192/26 R4 
+10.1.1.1100 0000 
+ 
+From the Longest Prefix matching, we can get 10.1.1.132 
+and 10.1.1.191 are the IPs visiting Router R2. 
+Router forwarded packets to each host is 20 so 20* 2= 40 
+ 
+18. 
+ANSWER:- 6 
+ 
+Given intial ip datagram  with 1400bytes data+20 
+bytes header 
+Sender-------MTU(542 bytes)-------router----------- 
+ 
+At sender  1400 bytes of data is fragmented as       
+ 
+520 bytes(D)+20bytes(H)   
+          360bytes(D)+20bytes(H)
+
+PREFIX 
+Next 
+Hop
+
+At router there are 3 fragments to send to receiver 
+the MTU size is 360 Bytes so, again fragmentation 
+is 
+required 
+ 
+The 1st fragment of 520 Bytes of data is fragmented 
+to
+
+--- PAGE 568 ---
+21. 
+ANSWER:- B; D 
+ 
+NAT device takes the outgoing packet and replaces 
+the source IP address from private address pool to 
+a IP address from its public address pool. 
+ 
+Since the source IP address is changed, the header 
+checksum will also be recalculated so that the 
+router does not get error while checking the header 
+checksum. 
+ 
+Answer: B,D 
+ 
+22. 
+ANSWER:- C, D 
+ 
+TCP always starts connection with an initial sequence 
+number that is randomly generated in the range of 
+available sequence numbers, to avoid conflicts with 
+delayed packets from previous sessions. This is a safety 
+measure to reduce the probability of accepting delayed 
+packets from a past closed connection to be accepted by 
+a new connected made from same host and same port. 
+TCP ACK always sends the next expected byte 
+sequence number hence Np+1 , will be sent as ack 
+number 
+23. 
+ANSWER:- A 
+ 
+Source IP address (public IP) and Destination IP 
+address always remain unchanged throughout the 
+journey of Packet from Node X to Node Y.  
+ 
+The destination IP address is always that of Node Y. 
+(At destination, public destination IP address will 
+be changed to private IP of receiving node due to 
+NAT) 
+ 
+When the receiving node is outside the source 
+node's local network, the source node sends packets 
+to the default gateway (usually a router).  
+ 
+In this case, the destination MAC address will be 
+that of the router.  
+ 
+The switch in the network simply forwards the 
+packets along the path without altering their 
+content. 
+ 
+24. 
+ANSWER:- A, C 
+ 
+OSPF uses Dijkstra’s shortest path algorithm to 
+implement least-cost path routing 
+ 
+OSPF implements hierarchical routing 
+25. 
+ANSWER:- 3 
+ 
+ 
+Interface 
+Subnet Mask 
+SubnetRange Calculation 
+Does 
+it 
+Match? 
+1 
+255.250.0.0 
+Mask 
+is 
+non-contiguous. 
+Broad match possible, but not 
+the most specific.
+
+Due to longest prefix matching rule, the packet is 
+forwarded to the interface with the most specific 
+matching subnet. 
+Interface ID = 3 
+ 
+26. 
+ANSWER:- B, C, D 
+ 
+Given, Bandwidth = 100 Mbps 
+i.e. in 1 second = 100 × 220 bits can be transferred. 
+Since MSL is 2 minutes than, number of bits that 
+can be transferred in 2 minutes 
+= 120 × 100 × 220 bits 
+ 
+Note: Sequence number is assigned to each byte in 
+TCP. 
+Total bytes = 1500 × 220 or 31 bits at least 
+ 
+27. 
+ANSWER:- 0.5 
+ 
+It is given that P and Q are sending routing updates at 
+the same average rate, so in a particular time period 
+of sending updates, there are two possibilities, one is 
+P sends before Q and other is Q sends before P. 
+Now, We have 2 conditions: 
+1. Q sends update to P first, then P finds the value of 
+R as ∞ and count-to-infinity will not occur. 
+2. P sends update to Q first, then Q found that P has 
+a way to reach R, so it is count-to-infinity problem. 
+As Q - R is broken, So R cannot send update to 
+anyone. 
+From above two conditions (total possibilities), 
+only one condition leads to count-to-infinity 
+problem and each possibility has equal probability 
+of 
+occurrence, 
+so 
+probability 
+is 
+1/2 
+= 
+0.5 for count-to-infinity. 
+ 
+28. 
+ANSWER:- B; D 
+ 
+12.20.164.0/22  → 12.20.10100100.00000000 
+12.20.170.0/23  → 12.20.10101010.00000000 
+12.20.168.0/23  → 12.20.10101000.00000000 
+12.20.166.0/23  → 12.20.10100110.00000000 
+12.20.170.0 and 12.20.168.0 can be combined to 
+12.20.10101000.0 (12.20.168.0/22). 
+12.20.166.0/23 comes inside 12.20.164.0/22. So, 
+12.20.164.0/22 can be used for route aggregation of 
+both. 
+12.20.168.0/22 and 12.20.164.0/22 can’t be 
+combined further. 
+So, answer is option B and D. 
+ 
+29. 
+ANSWER:- C 
+ 
+top most router have 3 different interfaces having 3 
+different NIDs ( goes to firewall, webserver and 
+right most router respectively) 
+left most router’s 2 diff interfaces goes to firewall
+
+Likely
+
+2 
+255.255.224.0 
+118 AND 224 = 96 → Subnet 
+becomes 200.150.64.0
+
+Yes
+
+3 
+255.255.255.0 
+118 AND 255 = 118 → 
+Subnet 
+becomes 
+200.150.68.0
+
+Yes
+
+4 
+255.255.255.
+224 
+118 AND 224 = 96 → 
+Expected 
+subnet 
+200.150.68.96 
+≠ 
+200.150.68.64
+
+No
+
+--- PAGE 569 ---
+and left most ethernet respectively 
+right most router’s 1 interface goes to right most 
+ethernet 
+ 
+There are total 6 subnets 
+ 
+30. 
+ANSWER:- 33 
+ 
+let suppose SEQUNCE NO = X BITS 
+ 
+WINDOW SIZE=2X B 
+ 
+WRAP AROUND TIME (2X × 23)/230 SEC 
+ 
+WRAP AROUND TIME > MSL 
+ 
+(2x × 23)/230 > 60 (why taking greater bcz WAT 
+should be greater than MSL bcz atleast after these 
+many seconds it can repeat the sequence 
+number)= 33 
+ 
+31. 
+ANSWER:- A, D 
+ 
+Given R gets the distance vector (3, 2, 5). After the 
+one iteration, the distance vector from X to P, Y to 
+P, and Z to P is (7, 6, 5) respectively.  
+ 
+The distance vector from R to P via XYZ is (3 + 7, 
+2 + 6, 5 + 5) = (10, 8, 10). 
+So, take the minimum distance from R to P which 
+is 8 via Y. 
+After the iteration, the distance vector from X to 
+Q, Z to Q is (4, 6, 8) respectively.  
+ 
+The distance vector from R to Q via XYZ is (3 + 
+4, 2 + 6, 5 + 8) = (7, 8, 13). 
+So, take the minimum distance from R to Q which 
+is 7 via X. 
+ 
+ 
+32. 
+ANSWER:- A, B 
+ 
+First Fragement = 800(Data) + 20(Header) = 820 B 
+ 
+Second Fragement = 1400-800 = 620 B 
+ 
+33. 
+ANSWER:-B, C, D 
+A. Option A is false as the FIN is used to close 
+     connection. 
+B. Option B is correct 
+C. Option C is correct as once the current session 
+     will be terminated(due to reboot) and new 
+     connection can take place on the same port. 
+D. Option D is also correct 
+34. 
+ANSWER:- A 
+ 
+Q will send the SYN bit = 1 to the connection 
+establishment. 
+Q seq number will be Y different from X. 
+ACK bit = 1 because sending the ACK. 
+ACK number = X + 1 (Next seq number id) 
+FIN bit = 0 (Because establishing the connection)
+
+35. 
+ANSWER:- A 
+ 
+ARP request is broadcasting. 
+ 
+ARP reply is unicasting. 
+ 
+36. 
+ANSWER:- D 
+ 
+I. A router modifies the IP packets during 
+forwarding because TTL is changing. 
+II. A router can also be used in a LAN network; it 
+does not require a routing protocol at that time. 
+III. Packet fragmentation is done if packet size is 
+more than MTU. 
+ 
+37. 
+ANSWER:- 44 
+ 
+The state of congestion window changes as below 
+ 
+Note: As specified in question, there are no errors and 
+timeouts 
+ At t: 1 MSS 
+ At t+6:2 MSS 
+ At t+12:4 MSS 
+ At t+18:8 MSS 
+ At t+24:16 MSS 
+ 
+Now here since threshold value is reached, it is no 
+longer in slow start phase and enters congestion 
+avoidance 
+ 
+phase 
+ At t+30:17 MSS 
+ At t+36:18 MSS 
+ At t+42:19 MSS 
+ At t+48: 20 MSS 
+ At t+54:21 MSS 
+ At t+60:22 MSS 
+ 
+So at time t+60, the congestion window size is 22 
+MSS i.e., 44 KB. 
+ 
+38. 
+ANSWER:- D 
+ 
+There is a rule in supernetting, first ip address must 
+be divisible by total size of the supernet,ie,the host 
+bits must be 0. 
+II and III follow it 
+ 
+39. 
+ANSWER:- C 
+1. The sender (X) knows its own IP address 
+and  MAC address. X also knows the IP address 
+of the target (Y) . It needs to find MAC address of 
+Y 
+2. IP asks ARP to create an ARP request message, 
+filling in X's IP and MAC address and Y's IP 
+address. The destination MAC address is set to al
+l 0s. 
+3. The message is passed to Data Link layer where 
+it is encapsulated in a frame using MAC address 
+of X as the source address
+
+--- PAGE 570 ---
+and physical broadcast address (all 1s)  as the 
+destination address. 
+4. Every host in subnet receives the request 
+message because we have used broadcast MAC 
+address in the destination address. All machines 
+except Y (we have specified Y's IP address in 
+our ARP request message) drop the ARP request 
+message.  
+5. Y replies with an ARP reply message that 
+contains its MAC address. 
+6. When X receives this message, it gets to know 
+the MAC address of Y. 
+ 
+note that, a host uses its own IP address and 
+network mask to decide if target IP address is in its 
+own network or not. 
+ 
+If it is in its network, it uses ARP to resolve the 
+MAC address. 
+ 
+If target IP address is not in its network, it takes the 
+help of default gateway to resolve MAC address 
+using ARP. 
+ 
+Since in question it is clearly mentioned that X 
+(source) and Y (destination) both are in the same 
+subnet, we need not send ARP request message 
+targeted at gateway and then expect it to give the 
+MAC address of Y to X. 
+ 
+40. 
+ANSWER:- 3 
+ 
+3 switches of ethernet are required to connect 15 
+computers.
+
+42. 
+ANSWER:- 144 
+ 
+IP length = 4500B. Payload = 4480B. 
+MTU = 600B. 
+So, max packet we can make here is: Header(20) + 
+Payload (580). But the payload isn't a multiple of 8 
+here. 
+Hence legally the max packet here is: Header(20) + 
+Payload(576). 
+Seven such packets make up a total payload of 
+4032B. 
+So, last packet would be Header(20) + Payload (448). 
+Offset of first packet = 0. 
+Offset of second packet = 576B = 72 
+Offset of third packet = 72 + 72 = 144. 
+ 
+43. 
+ANSWER:- 34-35 
+ 
+remember tcp is byte(not bit) stream protocol 
+sequence number field of tcp header is 32 bit, so 
+only (232=4G) sequence numbers are available so 
+wrap arount time is after how much time we use 
+same sequence number 
+bandwidth = 1Gbps = 109 / 8 Byte per second 
+10^9/8 sequence no. consume - 1 sec ( since 
+bandwidth=109/8) 
+1 seq no. consume - 8 / 109 sec 
+232 seq no. consume - 2 ^ 32 * (8 / 109)  sec = 
+34.35  sec (approx 34 sec) 
+ 
+44. 
+ANSWER:- C 
+ 
+UDP Header's Port Number → 16 bit 
+Ethernet MAC Address → 48 bit 
+IPv6 Next Header → 8 bit 
+TCP Header's Sequence Number → 32 bit 
+ 
+45. 
+ANSWER:- C 
+ 
+cwnd approximately doubles every round trip time 
+ 
+46. 
+ANSWER:- D 
+ 
+FIN WAIT-1 -->  if client sent FIN segment to the 
+server and waiting for the ACK of its own FIN 
+segment 
+ 
+if client receives ACK for its own FIN then client 
+move to FIN-wait-2 and waiting for FIN from server 
+side 
+ 
+47. 
+ANSWER:- C 
+ 
+RIP uses distance vector routing. OSPF uses link-
+state routing protocols. 
+ 
+RIP 
+uses 
+UDP 
+as 
+transport 
+protocol. 
+OSPF neither uses TCP nor UDP
+
+41. 
+ANSWER:- B 
+ 
+We can avoid BITWISE AND here. The concept 
+is, in subnet mask we need to take a note of 
+positions of set bits. For those positions,  in IP 
+addresses we should've matching bits. 
+ 
+here, 1st, 2nd and 3rd octets of M,N,P are same.  
+ 
+Their 4th octet is given as 
+M: 0000 0010; N: 0000 0101; P: 0000 0110 
+4th octet of Subnet Mask: 1111 1100 
+It means, we should've matching bits for starting 6 
+bits in given IP addresses. 
+Only N and P satisfies this. B is the correct option 
+here.
+
+--- PAGE 571 ---
+48. 
+ANSWER:- B 
+ 
+Bind() 
+function 
+creates 
+local 
+address. 
+Connect() function is specifying remote address. 
+An unconnected UDP socket is just a Bind() 
+function. 
+A connected UDP socket is one more step above 
+i.e. connect() function [Just behaves like TCP]. 
+ 
+49. 
+ANSWER:- 9 
+ 
+Record route is an optional field used to record 
+address.  
+In IPv4 header, 40 bytes are reserved for 
+OPTIONS.  
+ 
+For Record Route to stores, 1 byte is used to store 
+type of option, 1 byte for length and 1 byte for 
+pointer. 
+Out 
+of 
+40, 
+37 
+bytes 
+are 
+left.  
+An IP4 address takes 32 bits or 4 bytes.  
+We can store at most floor(37/4) = 9 router 
+addresses.  
+ 
+50. 
+ANSWER:- 1.1 sec 
+ 
+arrival rate is 10 MB/sec 
+outgoing is 20 MB/sec 
+ 
+relative rate at which bucket is being empty = 20-
+10 = 10 MB/sec 
+ 
+to empty bucket , 1/10 sec = 0.1 sec required 
+ 
+date sent in 0.1 second = 0.1 * 20 = 2 MB  
+ 
+remaining data = 10 MB 
+now output rate will become input rate i.e. 10 
+MB/sec 
+ 
+to send 10 MB , 10/10 = 1 sec required 
+ 
+total time = 1.1 sec 
+ 
+51. 
+ANSWER:- 13
+
+52. 
+ANSWER:- C 
+ DNS (Domain Name System) is used for mapping
+
+address form to other form. 
+ 
+53. 
+ANSWER:- 158 
+ 
+144 in binary = 10010000 
+ 
+out of this 3 bits in left are subnet bits. (27 bits are 
+used for subnet, which means top 3 bytes and leftmost 
+3 bits from the last byte) 
+ 
+So, the 4th octet in the last IP address of the network 
+which can be assigned to a host is 10011110. (its not 
+10011111 because its network broadcast address) 
+ 
+So, 10011110 is 158 in decimal. 
+ 
+54. 
+ANSWER:- C 
+ 
+UDP data = 8880 bytes 
+ 
+UDP header = 8 bytes 
+ 
+IP Header = 20 bytes 
+ 
+Total Size excluding IP Header = 8888 bytes. 
+ 
+Number of fragments = ⌈ 8888 / 1480 ⌉ = 7 
+ 
+Offset of last segment = (1480 * 6) / 8 = 1110 
+ 
+55. 
+ANSWER:- C 
+ 
+In TCP when the bandwidth-delay product increases 
+beyond 64 K receiver window scaling is needed. 
+ 
+The bandwidth-delay product is the maximum 
+amount of data on the network circuit at any time and 
+is measured as RTT Bandwidth. This is not the time 
+for sending data rather just the time for sending data 
+without acknowledgement. 
+ 
+So, here, we have bandwidth delay product 
+(1048560/8) Βα= 64 K α = (64 Κ*8)/10485600.5s 
+500 milliseconds. 
+ 
+When window scaling happens, a 14 bit shift count is 
+used in TCP header. So, the maximum possible 
+window size gets increased from 2161 to (216 − 1) * 
+214 or from 65535 to 65535 * 214
+
+1. 
+ 
+Extract Payload & Max Capacity
+
+ 
+Total Datagram Data: 1000 bytes total - 20 bytes header = 
+980 bytes payload.
+
+ 
+Max Fragment Payload: 100 bytes MTU - 20 bytes header =
+80 bytes.
+
+2. 
+Check 8-Byte Alignment
+
+The payload size for all fragments (except the last) must be a 
+multiple of 8 due to the Fragment Offset field. Since 80 is
+
+80
+
+8 = 10), the maximum payload per
+
+divisible by 8 (
+
+fragment remains exactly 80 bytes.
+
+56. 
+ANSWER:- A 
+ 
+TCP is a byte stream protocol. Hence lll is false 
+ 
+TCP can use both selective ACK and Cumulative 
+Acknowledgement. Hence ll is false 
+ 
+TCP Connection are full duplex. Hence i is true
+
+3. Calculate Fragments
+
+Number of Fragments = ⌈980 bytes total payload
+
+80 bytes per fragment ⌉= ⌈12.25⌉= 13
+
+ 
+Fragments 1-12: 80 bytes payload + 20 bytes header 
+= 100 bytes each.
+
+ 
+Fragment 13:20 bytes remaining payload + 20 bytes 
+header = 40 bytes.
+
+The datagram is divided into 13 fragments.
+
+a hostname to an IP address. 
+ ARP (Address Resolution Protocol) is used for
+
+mapping an IP address to a MAC address. 
+ RARP (Reverse Address Resolution Protocol) is
+
+used for mapping a MAC address to an IP address. 
+ DHCP is used to assign ip address not to map one
+
+--- PAGE 572 ---
+57. 
+ANSWER:- B 
+ 
+Only Source address field of IP header is not 
+modified by a router 
+ 
+58. 
+ANSWER:- B 
+ 
+order: bind, listen, accept, recv 
+ 
+59. 
+ANSWER:- B 
+ 
+Statement 1 is false because, the sequence number 
+of the subsequent segment depends on the number 
+of byte characters in the current segment. 
+Statement 2 is true, because RTO timer is always ≥ 
+Estimated RTT.Statement 3 is false. Receiver 
+window is used to give the sender an idea of how 
+much free buffer space is available at the receiver. 
+Statement 4 is true, TCP is not permitted to 
+overflow the allocated receiver buffer. 
+ 
+Hence, when the sender cannot send any more data, 
+receiver window would be 0 and hence, the buffer 
+would have unacknowledged data. 
+ 
+60.   ANSWER:A 
+Using longest prefix matching (most specific 
+Subnet mask wins) 
+ 
+Routing Table Interpretation: 
+128.96.170.0 /23 → covers 170–171 → Interface 0 
+128.96.168.0 /23 → covers 168–169 → Interface 1 
+128.96.166.0 /23 → covers 166–167 → R2 
+128.96.164.0 /22 → covers 164–167 → R3 
+Default → R4 
+ 
+Matching: 
+i) 128.96.171.92 → falls in 170–171 → Interface 0
+
+62. 
+ANSWER:- D 
+ 
+The computational overhead in link state protocols is 
+higher than in distance vector protocols because LSR 
+is based upon global knowledge whereas DVR is 
+based upon local knowledge. 
+ 
+Persistent looping can be avoided with the help of 
+split horizon in DVR. There is no concept of 
+persistent looping in LSR, in LSR only temporary 
+loop exists and can automatically be solved by 
+system or router. S2 is false. 
+ 
+And, after a topology change, a link state protocol 
+will converge faster than a distance vector 
+protocol. S3 is true. 
+Answer is option D. 
+ 
+63. 
+ANSWER:- A 
+ 
+MTU = 1500 bytes 
+Header length = 20 bytes 
+Packet size = 4404 bytes 
+ 
+Fragment 1: 1480 + 20 
+Fragment 2: 1480 + 20 
+Fragment 3: 1424 + 20 
+ 
+Datagram length for third IP fragment = 1444 
+MF bit = 0 
+ 
+Offset=1480/4=370 
+ 
+64. 
+ANSWER:- 26 
+ 
+There are 6 routers in the above diagram.  
+ 
+Initially TTL value was 32, so at the Receiver it will 
+become 32 - 6 = 26.  
+ 
+65. 
+ANSWER:- D 
+ 
+TTL changes from one hope to the next. 
+ 
+checksum changes on each hop due to TTL change. 
+ 
+Fragement offset may be compurted again. 
+ 
+TTL, check sum and fragement offset may be 
+changed in the transmission. 
+ 
+66. 
+ANSWER:- C 
+ 
+Listen() converts an unconnected active TCP socket 
+into a passive socket. 
+ 
+67. 
+ANSWER:- 256 
+ 
+Each host needs to generate 1000 unique identifiers 
+per second which requires 
+ 
+⌈log2 1000⌉=10 bits 
+ 
+Now, these 10 bits along with 32-bit globally unique 
+IP address will give a globally unique 42-bit ID’s 
+which stays constant. Since we are allowed 50 bits, 
+we can use the next 8 bits using the clock which
+
+→a 
+ii) 128.96.167.151 → matches both /23 (166–167
+
+→ 
+     R2) and /22 (164–167 → R3) 
+     Longest prefix = /23 → R2 → c 
+iii) 128.96.163.151 → does not match any →
+
+Default 
+      → R4 → e 
+iv) 128.96.164.121 → matches only /22 → R3 → d 
+ 
+ 
+61. 
+ANSWER:- A 
+ 
+Both Routing Information Protocol (RIP) and Open 
+Shortest Path First (OSPF) are Interior Gateway 
+Protocol, i.e., they both are used within an 
+autonomous system. RIP is an old protocol (not 
+used anymore) based on distance vector routing. 
+OSPF is based Link State Routing.
+
+--- PAGE 573 ---
+changes every second. Thus, our IDs will wrap 
+around once in 28=256 seconds. 
+ 
+68. 
+ANSWER:- 1 
+ 
+since first octet is same for all and given address , 
+hence only second octet matters as all sid bits are 
+greater than 8 and less than 17 
+ 
+second octet : 00010111 
+ 
+second octet of first address : 00010000 (given 
+mask bits 12 ) -> matched 
+ 
+second octet of second address : 00011100 (given 
+mask bits 14 ) 
+ 
+second octet of third address : 00010011 (given 
+mask bits 16 ) 
+ 
+second octet of fourth address : 00010110 (given 
+mask bits 15 ) -> matched 
+ 
+1st and 4th entry is being matched with given 
+address 
+ 
+due to longest subnet mask match rule , this packet 
+will be forwarded to interface 1. 
+ 
+69. 
+ANSWER:- 5 
+ 
+Bandwidth delay product = Bandwidth × RTT
+
+71. 
+ANSWER:- C 
+ 
+Since M=0; It is indication of last fragment. 
+Data length=Total Length-header length 
+Data length=400-10*4=360 
+Fragments offset=300 
+Number of data byte ahead from this fragments 
+is=300*8=2400 
+Last byte of last frame is=2399+360=2759 
+ 
+72. 
+ANSWER:- C 
+ 
+Explanation: 
+ 
+Since Slow Start is used, window size is increased by 
+the number of segments successfully sent. This 
+happens until either threshold value is reached or time 
+out occurs. 
+ 
+In both of the above situations AIMD is used to avoid 
+congestion. If threshold is reached, window size will 
+be increased linearly. If there is timeout, window size 
+will be reduced to half. 
+ 
+Window size for 1st transmission = 2 MSS 
+Window size for 2nd transmission = 4 MSS 
+Window size for 3rd transmission = 8 MSS 
+threshold reached, increase linearly (according to 
+AIMD) 
+Window size for 4th transmission = 9 MSS 
+Window size for 5th transmission = 10 MSS 
+time out occurs, resend 5th with window size starts 
+with as slow start. 
+Window size for 6th transmission = 1 MSS 
+Window size for 7th transmission = 2 MSS 
+Window size for 8th transmission = 4 MSS 
+ 
+threshold reached, now increase linearly (according 
+to AIMD) 
+Additive Increase: 5 MSS (since 8 MSS isn’t 
+permissible anymore) 
+ 
+Window size for 9th transmission = 5 MSS 
+Window size for 10th transmission = 6 MSS 
+Window size at the end of 10th transmission = 6+1 
+=7 MSS 
+ 
+73. 
+ANSWER:- A 
+ 
+The prefix is given is 20. So, the first 20 bits denote 
+the network id bits, and the next 12 bits indicate host 
+bits. To divide the network into two halves, we 
+borrow bits from the host bits. Hence, for half (2 
+partitions), the prefix will be 20 + 1 and for 4 
+partitions, the prefix will be 20 + 2 = 22. So prefix for 
+A will be 21 and prefix for B will be 22. This 
+eliminates options C and D. 
+ 
+For A, we need to consider the 21st bit. It can have 
+values 0 or 1. Let's take its value as 1. So, the network 
+id becomes 245.248.136.0/21.
+
+→1.5 × 106 × 2 × 50 × 10−3 = 1.5 × 105 bits.
+
+Utilization =
+𝑁× packet size 
+ Bandwidth delay product
+
+→0.6 = 𝑁× 8 × 1000
+
+1.5 × 106
+→6 × 15 = 𝑁× 8
+
+4 = 11.25 ≈12
+
+→𝑁𝑇= 45
+
+2𝑛
+
+2 →12 ≤
+2𝑛
+
+2 →2𝑛≥
+24 →𝑛≥log2 (24) or 𝑛≥5. 
+ 
+70. 
+ANSWER:- 1100 
+ 
+Given that at the time of Time Out, Congestion 
+Window Size is 32 KB and 𝐑𝐓𝐓= 100 ms, 
+ 
+When Time Out occurs, for the next round of Slow 
+Start,
+
+In selective repeat, 𝑁≤
+
+Threshold = size of congestion window
+
+2
+,
+
+Threshold = 16 KB
+
+Suppose we have a slow start ⇒2 KB|4 KB|8 KB ∣
+16 KB (As the threshold is reached, Additive 
+increase starts)
+
+|18 KB|20 KB|22 KB|24 KB|26 KB|28 KB|30 KB|32 KB 
+ 
+Here | (vertical line) is representing RTT so the total 
+number of vertical lines is 11 × 100 ms =
+1100msec and so this is the answer.
+
+--- PAGE 574 ---
+For B, we need to consider the 21st and 22nd bits. 
+We can have four possibilities: 00, 01, 10, 11. Out 
+of these, 10, and 11 belong to network A. So, we 
+take 00 ie 245.248.128.0/22 (Network B) and 01 as 
+245.248.132.0/22. 
+ 
+74. 
+ANSWER:- C 
+ 
+Number of Networks in class 'C' are 2²¹ as in class 
+'C' there 
+ 
+24 bits Net id 
+8 bits host id 
+ 
+Out of 24 bits, 3 bits are used for representation 
+class 'C' i.e. 110 
+Thus, 21 bits with 2¹¹ we can make 2²¹ networks. 
+ 
+75.   Answer: A 
+       Initial DV at N3 = (7, 6, 0, 2, 6)
+
+76.    Answer: C 
+        Step 1: After first update (given from previous
+
+part) 
+ 
+Distance vector at N3 becomes: 
+(3, 2, 0, 2, 5) 
+ 
+ 
+Step 2: Link N1–N2 goes down 
+ 
+At N2: distance to N1 becomes ∞ 
+So updated DV at N2: 
+(∞, 0, 2, 7, 3) 
+ 
+ 
+Step 3: Next round update at N3 
+ 
+Neighbors of N3: N2 and N4 
+Costs: 
+C(3→2) = 2 
+C(3→4) = 2 
+ 
+ 
+Compute distance to N1 at N3: 
+ 
+Via N2: 
+2 + D2(N1) = 2 + ∞ = ∞ 
+ 
+Via N4: 
+2 + D4(N1) = 2 + 8 = 10 
+ 
+ 
+Take minimum: 
+ 
+min(∞, 10) = 10 
+ 
+77.    Answer: C 
+       After distance vector stabilizes, only shortest
+
+Link cost N2–N3 reduces from 6 → 2 
+ 
+So N3 updates only that entry immediately: 
+New DV at N3 (before exchange) = (7, 2, 0, 2, 6) 
+ 
+ 
+Neighbors of N3: 
+From distances → neighbors are N2 and N4 
+ 
+Distance vectors received: 
+From N2: (1, 0, 6, 7, 3) 
+From N4: (8, 7, 2, 0, 4) 
+ 
+Update using Bellman-Ford: 
+Formula: 
+D₃(x) = min [ cost(3→2) + D₂(x), cost(3→4) +
+
+path links are used. 
+So we need to find links that are never part of 
+any shortest path between any pair of nodes. 
+ 
+ 
+Edges from diagram: 
+ 
+R1–R2 = 6 
+R1–R3 = 3 
+R2–R3 = 2 
+R2–R4 = 7 
+R3–R5 = 9 
+R4–R5 = 1 
+R4–R6 = 8 
+R5–R6 = 4 
+ 
+ 
+Find useful shortest paths: 
+ 
+R1 → R2: via R3 → cost = 3 + 2 = 5 (better than 6) 
+→ edge R1–R2 NOT used 
+ 
+R3 → R5: direct = 9 
+via R4: 2 + 7 + 1 = 10 (worse) 
+via R1? not better → so R3–R5 IS used 
+ 
+R2 → R4: direct = 7 
+via R3–R5–R4 = 2 + 9 + 1 = 12 (worse) → used 
+ 
+R4 → R6: 
+via R5 = 1 + 4 = 5 (better than 8) → edge R4–R6 
+NOT used
+
+D₄(x)] 
+Cost(3→2) = 2 
+Cost(3→4) = 2 
+ 
+Compute each entry: 
+To N1:
+
+via N2 → 2 + 1 = 3 
+via N4 → 2 + 8 = 10 → min = 3 
+To N2:
+
+via N2 → 2 + 0 = 2 
+via N4 → 2 + 7 = 9 → min = 2 
+To N3: 0 
+To N4:
+
+via N2 → 2 + 7 = 9 
+via N4 → 2 + 0 = 2 → min = 2 
+To N5:
+
+via N2 → 2 + 3 = 5 
+via N4 → 2 + 4 = 6 → min = 5 
+ 
+Final Distance Vector at N3: (3, 2, 0, 2, 5)
+
+--- PAGE 575 ---
+Unused links: 
+ 
+R1–R2 
+R4–R6 
+ 
+78.    Answer: C 
+       Initially unused links:
+
+82. 
+ANSWER:- D 
+ 
+(D) increases exponentially 
+ 
+83. 
+ANSWER:- C 
+ 
+Subnet mask = 255.255.248.0 
+ 
+Binary: 
+255.255.248.0 = 
+11111111.11111111.11111000.00000000 
+ 
+Number of network bits = 21 
+So host bits = 32 − 21 = 11 
+ 
+Maximum hosts per subnet = 2¹¹ − 2 
+= 2048 − 2 
+= 2046 
+ 
+84. 
+ANSWER:- B 
+ 
+Transmission rate (M)= 10 Mbps 
+Token generation rate (r) = 2 Mbps 
+ 
+Net token consumption rate (M-r) = 10 − 2 = 8 
+Mbps 
+ 
+Initial tokens (b) = 16 Megabits 
+ 
+Time = b/(M-r)=16/(10-2) = 2  
+ 
+85. 
+ANSWER:- C 
+ 
+Suppose connect() is in default blocking mode then 
+calling connect() sends SYN packet to the server. 
+Since server has not executed any accept() call it can 
+not acknowledge the SYN packet. Connect() in 
+blocking mode keep sending SYN packets at fixed 
+intervals(first after 6 sec, second after 24 sec typically 
+until 75 sec latest). This is done until an error 
+ETIMEDOUT is returned by the TCP.(in this 
+case,else there are several other type of errors 
+returned in case No port exists for that connection or 
+server id not listening etc.) 
+ 
+Here, option (B) saying that connect() blocks is not 
+entirely wrong but since we know that accept() call is 
+not made by server, connect() WILL NOT WAIT 
+FOREVER and SO IT CAN NOT BLOCK. It 
+will ultimately return with an ERROR message. 
+ 
+So, option (C) is CORRECT. 
+ 
+86.     Answer: D 
+SYN packet is sent when a TCP connection is 
+initiated (3-way handshake) 
+Check options: 
+socket 
+→ 
+just 
+creates 
+endpoint 
+bind 
+→ 
+assigns 
+local 
+address 
+listen → marks socket as passive (server side) 
+connect → initiates connection → sends SYN
+
+R1–R2 and R4–R6 
+After changing their weights to 2: 
+R1–R2 = 2 → becomes useful (clearly shortest 
+between R1 and R2 and used in multiple paths) 
+R4–R6 = 2 → check carefully: 
+R5→R6: direct = 4 
+via R4 = 1 + 2 = 3 → better 
+So traffic from R5 to R6 will go via R4 
+Now check if R5–R6 (cost 4) is used anywhere: 
+R5→R6 prefers via R4 (cost 3) 
+R3→R6 prefers via R2–R4 (2+7+2=11) instead of 
+R3–R5–R6 (9+4=13) 
+R1→R6 prefers via R2–R4 (2+7+2=11) instead of 
+R1–R3–R5–R6 (3+9+4=16) 
+So R5–R6 is never on any shortest path 
+All other links are used somewhere. 
+ 
+79. 
+ANSWER:- D 
+ 
+When we perform bitwise AND operation between 
+IP address 10.105.1.113 and 255.255.255.224, the 
+result is 10.105.1.96. 
+ 
+When we perform bitwise AND operation between 
+IP address 10.105.1.91 and 255.255.255.224, the 
+result is 10.105.1.64. 
+ 
+10.105.1.96 
+and 
+10.105.1.64 
+are 
+different 
+networks, so D is the correct answer. 
+ 
+80. 
+ANSWER:- D 
+ 
+In the IP datagram there is time to live (TTL) field. 
+It is mainly used to prevent packet looping. 
+Means every packet is associated with certain time 
+stamp (TTL), then this packet is discarded so it can 
+be used to prevent packet looping. 
+ 
+81. 
+ANSWER:- A 
+ 
+Here Minimum Permissible rate may be confusing 
+but think like that if life time of packet is given 64s 
+so this is max . Means if we increment seq.no per 
+64 sec is allowed but more than 64s should not be 
+allowed.  
+ 
+If we keep more than 64s for 1 sequence number 
+we need to wait for next sequence without any 
+reason. 
+ 
+so ans should be=1/64s = 0.015/s
+
+--- PAGE 576 ---
+= (24/x + 3 − 1)(x + 3) 
+= (24/x + 2)(x + 3) 
+ 
+Minimize: 
+= (24/x)(x+3) + 2(x+3) 
+= 24 + 72/x + 2x + 6 
+= 30 + 72/x + 2x 
+ 
+Differentiate: 
+d/dx = -72/x² + 2 = 0 
+⇒ 2 = 72/x² 
+⇒ x² = 36 
+⇒ x = 6 
+ 
+Packet size = x + header = 6 + 3 = 9 
+ 
+Answer: (d) 9 
+ 
+93. 
+ANSWER:- D 
+ 
+(d) Finding the MAC address that corresponds to an 
+IP address
+
+87. 
+ANSWER:- C 
+ 
+Class B has 16 host bits. 
+ 
+6 bits used for subnet → remaining host bits = 16 
+− 6 = 10 
+ 
+Subnets = 2⁶ − 2 = 62 
+Hosts per subnet = 2¹⁰ − 2 = 1022 
+ 
+ 
+88. 
+ANSWER:- C 
+ 
+TTL is decremented at each router hop. 
+When it becomes 0 → packet is discarded. 
+ 
+Purpose: avoid infinite routing loops in the 
+network. 
+ 
+89. 
+ANSWER:- C 
+ 
+C1: 
+Mask = /17 → block size = 128 
+Network of C1 = 203.197.0.0 – 203.197.127.255 
+C2 IP = 203.197.75.201 → lies in this range 
+So, C1 thinks C2 is in same network 
+ 
+C2: 
+Mask = /18 → block size = 64 
+Network of C2 = 203.197.64.0 – 203.197.127.255 
+C1 IP = 203.197.2.53 → NOT in this range 
+So, C2 thinks C1 is in different network 
+ 
+Answer: (c) C1 assumes C2 is on same network, 
+but C2 assumes C1 is on a different network 
+ 
+90. 
+ANSWER:- B 
+ 
+Routing happens at the IP layer (network layer), 
+not at TCP/UDP. 
+IP is connectionless → each packet is routed 
+independently. 
+ 
+So even in TCP (though it is connection-oriented), 
+packets 
+can 
+take 
+different 
+paths. 
+Same applies to UDP. 
+ 
+Answer: (b) TCP and UDP 
+ 
+91. 
+ANSWER:- D 
+ 
+Class B default = /16 
+ 
+Need ≥ 64 subnets → 2⁶ = 64 → borrow 6 bits 
+ 
+New mask = 16 + 6 = /22 
+ 
+/22 in decimal = 255.255.252.0 
+ 
+Answer: (d) 255.255.252.0 
+ 
+92. 
+ANSWER:- D 
+ 
+Number of links = 2 intermediate nodes → 3 links 
+ 
+Let payload per packet = x 
+Total packet size = x + 3 
+ 
+Number of packets = 24 / x 
+ 
+Total transmission time ∝ (number of packets + 
+number of links − 1) × packet size

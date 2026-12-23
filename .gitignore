@@ -1,0 +1,38 @@
+# Environment variables & secrets (keep example templates)
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+*.log
+
+# Node / Vite frontend
+node_modules/
+dist/
+*.tsbuildinfo
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Source PDF & intermediate extraction files
+data/source/
+data/raw/
+data/processed/chapters/
+data/processed/chapters_json/
+!data/processed/catalog.json
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

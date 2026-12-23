@@ -1,0 +1,808 @@
+SUBJECT: DATA STRUCTURE
+CHAPTER: 5 HASHING
+PAGE_RANGE: 88-94
+
+--- PAGE 88 ---
+5 
+HASHING
+
+5
+
+GATE CSE 2026 SET-1|| MSQ || 1 MARK
+
+Q1.  Consider a hash table P[0, 1, ..., 10] that is initially
+
+empty. The hash table is maintained using open 
+addressing with linear probing. The hash function 
+used is : 
+ℎ(𝑥) = (𝑥 + 7) 𝑚𝑜𝑑 11. Consider the following 
+sequence of insertions performed on 
+P: 1, 13, 22, 15, 11, 24 
+Which of the following positions in the hash table 
+is/are empty after these insertions are performed?
+
+(a) 
+Division method, i.e., use the hash function 
+ℎ(𝑘) = 𝑘 𝑚𝑜𝑑 𝑚 
+(b) 
+Universal hashing method. 
+(c) 
+Multiplication method, i.e., use the hash 
+function ℎ(𝑘) = ⌊𝑚(𝑘𝐴 −⌊𝑘𝐴⌋)⌋ , where A is 
+a carefully chosen constant. 
+(d) 
+If k is a prime number, use Division method. 
+Otherwise, use Multiplication method.
+
+(a) 
+0 
+(b) 
+10 
+GATE CSE 2022 SET-1|| MCQ || 1 MARK 
+(c) 
+2 
+(d) 
+1 
+Q5. 
+Suppose we are given n keys, m hash table slots, and
+
+two simple uniform hash functions h1 and h2. 
+Further suppose our hashing scheme uses h1 for the 
+odd keys and h2 for the even keys. What is the 
+expected number of keys in a slot?
+
+GATE 2026 SET 2 || NAT || 1 MARK
+
+Q2. 
+The keys 5, 28, 19, 15, 26, 33, 12, 17, 10 are 
+inserted into a hash table using the hash function 
+ℎ(𝑘) = 𝑘 𝑚𝑜𝑑 9. The collisions are resolved by 
+chaining. After all the keys are inserted, the length 
+of the longest chain is  
+.
+
+(a) 
+m/n 
+(b) 
+n/m 
+(c) 
+2n/m 
+(d) 
+n/2m
+
+GATE CSE 2025 SET-1|| NAT || 1 MARK
+
+Q6. 
+Consider a dynamic hashing approach for 4-bit 
+integer keys: 
+1. There is a main hash table of size 4. 
+2. The 2 least significant bits of a key is used to 
+index into the main hash table. 
+3. Initially, the main hash table entries are empty. 
+4. Thereafter, when more keys are hashed into it, to 
+resolve collisions, the set of all keys corresponding 
+to a main hash table. entry is organized as a binary 
+tree that grows on demand. 
+5. First, the 3rd least significant bit is used to divide 
+the keys into left and right subtrees. 
+6. To resolve more collisions, each node of the 
+binary tree is further sub-divided into left and right 
+subtrees based on the 4th least significant bit.
+
+Q3.  In a double hashing scheme, ℎ1(𝑘) = 𝑘 𝑚𝑜𝑑 11
+
+and ℎ2(𝑘) = 1 + (𝑘 𝑚𝑜𝑑 7) are the auxiliary hash 
+functions. The size m of the hash table is 11. The 
+hash function for the i-th probe in the open address 
+table is
+
+[ℎ1(𝑘) + 𝑖ℎ2(𝑘)] 𝑚𝑜𝑑 𝑚 The following keys are 
+inserted in the given order: 63, 50, 25, 79, 67, 24. 
+The slot at which key 24 gets stored is  
+. 
+(Answer in integers)
+
+GATE CSE 2023 SET-1|| MCQ || 1 MARK
+
+Q4.  An algorithm has to store several keys generated
+
+by an adversary in a hash table. The adversary is 
+malicious who tries to maximize the number of
+
+collisions. Let k be the number of keys, m be the 
+number of slots in the hash table, and k>m. 
+Which one of the following is the best hashing 
+strategy to counteract the adversary?
+
+GATE CSE 2021 SET-1|| MCQ || 1 MARK
+
+--- PAGE 89 ---
+7. A split is done only if it is needed, i.e., only 
+when there is a collision.
+
+Q9. Which one of the following choices gives a possible
+
+Consider the following state of the hash table.
+
+Which of the following sequences of key 
+insertions can cause the above state of the hash 
+table (assume the keys are in decimal notation)?
+
+(a) 
+5,9,4,13,10,7 
+(b) 
+9,5,10,6,7,1 
+(c) 
+10,9,6,7,5,13 
+(d) 
+9, 5,13,6,10,14
+
+(a) 46, 42, 34, 52, 23, 33 
+(b) 34, 42, 23, 52, 33, 46 
+(c) 46, 34, 42, 23, 52, 33 
+(d) 42, 46, 33, 23, 34, 52
+
+GATE CSE 2020 || NAT || 1 MARK
+
+Q7. Consider a double hashing scheme in which the
+
+primary hash function is ℎ1(𝑘) = 𝑘 𝑚𝑜𝑑 23, and 
+the secondary hash function is ℎ2(𝑘) = 1 + 
+(𝑘𝑚𝑜𝑑19). Assume that the table size is 23. Then 
+the address returned by probe 1 in the probe 
+sequence (assume that the probe sequence begins at 
+probe 0) for key value k=90 is  
+.
+
+Q10. Which one of the following hash functions on
+
+integers will distribute keys most uniformly over 10 
+buckets numbered 0 to 9 for i ranging from 0 to 2020?
+
+(a) 
+h(i)= i2 mod 10 
+(b) 
+h(i)= i3 mod 10 
+(c) 
+h(i)=(11*i2) mod 10 
+(d) 
+h(i)=(12*i2) mod 10
+
+GATE CSE 2015 SET-1|| MCQ || 2 MARKS
+
+Q8. A hash table of length 10 uses open addressing with
+
+hash function ℎ(𝑘) = 𝑘 𝑚𝑜𝑑 10, and linear 
+probing. After inserting 6 values into an empty hash 
+table, the table is as shown below
+
+Q11. Consider a hash table with 9 slots. The hash function
+
+is ℎ(𝑘) = 𝑘 𝑚𝑜𝑑 9. The collisions are resolved by 
+chaining. The following 9 keys are inserted in the 
+order: 5, 28, 19, 15, 20, 33, 12, 17, 10. The maximum, 
+minimum, and average chain lengths in the hash 
+table, respectively, are
+
+(a) 
+3,0,and 1 
+(b) 
+3,3,and 3 
+(c) 
+4,0,and 1 
+(d) 
+3,0,and 2
+
+How many different insertion sequences of the key 
+values using the same hash function and linear 
+probing will result in the hash table shown above?
+
+(a) 
+10 
+(b) 
+20 
+(c) 
+30 
+(d) 
+40
+
+Q12. Consider a hash table with 100 slots. Collisions are
+
+GATE CSE 2015 SET-1|| MCQ || 2 MARKS
+
+order in which the key values could have been 
+inserted in the table?
+
+GATE CSE 2015 SET-2 || MCQ || 2 MARK
+
+GATE CSE 2014 SET-1|| MCQ || 1 MARK
+
+GATE CSE 2014 SET-3|| MCQ || 1 MARK
+
+resolved using chaining. Assuming simple uniform
+
+--- PAGE 90 ---
+hashing, what is the probability that the first 3 slots 
+are unfilled after the first 3 insertions?
+
+(c).
+
+(a) 
+(97 x 97 x 97)/1003 
+(b) 
+(99 x 98 x 97)/1003 
+(c) 
+(97 x 96 x 95)/1003 
+(d) 
+(97 x 96 x 95)/(3! x 1003)
+
+GATE CSE 2009 || MCQ || 2 MARK
+
+Q13. The keys 12,18,13,2,3,23,5 and 15 are inserted
+
+into an initially empty hash table of length 10 using 
+open addressing with hash function ℎ(𝑘) = 𝑘 mod 
+10 and linear probing. What is the resultant hash 
+table ?
+
+(a)
+
+0
+
+1
+
+2 
+2
+
+3 
+2
+
+4
+
+5 
+1
+
+6
+
+7
+
+8 
+1
+
+9
+
+(b)
+
+0
+
+Q14. Consider a hash table of size seven, with starting
+
+1
+
+index zero, and a hash function h(x) = (3x + 4) mod 
+7 . Assuming the hash table is initially empty, which 
+of the following is the contents of the table when the 
+sequence 1, 3, 8, 10 is inserted into the table using 
+closed hashing? 
+Note that “–” denotes an empty location in the table.
+
+2 
+12
+
+3 
+13
+
+4
+
+5 
+5
+
+6
+
+7
+
+8 
+18
+
+9
+
+0
+
+1
+
+2 
+12
+
+3 
+13
+
+4 
+2
+
+5 
+3
+
+6 
+23
+
+7 
+5
+
+8 
+18
+
+9 
+15
+
+(d).
+
+0
+
+1
+
+2 
+12,2
+
+3 
+13,3,23
+
+4
+
+5 
+5,15
+
+6
+
+7
+
+8 
+18
+
+9
+
+GATE CSE 2008 SET-1|| MCQ || 1 MARK
+
+(a) 
+8, –, –, –, –, –, 10 
+(b) 
+1, 8, 10, –, –, –, 3 
+(c) 
+1, –, –, –, –, –, 3 
+(d) 
+1, 10, 8, –, –, –, 3
+
+--- PAGE 91 ---
+Empty positions among options: 
+0 → filled 
+10 → filled 
+2 → empty 
+1 → filled 
+Correct answer: (C) 2
+
+ANSWER KEY
+
+𝟏. (𝐜) 
+𝟐. (𝟑) 
+𝟑. (𝟏𝟎) 
+𝟒. (𝐛) 
+𝟓. (𝐛) 
+𝟔. (𝐜) 
+𝟕. (𝟏𝟑) 
+𝟖. (𝐜) 
+𝟗. (𝐜) 
+𝟏𝟎. (𝐛) 
+𝟏𝟏. (𝐚) 
+𝟏𝟐. (𝐚) 
+𝟏𝟑. (𝐜) 
+𝟏𝟒. (𝐛)
+
+2. 
+ANSWER:- 3 
+Explanation: 
+Hash function:
+
+HINTS & SOLUTION
+
+1. ANSWER : C 
+Explanation:Hash table size = 11
+
+Indices: 0 to 10 
+Hash function: 
+h(x) = (x + 7) mod 11 
+Linear probing 
+Insert in order: 1, 13, 22, 15, 11, 24 
+Insert 1:
+
+h(1) = (1 + 7) mod 11 = 8 
+Place at index 8 
+Insert 13:
+
+h(13) = (13 + 7) mod 11 = 20 mod 11 = 9 
+Place at index 9 
+Insert 22:
+
+Index 6 → 15, 33 (length = 2) 
+Index 8 → 26, 17 (length = 2) 
+Index 3 → 12 (length = 1) 
+Index 5 → 5 (length = 1) 
+Longest chain length = 3 
+Final Answer: 3
+
+h(22) = (22 + 7) mod 11 = 29 mod 11 = 7 
+Place at index 7 
+Insert 15:
+
+h(15) = (15 + 7) mod 11 = 22 mod 11 = 0 
+Place at index 0 
+Insert 11:
+
+h(11) = (11 + 7) mod 11 = 18 mod 11 = 7 
+Index 7 occupied → probe 
+Index 8 occupied → probe 
+Index 9 occupied → probe 
+Index 10 empty → place at 10 
+Insert 24:
+
+3. 
+ANSWER=10 
+Explanation 
+h₁(k) = k mod 11 
+h₂(k) = 1 + (k mod 7) 
+Hash formula for i-th probe: 
+(h₁(k) + i·h₂(k)) mod 11 
+Insert keys one by one. 
+Key 63 
+h₁ = 63 mod 11 = 8 
+Slot 8 is empty → place 63 at index 8 
+Key 50 
+h₁ = 50 mod 11 = 6 
+Slot 6 is empty → place 50 at index 6 
+Key 25 
+h₁ = 25 mod 11 = 3 
+Slot 3 is empty → place 25 at index 3 
+Key 79 
+h₁ = 79 mod 11 = 2 
+Slot 2 is empty → place 79 at index 2 
+Key 67 
+h₁ = 67 mod 11 = 1 
+Slot 1 is empty → place 67 at index 1
+
+h(24) = (24 + 7) mod 11 = 31 mod 11 = 9 
+Index 9 occupied → probe 
+Index 10 occupied → probe 
+Index 0 occupied → probe 
+Index 1 empty → place at 1 
+Final table: 
+0 → 15 
+1 → 24 
+2 → empty 
+3 → empty 
+4 → empty 
+5 → empty 
+6 → empty 
+7 → 22 
+8 → 1 
+9 → 13 
+10 → 11
+
+h(k) = k mod 9 
+Compute hash values: 
+5 mod 9 = 5 
+28 mod 9 = 1 
+19 mod 9 = 1 
+15 mod 9 = 6 
+26 mod 9 = 8 
+33 mod 9 = 6 
+12 mod 9 = 3 
+17 mod 9 = 8 
+10 mod 9 = 1 
+Now group by index: 
+Index 1 → 28, 19, 10 (length = 3)
+
+--- PAGE 92 ---
+the same 3rd bit, causing a collision that is resolved 
+by splitting on the 4th bit, while 13 differs at the 3rd 
+bit. This exactly reproduces the structure in the 
+given hash table state
+
+Key 24 
+h₁ = 24 mod 11 = 2 (collision, 79 already there) 
+h₂ = 1 + (24 mod 7) = 1 + 3 = 4 
+Now probe: 
+i = 1 
+(2 + 1·4) mod 11 = 6 → occupied (50) 
+i = 2 
+(2 + 2·4) mod 11 = 10 → empty 
+So key 24 is stored at slot 10.
+
+7. 
+Answer: 13 
+Explanation:Given 
+h₁(k) = k mod 23 
+h₂(k) = 1 + (k mod 19) 
+Table size m = 23 
+Key k = 90 
+First compute the hash values. 
+h₁(90) = 90 mod 23 = 21 
+h₂(90) = 1 + (90 mod 19) = 1 + 14 = 15 
+The probe sequence formula is 
+(h₁(k) + i·h₂(k)) mod m 
+Since probe sequence begins at probe 0, probe 1
+
+4 
+Answer: B 
+Explanation: 
+The correct answer is Universal hashing 
+method. 
+In division and multiplication methods, the hash 
+function is fixed and deterministic. A malicious 
+adversary who knows the hash function can 
+deliberately choose keys that map to the same slot
+
+corresponds to i = 1. 
+Address at probe 1 
+= (21 + 1·15) mod 23 
+= 36 mod 23 
+= 13 
+Final Answer: 13
+
+and 
+cause  maximum collisions. 
+Therefore, these 
+methods 
+are weak against adversarial inputs. 
+In universal hashing, the hash function is chosen 
+randomly from a family of hash functions at
+
+8. 
+Answer:C 
+Final table with keys and their home slots:
+
+runtime. 
+Since the adversary does not know which specific 
+function will be used, they cannot force many keys
+
+to 
+collide. This randomization guarantees that the 
+expected number of collisions remains low even in
+
+the 
+worst case.
+
+5 
+Answer: B 
+Explanation: Each key, whether odd or even, is 
+hashed uniformly into the m slots because both h₁ 
+and h₂ are simple uniform hash functions. Odd 
+keys use h₁ and even keys use h₂, but both 
+functions distribute their respective keys 
+uniformly over all m slots. So, on average, each 
+slot receives an equal share of the total n keys. 
+Therefore, the expected number of keys in any slot 
+is total keys divided by total slots, which is n / m.
+
+6. 
+Answer: C . 
+Explanation: 
+Using the last 2 bits for the main table, slot 00 
+remains empty and slot 11 contains exactly one 
+key, which matches the figure. In option C, keys 
+map as follows: 10 and 6 go to slot 10, and they 
+differ in the 3rd least significant bit, so only one 
+split is needed, matching the tree shown. Keys 9, 
+5, and 13 go to slot 01; among them, 9 and 5 have
+
+42 → 2 (placed at 2)
+
+23 → 3 (placed at 3)
+
+34 → 4 (placed at 4)
+
+52 → 2 (placed at 5)
+
+46 → 6 (placed at 6)
+
+33 → 3 (placed at 7) 
+Important dependencies (due to linear 
+probing): 
+52 can be placed at slot 5 only if slots 2, 3, 
+and 4 are already occupied
+
+→ therefore, 42, 23, and 34 must be inserted 
+before 52 
+33 can be placed at slot 7 only if slots 3, 4, 5, 
+and 6 are already occupied
+
+→ therefore, 23, 34, 52, and 46 must be 
+inserted before 33 
+The remaining keys (42, 23, 34, 46) are 
+relatively independent among themselves, 
+subject only to the above constraints. 
+Counting all valid permutations under these 
+partial-order constraints yields a total of 30 
+insertion sequences. 
+Final answer: 30
+
+--- PAGE 93 ---
+9. 
+Answer:(C)
+
+Explanation: Insert elements one by one:
+
+1. Insert 46 
+ℎ(46) = 6→ place at index 6 
+2. Insert 34 
+ℎ(34) = 4→ place at index 4 
+3. Insert 42 
+ℎ(42) = 2→ place at index 2 
+4. Insert 23 
+ℎ(23) = 3→ place at index 3 
+5. Insert 52 
+ℎ(52) = 2(occupied) 
+→ check 3 (occupied) 
+→ check 4 (occupied) 
+→ check 5 (empty) → place at index 5 
+6. Insert 33 
+ℎ(33) = 3(occupied) 
+→ check 4 (occupied) 
+→ check 5 (occupied) 
+→ check 6 (occupied) 
+→ check 7 (empty) → place at index 7
+
+= 
+1 
+Correct Answer :3,0,and 1
+
+Final Table Obtained:
+
+12. Answer: A 
+Explanation: 
+There are 100 slots and hashing is simple 
+uniform, so each insertion independently goes to any 
+slot with probability 1/100. 
+For one insertion, the probability that it does not go 
+into the first 3 slots is 
+(100 − 3) / 100 = 97 / 100 
+Since insertions are independent, for 3 insertions the 
+probability is 
+(97 / 100) × (97 / 100) × (97 / 100) 
+So the required probability is 
+(97 × 97 × 97) / 100³ 
+Correct answer is 
+(97 × 97 × 97) / 100³
+
+2 → 42 
+3 → 23 
+4 → 34 
+5 → 52 
+6 → 46 
+7 → 33
+
+10. 
+Answer: B 
+Explanation : For i = 0 to 9, the pattern repeats for 
+all larger values. 
+i² mod 10 gives only these digits: 0, 1, 4, 5, 6, 9. 
+Some buckets (2, 3, 7, 8) never get any value, so 
+distribution is not uniform. 
+i³ mod 10 gives all digits from 0 to 9 exactly once 
+in a cycle. So every bucket gets almost equal 
+number of keys. This is the most uniform. 
+(11·i²) mod 10 is same as i² mod 10 because 11 mod 
+10 = 1. So it has the same problem as the first one. 
+(12·i²) mod 10 becomes (2·i²) mod 10. This still 
+produces only a few digits and does not cover all 
+buckets evenly.
+
+13. 
+ANSWER : C 
+Explanation : Keys: 12, 18, 13, 2, 3, 23, 5, 15
+
+Correct answer is h(i) = i³ mod 10.
+
+11. 
+Answer: A 
+Explanation: Hash table size = 9 
+Hash function h(k) = k mod 9 
+Insert keys one by one and find their slots. 
+5 mod 9 = 5 → slot 5 
+28 mod 9 = 1 → slot 1
+
+19 mod 9 = 1 → slot 1 
+15 mod 9 = 6 → slot 6 
+20 mod 9 = 2 → slot 2 
+33 mod 9 = 6 → slot 6 
+12 mod 9 = 3 → slot 3 
+17 mod 9 = 8 → slot 8 
+10 mod 9 = 1 → slot 1 
+Now count chain lengths in each slot (0 to 8). 
+Slot 0 → 0 
+Slot 1 → 3 (28, 19, 10) 
+Slot 2 → 1 
+Slot 3 → 1 
+Slot 4 → 0 
+Slot 5 → 1 
+Slot 6 → 2 (15, 33) 
+Slot 7 → 0 
+Slot 8 → 1 
+Maximum chain length = 3 
+Minimum chain length = 0 
+Average chain length = total keys / total slots = 9 / 9
+
+Hash function: h(k) = k mod 10 
+Collision handling: Linear probing 
+Table size = 10 (index 0 to 9) 
+Now insert one by one. 
+12 mod 10 = 2 → place at index 2 
+18 mod 10 = 8 → place at index 8 
+13 mod 10 = 3 → place at index 3 
+2 mod 10 = 2 → collision at 2 
+Next free slot → 3 (occupied) 
+Next → 4 (empty) → place at 4
+
+--- PAGE 94 ---
+3 mod 10 = 3 → collision 
+4 occupied 
+5 empty → place at 5 
+23 mod 10 = 3 → collision 
+4 occupied 
+5 occupied 
+6 empty → place at 6 
+5 mod 10 = 5 → collision 
+6 occupied 
+7 empty → place at 7 
+15 mod 10 = 5 → collision 
+6 occupied 
+7 occupied 
+8 occupied 
+9 empty → place at 9 
+Final hash table: 
+Index 2 → 12
+
+Index 3 → 13 
+Index 4 → 2 
+Index 5 → 3 
+Index 6 → 23 
+Index 7 → 5 
+Index 8 → 18 
+Index 9 → 15 
+This matches option (C).
+
+14 
+ANSWER : B. 
+Explanation : Table size = 7
+
+Hash function: 
+h(x) = (3x + 4) mod 7 
+Closed hashing = linear probing 
+Insert in order: 1, 3, 8, 10 
+Step 1: Insert 1
+
+h(1) = (3×1 + 4) mod 7 = 7 mod 7 = 0 
+Place 1 at index 0 
+Step 2: Insert 3
+
+h(3) = (9 + 4) mod 7 = 13 mod 7 = 6 
+Place 3 at index 6 
+Step 3: Insert 8
+
+h(8) = (24 + 4) mod 7 = 28 mod 7 = 0 
+Index 0 occupied → linear probe 
+Index 1 empty → place 8 at index 1 
+Step 4: Insert 10
+
+h(10) = (30 + 4) mod 7 = 34 mod 7 = 6 
+Index 6 occupied → probe 
+Index 0 occupied → probe 
+Index 1 occupied → probe 
+Index 2 empty → place 10 at index 2 
+Final table (index 0 to 6): 
+0 → 1 
+1 → 8 
+2 → 10 
+3 → –
+
+4 → – 
+5 → – 
+6 → 3 
+Correct answer: (B) 1, 8, 10, –, –, –, 3

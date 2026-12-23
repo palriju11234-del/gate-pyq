@@ -1,0 +1,1632 @@
+SUBJECT: DATABASE
+CHAPTER: 3 RELATIONAL ALGEBRA
+PAGE_RANGE: 388-399
+
+--- PAGE 388 ---
+RELATIONAL ALGEBRA 
+3
+
+R 
+A 
+B 
+10 
+20 
+20 
+30 
+30 
+40 
+30 
+50 
+50 
+95
+
+GATE CSE-2026  SET-1 MCQ (2-MARKS)
+
+Q1. 
+Consider a relational database schema with two
+
+relations 𝑅(𝑃, 𝑄) and 𝑆(𝑋, 𝑌) 
+Let 𝐸= {⟨𝑢⟩∣∃𝑣∃𝑤⟨𝑢, 𝑣⟩∈𝑅∧⟨𝑣, 𝑤⟩∈𝑆} be a 
+tuple relational calculus expression. 
+Which one of the following relational algebraic 
+expressions is equivalent to 𝐸 ? 
+(a)  Π𝑃(𝑅⋈𝑅.𝑃=𝑆.𝑋𝑆) 
+(b)  Π𝑃(𝑆⋈𝑆.𝑋=𝑅.𝑄𝑅) 
+(c)  Π𝑃(𝑅⋈𝑅.𝑃=𝑆.𝑌𝑆) 
+(d)  Π𝑃(𝑆⋈𝑆.𝑌=𝑅.𝑄𝑅) 
+ 
+ 
+  
+ 
+ 
+Q2. 
+Consider two relations describing teams and players in 
+a sports league: teams (𝑡𝑖𝑑,𝑡𝑛𝑎𝑚𝑒): 𝑡𝑖𝑑, 𝑡𝑛𝑎𝑚e are 
+team-id and team-name, respectively.𝑝𝑙𝑎𝑦𝑒𝑟𝑠(𝑝𝑖𝑑, 
+𝑝𝑛𝑎𝑚𝑒,𝑡𝑖𝑑): 𝑝𝑖𝑑, 𝑝𝑛𝑎𝑚𝑒, and 𝑡𝑖𝑑 denote player-id, 
+playername and the team-id of the player, respectively. 
+Which ONE of the following tuple relational calculus 
+queries returns the name of the players who play for the 
+team having name as 'MI'?
+
+GATE CSE-2025  SET-1 MCQ (2-MARKS)
+
+Q4. 
+Consider the following three relations in a relational 
+database: 
+Employee(eId, eName) 
+ Brand(bId, bName) 
+ Own(eId, bId) 
+Which of the following relational algebra expressions 
+returns the set of eIds who own all the brands?  
+ 
+(a) 
+π eId ( (π eId,bld (Own)) / π bId (Brand) ) 
+(b) 
+π eId (Own) − π eId ( (π eId (Own) × π bId (Brand)) − 
+π eId,bld Own )) 
+(c) 
+π eId( π eId,bld (Own) / π bId (Own)
+
+(a) { 𝑝. 𝑝𝑛𝑎𝑚𝑒 | 𝑝∈𝑝𝑙𝑎𝑦𝑒𝑟𝑠∧∃𝑡
+
+(𝑡∈𝑡𝑒𝑎𝑚𝑠∧𝑝.𝑡𝑖𝑑 = 𝑡.𝑡𝑖𝑑∧𝑡.𝑡𝑛𝑎𝑚𝑒 = ′𝑀𝐼′) 
+(b) { 𝑝. 𝑝𝑛𝑎𝑚𝑒 | 𝑝∈𝑡𝑒𝑎𝑚𝑠∧∃𝑡 (𝑡∈𝑝𝑙𝑎𝑦𝑒𝑟𝑠∧𝑝.𝑡𝑖𝑑 =
+
+𝑡.𝑡𝑖𝑑∧𝑡.𝑡𝑛𝑎𝑚𝑒 =′𝑀𝐼′)} 
+(c) { 𝑝. 𝑝𝑛𝑎𝑚𝑒 | 𝑝∈𝑝𝑙𝑎𝑦𝑒𝑟𝑠∧∃𝑡 (𝑡∈𝑡𝑒𝑎𝑚𝑠∧𝑡.𝑡𝑛𝑎𝑚𝑒
+
+= ′𝑀𝐼′)} 
+(d) { 𝑝. 𝑝𝑛𝑎𝑚𝑒 | 𝑝∈𝑡𝑒𝑎𝑚𝑠∧∃𝑡 (𝑡∈𝑝𝑙𝑎𝑦𝑒𝑟𝑠∧𝑡.𝑡𝑛𝑎𝑚𝑒
+
+= ′𝑀𝐼′)}
+
+GATE CSE-2024  SET-1 NAT (1-MARKS)
+
+Q3. 
+Consider the following two relations, R(A,B) and
+
+S(A,C):
+
+S
+
+A 
+C
+
+10 
+90
+
+30 
+45
+
+40 
+80
+
+The total number of tuples obtained by evaluating the 
+following expression 
+σB<C(R⋈R.A=S.A S) is ___________.
+
+GATE CSE-2022   MSQ (1-MARKS)
+
+(d) 
+π eId ( (π eId (Own) × π bId (Own)) / π bId (Brand) )
+
+--- PAGE 389 ---
+GATE CSE-2021  SET-1 MCQ (2-MARKS)
+
+Q5. 
+The following relation records the age of 500 employees
+
+Q8. 
+Consider the following relations P(X, Y, Z), Q(X, Y, T) 
+and R(Y, V). 
+ 
+ 
+Table : P
+
+of a company, where empNo (indicating the employee 
+number) is the key : 
+ 
+ empAge(empNo,age)  
+ 
+ Consider the following relational algebra expression 
+                   Π𝑒𝑚𝑝×𝑁𝑜(𝑒𝑚𝑝𝐴𝑔𝑒⋈(𝑎𝑔𝑒>𝑎𝑔𝑒1) 𝜌𝑒𝑚𝑝𝑁𝑜1,𝑎𝑦𝑒1(𝑒𝑚𝑝𝐴𝑔𝑒))
+
+What does the above expression generate?
+
+(a) 
+Employee numbers of all employees whose age 
+is not the minimum. 
+(b) 
+Employee numbers of all employees whose age 
+is the minimum. 
+(c) 
+Employee numbers of all employees whose age 
+is    more than the age of exactly one other 
+employee. 
+(d) 
+Employee numbers of only those employees 
+whose age is the maximum.
+
+Table : Q
+
+GATE CSE-2021  SET-1 NAT (1-MARKS)
+
+Q6. 
+A relation r(A, B) in a relational database  has 1200 
+tuples. The attribute A has integer values ranging from 6 
+to 20, and the attribute B has integer values ranging from 
+1 to 20. Assume that the attribute A and B  are 
+independently distributed.  The estimated number of 
+tuples in the output of σ(A>10)v(B=18)(r) is ______.
+
+Table : R
+
+GATE CSE-2021  SET-2 MCQ (2-MARKS)
+
+Q7. 
+Consider the following statements S1 and S2 about the 
+relational data model: 
+ 
+S1: A relation scheme can have at most one foreign key. 
+ 
+S2: A foreign key in a relation scheme R cannot be used 
+to refer to tuples of R. 
+ 
+Which one of the following choices is correct?
+
+How many tuples will be returned by the following 
+relational algebra query? 
+πx(σ(P.Y = R.Y ∧ R.V = V2(P X R))) - πx(σ(Q.Y = R.Y ∧ Q.T > 2(Q X 
+R)))
+
+(a) 
+S1 is false and S2 is true. 
+(b) 
+S1 is true and S2 is false. 
+(c) 
+Both S1 and S2 are false.
+
+(d) 
+Both S1 and S2 are true.
+
+Q9. 
+Consider the relations r(A, B) and s(B, C), where s,B is a 
+primary key and r.B is a foreign key referencing s.B. 
+Consider the query:
+
+GATE CSE-2019  NAT (2-MARKS)
+
+X 
+Y 
+Z
+
+X1 
+Y1 
+Z1
+
+X1 
+Y1 
+Z2
+
+X2 
+Y2 
+Z2
+
+X2 
+Y4 
+Z4
+
+X 
+Y 
+T
+
+X2 
+Y1 
+2
+
+X1 
+Y2 
+5
+
+X1 
+Y1 
+6
+
+X3 
+Y3 
+1
+
+Y 
+V
+
+Y1 
+V1
+
+Y3 
+V2
+
+Y2 
+V3
+
+Y2 
+V2
+
+GATE CSE-2018  MCQ (2-MARKS)
+
+--- PAGE 390 ---
+Q: r ⟕ (σ B<5 (s)) 
+ 
+Let LOJ denote the natural left outer-join operation. 
+Assume that r and s contain no null values. 
+ 
+Which one of the following queries is NOT equivalent 
+to Q?  
+ 
+ 
+ 
+(a) 
+σ B<5 (r ⋈ s) 
+(b) 
+σ B<5 (r LOJ s) 
+(c) 
+r LOJ (σ B<5 (s)) 
+(d) 
+σ B<5 (r LOJ s)
+
+GATE CSE-2017  SET-1  MCQ (1-MARKS)
+
+Q10. Consider a database that has the relation schemas
+
+EMP(Empld, 
+EmpName, 
+Deptld) 
+and 
+DEPT(DeptName, Deptld). Note that the Deptldcan  be 
+permitted to a NULL in the relation EMP. Consider the 
+following queries on the database expressed in tuple 
+relational calculus. 
+ 
+(I) {t|∃u ϵ EMP(t[EmpName) = u[EmpName] Λ ∀  
+ 
+         ∨ϵ DEPT(t[Deptld] ≠ V[Deptld]))} 
+ 
+(II) {t|∃u ϵ EMP(t[EmpName) = u[EmpName] Λ ∃∨ ϵ 
+DEPT(t[Deptld] ≠V[Deptld]))} 
+ 
+(III) {t|∃u ϵ EMP(t[EmpNmae) = u[EmpName] Λ ∃∨ ϵ 
+DEPT(t[Deptld] =V[Deptld]))} 
+ 
+Which of the above queries are safe?  
+ 
+(a) I and II only 
+(b) I and III only 
+(c) II and III only 
+(d) I, II and III.
+
+The following query is run on the database: 
+T1 ← π CourseName (σ StudentName = 'SA' (CR)) 
+T2 ← CR ÷ T1 
+The number of rows in T2 is ______.
+
+GATE CSE-2015 SET-2  MCQ (2-MARKS) 
+GATE CSE-2017 SET-1 NAT (2-MARKS)
+
+Q11. 
+ Consider a database that has the relation schema 
+ CR(StudentName, CourseName). An instance of the 
+schema CR is as given below: 
+CR Table
+
+Q12. Consider two relations R1(A, B) with the tuples (1, 5), (3,
+
+7) and R2(A, C) = (1, 7), (4, 9).  
+ 
+Assume that R(A, B, C) is the full natural outer join of R1 
+and R2. Consider the following tuples of the form (A, B, 
+C): a = (1,5, null), b = (1, null, 7), c = (3, null, 9), d = (4, 7, 
+null), e = (1, 5, 7), f = (3, 7, null), g = (4, null, 9). Which 
+one of the following statements is correct?
+
+Student Name 
+Course Name
+
+SA 
+CA
+
+SA 
+CB
+
+SA 
+CC
+
+SB 
+CB
+
+SB 
+CC
+
+SC 
+CA
+
+SC 
+CB
+
+SC 
+CC
+
+SD 
+CA
+
+SD 
+CB
+
+SD 
+CC
+
+SD 
+CD
+
+SE 
+CD
+
+SE 
+CA
+
+SE 
+CB
+
+SF 
+CA
+
+SF 
+CB
+
+SF 
+CC
+
+(a) 
+R contains a,b,e,f,g but not c, d. 
+(b) 
+R contains all of a,b,c,d,e,f,g 
+(c) 
+R contains e,f,g but not a,b 
+(d) 
+R contains e but not f,g
+
+--- PAGE 391 ---
+(a) 
+relation r(R) is in the outer loop. 
+(b) 
+relation s(S) is in the outer loop. 
+(c) 
+join selection factor between r(R) and s(S) is more 
+than 0.5. 
+(d) 
+join selection factor between r(R) and s(S) is less 
+than 0.5.
+
+GATE CSE-2014 SET-3  NAT (2-MARKS)
+
+Q13. Consider the relational schema given below, where eld
+
+of the relation dependent is a foreign key referring to 
+empld of the relation employee. Assume that every 
+employee has at least one associated dependent in the 
+dependent relation. 
+ 
+employee(empld,empName,empAge) 
+ 
+dependent(depld, eld,depName, depAge). 
+ 
+Consider the following relational algebra query: 
+ 
+ΠempId ( employee ) −ΠempId ( employee 
+⋈(empId=eID )∧( empAge ≤ depAge ) dependent ) 
+ 
+The above query evaluates to the set of emplds of 
+employees whose age is greater than that of
+
+Q16. What is the optimized version of the relation algebra
+
+(a) 
+πA1(σ(F1∧F2)(r)) 
+ 
+(b) 
+πA1(σ(F1∨F2)(r)) 
+ 
+(c) 
+πA2(σ(F1∧F2)(r)) 
+ 
+(d) 
+πA2(σ(F1∨F2)(r))
+
+(a) 
+Some dependent 
+(b) 
+All dependents. 
+(c) 
+Some of his/her dependents 
+(d) 
+All of his/her dependents
+
+Q17. Consider the following relation schema  
+ 
+Students(rollno:integer, sname: string)  
+ 
+Courses(courseno:integer,cname: string) 
+ 
+Registration (rollno: integer, courseno: integer, percent: 
+real) 
+ 
+Which of the following queries are equivalent to this query 
+in English? 
+ 
+“Find the distinct names of all students who score more 
+than 90% in the course numbered 107”. 
+ 
+(I)  SELECT DISTINCT S.sname 
+ 
+FROM Students as S, Registration as R 
+ 
+WHERE R.rollno = S. rollno AND R.courseno = 107 AND 
+R.percent> 90 
+ 
+(II) πsname(σcourseno= 107 Λ percent> 90 (Registration ⋈Students))  
+ 
+(III) {T|∃S ϵ Students, ∃R ϵ Registration (S.rollno = 
+R.rollno Λ R.courseno = 107 Λ R.percent> 90 Λ T.sname 
+= S.sname)} 
+ 
+(IV) {<SN>∣∃SR∃RP(<SR,SN>∈Students∧<SR,107,RP>∈ 
+Registration∧ RP>90)}
+
+GATE CSE-2014 SET-1  MCQ (1-MARKS)
+
+Q14. Given the following statements:
+
+S1: A foreign key declaration can always be replaced by 
+an equivalent check assertion in SQL.  
+S2: Given the table R(a,b,c) where a and b together form 
+the primary key, the following is a valid table definition.
+
+CREATE TABLES ( 
+ 
+a INTEGER, 
+ 
+d integer, 
+ 
+e integer, 
+ 
+PRIMARY KEY (d), 
+ 
+FOREIGN key (a) references R) 
+ 
+Which one of the following statements is CORRECT?
+
+(a) 
+S1 is TRUE and S2 is FALSE. 
+(b) 
+Both S1 and S2 are TRUE. 
+(c) 
+S1 is FALSE and S2 is TRUE 
+(d) 
+Both S1 and S2 are FALSE.
+
+(a) 
+I, II, III and IV 
+(b) 
+I, II and III only 
+(c) 
+I, II and IV only 
+(d) 
+II, III and IV only
+
+GATE CSE-2014 SET-2 MCQ (1-MARKS)
+
+Q15. Consider a join (relation algebra) between relations r(R)
+
+Q18. Suppose R1(A, B) and R2(C, D) are two relation schemas.
+
+and s(S) using the nested loop method. There are 3 
+buffers each of size equal to disk block size, out of which 
+one buffer is reserved for intermediate results.  
+ 
+Assuming size(r(R)) < size(s(S)), the join will have 
+fewer number of disk block accesses if:
+
+GATE CSE-2014 SET-3  MCQ (1-MARKS)
+
+expression  πA1(πA2(σF1(σF2(r)))), where A1, A2 are sets of 
+attributes in r with A1 ⊂ A2 and F1, F2 are Boolean 
+expressions based on the attributes in r?
+
+GATE CSE-2013   MCQ (2-MARKS)
+
+GATE CSE-2012   MCQ (2-MARKS)
+
+Let r1 and r2 be the corresponding relation instances. B is a 
+foreign key that refers to C in R2. If data in r1 and r2 satisfy 
+referential integrity constraints, which of the following is 
+ALWAYS TRUE?
+
+--- PAGE 392 ---
+(a) 
+ ΠB(r1) – Πc(r2) = ∅  
+(b) 
+ ΠC(r2) – ΠB(r1) = ∅ 
+(c) 
+ ΠB(r1) = Πc(r2)  
+(d) 
+ΠB(r1) – Πc(r2) ≠ ∅
+
+3. {𝑡∣𝑡∈𝜋𝑅−𝑆(𝑟) ∧∀𝑣∈𝑟(∃𝑢∈𝑠(𝑢= 𝑣[𝑆] ∧𝑡=
+
+𝑣[𝑅−𝑆]))} 
+ 
+ 
+4. Select R.a, R.b 
+ 
+ 
+  From R, S 
+ Where R.c = S.c 
+ 
+Which of the above queries are equivalent? 
+ 
+(a) 
+1 and 2 
+(b) 
+1 and 3 
+(c) 
+2 and 4 
+(d) 
+3 and 4
+
+GATE CSE-2011   MCQ (2-MARKS)
+
+Q19. Consider a relational table r with sufficient number of
+
+records, having attributes A1, A2,…, An and let 1 <= p 
+<= n. Two queries Q1 and Q2 are given below. 
+ 
+Q1: 
+ π A₁, A₂, …, Aₚ ( σ Aₚ = c ( r ) ) where c is a constant. 
+ 
+Q2: 
+ π A₁, A₂, …, Aₚ ( σ c₁ ≤ Aₚ ≤ c₂ ( r ) ) where c₁ and c₂ are 
+constants. 
+ 
+The database can be configured to do ordered indexing 
+on Ap or hashing on Ap. Which of the following 
+statements is TRUE?
+
+Q22. Let R and S be two relations with the following schema:
+
+R(P, Q, R1, R2, R3) 
+S(P, Q, S1, S2) 
+where {P, Q} is the key for both schemas. Which of the 
+following queries are equivalent? 
+ 
+1. Π𝑃(𝑅⋈𝑆) 
+II. Π𝑃(𝑅) ⋈Π𝑃(𝑆) 
+III. Π𝑃(Π𝑃,𝑄(𝑅) ∩Π𝑃,𝑄(𝑆))
+
+(a) 
+Ordered indexing will always outperform 
+hashing for both queries 
+(b) 
+Hashing 
+will 
+always 
+outperform 
+ordered 
+indexing for both queries 
+(c) 
+Hashing will outperform ordered indexing on Q1, 
+but not on Q2 
+(d) 
+Hashing will outperform ordered indexing on Q2, 
+but not on Q1.
+
+IV. Π𝑃(Π𝑃,𝑄(𝑅) −(Π𝑃,𝑄(𝑅) −Π𝑃,𝑄(𝑆))) 
+     
+ 
+ 
+(a) 
+Only I and II 
+ 
+(b) 
+Only I and III 
+ 
+(c) 
+Only I, II and III 
+ 
+(d) 
+Only I, III and IV
+
+GATE CSE-2010   MCQ (2-MARKS)
+
+Q20.  The following functional dependencies hold for
+
+Q23. Which of the following tuple relational calculus
+
+relations R(A, B, C) and S(B, D, E):  
+ 
+B -> A , A -> C 
+ 
+The relation R contains 200 tuples and the relation S 
+contains 100 tuples. What is the maximum number of 
+tuples possible in the natural join of R and S (R ⋈S) ?
+
+expression(s) is/are equivalent to ∀t ∈ r (P(t))? 
+ 
+I. ¬∃t ∈ r (P(t)) 
+ II. ∃t ∉ r (P(t)) 
+ III. ¬∃t ∈ r (¬P(t)) 
+ IV. ∃t ∉ r (¬P(t)) 
+ 
+ 
+ 
+(a) 
+I only 
+(b) 
+II only 
+(c) 
+III only 
+(d) 
+III and IV only
+
+(a) 
+100 
+(b) 
+200 
+(c) 
+300 
+(d) 
+2000
+
+GATE CSE-2009 MCQ (2-MARKS)
+
+Q21.  Let R and S be relational schemes such that R = {a, b,
+
+c} and S = {c}. Now consider the following queries on 
+the database:
+
+Q24.  Consider the following relational schema: 
+ 
+• Student(school-id, sch-roll-no, sname, saddress) 
+ • School(school-id, sch-name, sch-address, sch-phone) 
+ • Enrolment(school-id, sch-roll-no, erollno, examname) 
+ • ExamResult(erollno, examname, marks) 
+ 
+Consider the following tuple relational calculus query.
+
+1  𝜋𝑅−𝑆(𝑟) −𝜋𝑅−𝑆(𝜋𝑅−𝑆(𝑟) × 𝑠−𝜋𝑅−𝑆,𝑆(𝑟)) 
+ 
+         2. {𝑡∣𝑡∈𝜋𝑅−𝑆(𝑟) ∧∀𝑢∈𝑠(∃𝑣∈𝑟(𝑢= 𝑣[𝑆] ∧𝑡=
+
+𝑣[𝑅−𝑆]))}
+
+GATE CSE-2008 MCQ (2-MARKS)
+
+GATE  CSE-2008 MCQ (1-MARKS)
+
+GATE CSE-2008 MCQ (2-MARKS)
+
+--- PAGE 393 ---
+(c) 
+Names of employees with no immediate female 
+subordinates. 
+ 
+(d) 
+Names of employees with a female supervisor. 
+ 
+ 
+ 
+ 
+Q27. Consider a selection of the form σA ≤ 100(r), where r is a
+
+{ t | ∃E ∈ Enrolment ( t = E.school-id ∧ 
+ |{ x | x ∈ Enrolment ∧x.school-id = t ∧ 
+ (∃B ∈ExamResult ( B.erollno = 
+x.erollno∧B.examname = x.examname∧B.marks> 35 )) 
+}| ÷ |{ x | x ∈ Enrolment ∧x.school-id = t }| * 100 > 35 
+) } 
+ 
+If a student needs to score more than 35 marks to pass 
+an exam, what does the query return? 
+ 
+ 
+ 
+(a) 
+The empty set 
+(b) 
+schools with more than 35% of its students  
+ 
+ 
+enrolled in some exam or the other 
+           (c) 
+Schools with a pass percentage above 35%  over 
+all exams taken together 
+          (d) 
+schools with a pass percentage above 35% over 
+each exam 
+ 
+ 
+ 
+ 
+ 
+Q25. Information about a collection of students is given by
+
+relation with 1000 tuples. Assume that the attribute values 
+for A among the tuples are uniformly distributed in the 
+interval [0, 500]. Which one of the following options is 
+the best estimate of the number of tuples returned by the 
+given selection query? 
+ 
+ 
+ 
+(a) 
+50 
+(b) 
+100 
+(c) 
+150 
+(d) 
+200 
+ 
+ 
+ 
+ 
+ 
+Q28. 
+Consider the following relation schemas :
+
+GATE  CSE-2007 MCQ (2-MARKS)
+
+the relation 
+studInfo(studId, name, sex). 
+ 
+The relation enroll(studId, courseId) gives which 
+student has enrolled for (or taken) what course(s). 
+ 
+Assume that every course is taken by at least one male 
+and at least one female student. 
+ 
+What does the following relational algebra expression 
+represent? 
+ 
+𝜋courceId ((𝜋studId (𝜎sex = 'female' ( studInfo )) ×
+             𝜋courseId ( enroll )) − enroll ) 
+ 
+ 
+(a) 
+Courses in which all the female students are 
+enrolled 
+ 
+(b) 
+Courses in which a proper subset of female 
+students are enrolled. 
+ 
+(c) 
+Courses in which only male students are 
+enrolled. 
+ 
+(d) 
+ None of the above. 
+ 
+ 
+ 
+ 
+ 
+Q26. Consider the relation employee(name, sex,
+
+GATE  CSE-2007 MCQ (2-MARKS)
+
+supervisorName) with name as the key. 
+supervisorName gives the name of the supervisor of the 
+employee under consideration. What does the following 
+Tuple Relational Calculus query produce? 
+ 
+ {e.name | employee(e) ∧ } 
+ 
+(∀x) [ ¬employee(x) ∨x.supervisorName ≠ e.name 
+∨x.sex = "male" ] } 
+ 
+ 
+ 
+(a) 
+Names of employees with a male supervisor. 
+ 
+(b) 
+Names of employees with no immediate male 
+subordinates.
+
+GATE CSE-2007 MCQ (2-MARKS)
+
+GATE CSE-2007 MCQ (2-MARKS)
+
+ b -Schema = (b-name, b -city, assets)
+
+ a-Schema = (a-num, b-name, bal)
+
+ d-Schema = (c-name, a-number)
+
+Let branch, account and depositor be respectively 
+instances of the above schemas. Assume that 
+account and depositor relations are much bigger 
+than the branch relation.
+
+Consider the following query: 
+Πc-name (𝜎b-city = "Agra" ∧ bal < 0 (branch ⋈ 
+(account ⋈ depositor) 
+Which one of the following queries is the most 
+efficient version of the above query? 
+a). Πc-name (𝜎bal <0(𝜎b-city = "Agra" branch ⋈    
+account ) ⋈ depositor ) 
+b). Πc-name (𝜎b-city = "Agra" branch ⋈(𝜎bal<0 
+account ⋈ depositor)) 
+c). Πc-name ((𝜎b-city = "Agra" branch ⋈𝜎b-city = 
+"Agra" ∧ bal < 0 account ) ⋈ depositor ) 
+d). Πc-name (𝜎b-city = "Agra" branch ⋈(𝜎b-city = 
+"Agra" ∧ bal < 0 account ⋈ depositor ))
+
+--- PAGE 394 ---
+Q29. Consider the relations r1(P, Q, R) and r2(R, S, T) with
+
+GATE CSE-2006 MCQ (1-MARKS)
+
+HINTS & SOLUTION 
+ 
+1. 
+Answer :-B 
+Explantion :- 
+Given 
+ E = { u | ∃v ∃w ( (u, v) ∈ R ∧ (v, w) ∈ S ) } 
+ 
+(u, v) ∈ R ⇒ u = P, v = Q 
+ 
+(v, w) ∈ S ⇒ v = X, w = Y 
+ 
+Common variable v ⇒ R.Q = S.X 
+ 
+Result requires only u ⇒ attribute P 
+ 
+So expression becomes: 
+ 
+      πp ( R ⋈R.Q = S.X S ) 
+ 
+Option (B) represents the same join condition. 
+ 
+Final Answer: B 
+ 
+2. 
+Answer:- A 
+Explanation 
+ 
+TRC query to return the name of the players who play for 
+the team having tname as 'M1' is  
+ 
+{p.pname | p ∈ players ∧∃t (t ∈ teams ∧p.tid = 
+t.tid∧t.tname = ‘MI’)} 
+ It selects pname from players. 
+ It ensures that p.tid = t.tid for some team t where
+
+primary keys P and R respectively. The relation r1 
+contains 2000 tuples and r2 contains 2500 tuples. The 
+maximum size of the join r1⋈ r2 is : 
+ 
+ 
+ 
+(a) 
+2000 
+ 
+(b) 
+2500 
+ 
+(c) 
+4500 
+       
+(d) 
+5000 
+ 
+ 
+ 
+Q30. Which of the following relational query languages have
+
+GATE CSE-2006 MCQ (1-MARKS)
+
+the same expressive power?  
+1. Relational algebra 
+2. Tuple relational calculus restricted to safe 
+Expressions 
+3. Domain relational calculus restricted to safe 
+expressions 
+(a) II and III only 
+ 
+(b) 
+I and II only 
+ 
+(c) 
+I and III only 
+ 
+(d) 
+I, II and III 
+ 
+ 
+ 
+Q31. Let r be a relation instance with schema R = (A, B, C,
+
+tname = 'MI'. 
+ 
+This correctly finds players belonging to the 'MI' team. 
+This query also works : {p.pname  | 
+∃t∈teams(t.tname=′M1′ ∧t.tid=p.tid)} 
+ 
+3. 
+Answer:- 2 
+ 
+Explanation:- 
+ 
+The output of R(⋈R.A=S.A S) is simply return the number 
+of tuples where R.A value is equal to S.A. So the output is 
+as follow:
+
+GATE  CSE-2005 MCQ (1-MARKS)
+
+D). We define 
+r₁ = πA,B,C (r) and r₂ = πA,D (r). 
+Let s = r₁ ⋈ r₂, where ⋈ denotes natural join. Given 
+that the decomposition of r into r₁ and r₂ is lossy, 
+which one of the following is TRUE?  
+ (a) s ⊂ r 
+ (b) r ∪ s = r 
+ (c) r ⊂ s 
+ (d) r ⋈ s = s
+
+ANSWER KEY 
+ 
+ 
+ 
+ 
+ 
+1. (b) 
+2. (a) 
+3. (2) 
+4. (a,b)
+
+5.(a) 
+6.(820) 
+7. (c) 
+𝟖. (𝟏)
+
+9.(c) 
+10. (d) 
+11. (4) 
+12. (c)
+
+13.(d) 
+14. (d) 
+15. (a) 
+16. (a)
+
+17.(a) 
+18. (a) 
+19. (c) 
+20. (a)
+
+21.(a) 
+22. (d) 
+23. (c) 
+24. (c)
+
+25.(b) 
+26. (c) 
+27. (d) 
+28. (a)
+
+So the given expression returns 2 tuples as output.
+
+29.(a) 
+30. (d) 
+31. (c)
+
+A 
+B 
+C
+
+10 
+20 
+90
+
+30 
+40 
+45
+
+30 
+50 
+45
+
+from the above table now we have to perform 
+(σB<C(R⋈R.A=S.A S)). it return the number of rows where 
+B′s value is less than C. so the output is:
+
+A 
+B 
+C
+
+10 
+20 
+90
+
+30 
+40 
+45
+
+--- PAGE 395 ---
+4. 
+Answer :- A, B 
+Explanation :-  
+ 
+π eId (Own) ÷ π bId (Brand) gives the set of eIds who 
+own every brand in the Brand relation. 
+ 
+Option (b) is an expansion of the division operation 
+using basic relational algebra operators. 
+ 
+5. 
+Answer:-A 
+Explanation :-
+
+Πx(𝜎(QY=R,Y∧Q,P,2)(Q × R))
+
+Emp No = 4 will not be selected because the condition 
+age>age1 is not satisfied for this EmpNo.  
+ 
+6. 
+Answer:- 820 
+Explantion :-  
+  
+The above answer is TRUE for SQL SELECT 
+but not for Relational Algebra as by theory 
+relational algebra operates on a set which 
+means all the elements must be distinct. Since 
+we have 15 distinct possible values for 𝐴 and 
+20 distinct possible values for 𝐵, in strict 
+relational algebra we'll get
+
+9. 
+Answer: C 
+Explantion :- 
+ 
+Option C is written as:
+
+41
+
+60 × (15 × 20) = 205. 
+Official Answer: 205 OR 820.
+
+Estimated number of tuples =
+
+7. 
+Answer:- C 
+Explantion S1: False 
+ 
+Because it is not necessary that we should always have a 
+foreign key(or) more than one FK are also possible in a 
+relation. 
+ 
+S2: False 
+ 
+Foreign Key may refer tuples of the same relation. 
+   
+Thus, Both S1 and S2 are false. is the correct answer. 
+ 
+8. 
+Answer :- 1 
+Explanation :- σ(P.Y=R.Y ∧ R.V=V2)(P × R)
+
+10. 
+Answer:- D 
+ 
+Explantion:- 
+An expression is said to be safe, if it yield a finite number 
+of tuples, otherwise unsafe. 
+(I) 
+Gives EmpNames who do not belong to any 
+Department. So, it is going to be a finite number of 
+tuples as a result. 
+(II) 
+Gives EmpNames who do not belong to some 
+Department. This is also going to have finite 
+number of tuples. 
+(III) 
+Gives EmpNames who do not belong to same 
+Department. This one will also give finite number 
+of tuples. 
+ 
+All the expressions I, II and III are giving finite 
+number of tuples. So, all are safe.
+
+Πx(𝜎(PY−RY𝑌ARY =V2)(P × R)) −Πx(𝜎(QY−RY AQTB:2 (Q × R))
+
+X1 = 1
+
+= X
+
+X2 −Y
+
+𝑟LOJ(𝜎𝐵<5(𝑠))
+
+A Left Outer Join (LOJ) guarantees that all tuples from 
+the left relation ( 𝑟 ) are preserved in the final output, 
+regardless of whether they find a match in the right 
+relation.
+
+ 
+For tuples in 𝑟 where 𝐵< 5, they will successfully 
+match with the filtered relation 𝑠.
+
+ 
+For tuples in 𝑟 where 𝐵≥5, they will find no 
+match in the filtered relation 𝜎𝐵<5(𝑠).
+
+ 
+Instead of being discarded (like in an inner join), 
+these tuples are still retained in the output, padded 
+with NULL for the attribute 𝐶.
+
+Because Option C includes tuples where 𝐵≥5 (filled 
+with NULL s for 𝐶 ), it produces a different result than 𝑄.
+
+--- PAGE 396 ---
+For each tuple r in R do 
+ 
+For each tuple s in S do 
+ 
+If r and s satisfy the join condition then 
+ 
+output the tuple. 
+ 
+The above algorithm involves (nr*bs+br) 
+ 
+block transfer and (nr+br) seeks. 
+ 
+where, 
+ 
+br → no. of blocks in R 
+ 
+bs → no. of blocks in S 
+ 
+hr → no. of tuples in R 
+ 
+To have less block accesses, nr should be less as in question 
+it is given that size(r(R)) < size(s(S)).
+
+11. 
+Answer: 4 
+Explanation:- From SA, the courses are CA, CB, CC. 
+ So, T1 = {CA, CB, CC}. 
+Now find students who have all these courses:
+
+ 
+SA → has CA, CB, CC 
+ 
+SB → missing CA 
+ 
+SC → has CA, CB, CC 
+ 
+SD → has CA, CB, CC 
+ 
+SE → missing CC 
+ 
+SF → has CA, CB, CC 
+ 
+SA ,SC, SD,SF  
+ 
+Total such students = 4 
+ 
+12. 
+Answer:- C 
+Explantion :-
+
+So, to have fewer no. of disk block accesses the relation 
+r(R) should be in outer loop. 
+ 
+16. 
+Answer:- A 
+ 
+Explanation :- Note: Nested Queries Logic works with 
+AND operation. Since A1 ⊂ A2 will get only attribute A1 
+as it is in the outside. So we can remove project A2. 
+ 
+Two Selects with Boolean expression can be combined into 
+one select with AND of two Boolean expressions. 
+ 
+17. 
+Answer:-A 
+ 
+Explanation➖The Four queries are given in SQL, RA, 
+TRC and DRC. All four of them are equivalent to the query 
+given in English. 
+ 
+18. 
+Answer:- A 
+ 
+Explantion :- Referential integrity constraints denotes that 
+all the values in foreign key should be present in the 
+primary key. 
+ 
+So we can understand that r2(C) is the superset of r1(B). 
+ 
+So (subset - superset) is always empty. 
+ 
+ R1(AB)
+
+*R2
+
+So, from the above resultant table, R contains e, f, g only 
+but not a, b. 
+ 
+13. 
+Answer :- D 
+ 
+Explanation :- On evaluating the inner query we get the 
+employees whose age is less than or equal to at least one 
+of his dependents. So, on subtracting it from the set of 
+employees, gives employees whose age is greater than 
+all of his dependents .So, All of his/her dependents is the 
+correct option. 
+14. 
+Answer:-D 
+ 
+Explantion :-  
+S1: False 
+ 
+Using a check constraint, we could be having  the same 
+effect as foreign key while adding elements to the child 
+table. But on deleting elements from the parent table, the 
+referential integrity constraint is no longer valid. So, a 
+check constraint cannot replace a foreign key. 
+ 
+S2: False: 
+ 
+Foreign key in one table should uniquely identifies a row 
+of other table. In above table definition, table S has a 
+foreign key that refers to field ‘a’ of R. The field ‘a’ in 
+table S doesn’t uniquely identify a row in table R. 
+ 
+15. 
+Answer:-A 
+ 
+Explantion :- The join relation between r(R) and s(S) 
+which is using nested loop will be as follows:
+
+19. 
+Answer:- C 
+ 
+Explantion  :-  
+ 
+ 
+Hashing works well on  "equal" queries, while ordered 
+indexing works  better on range queries. 
+ 
+For example, consider B+ tree, once we have searched a 
+key in B+; we can find range of values via the block
+
+Ex.
+
+(𝑎)    𝜋𝐵(𝑟1) −𝜋𝑐(𝑟2) = 𝜙
+          (7,8,9] −[6,7,8,9) = 𝜙
+ (b)    𝜋𝑐(𝑟2) −𝜋𝐵(𝑟1) = 𝜙
+                   [6,7,8,9) −[7,8,9] = (6) ≠𝜙
+
+(c)      𝜋𝐵(𝑟1) = 𝜋𝑐(𝑟2)]
+         [7,8,9] ≠[6,7,8,9]
+ (d)   𝜋𝐵(𝑟1) −𝜋𝑐(𝑟2) ≠𝜙
+                    [7,8,9] −[6,7,8,9] = 𝜙
+
+--- PAGE 397 ---
+pointers pointing to another block of values on the leaf 
+node level. 
+ 
+ 
+20. 
+Answer:- A 
+ 
+Explantion:- The maximum number of tuples is 100. 
+ 
+Because B -> A and A -> C in relation R, B is a key for 
+R. This means all 200 B values in R are unique. 
+ 
+The natural join matches on B. Since each of the 100 
+tuples in S can match at most one unique B value in R, 
+the maximum result size is limited by the number of 
+tuples in S. 
+ 
+21. 
+Answer :- A 
+Explanation :- Given 
+ 
+R = {a, b, c}, S = {c} 
+ 
+So R − S = {a, b} 
+ 
+Query 4 (SQL) 
+ 
+Select R.a, R.b 
+From R, S 
+Where R.c = S.c 
+ 
+⇒ Join on c and project (a,b) 
+⇒ Return (a,b) tuples of R whose c value exists in S 
+ 
+This is semi join result. 
+ 
+ 
+Query 2 (TRC) 
+ 
+t ∈ π_{R−S}(r) AND 
+ 
+∀u ∈ s ∃v ∈ r such that 
+ 
+u = v[S] AND t = v[R−S] 
+ 
+Meaning: 
+ 
+For tuple t = (a,b), for every u in S, there exists a tuple 
+v in R with 
+ v.c = u 
+ projection (a,b) = t 
+ 
+⇒ t must appear with all c values in S 
+⇒ division semantics 
+ 
+Query 3 (TRC) 
+ 
+t ∈ π_{R−S}(r) AND 
+∀v ∈ r ∃u ∈ s such that 
+ u = v[S] AND t = v[R−S] 
+ 
+Meaning: 
+For every tuple v in R having projection t, its c must be 
+in S 
+⇒ All occurrences of (a,b) in R must have c in S 
+⇒ Equivalent to semijoin result 
+ 
+Query 1 (RA) 
+            𝜋𝑅−𝑆(𝑟) −𝜋𝑅−𝑆(𝜋𝑅−𝑆(𝑟) × 𝑠−𝜋𝑅−𝑆,𝑆(𝑟))
+
+22. 
+Answer :- D 
+Explanation :- 
+ Given 
+ R(P,Q,…) and S(P,Q,…) 
+ {P,Q} is key for both
+
+⇒ Natural join R ⋈ S happens on P,Q 
+ 
+I. πP (R ⋈ S) 
+Join keeps tuples where (P,Q) exist in both relations. 
+Then project P. 
+⇒ P values whose (P,Q) pair exists in both. 
+ 
+ 
+II. πP(R) ⋈ πP(S) 
+ 
+πP(R) and πP(S) are single-attribute relations. 
+ Natural join on P ⇒ intersection of P values. 
+But this ignores Q matching. 
+⇒ Not equivalent to I. 
+ 
+ 
+III. πP ( πP,Q(R) ∩ πP,Q(S) ) 
+ Intersection of (P,Q) pairs 
+ Then project P
+
+This is exactly what join + projection in I gives. 
+⇒ Equivalent to I 
+IV. πP ( πP,Q(R) − (πP,Q(R) − πP,Q(S)) ) 
+Using identity: 
+A − (A − B) = A ∩ B 
+⇒ Expression becomes 
+πP ( πP,Q(R) ∩ πP,Q(S) ) 
+⇒ Same as III ⇒ same as I. 
+ 
+23. 
+Answer :-C 
+Explanation :-  
+Given 
+∀t ∈ r ( P(t) ) 
+Logical equivalence: 
+∀t P(t) ≡ ¬∃t ( ¬P(t) ) 
+I. ¬∃t ∈ r ( P(t) ) 
+⇒ No tuple satisfies P 
+⇒ Opposite meaning 
+  Not equivalent 
+II. ∃t ∉ r ( P(t) ) 
+⇒ Tuple outside r satisfies P 
+⇒ Irrelevant 
+  Not equivalent 
+III. ¬∃t ∈ r ( ¬P(t) ) 
+⇒ No tuple violates P 
+⇒ Equivalent to universal statement 
+✔ Equivalent 
+IV. ∃t ∉ r ( ¬P(t) ) 
+⇒ Tuple outside r violates P 
+⇒ Irrelevant 
+  Not equivalent. 
+ 
+24. 
+Answer :- C 
+Explanation :- 
+t | ∃E ∈ Enrolment t = E.school-id 
+ 
+Returns school-ids from Enrolment table SUCH THAT
+
+This is standard relational division form 
+ 
+⇒ Same as Query 2 
+ 
+Conclusion 
+ 1 ≡ 2 (division) 
+ 3 ≡ 4 (semijoin)
+
+Final Answer: A (1 and 2)
+
+--- PAGE 398 ---
+Number of tuples = 1000 × (1/5) = 200. 
+Final Answer: D. 200 
+ 
+28. 
+Answer :- A 
+Explanation :- 
+ 
+For better record processing, We should always do select 
+before join to avoid unnecessary tuples being considered 
+for join.(For an SQL query this is not strictly required as 
+DBMS will rearrange the query to make it efficient) and 
+processing a smaller table gives more efficiency than the 
+larger one. 
+ 
+option (A) 
+ 
+: П c-name (σ bal< 0 (σ b-city = "Agra" branch ⋈ account) 
+⋈ depositor) here we are doing join between relatively 
+smaller table(branch) and larger one(account) and the 
+output that this inner table gives (which is smaller in 
+comparison to joins that we are doing in B) is used for join 
+with depositor table with the selection condition.(same as 
+given query). 
+ 
+option (B) 
+ 
+: П c-name (σ b-city = "Agra" branch ⋈ (σ bal< 0 account 
+⋈ depositor)) here we are doing a join between two 
+massive table account and depositor with selection 
+condition(for balance less than zero) and the output that 
+this inner table gives is used for join with branch 
+table(relatively smaller table) with the selection condition 
+(for city Agra). (same as given query) so option A and 
+option B both are same as given query but there is 
+difference between record processing as the record 
+processing of option A will get reduced by some rate. (as 
+filtered conditions are applied after the join between one 
+smaller and one larger table which will give relatively 
+smaller table than the join of two larger tables). So, overall 
+option A is much better than option B. 
+ 
+option (C) 
+ 
+: П c-name ((σ b-city = "Agra" branch ⋈ σ b-city = "Agra" 
+depositor) Incorrect as there is no b-city column in a-
+Schema. 
+ 
+option (D) 
+ 
+: П c-name (σ b-city = "Agra" branch ⋈ (σ b-city = "Agra" 
+depositor)) Incorrect as there is no b-city column in a-
+Schema. ⋀bal< 0 account) ⋈⋀bal< 0 account ⋈ Note: 
+don't miss this sentence "account and depositor relations 
+are much bigger than the branch relation" because That 
+makes A the best answer. 
+ 
+29. 
+Answer : A 
+Explanation :- 
+r1⋈ r2  is a join operation done on the common attribute 
+R. Further R is the primary key of R2 
+ 
+When we take a , the value of common attribute( R2 in this 
+case) should match.The value of  R in r2 is matched with 
+corresponding R in r1 . So it will have 2000 tuples. So 
+correct option is (A).
+
+• |{x | x ∈ Enrolment ∧x.school-id = t ∧ (∃B 
+∈ExamResultB.erollno = x.erollno∧B.examname = 
+x.examname∧B.marks> 35)}| ÷ 
+  
+• the number of student enrolments from the school for 
+exams with marks > 35 divides 
+ 
+• |{x | x ∈ Enrolment ∧x.school-id = t}| 
+ 
+• total number of student enrolments from the school 
+  
+▪ ×100 > 35 
+  
+▪ percentage of student enrolments with mark > 35 is > 
+35 
+ 
+Since to pass an exam > 35 mark is needed, this means 
+selecting the school-ids where the pass percentage of 
+students across all the exams taken together is > 35. 
+ 
+25. 
+Answer: B 
+Explanation:-
+
+26. 
+Answer :- C 
+Explantion:- 
+ 
+The condition says: 
+ 
+For all x, 
+either x is not an employee 
+or x is not supervised by e 
+or x is male. 
+ 
+This means: 
+There does not exist any employee x such that 
+x.supervisorName = e.name AND x.sex ≠ "male". 
+ 
+So, no subordinate of e is female. 
+ 
+Therefore, e has no immediate female subordinates. 
+ 
+Final Answer: C. Names of employees with no 
+immediate female subordinates. 
+ 
+27. 
+Answer:D 
+ 
+Explanation: 
+ 
+Values are uniformly distributed in [0, 500]. 
+Range satisfying A ≤ 100 is [0, 100]. 
+Selectivity = 100 / 500 = 1/5.
+
+--- PAGE 399 ---
+30. 
+Answer : D 
+ 
+Explanation :  Relational algebra is a procedural query 
+language where we input - relations and it yields 
+relations as output. It provides method to get the result. 
+It is performed recursively on a relation and the in 
+between results are relations(output). Basic set of 
+operations for the relational model. Relational calculus 
+is a non - procedural query language. It provides the 
+query to get result. Higher level declarative language for 
+specifying relational queries. Tuple Relational Calculus 
+operates on each tuple.  
+ 
+Domain Relational Calculus operates on each column or 
+attribute. Safe expression means fixed no. of tuple or 
+column or attribute as a result But all of them has same 
+expressive power. Just different ways to do so.  
+ 
+31. 
+Answer :C 
+Explanation :- Given: 
+ 
+Here 
+decomposition of r to r1 and r2 is lossy. 
+Lossy decomposition :R1 and R2 has a common 
+attribute but the common attribute A is not key in 
+either of R1 or R2. 
+Due to this when R1 and R2 are joined,we get 
+spurious tuples which are not in Original R.
+
+Therefore, correct answer is .r⊂s

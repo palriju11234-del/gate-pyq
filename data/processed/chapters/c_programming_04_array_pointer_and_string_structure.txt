@@ -1,0 +1,1483 @@
+SUBJECT: C PROGRAMMING
+CHAPTER: 4 Array, Pointer And String , Structure
+PAGE_RANGE: 39-50
+
+--- PAGE 39 ---
+4 
+Array, Pointer And String , Structure
+
+GATE CSE – 2026 SET – 2 MCQ (1-MARKS)
+
+Q1. Consider the following ANSI-C program.
+
+#include <stdio.h>
+
+int main() {
+
+int *ptr, a, b, c;
+
+a = 5;
+
+b = 11;
+
+c = 20;
+
+ptr = &a;
+
+*ptr = c;
+
+ptr = &c;
+
+a = *(&b);
+
+c = *ptr - a;
+
+printf("%d", c); 
+    
+return 0; 
+ 
+} 
+The output of this program is __________. (answer 
+in integer)
+
+GATE CSE – 2026 SET – 2 MCQ (1-MARKS)
+
+Q2. In C runtime environment, which one of the
+
+following is stored in heap? 
+ 
+ 
+ 
+(a) 
+A static variable declared inside a function 
+      
+(b) 
+An array of integers declared inside a function 
+      
+(c) 
+A dynamically allocated array of integers 
+created using malloc() function call 
+       
+(d) 
+Return address of a function
+
+Q3 
+Consider the following C program: 
+ 
+ 
+#include < stdio.h > 
+int main(){ 
+int a; 
+int arr[5] = {30,50,10}; 
+int *ptr; 
+ptr = &arr[0] + 1; 
+a = *ptr; 
+(*ptr)++; 
+ptr++; 
+printf("%d", a + (*ptr) + arr[1]); 
+return 0; 
+} 
+ 
+The output of the above program is__________  . 
+(Answer in integer) 
+ 
+ 
+ 
+ 
+ 
+Q4 
+Consider the following C program: 
+ 
+ 
+#include < stdio.h > 
+void stringcopy(char *, char *); 
+int main(){ 
+    char a[30] = "@#Hello World!"; 
+    stringcopy(a, a + 2); 
+    printf("%s\n", a); 
+    return 0; 
+} 
+void stringcopy(char *s, char *t) { 
+    while(*t) 
+        *s++ = *t++; 
+} 
+ 
+ 
+Which ONE of the following will be the output of the 
+program? 
+ 
+a) @#Hello World! 
+ 
+b) Hello World! 
+ 
+c) ello World! 
+ 
+d) Hello World!d!
+
+GATE CSE – 2025 SET- 2 MCQ (1-MARKS)
+
+GATE CSE – 2025 SET- 2 MCQ (1-MARKS)
+
+--- PAGE 40 ---
+Q5 
+Consider the following C program: 
+ 
+ 
+#include < stdio.h > 
+void foo(int *p, int x) { 
+    *p = x; 
+} 
+int main() { 
+    int *z; 
+    int a = 20, b = 25; 
+    z = &a; 
+    foo(z, b); 
+    printf("%d", a); 
+    return 0; 
+} 
+ 
+The output of the given C  program is__________  . 
+(Answer in integer) 
+ 
+ 
+ 
+ 
+ 
+Q6 
+The pseudocode of a function fun() is given below: 
+ 
+fun(int A[0,...,n-1]) 
+{ 
+    for i=0 to n-2 
+    for j-0 to n-i-2 
+        if (A[j] > A[j+1]) 
+        then swap A[j] and A[j+1]} 
+} 
+ 
+The pseudocode of a function fun() is given below:
+
+GATE CSE – 2025 SET- 1 MCQ (1-MARKS)
+
+GATE CSE – 2025 SET- 1 MCQ (1-MARKS)
+
+fun(int A[0,...,n-1]) 
+{ 
+    for i=0 to n-2 
+    for j-0 to n-i-2 
+        if (A[j] > A[j+1]) 
+        then swap A[j] and A[j+1]} 
+}
+
+Q9.  Consider the following C program:
+
+Let 𝐴[0, … ,29] be an array storing 30 distinct integers 
+in descending order. The number of swap operations 
+that will be performed, if the function fun0 is called 
+with 𝐴[0, … ,29] as argument, is ____ . (Answer in 
+integer)
+
+GATE CSE – 2021 SET- 2 MCQ (1-MARKS)
+
+Q7. Consider the following ANSI C program.
+
+#include <stdio.h> 
+int main() { 
+    int arr[4][5]; 
+    int i, j; 
+    for (i = 0; i < 4; i++) { 
+        for (j = 0; j < 5; j++) { 
+            arr[i][j] = 10 * i + j; 
+        } 
+    } 
+    printf("%d", *(arr[1] + 9)); 
+    return 0; 
+} 
+ 
+What is the output of the above program?  
+ 
+ 
+(a) 
+14  
+ 
+ 
+ 
+(b) 
+24 
+ 
+(c) 
+30  
+ 
+ 
+ 
+(d) 
+20
+
+Q8. Consider the following C program.
+
+GATE CSE - 2020 NAT (1-MARKS)
+
+#include 
+int main () { 
+int a [4] [5] = {{1, 2, 3, 4, 5},{6, 7, 8, 9, 10},{11, 12, 
+13, 14, 15}, {16, 17, 18, 19, 20}}; 
+printf (“%d\n”, *(* (a+**a+2) +3)); 
+return (0); 
+} 
+ 
+The output of the program is _______.
+
+GATE CSE – 2019 NAT (2-MARKS)
+
+#include <stdio.h> 
+int main() { 
+    int a[] = {2, 4, 6, 8, 10}; 
+    int i, sum = 0, *b = a + 4; 
+    for (i = 0; i < 5; i++) 
+        sum = sum + (*b - i) - *(b - i); 
+    printf("%d\n", sum); 
+    return 0; 
+} 
+The output of the above C program is ____ .
+
+--- PAGE 41 ---
+Q10. Consider the following C program:
+
+GATE CSE - 2019 NAT (1-MARKS)
+
+#include <stdio.h> 
+int main (){ 
+   int arr []={1,2,3,4,5,6,7,8,9,0,1,2,5}, 
+   *ip = arr+4; 
+    printf ("%d\n", ip[1]); 
+    return 0; 
+} 
+ 
+The number that will be displayed on execution of the 
+program is _____.  
+ 
+ 
+ 
+ 
+Q11. The following function computes the maximum value
+
+GATE CSE - 2019 MCQ (2-MARKS)
+
+contained in an integer array  
+           p[] of size n (n >= 1).
+
+int max(int *p, int n) { 
+int a=0, b=n-1; 
+while (__________)  
+{ 
+     if (p[a] <= p[b]) 
+    { 
+        a = a+1; 
+} 
+      else    
+{ 
+     b = b-1; 
+     } 
+} 
+return p[a]; 
+ } 
+The missing loop condition is  
+ 
+ 
+(a) 
+a != n 
+ 
+ 
+ 
+(b) 
+b != 0 
+(c) 
+b > (a + 1)  
+ 
+(d) 
+b != a
+
+Q12. #include <stdio.h>
+
+GATE CSE - 2018 MCQ(1-MARKS)
+
+struct Ournode {  
+    char x, y, z ; 
+}; 
+int main () {  
+    struct Ournode p = {'1', '0', 'a'+2} ; 
+    struct Ournode *q = &p ; 
+    printf ("%c, %c", *((char*)q+1), *((char*)q+2)) ;  
+    return 0 ; 
+}  
+ 
+The output of this program is  
+ 
+ 
+(a) 
+0, c 
+ 
+ 
+ 
+(b) 
+0, a+2 
+ 
+(c) 
+‘0’, ‘a+2’  
+ 
+(d) 
+‘0’, ‘c’ 
+ 
+ 
+ 
+ 
+Q13. #include<stdio.h>
+
+GATE CSE - 2018 MCQ (2-MARKS)
+
+void fun1(char *s1, char *s2)  { 
+    char *tmp; 
+    tmp = s1; 
+     s1 = s2; 
+     s2 = tmp; 
+}  
+void fun2(char **s2, char **s2)  { 
+     char *tmp; 
+     tmp = *s1; 
+     *s1 = *s2; 
+     *s2 = tmp; 
+} 
+int main ()  { 
+     char *str1 = "Hi", *str2 = "Bye"; 
+      fun1(str1, str2);     
+      printf("%s %s", str1, str2);  
+      fun2(&str1, &str2);    
+      printf("%s %s", str1, str2);  
+      return 0; 
+}  
+ 
+The output of the program above is  
+ 
+(a) 
+Hi ByeBye Hi 
+ 
+ 
+(b) 
+Hi Bye Hi Bye 
+ 
+(c) 
+Bye Hi Hi Bye 
+ 
+ 
+(d) 
+Bye Hi Bye Hi
+
+--- PAGE 42 ---
+Q14. Match the following:
+
+GATE CSE – 2017 SET- 2 MCQ (1-MARKS)
+
+(P) static char var ; 
+(i) 
+Sequence 
+of 
+memory 
+locations 
+to 
+store address 
+(Q) 𝑚= malloc (10);
+
+(ii) A variable located
+
+in data section 
+of memory 
+(R) char*ptr[10]; 
+(iii) 
+Request 
+to 
+allocate a CPU 
+register to store 
+data 
+(S) register int var1;  
+(iv) A lost memory
+
+m = NULL;
+
+which cannot be 
+freed 
+ 
+  
+(a) 
+𝑃→ (ii), 𝑄→ (iv), 𝑅→ (i), 𝑆→ (iii) 
+(b) 
+𝑃→ (ii), 𝑄→ (i), 𝑅→ (iv), 𝑆→ (iii) 
+(c) 
+𝑃→ (ii), 𝑄→ (iv), 𝑅→ (iii), 𝑆→ (i) 
+(d) 
+𝑃→ (iii), 𝑄→ (iv), 𝑅→ (i), 𝑆→ (ii) 
+ 
+ 
+ 
+ 
+Q15. Consider the following function implemented in
+
+GATE CSE - 2017 MCQ(1-MARKS)
+
+void printxy (int x, int y)   { 
+int *ptr; 
+x = 0; 
+ptr = &x; 
+y = *ptr; 
+*ptr = 1; 
+printf("%d,%d",x,y); 
+} 
+The output of invoking printxy(1, 1) is_____ 
+ 
+(a) 
+0, 0 
+ 
+ 
+ 
+(b) 
+0 ,1 
+          (c) 
+1, 0 
+ 
+(d) 
+1, 1
+
+GATE CSE - 2017 NAT (2-MARKS)
+
+Q16. Consider the following snippet of a C program.
+
+Assume that swap(&x, &y)  exchanges the contents 
+of x and y. 
+int main ()  { 
+    int array[] = {3, 5, 1, 4, 6, 2}; 
+    int done = 0; 
+    int i; 
+while (done = = 0)  { 
+     done = 1; 
+     for (i=0; i<=4; i++)  { 
+            if (array[i] < array[i+1])  { 
+               swap (&array[i], &array[i+1]); 
+               done = 0; 
+        } 
+} 
+for (i=5;  i>=1;  i- -) { 
+      if (array[i] > array[i-1])   { 
+      swap(&array[i], &array[i-1]); 
+      done=0; 
+       } 
+     } 
+} 
+printf("%d", array[3]); 
+} 
+The output of the program is ________.
+
+GATE CSE - 2017 SET – 2 NAT (2-MARKS)
+
+Q17. Consider the following C program.
+
+#include<stdio.h> 
+#include<string.h> 
+int main ()  { 
+      char* c = "GATECSIT2017"; 
+      char* p = c; 
+      printf("%d", (int) strlen (c + 2[p] - 6[p] - 1)); 
+      return 0; 
+} 
+The output of the program is _________ .
+
+--- PAGE 43 ---
+GATE CSE – 2016 SET – 1 NAT (1-MARKS)
+
+Q18. #include<stdio.h>
+
+void mystery(int *ptra, int *ptrb) { 
+int *temp; 
+temp = ptrb; 
+ptrb = ptra; 
+ptra = temp; 
+} 
+int main() { 
+int a=2016, b=0, c=4, d=42; 
+mystery(&a, &b); 
+if (a < c) 
+mystery(&c, &a); 
+mystery(&a, &d); 
+printf("%d\n", a); 
+} 
+The output of the program is ________.  
+ 
+ 
+ 
+ 
+Q19. What is the output of the following C code? Assume
+
+GATE CSE – 2015 SET- 1 MCQ (1-MARKS)
+
+that the address of x is 2000 (in decimal) and an integer 
+requires four bytes of memory. 
+#include <stdio.h> 
+int main() 
+{  
+unsigned int x[4][3] = {{1, 2, 3}, {4, 5, 6},  
+{7, 8, 9}, {10, 11, 12}}; 
+printf("%u, %u, %u", x+3, *(x+3), *(x+2)+3); 
+} 
+ 
+(a) 
+2036, 2036, 2036  
+(b) 
+2012, 4, 2204 
+(c) 
+2036, 10, 10 
+ 
+ 
+(d) 
+2012, 4, 6
+
+Q20. Consider the following C program segment.
+
+GATE CSE - 2015 SET – 3 MCQ (1-MARKS)
+
+# include <stdio.h> 
+int main( ) 
+{ 
+char s1[7] = "1234", *p; 
+p = s1 + 2; 
+*p = '0' ; 
+printf ("%s", s1); 
+} 
+What will be printed by the program?
+
+(a) 
+12  
+ 
+ 
+(b) 
+120400 
+(c) 
+1204 
+ 
+ 
+ 
+(d) 
+1034
+
+GATE CSE – 2015 SET - 3 NAT (2-MARKS)
+
+Q21. Consider the following C program.
+
+# include<stdio.h> 
+int main( ) 
+{ 
+  static int a[] = {10, 20, 30, 40, 50}; 
+  static int *p[] = {a, a+3, a+4, a+1, a+2}; 
+  int **ptr = p; 
+ptr++; 
+printf("%d%d", ptr - p, **ptr}; 
+} 
+The output of the program is _________
+
+GATE CSE - 2014 SET-1 MCQ (1-MARKS)
+
+Q22. Consider the following program in C language:
+
+#include <stdio.h> 
+main() 
+{ 
+    int i; 
+    int *pi = &i; 
+scanf("%d", pi); 
+printf("%d\n", i+5); 
+} 
+Which one of the following statements is TRUE?  
+(a) 
+Compilation fails. 
+(b) 
+Execution results in a run-time error. 
+(c) 
+On execution, the value printed is 5 more than 
+the address of variable i. 
+(d) 
+On execution, the value printed is 5 more than 
+the integer value entered. 
+ 
+ 
+ 
+Q23. Let A be a square matrix of size n × n. Consider the
+
+GATE CSE – 2014 SET - 3 MCQ (2-MARKS)
+
+following pseudocode. What is the expected output?  
+C = 100; 
+for i = 1 to n do 
+for j = 1 to n do 
+{ 
+Temp = A[i] [j] + C; 
+A [i] [j] = A[j] [i]; 
+ A[j][i] = Temp – C; 
+ } 
+for i = 1 to n do 
+  for j = 1 to n do 
+        output (A[i][j]);
+
+--- PAGE 44 ---
+(a) 
+The matrix A itself 
+(b) 
+Transpose of the matrix A 
+(c) 
+Adding 100 to the upper diagonal elements and 
+subtracting 100 from lower diagonal elements 
+of A 
+(d) 
+None of the above
+
+Q24. What does the following fragment of C-program print?
+
+GATE CSE - 2011 MCQ (1-MARKS)
+
+char c[] = "GATE2011"; 
+char *p =c; 
+printf("%s", p + p[3] - p[1]) ; 
+ 
+(a) 
+GATE2011 
+ 
+ 
+(b) 
+E2011 
+(c) 
+2011 
+ 
+ 
+ 
+(d) 
+011
+
+Q25. #include<stdio.h>
+
+GATE CSE - 2010 MCQ (2-MARKS)
+
+int f(int *a, int n) 
+{ 
+    if(n <= 0) return 0; 
+    else if(*a % 2 == 0)  
+    return *a+f(a+1, n-1); 
+  Else   return *a - f(a+1, n-1); 
+} 
+int main() 
+{ 
+  int a[] = {12, 7, 13, 4, 11, 6}; 
+printf("%d", f(a, 6)); 
+getchar(); 
+  return 0; 
+}
+
+What is the value printed by the following C 
+program 
+ 
+(a) 
+-9  
+ 
+ 
+(b) 
+5 
+ 
+(c) 
+15  
+ 
+ 
+(d) 
+19
+
+GATE CSE – 2006 SET – 1 MCQ (1-MARKS)
+
+Q26. Consider the following C-function in which a[n] and
+
+b[m] are two sorted integer arrays and c[n+m] be 
+another integer array. 
+ 
+ 
+void xyz(int a[], int b[], int c[]) 
+ 
+{ 
+    
+ 
+int i, j, k; 
+    
+ 
+i = j = k = 0; 
+ 
+ 
+while ((i < n) && (j < m)) 
+        if (a[i] < b[j]) 
+             
+c[k++] = a[i++]; 
+        else 
+ 
+ 
+c[k++] = b[j++]; 
+}
+
+Which of the following condition(s) hold(s) after the 
+termination of the while loop?
+
+(i) j<m,  k=n+j−1,  and a[n−1]<b[j] if i=n
+
+(ii) i<n,  k=m+i−1,  and b[m−1]≤a[i] if j=m 
+  
+ 
+ 
+ 
+(a) 
+only (i) 
+ 
+(b) 
+only (ii) 
+(c) 
+either (i) or (ii) but not both 
+(d) 
+neither (i) nor (ii)
+
+GATE CSE – 2005 SET – 1 NAT (1-MARKS)
+
+Q27.   What does the following C-statement declare? 
+ 
+int (*f)(int *); 
+ 
+ 
+(a) 
+A function that takes an integer pointer as 
+argument and returns an integer 
+ 
+(b) 
+A function that takes an integer as argument 
+and returns an integer pointer 
+ 
+(c) 
+A pointer to a function that takes an integer 
+pointer as argument and returns an integer 
+ 
+(d) 
+A function that takes an integer pointer as 
+argument and returns a function pointer
+
+--- PAGE 45 ---
+ANSWER KEY
+
+1. (9) 
+2.(c) 
+3.(111) 
+4.(d) 
+5.25 
+6.435
+
+7. (b) 
+8 . (19) 
+9.(10) 
+10. (6) 
+11. (d) 
+12. (a)
+
+13. (a) 
+14. (a) 
+15. (c) 
+16. (3) 
+17. (2) 
+18.201
+
+19. (a) 
+20.(c) 
+21.140 
+22.(d) 
+23. (a) 
+24. (c)
+
+25.(c) 
+26. (d) 
+27.(c)
+
+HINTS & SOLUTIONS 
+ 
+1.  ANSWER:- (9)
+
+a = 5 
+ b = 11 
+ c = 20
+
+Step 1: 
+ ptr = &a
+
+Step 2: 
+*ptr = c 
+So value at address of a becomes c (20). 
+ Now: 
+ a = 20
+
+Step 3: 
+  
+ptr = &c
+
+Step 4: 
+a = *(&b)
+
+*(&b) is simply b. 
+ So a = 11
+
+Step 5: 
+  
+c = *ptr - a 
+  
+ptr points to c. 
+  
+So *ptr is current value of c = 20.
+
+Thus: 
+  
+c = 20 - 11 = 9
+
+Finally:
+
+printf("%d", c);
+
+Output: 9
+
+2. 
+ANSWER:- C
+
+(A) 
+Static variable declared inside a function → 
+stored in data/static segment, not heap.
+
+(B) 
+Array declared inside a function → stored on 
+stack.
+
+(C) 
+Dynamically allocated array using malloc() → 
+stored in heap.
+
+(D 
+Return address of a function → stored on 
+stack.
+
+Correct answer:   C   
+3. 
+Answer:111
+
+int a, a new integer variable named 'a' created in 
+the run time stack with the garbage value at some 
+random memory from the available memory.  
+let assume variable 'a' created at memory location 
+100 with the value 876. 
+int arr[5], a new integer array variable named 'arr' 
+created in the run time stack with the sequence of 
+30,50,10,0,0 values at some random memory from 
+the available memory.  
+ let assume variable 'arr' created at memory 
+location 200, 204,208,212,216 with the values 
+30,50,10,0,0. 
+int * ptr, a new integer pointer variable named 
+'ptr' created in the run time stack with the garbage 
+value at some random memory from the available 
+memory.  
+⇒ let assume variable 'ptr' created at memory 
+location 300 with pointing to some garbage 
+memory location. 
+ptr = &arr[0] + 1;  
+ ptr = ( & ( arr[0] ) ) + 1;  
+"ptr" is pointing to arr[1]. 
+ a = *ptr;  
+a = value at arr[1]   
+"a" value is 50. 
+(*ptr)++;  
+value of the variable pointed by "ptr" is 
+incremented by 1.  
+"arr[1]" is modified to 51. 
+ptr++;  
+"ptr" is pointing to next location w.r.to current 
+pointed element  
+"ptr" is pointing to arr[2].
+
+--- PAGE 46 ---
+Line 10: a + (*ptr) + arr[1]  
+50 + 10 + 51 = 111 is printed
+
+4. 
+ANSWER:D
+
+char a[30] = "Hello world!"; 
+Now you call: 
+strcpy(a, a + 2); 
+This means: 
+"Start copying from the 3rd character (a + 2, 
+which is 'H') back into the start of the same 
+array." 
+So the string "Hello world!" gets copied over the 
+beginning of the array. 
+strcpy function doesn't copy the null character 
+'\0' that ends the string. So after copying, the 
+string is not properly terminated. 
+That means: 
+printf("%s", a); 
+doesn't know where to stop, and might keep 
+printing garbage from memory after "Hello 
+world!" 
+On many systems, the output will be something 
+like: 
+Hello world!rld! 
+Because it's printing "Hello world!" (which was 
+copied), and then continues into the old content 
+("rld!") left behind in memory. 
+void strcpy(char *s, char *t) { while(*s++ = 
+*t++); }  // this fixes the issue
+
+Now the string will be properly null-
+terminated, and the output will be exactly:
+
+Hello world! (option d)
+
+5. ANSWER:25
+
+1. Variable Initialization:
+
+• a = 20
+
+• b = 25
+
+• z is a pointer to an integer, which initially 
+does not point to any variable.
+
+2. Pointer Assignment:
+
+• z = &a;
+
+The pointer z is now pointing to the address of 
+variable a.
+
+3. Function Call:
+
+• The function foo(z, b) is called. Here, z points 
+to a, and b is passed as the second argument 
+(which is 25).
+
+• Inside the function foo(int *p, int x), *p = x; 
+assigns the value of x (which is 25) to the 
+location pointed to by p.
+
+• Since p is pointing to a, a is updated to 25.
+
+4. Printing the Value of a:
+
+• After the function call, a has been updated to 
+25.
+
+• The printf("%d", a); statement prints the 
+value of a, which is now 25.
+
+Final Output:
+
+The output of the program is 25.
+
+6. 
+Answer:435 
+The given pseudocode is an implementation of Bubble 
+Sort, which sorts an array by repeatedly swapping 
+adjacent elements if they are in the wrong order. Let's 
+analyze how many swap operations are performed when 
+the function fun() is called with an array of 30 distinct 
+integers initially sorted in descending order.
+
+Swap Count Calculation:
+
+• 
+Initially, when i = 0, the inner loop runs n-1 
+times. For n = 30, this is 29 iterations.
+
+• 
+When i = 1, the inner loop runs n-2 times, which 
+is 28 iterations.
+
+• 
+This pattern continues until the outer loop 
+reaches i = n-2, at which point the inner loop 
+runs only once.
+
+The total number of swaps can be computed as the sum
+
+of the first 29 numbers:
+
+--- PAGE 47 ---
+Total swaps = 29 + 28 + 27 + ... + 1
+
+This is the sum of the first n-1 integers:
+
+Total swaps = (n-1) * n / 2
+
+For n = 30:
+
+*(arr[1] + 9) = 2 
+8. 
+ANSWER:- (19) 
+*(*(a+**a+2)+3)) 
+= *(*(1000+**1000+2)+3)) 
+= *(*(1000+3)+3))   {given element **1002 = 3} 
+= *(*(1003)+3)) 
+= *((1003)+3)    {4th row selected in given matrix} 
+= *((1003)+3)     {address of 4th element in 4th row} 
+= a[3][3] 
+= 19   {element selected a[3][3] = 19z 
+ 
+9.  
+ANSWER:- 10 
+a = {2, 4, 6, 8, 10} 
+b = a + 4 → a[4] = 10 
+For i = 0 to 4: 
+i=0 → sum = 0 + (10−0)−10 = 0 
+i=1 → sum = 0 + (10−1)−8 = 1 
+i=2 → sum = 1 + (10−2)−6 = 3 
+i=3 → sum = 3 + (10−3)−4 = 6 
+i=4 → sum = 6 + (10−4)−2 = 10 
+Final Output:10
+
+Total swaps = (29 * 30) / 2 = 435
+
+7. 
+ANSWER : B
+
+arr[i][j] = 10*i + j
+
+So the matrix becomes:
+
+Row 0: 0 1 2 3 4 
+ Row 1: 10 11 12 13 14 
+ Row 2: 20 21 22 23 24 
+ Row 3: 30 31 32 33 34
+
+Now evaluate:
+
+*(arr[1] + 9)
+
+Important concept:
+
+arr[1] is the second row. 
+ arr[1] is of type int[5], which decays to pointer to its 
+first element.So: 
+ arr[1] points to element 10.
+
+10. 
+ANSWER:- 6 
+arr = {1, 2, 3, 4, 5, 6, 7, 8, 9, 0, 1, 2, 5} 
+ip = arr + 4 → points to arr[4] which is 5 
+ip[1] = *(ip + 1) = arr[5] = 6 
+Output: 6
+
+Now pointer arithmetic:
+
+arr[1] + 9 
+ means move 9 integers ahead from arr[1][0].
+
+arr is stored in row-major order in memory.
+
+Flattened memory layout:
+
+0 1 2 3 4 
+ 10 11 12 13 14 
+ 20 21 22 23 24 
+ 30 31 32 33 34
+
+Now count from arr[1][0] = 10:
+
+Index 0 → 10 
+  
+1 → 11 
+  
+2 → 12 
+  
+3 → 13 
+  
+4 → 14 
+  
+5 → 20
+
+6 → 21 
+  
+7 → 22 
+  
+8 → 23 
+  
+9 → 24
+
+So:
+
+11. 
+ANSWER:- D 
+The function computes the maximum value contained 
+in an integer array p [ ] of size n (n >= 1). 
+If a = = b, means both are at same location & 
+comparison ends. 
+12. 
+ANSWER:- A 
+struct Our node p = {'1', '0', 'a'+2}; 
+Members: x = '1', y = '0', z = 'a' + 2 = 'c'. 
+q points to p. 
+(char*)q treats q as a byte pointer (char pointer). 
+*((char*)q+1) → skip 1 byte from start → accesses y 
+→ '0' 
+*((char*)q+2) → skip 2 bytes → accesses z → 'c' 
+Output: 0, c 
+ 
+13. 
+ANSWER:- A 
+Initial: 
+str1 = "Hi", str2 = "Bye"
+
+--- PAGE 48 ---
+Call fun1(str1, str2) 
+fun1 gets copies of the pointers. Swapping s1 and s2 
+locally doesn’t change str1 and str2 in main. 
+So after fun1: str1 still points to "Hi", str2 still points 
+to "Bye". 
+First printf: Hi Bye 
+Call fun2(&str1, &str2) 
+fun2 receives pointers to str1 and str2 (double 
+pointers). 
+tmp = *s1 → tmp points to "Hi" 
+*s1 = *s2 → str1 now points to "Bye" 
+*s2 = tmp → str2 now points to "Hi" 
+So after fun2: str1 = "Bye", str2 = "Hi" 
+Second printf: Bye Hi 
+Final output: Hi ByeBye Hi (no space between the two 
+prints in the code) 
+Answer: Hi ByeBye Hi
+
+This loop checks if array[i] > array[i-1] and swaps 
+them to move larger values to the left. 
+ 
+Compare (1, 2): 1 > 2 is false. 
+Compare (2, 6): 2 > 6 is false. 
+Compare (6, 4): 6 > 4 is true -> {5, 3, 6, 4, 2, 1} 
+Compare (6, 3): 6 > 3 is true -> {5, 6, 3, 4, 2, 1} 
+Compare (6, 5): 6 > 5 is true-> {6, 5, 3, 4, 2, 1} 
+3. Subsequent Passes 
+The while loop continues until nowaps occur. Since 
+the array is not yet fully sorted (3 and 4 are out of 
+order), it runs again: 
+ 
+In the next forward pass, 3 and 4 will be compared. 
+Since $3 < 4$, they swap. 
+The final sorted array in descending order becomes: 
+{6, 5, 4, 3, 2, 1} 
+Final Result 
+The program requests printf("%d", array[3]);. 
+ 
+Mapping the indices: 
+ 
+array[0] = 6 
+array[1] = 5 
+array[2] = 4 
+array[3] = 3 
+array[4] = 2 
+array[5] = 1 
+The output is 3.
+
+14.     ANSWER:- A
+
+Static char var: 
+⇾ A variable located in Data Section of memory 
+m=malloc(10) 
+m=Null 
+⇾ A lost memory which cannot be freed (Free (m) is 
+mission here) 
+char *ptr[10]; ⇾ Sequence of memory locations to 
+store address. 
+(10 memory locations) 
+register int var1; ⇾ A Request to allocate a CPU 
+register to store data  
+(Register variable storage class). 
+P→(ii), Q→(iv), R→(i), S→(iii)
+
+15. 
+ANSWER:- C 
+Initial: x = 1, y = 1 
+x = 0 → x becomes 0 
+ptr = &x → ptr points to x 
+y = *ptr → y = 0 
+*ptr = 1 → x = 1 
+printf("%d,%d", x, y) → x = 1, y = 0 
+ 
+16. ANSWER:- 3 
+1. First Pass (Forward Loop: i=0 to 4) 
+This loop checks if array[i] < array[i+1] and swaps 
+them to move smaller values to the right (descending 
+order). 
+ 
+Compare (3, 5): 3 < 5 is true -> {5, 3, 1, 4, 6, 2} 
+Compare (3, 1): 3 < 1 is false. 
+Compare (1, 4): 1 < 4 is true -> {5, 3, 4, 1, 6, 2} 
+Compare (1, 6): 1 < 6 is true -> {5, 3, 4, 6, 1, 2} 
+Compare (1, 2): 1 < 2 is true -> {5, 3, 4, 6, 2, 1} 
+2. First Pass (Backward Loop: i=5 down to 1)
+
+17. 
+ANSWER:- 2 
+c = "GATECSIT2017" 
+p = c 
+We need: strlen(c + 2[p] - 6[p] - 1) 
+Step 1: Compute 2[p] and 6[p] 
+In C, 2[p] means *(2 + p) = p[2] = 3rd character of 
+string "GATECSIT2017". 
+Indexing: 
+0: 'G', 1: 'A', 2: 'T', 3: 'E', 4: 'C', 5: 'S', 6: 'I', 7: 'T', 8: 
+'2', 9: '0', 10: '1', 11: '7' 
+So: 
+2[p] = 'T' → ASCII = 84 
+6[p] = 'I' → ASCII = 73 
+Step 2: Compute c + 2[p] - 6[p] - 1 
+= c + 84 - 73 - 1 
+= c + 10 
+Step 3: strlen(c + 10) 
+c + 10 → points to the 11th character (0-based index 
+10) of "GATECSIT2017". 
+Index 10: '1', then '7', then null terminator. 
+String from index 10: "17" → length = 2. 
+Output: 2
+
+--- PAGE 49 ---
+18. 
+ANSWER:(2016) 
+ void mystery(int *ptra, int *ptrb) { 
+ int *temp; 
+ temp = ptrb; 
+ ptrb = ptra; 
+ ptra = temp; 
+ }
+
+Important: 
+ Pointers are passed by value. 
+ So only local copies are swapped. 
+ Actual variables are NOT modified. 
+ 
+Now trace main.
+
+Initial: 
+ a = 2016 
+ b = 0 
+ c = 4 
+ d = 42
+
+Call:
+
+mystery(&a, &b);
+
+No effect on a or b.
+
+Condition: 
+  
+if (a < c)
+
+2016 < 4 → false 
+ So this mystery call is skipped.
+
+Next: 
+  
+mystery(&a, &d);
+
+Again no effect.
+
+So a remains 2016. 
+printf("%d\n", a); 
+Output: 
+2016 
+ 
+19. 
+ANSWER:- A 
+Given: 
+x[4][3] → 4 rows, 3 columns. 
+Base address of x = 2000. 
+Size of unsigned int = 4 bytes. 
+1. x + 3 
+x is of type unsigned int (*)[3] (pointer to array of 
+3 ints). 
+x + 3 = address of x[3] (4th row). 
+Row size = 3 × 4 = 12 bytes.
+
+So x + 3 = 2000 + 3 × 12 = 2000 + 36 = 2036. 
+2. *(x + 3) 
+*(x + 3) = x[3] = address of first element of 4th row 
+(x[3][0]). 
+Address of x[3][0] = 2036 (same as x + 3 
+numerically but type is unsigned int *). 
+So value printed = 2036. 
+3. *(x + 2) + 3 
+*(x + 2) = x[2] = address of x[2][0] = 2000 + 2 × 
+12 = 2024. 
+*(x + 2) + 3 = &x[2][3]? Wait, x[2] has only 3 
+columns (0,1,2), so x[2] + 3 = address of x[2][3] is 
+out of bounds for row 2, but in C it’s just pointer 
+arithmetic: 
+x[2] + 3 = 2024 + 3 × 4 = 2024 + 12 = 2036. 
+So all three expressions give: 
+2036, 2036, 2036 
+Output: 2036, 2036, 2036 
+20. 
+ANSWER:- C 
+char s1[7] = "1234" → s1 contains: '1' '2' '3' '4' '\0' ... 
+p = s1 + 2 → p points to s1[2] which is '3' 
+*p = '0' → s1[2] becomes '0' 
+Now s1 = '1' '2' '0' '4' '\0' 
+printf("%s", s1) prints 1204 
+Answer: 1204 
+ 
+21. 
+ANSWER:- 140 
+Initial arrays: 
+a[] = {10, 20, 30, 40, 50} 
+p[] = {a, a+3, a+4, a+1, a+2} 
+That means: 
+p[0] = &a[0] → 10 
+p[1] = &a[3] → 40 
+p[2] = &a[4] → 50 
+p[3] = &a[1] → 20 
+p[4] = &a[2] → 30 
+ptr = p → ptr points to p[0] 
+Step: ptr++ 
+ptr now points to p[1] 
+ptr - p 
+= (address of p[1] - address of p[0]) in units of int* 
+= 1 
+**ptr 
+*ptr = p[1] = a+3 → points to a[3] = 40 
+So **ptr = 40 
+Output: 1 and 40 → 140 
+ 
+22. 
+ANSWER:- D 
+int i; // Initially i takes the Garbage value 
+int *pi = &i; // pi is a pointer which stores the address of i. 
+scanf (pi); // pi = &i (we rewrite the garbage value with 
+our values) say x = 5 
+printf (i+5); // i+5 = x+5 = 5+5 = 10
+
+--- PAGE 50 ---
+Hence on execution, the value printed is 5 more than 
+the integer value entered. 
+ 
+23. 
+ANSWER:- A 
+Manipulation Block: The three lines inside the 
+innermost loop: 
+Temp = A[i] [j] + C; 
+A [i] [j] = A[j] [i]; 
+A[j][i] = Temp – C; 
+This sequence performs a swap of A[i][j] and A[j][i]. 
+The constant C=100 is added and then subtracted, 
+having no net effect on the values themselves. 
+Loop Structure: The nested loops iterate over all pairs 
+of indices (i,j) from 1 to n. 
+Net Effect: 
+For any pair where i!=j (off-diagonal elements), the 
+loops process the pair twice: once as (i,j) and once as 
+(j,i). 
+A swap operation performed twice on the same pair of 
+memory locations returns the elements to their original 
+positions and values. 
+For i=j (diagonal elements), the element is swapped 
+with itself, resulting in no change. 
+Final Output: Since the matrix A is restored to its 
+initial state after the first set of loops, the second set of 
+loops, which prints A[i][j] in row-major order, prints 
+the original matrix A. 
+Therefore, the expected output is The matrix A itself. 
+The correct option is: The matrix A itself
+
+24. 
+ANSWER:- C 
+p is the starting address of array. 
+Let consider p address is 100 and p[3] point to A in 
+array and ASCII value of A is 65 and E is 69 so 
+difference of there is 4. 
+p[3] - p[1] = 4, and p+4 will be pointing to the fifth 
+position in the array 'c'. So printf starts printing from 2 
+and prints 2011 
+ 
+25. 
+ANSWER:- C
+
+f(100,6) 
+ 
+↓ 
+12 + f(104,5) → 15 
+               ↓ 
+7 - f(108,4) → 3 
+          ↓ 
+13 - f(112,3) → 4 
+          ↓ 
+4 + f(116,2) → 9 
+          ↓ 
+11 - f(120,1) → 5 
+          ↓
+
+6 + f(124,0) → 6 
+         ↓ 
+         0 
+ 
+So, the final returned value is 12 + (7 – (13 – (4 + (11 
+– (6 + 0))))) = 15 
+ 
+26. 
+ANSWER:- D
+
+The loop condition is: while (i < n) && (j < m) 
+ 
+So the loop stops when either  i = n or j = m. 
+ 
+Case 1: i = n
+
+All elements of array a are copied. 
+Then j < m must be true. 
+Since k increments every time either i or j 
+increments, 
+k = i + j. 
+Here i = n, so k = n + j.
+
+Thus statement (i) says k = n + j − 1, which is wrong.
+
+It should be k = n + j.
+
+So (i) is false.
+
+Case 2: j = m 
+ All elements of array b are copied. 
+ Then i < n must be true. 
+Again k = i + j.Here j = m, so k = i + m.
+
+Statement (ii) says k = m + i − 1, which is wrong. 
+ It should be k = m + i.
+
+So (ii) is also false. 
+ 
+Therefore, 
+ 
+Correct answer:  
+ 
+(D) neither (i) nor (ii) 
+ 
+27. 
+ANSWER:- C 
+ 
+The declaration is: int (*f)(int *); 
+ 
+Break it carefully: 
+  
+f is inside parentheses with *, so f is a pointer. 
+It points to something that takes (int *) as argument. 
+That function returns int. 
+ 
+So it means: 
+ 
+A pointer to a function that takes an integer pointer as 
+argument and returns an integer.

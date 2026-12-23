@@ -1,0 +1,1233 @@
+SUBJECT: OPERATING SYSTEMS
+CHAPTER: 5 File System and IO Scheduling
+PAGE_RANGE: 357-366
+
+--- PAGE 357 ---
+File System and IO Scheduling 
+5
+
+Q1. Consider a hard disk with a rotational speed of
+
+Q3.  A disk of size 512 M bytes is divided into blocks of
+
+GATE CSE - 2026 NAT SET - 1(2-MARKS)
+
+15000 rpm. The time to move the read/write head 
+from a track to its adjacent track is 1 millisecond. 
+Initially, the head is on track 0. The number of 
+sectors per track is 400, and the sector size is 1024 
+bytes. 
+ 
+It is necessary to transfer data from 10 randomly 
+located sectors in each of the following tracks in the 
+order: 5, 12, and 7. 
+ 
+The total time for the data transfer (in milliseconds) 
+from 
+the 
+hard 
+disk 
+is 
+______. 
+(rounded off to one decimal place) 
+ 
+ 
+ 
+ 
+ 
+Q2. To keep track of free blocks in a file system, one of
+
+64 K bytes. A file is stored in the disk using linked 
+allocation. In linked allocation, each data block 
+reserves 4 bytes to store the pointer to the next data 
+block. The link part of the last data block contains a 
+NULL pointer (also of 4 bytes). Suppose a file of 1 M 
+bytes needs to be stored in the disk. Assume, 1 K = 
+210and 1 M = 220. The amount of space in bytes that 
+will be wasted due to internal fragmentation is 
+______ 
+ 
+ 
+ 
+ 
+  Q4. Suppose in a multiprogramming environment, the
+
+GATE CSE - 2026 NAT SET - 2(2-MARKS)
+
+following C program segment is executed. A process 
+goes into I/O queue whenever an I/O related 
+operation is performed. Assume that there will always 
+be a context switch whenever a process requests for 
+an I/O, and also whenever the process returns from an 
+I/O. The number of times the process will enter the 
+ready queue during its lifetime (not counting the time 
+the process enters the ready queue when it is run 
+initially) is ______ 
+ 
+Int main() 
+{ 
+     
+int x = 0, i = 0; 
+    
+ scanf("%d", &x); 
+    
+ for(i = 0; i < 20; i++) 
+    
+ { 
+          
+x = x + 20; 
+          
+printf("%d\n", x); 
+    
+ } 
+     
+return 0; 
+}
+
+the two approaches is generally used – using 
+bitmaps (bit vectors) or using linked lists. Consider 
+that the linked list approach is used to keep track of 
+free blocks in a file system. 
+ 
+Assume that:
+
+● Disk size = 16 GB
+
+● Block size = 2 KB
+
+● Block numbers used are 32-bit long
+
+● 
+A single pointer of size 4 bytes is used in 
+each block of the list to point to the next block of 
+the list 
+ 
+The number of blocks required to hold the free disk 
+block numbers is ______. 
+ 
+Note: 
+1K = 2¹⁰ and 1G = 2³⁰.
+
+GATE CSE - 2025 NAT SET - 1(2-MARKS)
+
+GATE CSE - 2025 NAT SET - 1(1-MARKS)
+
+--- PAGE 358 ---
+Q5. Consider a disk with the following specifications:
+
+Q9.  Consider the following five disk access requests of
+
+GATE CSE - 2024 NAT SET - 2(2-MARKS)
+
+rotation speed of 6000 RPM, average seek time of 
+5 milliseconds, 500 sectors/track, 512-byte sectors. 
+A file has content stored in 3000 sectors located 
+randomly on the disk. Assuming average rotational 
+latency, the total time (in seconds, rounded off to 2 
+decimal places) to read the entire file from the disk is 
+______ 
+ 
+ 
+ Q6.    Consider a 512 GB hard disk with 32 storage
+
+the form (request id, cylinder number) that are present 
+in the disk scheduler queue at a given time: 
+ 
+(P, 155), (Q, 85), (R, 110), (S, 30), (T, 115) 
+ 
+Assume the head is positioned at cylinder 100. The 
+scheduler follows 
+Shortest 
+Seek Time 
+First 
+scheduling to service the requests. 
+ 
+Which one of the following statements is FALSE? 
+ 
+ 
+ 
+(a) 
+ T is serviced before P. 
+       (b)  
+Q is serviced after S, but before T. 
+       (c)  
+The head reverses its direction of  movement 
+between servicing of Q and P. 
+       (d)  
+R is serviced before P. 
+ 
+ 
+ 
+ 
+Q10. The index node (inode) of a Unix-like file system has
+
+GATE CSE - 2024 NAT SET - 1(2-MARKS)
+
+surfaces. There are 4096 sectors per track and each 
+sector holds 1024 bytes of data. The number of 
+cylinders in the hard disk is ______ 
+ 
+ 
+ 
+Q7. Consider two files systems A and B, that use
+
+GATE CSE - 2022 NAT (2-MARKS)
+
+contiguous allocation and linked allocation, 
+respectively. A file of size 100 blocks is already 
+stored in A and also in B. Now, consider inserting 
+a new block in the middle of the file 
+(between 50th and 51st block), whose data is 
+already available in the memory. Assume that there 
+are enough free blocks at the end of the file and that 
+the file control blocks are already in memory. Let 
+the number of disk accesses required to insert a 
+block 
+in 
+the 
+middle 
+of 
+the 
+file 
+in A and B are  nA and nB, respectively, then the 
+value of nA+nB is__________________. 
+ 
+ 
+ 
+Q8.  Consider 
+a 
+linear 
+list 
+based 
+directory 
+implementation in a file system. Each directory is a 
+list of nodes, where each node contains the file 
+name along with the file metadata, such as the list 
+of pointers to the data blocks. Consider a given 
+directory foo. 
+ Which of the following operations will necessarily 
+require a full scan of foo for successful completion? 
+ (a) 
+Creation 
+of 
+a 
+new 
+file 
+in 
+foo 
+(b) 
+Deletion of an existing file from foo 
+(c) 
+Renaming of an existing file in foo 
+(d) 
+Opening of an existing file in foo
+
+12 direct, one single-indirect and one double-indirect 
+pointers. The disk block size is 4 kB, and the disk 
+block address is 32-bits long. The maximum possible 
+file size is (rounded off to 1 decimal place) ______ 
+GB. 
+ 
+ 
+ 
+Q11.  The following are some events that occur after a
+
+device controller issues an interrupt while process L 
+is under execution: 
+ 
+P. The processor pushes the process status of L onto 
+the control stack 
+Q. The processor finishes the execution of the 
+current instruction 
+R. The processor executes the interrupt service routine 
+S. The processor pops the process status of L from 
+the control stack 
+T. The processor loads the new PC value based on 
+the interrupt 
+ 
+Which of the following is the correct order in which 
+the events above occur? 
+ 
+(a) 
+QPTRS 
+(b) 
+PTRSQ 
+(c) 
+TRPQS 
+(d)  
+QTPRS
+
+GATE CSE - 2021 MCQ SET - 1(1-MARKS)
+
+GATE CSE - 2020 MCQ (2-MARKS)
+
+GATE CSE - 2019 NAT (2-MARKS)
+
+GATE CSE - 2018 MCQ (1-MARKS)
+
+--- PAGE 359 ---
+GATE CSE - 2017 SET 2  MCQ (1-MARKS)
+
+Q12.  In a file allocation system, which of the following
+
+Q15. Suppose the following disk request sequence (track
+
+numbers) for a disk with 100 tracks is given: 45, 20, 
+90, 10, 50, 60, 80, 25, 70. Assume that the initial 
+position of the R/W head is on track 50. The 
+additional distance that will be traversed by the R/W 
+head when the Shortest Seek Time First (SSTF) 
+algorithm is used compared to the SCAN (Elevator) 
+algorithm (assuming that SCAN algorithm moves 
+towards 100 when it starts execution) is _________ 
+tracks. 
+ 
+ 
+ 
+Q16.  Consider a typical disk that rotates at 15000 rotations
+
+allocation scheme(s) can be used if no external 
+fragmentation is allowed? 
+1. Contiguous  
+2. Linked  
+3. Indexed  
+ 
+(a) 
+1 and 3 only 
+(b) 
+2 only 
+(c) 
+3 only 
+(d)  
+2 and 3 only 
+ 
+ 
+ 
+Q13. Consider a storage disk with 4 platters (numbered
+
+GATE CSE - 2018 NAT SET - 1(2-MARKS)
+
+as 0, 1, 2 and 3), 200 cylinders (numbered as 0, 1, 
+…, 199), and 256 sectors per track (numbered as 0, 
+1, … 255). The following 6 disk requests of the 
+form [sector number, cylinder number, platter 
+number] are received by the disk controller at the 
+same time: 
+[120, 72, 2], [180, 134, 1], [60, 20, 0], [212, 86, 3], 
+[56, 116, 2], [118, 16, 1] 
+ 
+Currently the head is positioned at sector number 
+100 of cylinder 80, and is moving towards higher 
+cylinder numbers. The average power dissipation in 
+moving the head over 100 cylinders is 20 milliwatts 
+and for reversing the direction of the head 
+movement once is 15 milliwatts. Power dissipation 
+associated with rotational latency and switching of 
+head between different platters is negligible. 
+ 
+The total power consumption in milliwatts to 
+satisfy all of the above disk requests using the 
+Shortest Seek Time First disk scheduling algorithm 
+is ______ . 
+ 
+ 
+Q14. Consider a disk queue with requests for I/O to
+
+per minute (RPM) and has a transfer rate of 50 ×
+106bytes/sec. If the average seek time of the disk is 
+twice the average rotational delay and the controller's 
+transfer time is 10 times the disk transfer time, the 
+average time (in milliseconds) to read or write a 512-
+byte sector of the disk is ______ 
+ 
+ 
+ 
+Q17. Consider a disk pack with a seek time of 4
+
+milliseconds and rotational speed of 10000 rotations 
+per minute (RPM). It has 600 sectors per track and 
+each sector can store 512 bytes of data. Consider a file 
+stored in the disk. The file contains 2000 sectors. 
+Assume that every sector access necessitates a seek, 
+and the average rotational latency for accessing each 
+sector is half of the time for one complete rotation. 
+The total time (in milliseconds) needed to read the 
+entire file is ______ 
+ 
+ 
+ 
+ 
+Q18. A FAT (file allocation table) based file system is
+
+GATE CSE - 2016 NAT SET - 1(2-MARKS)
+
+blocks on cylinders 47, 38, 121, 191, 87, 11, 92, 10. 
+The C-LOOK scheduling algorithm is used. The 
+head is initially at cylinder number 63, moving 
+towards larger cylinder numbers on its servicing 
+pass. The cylinders are numbered from 0 to 199. 
+The total head movement (in number of cylinders) 
+incurred while servicing these requests is 
+___________.
+
+GATE CSE - 2015 NAT SET - 1(2-MARKS)
+
+GATE CSE - 2015 SET 2 NAT (2 MARKS)
+
+GATE CSE - 2015 SET 1  NAT (2-MARKS)
+
+GATE CSE - 2014 NAT SET - 2(1-MARKS)
+
+being used and the total overhead of each entry in the 
+FAT is 4 bytes in size. Given a 100 × 106 bytes disk 
+on which the file system is stored and data block size 
+is 103 bytes, the maximum size of a file that can be 
+stored on this disk in units of 106 bytes is 
+____________.
+
+--- PAGE 360 ---
+GATE CSE - 2014 NAT SET - 1(2-MARKS)
+
+Q22. An application loads 100 libraries at startup. Loading
+
+Q19. Suppose a disk has 201 cylinders, numbered from
+
+0 to 200. At some time the disk arm is at cylinder 
+100, and there is a queue of disk access requests for 
+cylinders 30, 85, 90, 100, 105, 110, 135 and 145. If 
+Shortest-Seek Time First (SSTF) is being used for 
+scheduling the disk access, the request for cylinder 
+90 is serviced after servicing ____________ 
+number of requests. 
+ 
+ 
+ 
+ 
+ 
+ 
+ Q20.  Consider a hard disk with 16 recording surfaces (0–
+
+each library requires exactly one disk access. The 
+seek time of the disk to a random location is given as 
+10 ms. Rotational speed of disk is 6000 rpm. If all 100 
+libraries are loaded from random locations on the 
+disk, how long does it take to load all libraries? (The 
+time to transfer data from the disk block once the head 
+has been positioned at the start of the block may be 
+neglected.) 
+ 
+ 
+ 
+(a) 
+0.50s 
+(b) 
+1.50s 
+(c) 
+1.25s 
+(d)  
+1.00 s
+
+GATE CSE - 2013 MCQ (2-MARKS)
+
+15) having 16384 cylinders (0–16383) and each 
+cylinder contains 64 sectors (0–63). Each sector 
+stores 512 bytes. Data are organized cylinder-wise 
+and the addressing format is (cylinder no., surface 
+no., sector no.). A file of size 42797 KB is stored 
+starting at disk location (1200, 9, 40). What is the 
+cylinder number of the last sector of the file, if it is 
+stored contiguously? 
+ 
+ 
+ 
+ 
+ 
+Q21. A file system with 300 Gbyte disk uses a file
+
+Q23. Consider a disk system with 100 cylinders. The
+
+requests to access the cylinders occur in following 
+sequence : 
+ 
+4, 34, 10, 7, 19, 73, 2, 15, 6, 20. 
+ 
+Assuming that the head is currently at cylinder 50, 
+what is the time taken to satisfy all requests if it takes 
+1 ms to move from one cylinder to adjacent one and 
+the shortest seek time first policy is used ? 
+ 
+(a) 
+95 ms 
+(b) 
+119 ms 
+(c) 
+233 ms 
+(d) 
+276 ms
+
+GATE CSE - 2012 MCQ (2-MARKS)
+
+descriptor with 8 direct block addresses, 1 indirect 
+block address and 1 doubly indirect block address. 
+The size of each disk block is 128 Bytes and the 
+size of each disk block address is 8 Bytes. The 
+maximum possible file size in this file system is 
+ 
+ 
+ 
+(a) 
+3 KBytes 
+ 
+(b) 
+35 KBytes 
+ 
+(c) 
+280 Kbytes 
+ 
+(d) 
+dependent on the size of the disk
+
+Q24. A hard disk has 63 sectors per track, 10 platters each
+
+with 2 recording surfaces and 1000 cylinders. The 
+address of a sector is given as a triple (c,h,s), where c 
+is the cylinder number, h is the surface number and s 
+is the sector number. Thus, the 0th sector is addressed 
+as ⟨0,0,0⟩, the 1st sector as ⟨0,0,1⟩, and so on. 
+ 
+The address ⟨400,16,29⟩ corresponds to sector 
+number: 
+ 
+(a) 
+505035 
+(b) 
+505036 
+(c) 
+505037 
+(d) 
+505038
+
+GATE CSE - 2011 MCQ (2-MARKS)
+
+GATE CSE - 2009 MCQ (2-MARKS)
+
+GATE CSE - 2009 MCQ (2-MARKS)
+
+--- PAGE 361 ---
+GATE CSE - 2009 MCQ (2-MARKS)
+
+Q25. A hard disk has 63 sectors per track, 10 platters
+
+Q28. Consider a disk pack with 16 surfaces, 128 tracks per
+
+each with 2 recording surfaces and 1000 cylinders. 
+The address of a sector is given as a triple (c,h,s), 
+where c is the cylinder number, h is the surface 
+number and s is the sector number. Thus, the 0th 
+sector is addressed as ⟨0,0,0⟩, the 1st sector as 
+⟨0,0,1⟩, and so on. 
+ 
+The address of 1039ᵗʰ sector is 
+ 
+ 
+ 
+(a) 
+⟨0,15,31⟩ 
+(b) 
+⟨0,16,30⟩ 
+(c) 
+⟨0,16,31⟩ 
+(d) 
+⟨0,17,31⟩
+
+surface and 256 sectors per track. 512 bytes of data 
+are stored in a bit serial manner in a sector. The 
+capacity of the disk pack and the number of bits 
+required to specify a particular sector in the disk pack 
+are respectively: 
+ 
+ 
+ 
+(a) 
+256 Mbyte, 19 bits 
+(b) 
+256 Mbyte, 28 bits 
+(c) 
+512 Mbyte, 20 bits 
+(d) 
+64 Gbyte, 28 bits
+
+Q29. What is the swap space in the disk used for? 
+ 
+ 
+ 
+(a) 
+Saving temporary HTML pages 
+(b) 
+Saving process data 
+(c) 
+Storing the super-block 
+(d) 
+Storing device drivers 
+ 
+ 
+ 
+ 
+Q30. Normally user programs are prevented from
+
+GATE CSE - 2008 MCQ (1-MARKS)
+
+Q26. The data blocks of a very large file in the Unix file
+
+system are allocated using 
+ 
+ 
+(a) 
+contiguous allocation 
+(b) 
+linked allocation 
+(c) 
+indexed allocation 
+(d) 
+an extension of indexed allocation
+
+Q27. For a magnetic disk with concentric circular tracks,
+
+GATE CSE - 2008 MCQ (2-MARKS)
+
+handling I/O directly by I/O instructions in them. 
+For CPUs having explicit I/O instructions, such I/O 
+protection is ensured by having the I/O instruction 
+privileged. In a CPU with memory mapped I/O, 
+there is no explicit I/O instruction. Which one of the 
+following is true for a CPU with memory mapped 
+I/O?
+
+the seek latency is not linearly proportional to the 
+seek distance due to 
+ 
+ 
+ 
+(a) 
+non-uniform distribution of requests 
+(b) 
+arm starting and stopping inertia 
+(c) 
+higher capacity of tracks on the periphery of  
+ 
+ 
+the platter 
+(d) 
+use of unfair arm scheduling policies
+
+GATE CSE - 2007 MCQ (1-MARKS)
+
+GATE CSE - 2005 MCQ (1-MARKS)
+
+GATE CSE - 2005 MCQ (1-MARKS)
+
+(a) 
+I/O protection is ensured by operating system 
+routine(s) 
+(b) 
+I/O protection is ensured by a hardware trap 
+(c) 
+I/O protection is ensured during system 
+configuration 
+(d) 
+I/O protection is not possible
+
+--- PAGE 362 ---
+Each block number = 32 bits = 4 bytes 
+ 
+Total space needed for storing all block numbers: 
+ 
+= 8,388,608 × 4 bytes 
+ 
+= 33,554,432 bytes 
+ 
+= 32 MB 
+ 
+Block size = 2 KB = 2048 bytes 
+ 
+Each block stores:
+
+Answer key
+
+1. (77.3) 
+2.(16417) 
+3.(65468) 
+4. (21)
+
+5. (30.06) 
+6. (4096) 
+7. (153) 
+8. (a,c)
+
+9.(b) 
+10. (4) 
+11. (a) 
+12. (d)
+
+13. (85) 
+14. (346) 
+15. (10) 
+16. (6.1)
+
+17. (14020) 
+18. (99.6) 
+19. (3) 
+20.(1284)
+
+● Remaining space → block numbers 
+ 
+Remaining space: 2048 − 4 = 2044 bytes 
+ 
+Number of block numbers per block: 2044 / 4 = 511 
+ 
+Total block numbers = 8,388,608 
+ 
+Blocks needed = ceil(8,388,608 / 511) 
+ 
+= 16,417 
+ 
+Answer: 16,417 blocks 
+ 
+   3. 
+ANSWER:- 65468 
+           Block size = 216bytes
+
+21. (b)  
+22. (b) 
+23. (b) 
+24. (c)
+
+25. (c) 
+26.(d) 
+27. (b) 
+28. (a)
+
+29. (b) 
+30. (a)
+
+HINTS & SOLUTIONS 
+ 
+1. 
+ANSWER:- 77.3 
+ 
+Rotational speed = 15000 rpm 
+Tracks movement time = 1 ms per track 
+Sectors per track = 400 
+Tracks accessed = 5 → 12 → 7 
+10 sectors read from each track 
+ 
+Rotation time: 
+15000 rpm ⇒ 1 rotation = 60/15000 = 0.004 s = 4 
+ms 
+ 
+Average rotational latency = 4/2 = 2 ms 
+ 
+Total sector accesses = 10 × 3 = 30 
+ 
+Total rotational delay = 30 × 2 = 60 ms 
+ 
+Transfer time: 
+Time per sector = 4/400 = 0.01 ms 
+ 
+Transfer for 30 sectors = 30 × 0.01 = 0.3 ms 
+ 
+Seek time: 
+0 → 5 = 5 tracks 
+5 → 12 = 7 tracks 
+12 → 7 = 5 tracks 
+ 
+Total movement = 17 tracks 
+ 
+Seek time = 17 × 1 = 17 ms 
+ 
+Total time: 
+17 + 60 + 0.3 = 77.3 ms 
+2. 
+ANSWER:- 16417 
+ 
+Disk size = 16 GB = 16 × 2³⁰ bytes 
+ 
+Block size = 2 KB = 2 × 2¹⁰ = 2¹¹ bytes 
+ 
+Number of blocks = (16 × 2³⁰) / (2¹¹) 
+ 
+= 16 × 2¹⁹ 
+ 
+= 2⁴ × 2¹⁹ 
+ 
+= 2²³ 
+ 
+= 8,388,608 blocks
+
+Pointer = 4 bytes ⇒ usable data per block = 216 −
+4 = 65532 
+ 
+File size = 220 = 1048576 
+ 
+Number of blocks = ⌈1048576/65532⌉= 17 
+ 
+Data stored in 16 blocks = 16 × 65532 = 1048512 
+Remaining = 1048576 −1048512 = 64 
+ 
+Last block has 64 bytes data, rest wasted: 
+ 
+Wasted = 65532 −64 = 65468 
+   4. 
+ANSWER:- 21 
+           scanf → 1 I/O
+
+printf inside loop → 20 I/O 
+ 
+Each I/O causes return to ready queue once 
+ 
+Total = 1 + 20 = 21 
+5. 
+ANSWER:- 30.06 
+           Rotation speed = 6000 RPM ⇒ 100 rotations/sec ⇒
+
+1 rotation = 0.01 s 
+Average rotational latency = 0.005 s 
+ 
+Time per sector transfer = 0.01 / 500 = 0.00002 s 
+ 
+For each sector (random): 
+seek + latency + transfer = 0.005 + 0.005 + 0.00002 
+= 0.01002 s 
+ 
+Total time = 3000 × 0.01002 = 30.06 s 
+ 
+6. 
+ANSWER:- 4096 
+          Total size = 512 × 230 
+ 
+Data per track = 4096 × 1024 = 212 × 210 = 222 
+ 
+Tracks per cylinder = 32
+
+● 4 bytes → pointer to next block
+
+--- PAGE 363 ---
+Data per cylinder = 32 × 222 = 25 × 222 = 227 
+ 
+Number of cylinders = 239/227 = 212 = 4096 
+ 
+7. 
+ANSWER:- 153 
+ 
+Fa: Contiguous allocation: 100 blocks (Array) 
+Fs: Linked allocation: 100 blocks 
+We have moved total data of 100 
+ 
+1. FA: 50*2 =100+1 (Total disk accesses) 
+2. Contiguous Allocation can directly traverse to 
+the 50th element as it is already given the file 
+control blocks are already present. Now, we need 
+50 operations to read the rest of the 50 elements 
+and another 50 operations to write those 50 blocks 
+and 1 operation is needed to write the new block. 
+Therefore, total operations in this case (50+50+1)
+
+(b)  
+Q after S but before T → false (Q comes 
+before  S and after T) 
+        (c) 
+Direction changes between Q and P → true (85 
+→ 30 → 155) 
+        (d) 
+R before P → true 
+ 
+10. ANSWER:- 4 
+ 
+Given 12 direct, 1 single indirect, 1 double indirect 
+pointers 
+ 
+Size of Disk block =4kB 
+ 
+Disk Block Address =32 bit =4B 
+ 
+Number of addresses/disk block= 4KB/4B = 210 
+ 
+Maximum possible file size= 12 × 4 kB + 210×4kB + 
+210×210×4kB 
+ 
+=4.00395 GB≃4 GB 
+ 
+Hence 4GB is the correct answer. 
+   
+11. 
+ANSWER:- A 
+           Execution flow: 
+ 
+Finish current instruction → Q 
+Save state → P 
+Load ISR address → T 
+Execute ISR → R 
+Restore state → S 
+ 
+  12. ANSWER:- D 
+          Contiguous 
+allocation 
+suffers 
+from 
+external 
+fragmentation 
+Linked and indexed do not
+
+● 
+Linked Allocation needs to traverse to the 
+50th element. 
+Now, simply change the pointers just like the 
+Linked list where adding an element in the middle 
+of it. 
+So, here it takes ' 50 operations to read the first 50 
+elements and 2 operations to change the pointer of 
+the 50 th block and a new block. So, 52 operations 
+in this case. 
+ 
+nB = 50+1+1 = 52 
+ 
+nA+nB = 101+52 = 153 
+ 
+   8. 
+ANSWER:- A,C 
+          Creation requires checking for duplicate name →
+
+full scan 
+Renaming requires checking new name 
+uniqueness → full scan 
+Deletion and opening can stop once found 
+   9. 
+ANSWER:- B 
+          Consider the following five disk access requests of
+
+13. ANSWER:- 85 
+ 
+Head starts at 80.
+
+the form (request id, cylinder number): 
+(P, 155), (Q, 85), (R, 110), (S, 30), (T, 115) 
+ 
+Head initially at 100. Using SSTF: 
+ 
+Distances from 100: 
+R(110)=10, T(115)=15, Q(85)=15, P(155)=55, 
+S(30)=70 
+ 
+Order: 
+R → T → Q → S → P 
+ 
+Check statements: 
+ 
+ 
+ 
+(a) 
+T before P → true
+
+In SSTF, Total Head movements = (86-80) + (86-72) 
++ (134-72) + (134-16) = 200 
+ 
+By 200 movements, Power dissipated: P1 = 0.2 * 200 
+= 40 mW 
+ 
+In reversing head direction once, Power dissipated = 
+15 mW 
+ 
+The total number of times head changes its direction 
+= 3
+
+--- PAGE 364 ---
+In reversing head direction, power dissipated: P2 = 
+3 * 15 = 45 mW 
+ 
+Total power consumption (in mW) is - 
+ 
+P1 + P2 = 40 mW + 45 mW = 85 Mw
+
+16. ANSWER:- 6.1 
+          Rotation time = 60/15000 = 0.004s = 4 ms
+
+Average rotational delay = 2 ms 
+Average seek time = 2 × 2 = 4 ms 
+ 
+Disk transfer time = 512/(50 × 106)≈ 0.00001024 
+s ≈ 0.01024 ms 
+Controller time = 10 × 0.01024 = 0.1024 ms 
+ 
+Total time = 4 + 2 + 0.01024 + 0.1024 ≈ 6.1 ms 
+ 
+   17. ANSWER:- 14020 
+          Rotation time = 60/10000 = 0.006s = 6 ms
+
+14. ANSWER:- 346 
+ 
+I/O to blocks on cylinders 47, 38, 121, 191, 87, 11, 
+92, 10. 
+ 
+The head is initially at cylinder number 63. 
+ 
+C-LOOK scheduling algorithm is used. 
+ 
+Firstly, we start from 63 and move further. 
+ 
+63 → 87 → 92 → 121 → 191 = 24 + 5 + 29 + 70 
+movements = 128 
+ 
+191 → 10 movements = 181 
+ 
+10 → 11 → 38 → 47 = 1 + 27 + 9 movements = 37 
+ 
+Total = 128 + 181 + 37 = 346 
+ 
+15. 
+ANSWER:- 10 
+ 
+SCAN
+
+Average rotational latency = 3 ms 
+ 
+Transfer time per sector = 6/600 = 0.01ms 
+ 
+Time per sector = 4 + 3 + 0.01 = 7.01 ms 
+ 
+Total time = 2000 × 7.01 = 14020ms 
+18. ANSWER:- 99.6 
+ 
+Disk block size is 103 
+ 
+Number of entries in FAT 
+ 
+= Total disk size/ disk block size 
+ 
+= 100 × 106 / 103 
+ 
+= 100 × 103 
+ 
+∴ Total overhead = 100 × 103 × 4B 
+ 
+= 400 × 103 B 
+ 
+= 0.4 × 106 B 
+ 
+So, maximum size of file that can be stored in disk is, 
+ 
+Total disk size - Total overhead 
+ 
+= 100 × 106 - 0.4 × 106 
+ 
+= 99.6 × 106 B 
+ 
+19. ANSWER:- 3
+
+∴ Total head movements 
+ 
+= 5 + 15 + 10 + 10 + 65 + 5 + 10 + 10  
+ 
+= 130  
+∴ Additional distance that will be traversed by R/W 
+head is 
+= 140 - 130 
+= 10
+
+After servicing three requests, 90 is serviced, i.e., 
+ 
+100 → 105 → 110 → 90 
+ 
+So, 3 is the correct answer as 90 is serviced after 100 
+→ 105 → 110 → 90. 
+  20. ANSWER:- 1284 
+ 
+File size = 42797 × 1024bytes 
+Sector size = 512 bytes ⇒ total sectors = 42797 ×
+2 = 85594
+
+--- PAGE 365 ---
+|4−2| = 2 
+|2−73| = 71 
+ 
+Total = 119 ms
+
+Sectors per cylinder = 16 × 64 = 1024 
+ 
+Starting offset within cylinder = 9 × 64 + 40 =
+616 
+ 
+Total sectors from cylinder start = 616 +
+85594 −1 = 86209 
+ 
+Cylinders advanced = 86209/1024 ≈84 
+ 
+Final cylinder = 1200 + 84 = 1284
+
+24. ANSWER:- C 
+ 
+Surfaces = 10 × 2 = 20 
+Sectors per track = 63 
+ 
+Sector number formula: 
+ 
+Sector number = c × (surfaces × sectors) + h × sectors 
++ s 
+ 
+= 400 × (20 × 63) + 16 × 63 + 29 
+ 
+= 400 × 1260 + 1008 + 29 
+ 
+= 504000 + 1037 
+ 
+= 505037 
+25. ANSWER:- C 
+ 
+Surfaces = 10 × 2 = 20 
+Sectors per track = 63 
+ 
+Since 0th sector = ⟨0,0,0⟩, 
+ 
+Cylinder: 
+ 
+1039 ÷ (20×63) = 1039 ÷ 1260 = 0 
+ 
+h,s position: 
+ 
+1039 ÷ 63 = 16 remainder 31 
+ 
+h = 16 
+s = 31 
+ 
+option C is correct
+
+21. ANSWER:- B 
+ 
+It is given data as the disk block is of size 128B. 
+ 
+One direct block addressing will be pointing to 8 
+disk blocks = 8*128 B = 1 KB 
+ 
+Singly Indirect block addressing will be pointing to 
+1 disk block which has 128/8 disc block addresses 
+= (128/8)*128 B = 2 KB 
+ 
+Doubly indirect block addressing will be pointing 
+to 1 disk block which has 128/8 addresses to disk 
+blocks which has 128/8 addresses to disk blocks = 
+16*16*128 B = 32 KB 
+ 
+Maximum file size possible = 1 KB + 2 KB + 32 
+KB = 35 KB 
+   
+22. 
+ANSWER:- B 
+          Rotation time = 60/6000 = 0.01s = 10 ms
+
+Average rotational latency = 5 ms 
+ 
+Time per access = 10 + 5 = 15 ms 
+ 
+Total time = 100 × 15 = 1500ms = 1.50 s
+
+26. ANSWER:- D 
+ 
+The Unix file system uses an i-node structure. 
+ 
+An i-node contains:
+
+23. ANSWER:- B 
+ 
+Head = 50 
+Requests = 4, 34, 10, 7, 19, 73, 2, 15, 6, 20 
+Policy = SSTF 
+1 cylinder movement = 1 ms 
+ 
+Order (SSTF): 
+ 
+50 → 34 → 20 → 19 → 15 → 10 → 7 → 6 → 4 → 
+2 → 73 
+ 
+Total movement: 
+ 
+|50−34| = 16 
+|34−20| = 14 
+|20−19| = 1 
+|19−15| = 4 
+|15−10| = 5 
+|10−7| = 3 
+|7−6| = 1 
+|6−4| = 2
+
+● Triple indirect pointer 
+ 
+For very large files, the system uses multi-level 
+indirect pointers (single, double, triple). This is not 
+simple indexed allocation, but an extension of 
+indexed allocation using multiple levels of indexing. 
+ 
+Hence, the correct answer is (D).
+
+27. ANSWER:- B 
+ 
+Seek time consists of:
+
+● Direct block pointers
+
+● Single indirect pointer
+
+● Double indirect pointer
+
+● Acceleration phase (arm starts moving)
+
+● Constant velocity phase
+
+● Deceleration phase (arm stops)
+
+--- PAGE 366 ---
+Because of inertia, the disk arm must accelerate and 
+decelerate. 
+ 
+For short seeks → most time is spent accelerating 
+and decelerating. 
+For long seeks → arm reaches higher speed and 
+stays longer in constant velocity. 
+ 
+Hence, seek time is non-linear with respect to seek 
+distance. 
+ 
+Options (A), (C), and (D) do not affect the physical 
+seek time mechanism. 
+ 
+Therefore, the correct answer is (B). 
+ 
+28. ANSWER:- A 
+ 
+Total sectors = 16 × 128 × 256 
+                        =2⁴ × 2⁷ × 2⁸ = 2¹⁹ sectors 
+ 
+Total capacity: 
+ 
+Each sector stores 512 bytes 
+ 
+Total capacity = 2¹⁹ × 2⁹ bytes = 2²⁸ bytes 
+ 
+2²⁸ bytes = 256 Mbytes 
+ 
+Bits required to specify a sector: 
+ 
+Total sectors = 2¹⁹ 
+ 
+So, bits required = 19 bits 
+ 
+Correct option: (A)
+
+29. ANSWER:- B 
+ 
+Swap space stores process pages (data, stack, heap) 
+that are temporarily moved out of RAM. 
+ 
+  30. ANSWER:-  A 
+          In memory-mapped I/O, protection is enforced via
+
+memory protection (OS-controlled access to 
+address space)

@@ -1,0 +1,548 @@
+SUBJECT: ALGORITHMS
+CHAPTER: 7 HEAPS AND MISCELLANEOUS
+PAGE_RANGE: 146-150
+
+--- PAGE 146 ---
+HEAPS AND MISCELLANEOUS
+
+7
+
+7
+
+GATE CSE – 2025 SET-2 MCQ (2-MARKS) 
+GATE CSE – 2023 MCQ (1-MARKS)
+
+Q1. A meld operation on two instances of a data
+
+Q3. Which one of the following sequences when
+
+structure combines them into one single instance of 
+the same data structure. Consider the following 
+data structures: 
+P: Unsorted doubly linked list with pointers to the 
+head node and tail node of the list. 
+Q: Min-heap implemented using an array. 
+R: Binary Search Tree. 
+Which ONE of the following options gives the 
+worst-case time complexities for meld operation on 
+instances of size n of these data structures?
+
+stored in an array at locations A[1], …, A[10] 
+forms a max-heap?
+
+a) 
+23, 17, 10, 6, 13, 14, 1, 5, 7, 12 
+b) 
+23, 17, 14, 7, 13, 10, 1, 5, 6, 12 
+c) 
+23, 17, 14, 6, 13, 10, 1, 5, 7, 15 
+d) 
+23, 14, 17, 1, 10, 13, 16, 12, 7, 5
+
+Q4. 
+Consider the following table:
+
+a) 
+P: θ(1), Q: θ(n), R: θ(n) 
+b) 
+P: θ(1), Q: θ(nlogn), R: θ(n) 
+c) 
+P: θ(n), Q: θ(nlogn), R: θ(n2) 
+d) 
+P: θ(1), Q: θ(n), R: θ(nlogn)
+
+GATE CSE – 2023 MCQ (2-MARKS)
+
+Q2. 
+Let A be a priority queue for maintaining a set 
+of elements. Suppose A is implemented using a 
+max-heap data structure. The operation Extract-
+Max(A) extracts and deletes the maximum 
+element from A. The operation Insert(A, key) 
+inserts a new element key in A. The properties 
+of a max-heap are preserved at the end of each 
+of these operations. When A contains n 
+elements, which one of the following statements 
+about the worst case running time of these two 
+operations is TRUE?
+
+a) 
+P-(ii), Q-(iii), R-(i) 
+b) P-(iii), Q-(i), R-(ii) 
+c) 
+P-(ii), Q-(i), R-(iii) 
+d) P-(i), Q-(ii), R-(iii)
+
+Q5. 
+Match the algorithms with their time complexities:
+
+a) 
+Both Extract-Max(A) and Insert(A, key) 
+run in O(1) 
+b) 
+Both Extract-Max(A) and Insert(A, key) 
+run in O(log n) 
+c) 
+Extract-Max(A) runs in O(1) whereas 
+Insert(A, key) runs in O(n) 
+d) 
+Extract-Max(A) runs in O(1) whereas 
+Insert(A, key) runs in O(log n).
+
+GATE CSE – 2017 Set-1 MCQ (2-MARKS)
+
+Algorithms 
+Design 
+Paradigms
+
+P 
+Kruskal 
+i 
+Divide and 
+Conquer 
+Q 
+Quicksort 
+ii 
+Greedy
+
+R 
+Floyd-
+Warshall 
+iii Dynamic
+
+Programming
+
+GATE CSE – 2017 SET-2 MCQ (2-MARKS)
+
+Algorithm 
+Time 
+complexity 
+P Towers of Hanoi with
+
+i 
+Θ(n2 )
+
+n disks
+
+Q Binary search given n
+
+ii 
+Θ(nlog n)
+
+sorted numbers
+
+iii 
+Θ(2n )
+
+R Heap sort given n
+
+numbers at the worst 
+case
+
+S 
+Addition of two n × n 
+matrices
+
+iv 
+Θ(logn)
+
+--- PAGE 147 ---
+a) 
+P-(iii), Q-(iv), R-(i), S-(ii) 
+b) 
+P-(iv), Q-(iii), R-(i), S-(ii) 
+c) 
+P-(iii), Q-(iv), R-(ii), S-(i) 
+d) 
+P-(iv), Q-(iii), R-(ii), S-(i)
+
+Q7. 
+Match the following:
+
+GATE CSE – 2015 SET-2 MCQ (1-MARKS)
+
+Q6. 
+Given below are some algorithms, and some 
+algorithm design paradigms. 
+List - I 
+P. Dijkstra’s Shortest Path 
+Q. Floyd-Warshall algorithm to compute all 
+pairs shortest path 
+R. Binary search on a sorted array 
+S. Backtracking search on a graph 
+List – II 
+i. Divide and Conquer 
+ii. Dynamic Programming 
+iii. Greedy design 
+iv. Depth-first search 
+v. Breadth-first search 
+Match the above algorithms on the left to the 
+corresponding design paradigm they follow.
+
+a) 
+P-iii, Q-ii, R-iv, S-i 
+b) 
+P-i, Q-ii, R-iv, S-iii 
+c) 
+P-ii, Q-iii, R-iv, S-i 
+d) 
+P-ii, Q-i, R-iii, S-iv
+
+a) 
+P-i, Q-iii, R-i, S-v. 
+b) P-iii, Q-iii, R-i, S-v. 
+c) 
+P-iii, Q-ii, R-i, S-iv. 
+d) P-iii, Q-ii, R-i, S-v.
+
+Q8. An algorithm performs (logN)1/2 find operations, N
+
+insert operations, (logN)1/2 delete operations, and 
+(logN)1/2 decrease-key operations on a set of data 
+items with keys drawn from a linearly ordered set . 
+For a delete operation, a pointer is provided to the 
+record that must be deleted. For the decrease-key 
+operation, a pointer is provided to the record that 
+has its key decreased. Which one of the following 
+data structures is the most suited for the algorithm 
+to use, if the goal is to achieve the best total 
+asymptotic 
+complexity 
+considering 
+all 
+the 
+operations?
+
+GATE CSE – 2015 SET-1 MCQ (1-MARKS)
+
+(P) Prim's algorithm for 
+minimum spanning tree 
+(i) Backtracking
+
+(Q) Floyd-Warshall 
+algorithm for all pairs 
+shortest paths
+
+(ii) Greedy 
+method
+
+(R) Mergesort 
+(iii) Dynamic 
+programming
+
+(S) Hamiltonian circuit 
+(iv) Divide and 
+conquer
+
+GATE CSE – 2015 SET-1 MCQ (2-MARKS)
+
+a) Unsorted array 
+b) Min - heap 
+c) Sorted array 
+d) Sorted doubly linked list
+
+--- PAGE 148 ---
+GATE CSE – 2013 MCQ (1-MARKS)
+
+2. 
+Answer : B 
+In a max-heap, the Extract-Max operation removes 
+the root (maximum) element and then "heapifies" 
+down to restore the max-heap property. This 
+heapify operation takes worst-case O(log n) time, 
+where n is the number of elements. 
+• The Insert operation inserts a new element at the 
+last position and then "bubbles up" (heapify up) to 
+maintain the max-heap property, which similarly 
+takes O(log n) time in the worst case. 
+Thus, both operations have a worst-case running 
+time of O(log n). This matches the option: 
+"Both Extract-Max(A) and Insert(A, key) run in 
+O(log n)."
+
+Q9. The number of elements that can be sorted in
+
+Θ(log n) time using heap sort is
+
+a) 
+θ(1)
+
+b) 
+θ(√𝑙𝑜𝑔 𝑛) 
+c) 
+θ(log n / (loglog n)) 
+d) 
+θ(log n)
+
+GATE CSE – 2010 MCQ (1-MARKS)
+
+Q10. 
+Two alternative packages A and B are available 
+for processing a database having 10k records. 
+Package A requires 0.0001n² time units and 
+package B requires 10n log₁₀ n time units to 
+process n records. What is the smallest value of 
+k for which package B will be preferred over A?
+
+3. 
+Answer : B 
+Explanation 
+• For an array A[1..n] representing a heap, each 
+parent at index i must be ≥ its children at indices 2i 
+and 2i+1 (when they exist). Check this for each 
+internal node. 
+• Option (B) satisfies all comparisons: 23 ≥ 17, 14; 
+17 ≥ 7, 13; 14 ≥ 10, 1; 7 ≥ 5, 6; 13 ≥ 12; hence it is 
+a valid max-heap. 
+• The other options violate the property. In (A), 
+parent 10 has child 14 (> 10); in (C), parent 6 has 
+child 7 and parent. 
+ 
+4. 
+Answer : C 
+Some important points regarding Greedy Vs 
+Dynamic Programming 
+Greedy: → 
+It always gives polynomial time complexity
+
+a) 
+12 
+b) 10 
+c) 
+6 
+d) 5
+
+ANSWER KEY
+
+𝟏. (𝐚) 
+𝟐. (𝐛) 
+𝟑. (𝐛)
+
+𝟒. (𝐜) 
+𝟓. (𝐜) 
+6. (𝐜)
+
+7. (𝐜) 
+8. (𝐚) 
+9. (𝐜)
+
+𝟏0. (𝐜)
+
+HINTS & SOLUTION
+
+1. 
+Answer : (A) 
+Merging of two unsorted DLL : Θ(1) 
+Merging of two min heaps : Θ(n) 
+Using bottom up Merging of two Binary Search 
+Trees : Θ(n) [Inorder traversal of both lists : Θ(n) 
+time Merge two sorted lists : Θ(n) time Build BST 
+over sorted list : Θ(n) time] 
+1. Perform in-order traversals of both trees to obtain 
+two sorted arrays (each in O(n) time). 
+2. Merge the two sorted arrays into one (standard 
+merge, O(n) ). 
+3. Construct a balanced BST from the merged sorted 
+array by recursively picking the middle element 
+as the root. This step also runs in O(n) time and 
+avoids degenerate (skewed) trees.
+
+5. 
+Answer : C 
+P. Towers of Hanoi 
+=> T(n) = 2T(n - 1) + 1 ⇒ θ(2n ) 
+Q. Binary Search 
+=> T(n) = T( n / 2) + C 
+=θ(logn) 
+R. Heap sort ⇒ θ(n log n) 
+S. Addition of two n × n matrices : θ(n 2
+
+ 
+It is not an optimal 
+ 
+It always selects only either minimum or 
+maximum among all possibilities 
+Ex:Dijkstra’s algorithm for SSSP, Optimal Merge 
+Pattern, Huffman coding, Fractional knapsack 
+problem, etc
+
+ 
+Dynamic Programming: 
+ 
+It gives either polynomial or exponential 
+time complexity. 
+ 
+It gives always an optimal result. 
+ 
+It checks all possibilities of a problem. 
+Ex:Longest Common sequence, Matrix chain 
+Multiplication, Travelling sales Problem, etc..,
+
+--- PAGE 149 ---
+6. 
+Answer : C 
+Dijkstra’s Shortest Path is a Greedy Algorithm. 
+Floyd-Warshall 
+algorithm 
+is 
+Dynamic 
+Programming. Binary search is a Divide and 
+Conquer. Backtracking is Depth-first search. 
+Mark visited (set to red) when done with 
+neighbors. Dijkstra's algorithm is an algorithm for 
+finding the shortest paths between nodes in a 
+graph, which may represent, for example, road 
+networks.
+
+Delete (pointer given) = O(log N) (heapify) 
+Decrease-key = O(log N) (bubble up)
+
+III) Sorted Array 
+Operation costs: 
+Find = O(log N) (binary search) 
+Insert = O(N) (shift elements) 
+Delete = O(N) (shift) 
+Decrease-key = O(N) (reposition element)
+
+IV) Sorted Doubly Linked List 
+Operation costs: 
+Find = O(N) 
+Insert = O(N) (need position) 
+Delete (pointer given) = O(1) 
+Decrease-key = O(N) (reinsert at correct place)
+
+7. 
+Answer : C 
+(1) Prim's algo for mst is application of greedy 
+which give optimal solution as mst .
+
+(2) Floyd warshall algo for all pair shortest path 
+is application of dynamic programming because 
+it covers all possibilities from every vertex
+
+9. 
+Answer : C 
+Let the number of element is "K", they can be 
+sorted in θ(k log k) time We try 
+the options in decreasing order of complexity 
+since, we need a tight band i.e.
+
+(3) merge sort --divide and conquer
+
+(4) Hamiltonian circuit is application of 
+backtracking because we have to find cycle 
+again and again until we didn't get cycle of all 
+vertices without repetition of vertices except 
+source vertex.
+
+8. 
+Answer: (A) 
+Since number 
+of insertion 
+operations is 
+asymptotically 
+higher, 
+unsorted 
+array 
+is 
+preferred. 
+For every operation: 
+Total cost = (number of times) × (cost per operation)
+
+I) Unsorted Array 
+Operation costs: 
+Find = O(N) (scan whole array) 
+Insert = O(1) (append at end) 
+Delete (pointer given) = O(1) (swap with last pop) 
+Decrease-key = O(1) (just update value)
+
+II) Min-Heap 
+Operation costs: 
+Find = O(N) (heap not sorted fully) 
+Insert = O(log N)
+
+θ.So if K ∈ (log n) time required for heap sort 
+is θ(k log k) i.e. 
+θ(log n × loglog n), But this is not in θ(log n)if 
+θ(log n / (loglog n)) time 
+required for heap sort ie. θ( (log n / (loglog n)) 
+*log( (log n / (loglog n)) ) ) 
+=θ (logn - (log n log log log n)/logn) = θ(logn)
+
+--- PAGE 150 ---
+10. 
+Answer : C 
+For k=6, 6<=10 
+Therefore k=6 is the smallest value.
+
+10n * log10(n) <= 0.0001 * n2 
+: 10 * 10k * log10(10k) <= 0.0001 * (10k)2 
+: 10(k+1) * k <= 0.0001 * 10(2k)
+
+: k <= 10(2k - k - 1 - 4)
+
+:  
+k <= 10(k - 5)
+
+1
+
+1
+
+(log N)2 find 
+N insert
+
+(log N)2 delete
+
+(log N)2
+
+decrease - key
+
+1 
+O (N(log N)2) 
+O(N) 
+1 
+O(log N)2)
+
+1 
+O(log N)2)
+
+Unsorted 
+Array
+
+Min-heap 
+1 
+O (N(log N)2)
+
+O(N log 𝑁 ) 
+3 
+𝑂(log 𝑁)2)
+
+3 
+𝑂 ((log 𝑁)2)
+
+3 
+O ((log N)2) 
+O(N2) 
+1 
+O (N(log N)2)
+
+1 
+O (N(log N)2)
+
+Sorted 
+Array
+
+1 
+O (N(log N)2) 
+O( N2 ) 
+1 
+𝑂 ((log 𝑁)2)
+
+1 
+𝑂 ((log 𝑁)2)
+
+Sorted 
+doubly 
+linked-list
+
+1

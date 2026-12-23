@@ -1,0 +1,2339 @@
+SUBJECT: OPERATING SYSTEMS
+CHAPTER: 4 MEMORY MANAGEMENT AND VIRTUAL MEMORY
+PAGE_RANGE: 340-356
+
+--- PAGE 340 ---
+MEMORY MANAGEMENT AND
+
+4
+
+VIRTUAL MEMORY
+
+Q1. Consider contiguous allocation of physical memory
+
+Q3. Consider a system that has a cache memory unit and
+
+GATE CSE - 2026 NAT SET - 2(2-MARKS)
+
+a memory management unit (MMU). The address 
+input to the cache memory is a physical address. The 
+MMU has a Translation Lookaside Buffer (TLB). 
+Assume that when a page is evicted from main 
+memory, the corresponding blocks in the cache are 
+marked invalid. 
+ 
+For a given memory reference, which of the following 
+sequences of events can NEVER happen? 
+ 
+(a) 
+TLB miss, Page table hit, Cache hit 
+ 
+(b) 
+TLB hit, Page table miss, Cache hit 
+ 
+(c) 
+TLB miss, Page table miss, Cache hit 
+ 
+(d) 
+TLB miss, Page table miss, Cache miss 
+ 
+ 
+ 
+Q4.    A computer system supports a logical address space
+
+to processes using a variable partitioning scheme. 
+Suppose there are 8 holes in the memory of sizes: 
+ 
+20 KB, 4 KB, 25 KB, 18 KB, 7 KB, 9 KB, 15 KB, 
+and 12 KB. 
+ 
+Assume that no two holes are adjacent. 
+ 
+Two processes arrive in order:
+
+● 
+P1 = 16 KB
+
+● 
+P2 = 9 KB 
+ 
+They are allocated memory using the best-fit 
+technique. 
+ 
+After allocating space to P1 and P2, the number of 
+holes of size less than 8 KB is ______. 
+ 
+Note: 1K = 2¹⁰. 
+ 
+ 
+ 
+ 
+Q2. A system has a Translation Lookaside Buffer
+
+of 232bytes. It uses two-level hierarchical paging 
+with a page size of 4096 bytes. A logical address is 
+divided into a b-bit index to the outer page table, an 
+offset within the page of the inner page table, and an 
+offset within the desired page. Each entry of the inner 
+page table uses eight bytes. All the pages in the 
+system have the same size.The value of b is ______. 
+ 
+ 
+ 
+Q5.  Consider a demand paging system with three frames, and the
+
+GATE CSE - 2026 NAT SET - 2(2-MARKS)
+
+(TLB) that has a reach of 1 MB. TLB reach is 
+defined as the total amount of physical memory that 
+can be accessed through the TLB entries. 
+ 
+The paging system uses pages of size 4 KB. The 
+virtual address space is 64 GB and physical address 
+space is 1 GB. 
+ 
+If each TLB entry stores:
+
+following page reference string:1 2 3 4 5 4 1 6 4 5 1 3 2 
+          The contents of the frames are shown initially and after each
+
+● 
+a 4-bit process id
+
+● 
+page number
+
+● 
+frame number
+
+● 
+a 2-bit control field 
+ 
+then the size of the TLB (in bytes) is ______. 
+ 
+Note: 
+1K = 2¹⁰, 1M = 2²⁰, 1G = 2³⁰.
+
+The *-marked references cause page replacements. 
+          Which one or more of the following could be the page
+
+replacement policy/policies in use? 
+          (a) Least Recently Used page replacement policy
+
+GATE CSE - 2026 MSQ SET - 1(2-MARKS)
+
+GATE CSE - 2025 NAT SET - 2(2-MARKS)
+
+GATE CSE - 2025 MSQ SET - 2(2-MARKS)
+
+reference.
+
+(b) Least Frequently Used page replacement policy 
+(c) Most Frequently Used page replacement policy 
+(d) Optimal page replacement policy
+
+--- PAGE 341 ---
+Q6. Consider a demand paging memory management
+
+Q9. Consider a 32-bit system with 4 KB page size and
+
+GATE CSE - 2025 MCQ SET - 1(1-MARKS)
+
+system with 32-bit logical address, 20-bit physical 
+address, and page size of 2048 bytes. Assuming that 
+the memory is byte addressable, what is the 
+maximum number of entries in the page table? 
+ 
+ 
+ 
+(a) 
+221 
+ 
+(b) 
+220 
+ 
+(c) 
+222 
+ 
+(d) 
+224 
+ 
+ 
+ 
+ 
+Q7. A disk of size 512M bytes is divided into blocks of
+
+page table entries of size 4 bytes each. Assume 1 KB 
+= 210 bytes. The OS uses a 2-level page table for 
+memory management, with the page table containing 
+an outer page directory and an inner page table. The 
+OS allocates a page for the outer page directory upon 
+process creation. The OS uses demand paging when 
+allocating memory for the inner page table, i.e., a 
+page of the inner page table is allocated only if it 
+contains at least one valid page table entry. 
+ 
+An active process in this system accesses 2000 unique 
+pages during its execution, and none of the pages are 
+swapped out to disk. After it completes the page 
+accesses, let X denote the minimum and Y denote the 
+maximum number of pages across the two levels of 
+the page table of the process. 
+ 
+The value of X + Y is _____ 
+ 
+ 
+ 
+ 
+ 
+Q10. Which 
+of 
+the 
+following 
+tasks 
+is/are 
+the 
+responsibility/responsibilities 
+of 
+the 
+memory 
+management unit (MMU) in a system with paging-
+based memory management? 
+ 
+(a) 
+Allocate a new page table for a newly created 
+process 
+ 
+(b) 
+Translate a virtual address to a physical address 
+using the page table 
+ 
+(c) 
+Raise a trap when a virtual address is not found 
+in the page table 
+ 
+(d) 
+Raise a trap when a process tries to write to a 
+page marked with read-only permission in the 
+page table 
+ 
+ 
+ 
+Q11. Consider a memory management system that uses a
+
+GATE CSE - 2025 MCQ SET - 1(2-MARKS)
+
+64K bytes. A file is stored in the disk using linked 
+allocation. In linked allocation, each data block 
+reserves 4 bytes to store the pointer to the next data 
+block. The link part of the last data block contains 
+a NULL pointer (also of 4 bytes). Suppose a file of 
+1M bytes needs to be stored in the disk. Assume, 
+1K = 210 and 1M = 220. The amount of space in 
+bytes that will be wasted due to internal 
+fragmentation is ______. (Answer in integer) 
+ 
+ 
+ 
+ 
+Q8. In 
+optimal 
+page 
+replacement 
+algorithm, 
+information about all future page references is 
+available to the operating system (OS). A 
+modification of the optimal page replacement 
+algorithm is as follows: The OS correctly predicts 
+only up to next 4 page references (including the 
+current page) at the time of allocating a frame to a 
+page. A process accesses the pages in the following 
+order of page numbers: 1, 3, 2, 4, 2, 3, 1, 2, 4, 3, 1, 
+4. If the system has three memory frames that are 
+initially empty, the number of page faults that will 
+occur during execution of the process is ________ 
+. (Answer in integer)
+
+GATE CSE - 2025 NAT SET - 1(2-MARKS)
+
+GATE CSE - 2024 NAT SET - 2(2-MARKS)
+
+GATE CSE - 2024 MSQ SET - 2(1-MARKS)
+
+GATE CSE - 2024 NAT SET - 1(2-MARKS)
+
+page size of 2 KB. Assume that both the physical and 
+virtual addresses start from 0. Assume that the pages 
+0, 1, 2, and 3 are stored in the page frames 1, 3, 2, and 
+0, respectively. The physical address (in decimal 
+format) corresponding to the virtual address 2500 (in 
+decimal format) is _________
+
+--- PAGE 342 ---
+GATE CSE - 2023 MCQ SET - 1(2-MARKS)
+
+Q15. Consider a demand paging system with four-page
+
+Q12. Consider the following two-dimensional array D in
+
+the C programming language, which is stored in 
+row-major order: 
+ 
+int D[128][128]; 
+ 
+Demand paging is used for allocating memory and 
+each physical page frame holds 512 elements of the 
+array D. The Least Recently Used (LRU) page-
+replacement policy is used by the operating system. 
+A total of 30 physical page frames are allocated to 
+a process that executes the following code snippet: 
+ 
+for (int i = 0; i < 128; i++) 
+ 
+ 
+for (int j = 0; j < 128; j++) 
+ 
+ 
+ 
+D[j][i] *= 10; 
+ 
+The number of page faults generated during the 
+execution of this code snippet is  
+ 
+(a) 
+2048 
+ 
+(b) 
+512 
+ 
+(c) 
+4096 
+ 
+(d) 
+1032 
+ 
+ 
+Q13. Consider a computer system with 57-bit virtual
+
+frames (initially empty) and an LRU page 
+replacement policy. For the following page reference 
+string 7, 2,7,3, 2,5,3, 4,6,7,7,1,5,6,1 the page fault 
+rate, defined as the ratio of number of page faults to 
+the number of memory accesses (rounded off to one 
+decimal place) is_________. 
+ 
+ 
+ 
+Q16. In the context of the operating system, which of the
+
+following statements is/are correct with respect to 
+paging? 
+ 
+(a) 
+Paging helps solve the issue of external 
+fragmentation. 
+ 
+(b) 
+Page size has no impact on internal 
+fragmentation. 
+ 
+(c) 
+Multi-level paging is necessary to support 
+pages of different sizes. 
+ 
+(d) 
+Paging incurs memory overheads. 
+ 
+ 
+ 
+ 
+Q17. Consider a three-level page table to translate a 39-bit
+
+GATE CSE - 2023 NAT SET - 2(2-MARKS)
+
+addressing using multi-level tree-structured page 
+tables with L levels for virtual to physical address 
+translation. The page size is 4 KB (1 KB = 1024 B) 
+and a page table entry at any of the levels occupies 
+8 bytes.The value of L is......... 
+ 
+ 
+ 
+Q14. Which one of the following statements is FALSE? 
+ 
+(a) 
+The TLB performs an associative search in 
+parallel on all its valid entries using page 
+number of incoming virtual address. 
+ 
+(b) 
+If the virtual address of a word given 
+by CPU has a TLB hit, but the subsequent 
+search for the word results in a cache miss, 
+then the word will always be present in the 
+main memory. 
+ 
+(c) 
+The memory access time using a given 
+inverted page table is always same for all 
+incoming virtual addresses. 
+ 
+(d) 
+In a system that uses hashed page tables, if 
+two distinct virtual ddresses V1 and V2 map 
+to the same value while hashing, then the 
+memory access time of these addresses will 
+not be the same.
+
+GATE CSE - 2022 MCQ (2-MARKS)
+
+The page size is 4KB (1KB = 210 bytes) and page table 
+entry size at every level is 8 bytes. A process P is 
+currently using 2GB (1GB = 230 bytes) virtual 
+memory which is mapped to 2GB of physical 
+memory. The minimum amount of memory required 
+for the page table of P across all levels is 
+_______  KB
+
+GATE CSE - 2022 NAT (2-MARKS)
+
+GATE CSE - 2021 MSQ (1-MARKS)
+
+GATE CSE - 2021 NAT SET – 2 (1-MARKS)
+
+virtual address to a physical address as shown below.
+
+--- PAGE 343 ---
+GATE CSE - 2020 MCQ (1-MARKS)
+
+Q21.  Consider a process executing on an operating system
+
+Q18. Consider allocation of memory to a new process.
+
+Assume that none of the existing holes in the 
+memory will exactly fit the process’s memory 
+requirement. Hence, a new hole of smaller size will 
+be created if allocation is made in any of the 
+existing holes. Which one of the following 
+statements is TRUE? 
+ 
+ 
+ 
+(a) 
+The hole created by the worst fit is always 
+larger than the hole created by the first fit. 
+ 
+(b) 
+The hole created by best fit is never larger 
+than the hole created by first fit. 
+ 
+(c) 
+The hole created by the first fit is always 
+larger than the hole created by the next fit. 
+ 
+(d) 
+The hole created by the next fit is never 
+larger than the hole created by the best fit. 
+ 
+ 
+ 
+Q19. Consider a paging system that uses a 1-level page
+
+that uses demand paging. The average time for a 
+memory access in the system is M units if the 
+corresponding memory page is available in memory 
+and D units if the memory access causes a page fault. 
+It has been experimentally measured that the average 
+time taken for a memory access in the process is X 
+units. 
+ 
+Which one of the following is the correct expression 
+for the page fault rate experienced by the process? 
+ 
+ 
+ 
+(a) 
+(D-M)/(X-M) 
+ 
+(b) 
+ (X-M)/(D-M) 
+ 
+(c) 
+ (D-X)/(D-M) 
+ 
+(d) 
+(X-M)/(D-X) 
+ 
+ 
+ 
+ 
+Q22.  Recall that Belady’s anomaly is that the page-fault
+
+GATE CSE - 2020 NAT SET - 1(2-MARKS)
+
+table residing in main memory and a TLB for 
+address translation. Each main memory access 
+takes 100 ns and TLB lookup takes 20 ns. Each 
+page transfer to/from the disk takes 5000 ns. 
+Assume that the TLB hit ratio is 95%, page fault 
+rate is 10%. Assume that for 20% of the total page 
+faults, a dirty page has to be written back to disk 
+before the required page is read in from disk. TLB 
+update time is negligible. The average memory 
+access time in ns (round off to 1 decimal place) is 
+______. 
+ 
+ 
+ 
+ 
+Q20.  Assume that in a certain computer, the virtual
+
+rate may increase as the number of allocated frames 
+increases. Now, consider the following statements: 
+ 
+S1: Random page replacement algorithm (where a 
+page chosen at random is replaced) suffers from 
+Belady’s anomaly 
+ 
+S2: LRU page replacement algorithm suffers from 
+Belady’s anomaly 
+ 
+Which of the following is CORRECT? 
+ 
+(a) 
+ S1 is true, S2 is true. 
+(b) 
+ S1 is true, S2 is false. 
+(c) 
+ S1 is false, S2 is true. 
+(d) 
+ S1 is false, S2 is false. 
+ 
+ 
+ 
+ 
+Q23. In which one of the following page replacement
+
+GATE CSE - 2019 MCQ (2-MARKS)
+
+addresses are 64 bits long and the physical 
+addresses are 48 bits long. The memory is word 
+addressable. The page size is 8 kB and the word 
+size is 4 bytes. The Translation Look-aside Buffer 
+(TLB) in the address translation path has 128 valid 
+entries. At most how many distinct virtual 
+addresses can be translated without any TLB miss? 
+ 
+ 
+ 
+(a) 
+ 8×220 
+ 
+(b) 
+ 4×220 
+ 
+(c) 
+ 16×210  
+ 
+(d) 
+256×210
+
+algorithms is it possible for the page fault rate to 
+increase even when the number of allocated frames 
+increases? 
+ 
+ 
+(a) 
+LRU (Least Recently Used) 
+ 
+(b) 
+OPT (Optimal Page Replacement) 
+ 
+(c) 
+MRU (Most Recently Used) 
+ 
+(d) 
+FIFO (First In First Out)
+
+GATE CSE - 2018 MCQ (1-MARKS)
+
+GATE CSE - 2017 MCQ SET - 1 (2-MARKS)
+
+GATE CSE - 2016 MCQ SET - 2 (1-MARKS)
+
+--- PAGE 344 ---
+GATE CSE – 2016 NAT SET -1 (1-MARKS)
+
+Q28. A computer system implements a 40-bit virtual
+
+Q24. Consider a computer system with ten physical
+
+address, page size of 8 kilobytes, and a 128-entry 
+translation look-aside buffer (TLB organized into 32 
+sets each having four ways. Assume that the TLB tag 
+does not store any process id. The minimum length of 
+the TLB tag in bits is _________.
+
+page frames. The system is provided with an 
+access sequence (a1, a2,........., a20, a1, a2, ...... a20), 
+where each ai is a distinct virtual page number. 
+The difference in the number of page faults 
+between the last-in-ﬁrst-out page replacement 
+policy and the optimal page replacement policy is 
+__. 
+ 
+ 
+ 
+ 
+Q25. Consider a computer system with 40-bit virtual
+
+Q29. Consider a system with byte-addressable memory, 32
+
+GATE CSE – 2016 NAT SET -1 (2-MARKS)
+
+bit logical addresses, 4 kilobyte page size and page 
+table entries of 4 bytes each. The size of the page table 
+in the system in megabytes is ___________
+
+addressing and page size of sixteen kilobytes. If the 
+computer system has a one-level page table per 
+process and each page table entry requires 48 bits, 
+then the size of the per-process page table is 
+__________ megabytes. 
+ 
+ 
+ 
+Q26. Consider a main memory with five page frames and
+
+Q30. A computer system implements 8 kilobyte pages and
+
+GATE CSE – 2015 MCQ SET -1 (1-MARKS)
+
+a 32-bit physical address space. Each page table entry 
+contains a valid bit, a dirty bit, three permission bits, 
+and the translation. If the maximum size of the page 
+table of a process is 24 megabytes, the length of the 
+virtual address supported by the system is ________ 
+bits.   
+ 
+ 
+ 
+ 
+ 
+Q31.  Consider the main memory system that consists of 8
+
+the following sequence of page references: 3, 8, 2, 
+3, 9, 1, 6, 3, 8, 9, 3, 6, 2, 1, 3. Which one of the 
+following is true with respect to page replacement 
+policies First-In-First Out (FIFO) and Least 
+Recently Used (LRU)? 
+(a) 
+Both incur the same number of page faults 
+(b) 
+FIFO incurs 2 more page faults than LRU 
+(c) 
+LRU incurs 2 more page faults than FIFO 
+(d) 
+FIFO incurs 1 more page faults than LRU
+
+memory modules attached to the system bus, which is 
+one word wide. When a write request is made, the bus 
+is occupied for 100 ns by the data, address, and 
+control signals. During the same 100 ns, and for 500 
+ns thereafter, the addressed memory module executes 
+one cycle accepting and storing the data. The internal 
+operation of different memory modules may overlap 
+in time, but only one request can be on the bus at any 
+time. The maximum number of stores (of one word 
+each) that can be initiated in 1 millisecond is ______
+
+GATE CSE – 2015 MCQ SET -2 (2-MARKS)
+
+Q27. Consider six memory partitions of size 200 KB,
+
+400 KB, 600 KB, 500 KB, 300 KB, and 250 KB, 
+where KB refers to kilobyte. These partitions need 
+to be allotted to four processes of sizes 357 KB, 210 
+KB, 468 KB and 491 KB in that order. If the best 
+fit algorithm is used, which partitions are NOT 
+allotted to any process? 
+(a) 
+200 KB and 300 KB 
+(b) 
+ 200 KB and 250 KB 
+(c) 
+ 250 KB and 300 KB 
+(d) 
+300 KB and 400 KB
+
+GATE CSE – 2015 NAT SET -2 (1-MARKS)
+
+GATE CSE – 2015 NAT SET -1 (1-MARKS)
+
+GATE CSE – 2015 NAT SET -2 (2-MARKS)
+
+GATE CSE - 2014 NAT SET - 2(2-MARKS)
+
+--- PAGE 345 ---
+Q32. A system uses 3 page frames for storing process
+
+GATE CSE - 2014 NAT SET - 3(1-MARKS)
+
+Q36. A computer uses 46-bit virtual address, 32-bit
+
+pages in main memory. It uses the Least Recently 
+Used (LRU) page replacement policy. Assume that 
+all the page frames are initially empty. What is the 
+total number of page faults that will occur while 
+processing the page reference string given below? 
+          4, 7, 6, 1, 7, 6, 1, 2, 7, 2 
+ 
+ 
+ 
+ 
+Q33. A computer has twenty physical page frames which
+
+physical address, and a three-level paged page table 
+organization. The page table base register stores the 
+base address of the first-level table (T1), which 
+occupies exactly one page. Each entry of T1 stores the 
+base address of a page of the second-level table (T2). 
+Each entry of T2 stores the base address of a page of 
+the third-level table (T3). Each entry of T3 stores a 
+page table entry (PTE). The PTE is 32 bits in size. 
+The processor used in the computer has a 1 MB 16-
+way set associative virtually indexed physically 
+tagged cache. The cache block size is 64 bytes.  
+ 
+What is the minimum number of page colors needed 
+to guarantee that no two synonyms map to different 
+sets in the processor cache of this computer? 
+ 
+ 
+ 
+(a) 
+2 
+ 
+(b) 
+4 
+ 
+(c) 
+8 
+ 
+(d) 
+16
+
+GATE CSE - 2014 MCQ SET - 2(2-MARKS)
+
+contain pages numbered 101 through 120. Now a 
+program accesses the pages numbered 1, 2, …, 100 
+in that order, and repeats the access sequence thrice. 
+Which one of the following page replacement 
+policies experiences the same number of page 
+faults as the optimal page replacement policy for 
+this program? 
+         
+ 
+(a) 
+Least-recently-used 
+(b) 
+First-in-first-out 
+(c) 
+Last-in-first-out 
+(d) 
+Most-recently-used 
+ 
+ 
+ 
+ 
+Q34. Assume that there are 3 page frames which are
+
+Q37. Consider the virtual page reference string 1, 2, 3, 2, 4,
+
+1, 3, 2, 4, 1 On a demand paged virtual memory 
+system running on a computer system that has a main 
+memory size of 3 pages frames which are initially 
+empty. Let LRU, FIFO and OPTIMAL denote the 
+number of page faults under the corresponding page 
+replacements policy. Then 
+ 
+(a) 
+OPTIMAL < LRU < FIFO 
+(b) 
+OPTIMAL < FIFO < LRU 
+(c) 
+OPTIMAL = LRU 
+(d) 
+OPTIMAL = FIFO
+
+GATE CSE - 2014 NAT SET - 1(2-MARKS)
+
+initially empty. If the page reference string is 
+1, 
+2, 
+3, 
+4, 
+2, 
+1, 
+5, 
+3, 
+2, 
+4, 
+6 
+the number of page faults using the optimal 
+replacement policy is ______ 
+ 
+ 
+ 
+ 
+Q35. Consider a paging hardware with a TLB. Assume
+
+GATE CSE - 2014 NAT SET - 3(2-MARKS)
+
+that the entire page table and all the pages are in the 
+physical memory. It takes 10 ms to search the TLB 
+and 80 ms to access the physical memory. If the 
+TLB hit ratio is 0.6, the effective memory access 
+time (in milliseconds) is ______
+
+GATE CSE – 2013 MCQ (2-MARKS)
+
+GATE CSE – 2012 MCQ (2-MARKS)
+
+--- PAGE 346 ---
+Q42. A multilevel page table is preferred in comparison to
+
+GATE CSE – 2011 MCQ (1-MARKS)
+
+Q38. Let the page fault service time to 10 ms in a
+
+computer with average memory access time being 
+20 ns. If one page fault is generated for every 106 
+memory accesses, what is the effective access time 
+for the memory? 
+ 
+ 
+ 
+(a) 
+21 ns 
+ 
+(b) 
+30 ns 
+ 
+(c) 
+23 ns 
+ 
+(d) 
+25ns
+
+a single level page table for translating virtual address 
+to physical address because 
+ 
+ 
+ 
+(a) 
+it reduces the memory access time to read or 
+write a memory location. 
+ 
+(b) 
+It helps to reduce the size of the page table 
+needed to implement the virtual address space 
+of a process. 
+ 
+(c) 
+it is required by the translation lookaside 
+buffer. 
+ 
+(d) 
+it helps to reduce the number of page faults in 
+page replacement algorithms
+
+GATE CSE – 2010 MCQ (1-MARKS)
+
+Q39. A system uses FIFO policy for page replacement. It
+
+Q43. A processor uses:
+
+has 4 page frames with no pages loaded to begin 
+with. The system first accesses 100 distinct pages 
+in some order and then accesses the same 100 pages 
+but now in the reverse order.  
+ 
+How many page faults will occur? 
+ 
+ 
+ 
+(a) 
+196 
+ 
+(b) 
+192 
+ 
+(c) 
+197 
+ 
+(d) 
+195
+
+Physical address = 36 bits 
+Virtual address = 32 bits 
+Page size = 4 KB 
+PTE size = 4 bytes 
+ 
+Three-level page table with:
+
+GATE CSE – 2009 MCQ (1-MARKS)
+
+Q40. In which one of the following page replacement
+
+● bits 0–11 → offset 
+ 
+Find number of bits required in PTE to address the 
+next level page table (or page frame) at first, second, 
+and third levels respectively. 
+ 
+ 
+(a) 
+20, 20 and 20 
+(b) 
+24, 24 and 24 
+(c) 
+24, 24 and 20 
+(d) 
+25, 25 and 24
+
+policies, Belady’s anomaly may occur? 
+ 
+ 
+ 
+(a) 
+FIFO 
+ 
+(b) 
+Optimal 
+(c) 
+LRU 
+(d) 
+MRU
+
+GATE CSE – 2009 MCQ (1-MARKS)
+
+Q41. The essential content(s) in each entry of a page
+
+table is/are 
+ 
+(a) 
+virtual page number 
+(b) 
+page frame number 
+(c) 
+both virtual page number and page frame  
+ 
+ 
+number 
+(d) 
+access right information
+
+GATE CSE – 2009 MCQ (2-MARKS)
+
+GATE CSE – 2008 MCQ (2-MARKS)
+
+● bits 30–31 → 1st level index
+
+● bits 21–29 → 2nd level index
+
+● bits 12–20 → 3rd level index
+
+--- PAGE 347 ---
+GATE CSE – 2007 MCQ (2-MARKS)
+
+Q44. A virtual memory system uses First In First Out
+
+Q47. A CPU generates 32-bit virtual addresses. The page
+
+(FIFO) page replacement policy and allocates a 
+fixed number of frames to a process. Consider the 
+following statements: 
+ 
+P: Increasing the number of page frames allocated 
+to a process sometimes increases the page fault rate. 
+ 
+Q: Some programs do not exhibit locality of reference. 
+ 
+Which one of the following is TRUE? 
+ 
+(a) 
+Both P and Q are true, and Q is the reason for P. 
+ 
+(b) 
+Both P and Q are true, but Q is not the reason 
+for P. 
+ 
+(c) 
+P is false, but Q is true. 
+ 
+(d) 
+Both P and Q are false. 
+ 
+ 
+Q45. A process has been allocated 3 page frames.
+
+size is 4 KB. The processor has a translation look-
+aside buffer (TLB) which can hold a total of 128 page 
+table entries and is 4-way set associative. The 
+minimum size of the TLB tag is 
+ 
+ 
+ 
+(a) 
+11 bits 
+(b) 
+13 bits 
+(c) 
+15 bits 
+(d) 
+20 bits
+
+Q48. A computer system supports 32-bit virtual addresses
+
+GATE CSE – 2007 MCQ (2-MARKS)
+
+as well as 32-bit physical addresses. Since the virtual 
+address space is of the same size as the physical 
+address space, the operating system designers decide 
+to get rid of the virtual memory entirely. Which one 
+of the following is true? 
+ 
+ 
+ 
+(a) 
+Efficient implementation of multi-user support 
+is no longer possible 
+ 
+(b) 
+The processor cache organization can be made 
+more efficient now 
+ 
+(c) 
+Hardware support for memory management is 
+no longer needed 
+ 
+(d) 
+CPU scheduling can be made more efficient 
+now
+
+Assume that none of the pages of the process are 
+available in memory initially. 
+ 
+The process makes the following sequence of page 
+references (reference string): 
+ 
+1, 2, 1, 3, 7, 4, 5, 6, 3, 1 
+ 
+If optimal page replacement policy is used, how 
+many page faults occur for the above reference string? 
+ 
+(a) 
+7 
+(b) 
+8 
+(c) 
+9 
+(d) 
+10
+
+GATE CSE – 2007 MCQ (2-MARKS)
+
+Q46. A process has been allocated 3 page frames.
+
+Q49. Increasing the RAM of a computer typically improves
+
+Assume that none of the pages of the process are 
+available in memory initially. 
+ 
+The process makes the following sequence of page 
+references (reference string): 
+ 
+1, 2, 1, 3, 7, 4, 5, 6, 3, 1 
+ 
+Least Recently Used (LRU) page replacement policy is 
+a practical approximation to optimal page replacement. 
+ 
+For the above reference string, how many more 
+page faults occur with LRU than with the optimal 
+page replacement policy? 
+ 
+(a) 
+0 
+(b) 
+1 
+(c) 
+2 
+(d) 
+3
+
+performance because: 
+ 
+ 
+ 
+(a) 
+Virtual memory increases 
+(b) 
+Larger RAMs are faster 
+(c) 
+Fewer page faults occur 
+(d) 
+Fewer segmentation faults occur
+
+GATE CSE – 2006 MCQ (2-MARKS)
+
+GATE CSE – 2006 MCQ (2-MARKS)
+
+GATE CSE – 2005 MCQ (1-MARKS)
+
+--- PAGE 348 ---
+2. 
+ANSWER:- 1536 
+ 
+TLB reach = Number of entries × Page size 
+ 
+Page size = 4 KB = 2¹² bytes 
+ 
+Reach = 1 MB = 2²⁰ bytes 
+ 
+Number of entries = 2²⁰ / 2¹² = 2⁸ = 256 entries 
+ 
+Virtual page number size: 
+ 
+Virtual address space = 64 GB = 2³⁶ bytes 
+ 
+Page size = 2¹² 
+ 
+Offset bits = 12 
+ 
+Virtual page number bits = 36 – 12 = 24 bits 
+ 
+Frame number size: 
+ 
+Physical address space = 1 GB = 2³⁰ bytes 
+ 
+Frame size = 2¹² 
+ 
+Number of frames = 2³⁰ / 2¹² = 2¹⁸ 
+ 
+Frame number bits = 18 bits 
+ 
+Size of one TLB entry: 
+ 
+Process id = 4 bits 
+ 
+Page number = 24 bits 
+ 
+Frame number = 18 bits 
+ 
+Control field = 2 bits 
+ 
+Total bits per entry = 4 + 24 + 18 + 2 = 48 bits = 6 
+bytes 
+ 
+Total TLB size: 
+ 
+Entries = 256 
+ 
+Size per entry = 6 bytes 
+ 
+Total size = 256 × 6 = 1536 bytes 
+ 
+Answer: 1536 bytes 
+3. 
+ANSWER:- B, C  
+ 
+(A): Possible 
+TLB miss → page table provides frame → cache 
+may hit. 
+ 
+(B): Impossible 
+page table miss→ cache cannot hit. 
+ 
+(C): Impossible 
+Page table miss ⇒ page not in memory ⇒ cache 
+cannot have it. 
+ 
+(D): Possible 
+Page fault ⇒ cache miss. 
+   4. 
+ANSWER:- 11 
+Page size = 4096 = 212⇒ page offset = 12 bits 
+Each inner page table entry = 8 bytes ⇒ entries per 
+page = 212/23 = 29 
+⇒ inner index = 9 bits 
+Total address bits = 32 
+So, 𝑏+ 9 + 12 = 32
+
+Answer key
+
+1. (3) 
+2. (1536) 
+3. (b,c) 
+4. (11)
+
+5. (d) 
+6. (a) 
+7.(65468) 
+8. (6)
+
+9. (1028) 
+10.(b, c,d) 
+11.(6596) 
+12. (c)
+
+13. (5) 
+14. (c) 
+15. (0.6) 
+16. (a,d)
+
+17.(4108) 
+18. (b) 
+19. (155 to 155.7)
+
+20. (d) 
+21.(b) 
+22. (b) 
+23. (d)
+
+24. (1) 
+25. (384) 
+26. (a) 
+27. (a)
+
+28. (22) 
+29. (4) 
+30. (36) 
+31. (10000)
+
+32. (6) 
+33. (d) 
+34. (7) 
+35. (122)
+
+36. (c) 
+37. (b) 
+38. (b) 
+39. (a)
+
+40. (a) 
+41. (b) 
+42. (b) 
+43. (d)
+
+44. (b) 
+45. (a) 
+46. (c) 
+47. (c)
+
+48. (b) 
+49. (c)
+
+HINTS & SOLUTIONS
+
+1. 
+ANSWER:- 3 
+ 
+Allocation of P1 (16 KB) using Best-Fit: 
+ 
+Eligible holes ≥ 16: 
+ 
+20, 25, 18 
+ 
+Best fit = 18 KB 
+ 
+Remaining hole: 
+ 
+18 − 16 = 2 KB 
+ 
+New holes: 20, 4, 25, 2, 7, 9, 15, 12 
+ 
+Allocation of P2 (9 KB) using Best-Fit: 
+ 
+Eligible holes ≥ 9: 
+ 
+20, 25, 9, 15, 12 
+ 
+Best fit = 9 KB 
+ 
+Remaining hole: 
+ 
+9 − 9 = 0 (hole disappears) 
+ 
+Remaining holes: 20, 4, 25, 2, 7, 15, 12 
+ 
+Holes smaller than 8 KB: 
+ 
+4 KB 
+2 KB 
+7 KB 
+ 
+Answer: 3
+
+𝑏= 11
+
+--- PAGE 349 ---
+5. 
+ANSWER:- D 
+          Given frame evolution matches future-aware
+
+9. 
+ANSWER:- 1028 
+ 
+As per the given information in the question, 
+ 
+Page Size = 4 KB, therefore no of bits required = 
+log2[212] = 12 bits. And, as the system is of 32 bits. 
+Therefore, the architecture of bits will be as follows:
+
+replacement (pages replaced based on farthest 
+future use), which is characteristic of optimal 
+policy
+
+6. 
+ANSWER:- A 
+1.  
+Find the Page Offset bits:
+
+As per the given convention, 
+ 
+X = minimum no of pages 
+ 
+Y = maximum no of pages 
+ 
+Coming to X, there will be a minimum of 3 pages and 
+ 
+and for Y, there will be 20 + 210 pages = 1 + 1024 = 
+1025 pages. 
+ 
+Hence, the total number of pages i.e. X + Y = 1025 + 
+3 = 1028. 
+10. 
+ANSWER:- B, C, D 
+ 
+As per the property and functions of the Memory 
+Management Unit (MMU). 
+         the correct options are B, C, and D. 
+11. 
+ANSWER:- 6596 
+ 
+The physical address corresponding to the virtual 
+address 2500 (decimal) in this memory management 
+system is 6596 (decimal). 
+ 
+This is determined by first identifying the virtual page 
+number from the virtual address, which is page 1 
+(since page size is 2KB = 2048 bytes, 2500/2048=1), 
+and the offset within that page (2500%2048 = 452). 
+Since virtual page 1 maps to physical frame 3, the 
+physical address is calculated as 3 * 2048 + 452 = 
+6596 
+12. ANSWER:- C 
+ 
+Given array,   
+int D[128] [128] Page frame holds 512 elements of 
+the array D. A total 30 physical page  
+frames are allocated to a process that executes the 
+following code snippet.   
+for (int i = 0; i < 128; i++) 
+ 
+for (int j = 0; j < 128; j++) 
+ 
+D[j][i] *= 10;
+
+Page Size = 2048 bytes = 211 bytes ⟹11 bits
+
+2. Find the Virtual Page Number (VPN) bits:
+
+Logical Address - Offset = 32 bits - 11 bits = 21           
+bits
+
+Since 21 bits are used to index the pages, the 
+maximum number of entries the page table can 
+hold is:
+
+Maximum Entries = 221
+
+7. 
+ANSWER:- 65468 
+ 
+Usable data per block = 64K−4 = 65536−4=655326 
+= 65532 bytes.
+
+1𝑀
+65532] = [
+1,048,576
+65,532 ] = 17, since
+
+Blocks required = [
+
+16 blocks hold 16 × 65, 532 = 1, 0458, 512  
+ 
+bytes leaving 64 bytes for the last block. 
+ 
+Internal fragmentation is the unused space in the 
+last block, so wasted =65,532−64=65,468 bytes, 
+i.e., 65468, which matches the official key. 
+ 
+ 
+8. 
+ANSWER:- 6 
+ 
+Optimal page replacement algorithm 
+ 
+Page numbers = 1, 3, 2, 4, 2, 3, 1, 2, 4, 3, 1,4
+
+1  3  2   4    2    3   1   2   4     3  1  4
+
+2 
+2 
+2 
+2 
+2 
+2 
+2 
+2 
+3 
+3 
+3 
+3
+
+3 
+3 
+3 
+3 
+1 
+1 
+1 
+1 
+1 
+1 
+1 
+1
+
+1 
+1 
+1 
+1 
+4 
+4 
+4 
+4 
+4 
+4 
+4 
+4
+
+H     H     H    H                    H                  H
+
+for each i, the loop executes 128 times.
+
+The number of page faults is 6.
+
+--- PAGE 350 ---
+corresponding to the page number without going to 
+the full page table. Even if the actual data is not found 
+in the cache (cache miss), the main memory can still 
+be accessed using the frame number obtained from 
+the TLB. This guarantees access to the required word 
+in main memory. Hence,  
+ 
+Option B is also TRUE. 
+ 
+In contrast, an Inverted Page Table uses frame 
+numbers as indices, rather than page numbers as in 
+traditional page tables. For a given virtual address, the 
+system may have to search multiple entries to find a 
+matching page, and sometimes even all entries—
+especially when page entries for multiple processes 
+share the same physical memory. This results in 
+slower lookups in the worst case. Thus, memory 
+access time can vary with different virtual addresses. 
+Therefore,  
+ 
+Option C is FALSE, making it the correct answer. 
+ 
+In a system with hashed page tables, multiple virtual 
+addresses can hash to the same value. In such cases, 
+these entries are stored in a linked list format. Since 
+linked lists require sequential traversal, access time 
+can vary depending on the position of the required 
+item in the list. The best case is constant time if the 
+item is first, while the worst case may take linear time. 
+So, 
+ 
+ Option D is TRUE. 
+ 
+15. 
+ANSWER:- 0.6
+
+𝑖= 0,1,2,3 
+Page 0 
+Page 1 
+𝑖= 4,5,6,7
+
+𝑖= 116,117,118,119 
+Page 119
+
+Since 30-page frames were allocated to the 
+process.   
+Each physical frame holds 512 elements.   
+And array access is in column-major order.   
+D[j] [i] * = 10   
+The first 4 rows belong to one page.   
+Since memory contains 30 page frames, and array 
+contains 32 pages.   
+Page required for array = 128/4=32  
+No. of page fault = 128×32 = 4096 
+13. ANSWER:- 5 
+ 
+Given, 
+ 
+Virtual Address Space bits 57 bits 
+ 
+Page size  4KB = 12 bits 
+ 
+Page number (57-12) = 45 bits 
+ 
+Page table entry= 8 bytes. 
+ 
+Each page can contain = 4KB/8B = 29 page table 
+entries. So, we need  
+bits to index the page table. 
+ 
+So, the number of levels = 5
+
+Offset
+
+- 
+ 
+ 
+14. ANSWER:- C 
+ 
+According to the explanation in Galvin's textbook, 
+a Translation Lookaside Buffer (TLB) is a fast, 
+associative memory structure. Each TLB entry 
+consists of a key (also known as a tag) and a 
+corresponding value. When a virtual address is 
+given, the TLB compares the key portion with all 
+stored entries in parallel. If a match is found, the 
+related value is returned immediately. Therefore, 
+Option A is TRUE. 
+ 
+The TLB holds only a limited number of page table 
+entries. When a virtual address causes a TLB hit, 
+the system can directly retrieve the frame number
+
+Total page fault=9 
+ 
+Total access=15 
+ 
+thus, page fault rate =9/15=0.6 
+ 
+Least recently used - Page replacement algorithm.
+
+Reference 
+1 
+2 
+3 
+4 
+5 
+6 
+7 
+8 
+9 
+1
+0 
+1
+1 
+1
+2 
+1
+3 
+14 
+15
+
+Page 
+7 
+7 7 7 7 7 7 4 4 4 
+4 
+4 
+5 
+5 
+5
+
+Frame 1 
+ 
+2 2 2 2 2 2 2 6 6 
+6 
+6 
+6 
+6 
+6
+
+Frame 2 
+ 
+ 
+3 3 3 3 3 3 3 3 
+1 
+1 
+1 
+1 
+1
+
+Frame 3 
+ 
+ 
+ 
+ 
+5 5 5 5 7 7 
+7 
+7 
+7 
+7 
+7
+
+Page Fault 
+F 
+F H F H F H F F F H 
+F 
+F H 
+H
+
+16. ANSWER:- A, D
+
+--- PAGE 351 ---
+Paging helps us to solve the issue of external 
+fragmentation. 
+ 
+Paging incurs memory overheads. 
+ 
+17. ANSWER:- 4108 
+ 
+Since process P is using 2 GB physical memory and 
+page size 212 bytes.
+
+So, Number of pages = 231 / 212 = 219 
+ 
+There are 29 entries per page table in 3rd level. 
+ 
+So, we need = 219/29 = 210 page tables in 3rd level 
+ 
+Now, it means 210 entries in 2nd level so number of 
+page tables in 2ndlevel 210/29 = 2 
+ 
+page table  
+ 
+Now, in 1st level we have 2 entries hence we need 
+only 1 page table in 1st level. 
+ 
+Total number of page table = 210 + 2 + 1 = 1027 
+page table 
+ 
+Each page table has 29 entries and each entry size is 
+8 bytes. 
+ 
+So, total size of page table in bytes = 1027 × 29× 8 
+bytes = 4108 KB
+
+should default to 10 page faults every 100 memory 
+accesses. (Since TLB miss rate is 5% and for normal 
+programs a TLB hit and page fault cannot happen 
+for a memoryaccess (can happen for invalid 
+memory accesses), it is also possible to consider 
+page fault rate as 10% of all TLB misses. See the 
+last part of the answer for this. 
+ 
+In the question page transfer time is given. This is 
+different from page fault service time which includes 
+the page transfer time + the memory access time as 
+once the page is filled, a new memory access is 
+initiated. 
+ 
+So, Average Memory Access Time Address 
+Translation Time + Data Retrieval Time = TLB 
+access time + TLB Miss ratio Page Table Access time 
++ Main memory access time+ Page fault rate (Page 
+fill Time + Address Translation Time+ Main memory 
+access time) + Dirty Page Rate Page Write Time 
+ 
+= 20+0.05 x 100+100+0.1x 
+(5000+20+0.05×100+100)+0.1 x 0.2 × 5000 
+20+5+100+512.5+100 737.5 ns 
+ 
+PS: If the question had given page fault service time 
+also 
+as 
+5000 
+answer 
+will 
+be 
+20+0.05 
+x 
+100+0.9×100+0.1×5000+0.1×0.2x500025+90+500+
+100=715 1s 
+ 
+"Assume that the TLB hit ratio is 95%, page fault rate 
+is 10% 
+ 
+If this statement is changed to 
+ 
+"Assume that the TLB hit ratio is 95%, and when TLB 
+miss happens page fault rate is 10%"
+
+18. ANSWER:- B 
+ 
+Explanation: 
+Option A: Again depends on the size of the 
+first hole. It might happen the very first free 
+hole is the worst possible hole. So in that 
+case size of hole decided by worst fit = size of 
+hole decided by first fit. Therefore, Option A is 
+False.
+
+Option B: Best fit will always the give smallest 
+possible hole. So, either the hole picked will 
+be smaller than or equal to the other hole 
+sizes. So, this is TRUE.
+
+Option C: Depends on the size of the first free 
+hole. There is a very good chance that the 
+size of the first hole is small than size of the 
+size of the next hole. So, Option C is False.
+
+Option D: The next free hole might be the worst 
+possible hole or it's size may be bigger than the 
+hole picked by best fit. So, this is also False.
+
+19. ANSWER:- 155 to 155.7 
+ For all memory accesses in a system with virtual
+
+memory we need Virtual Address to Physical Address 
+translation and this goes through TLB. 
+ On TLB hit, we get the physical address. 
+ On TLB miss, we have to do page table access which
+
+always resides in physical memory (no page fault 
+possible here). 
+   In the question it is given that a 1-level page table is
+
+used. So, TLB miss will need one physical memory 
+access to get the physical address. 
+  Question mentions page fault rate as 10% and this
+
+--- PAGE 352 ---
+Average Memory Access Time =  Address 
+Translation Time + Data Retrieval Time 
+ 
+= TLB access time + TLB Miss ratio × Page Table 
+Access time+ Main memory access time+ Page 
+fault rate × (Page fill Time + Address Translation 
+Time+ Main memory access time) + Dirty Page 
+Rate ×Page Write Time 
+ 
+20 + 0.05 × 100 + 100 + 0.05 × 0.1 × (5000 + 20 + 
+0.05 × 100 + 100) + 0.05 × 0.1 × 0.2 × 5000 
+ 
+20 + 5 + 100 + 25.625 + 5  
+ 
+= 155.625  
+ 
+Ideally the answer key should be 715-738 due to the 
+confusion in the meaning of page transfer time as 
+most standard resources use page fault service time 
+instead. 
+ 
+If we assume page fault rate is given "only when 
+TLB miss happens answer should be 155-155.7
+
+22. ANSWER:- B 
+ 
+Only fifo and fifo based algorithms suffer from 
+belady's anomaly, Since random algorithm may 
+follow fifo , hence it may suffer from belady's 
+anomaly.
+
+23. ANSWER:- D 
+ 
+In Belady’s anomaly is the phenomenon in which 
+increasing the number of page frames results in an 
+increase in the number of page faults for certain 
+memory access patterns proves that while using the 
+First in First Out (FIFO) page replacement algorithm 
+it is possible to have more page faults when 
+increasing the number of page frames. 
+ 
+In some situations, FIFO page replacement gives 
+more page faults when increasing the number of page 
+frames. 
+ 
+For example, if we consider reference string 3 2 1 0 3 
+2 4 3 2 1 0 4 and 3 slots, we get 9 total page faults, 
+but if we increase slots to 4, we get 10 page faults.
+
+20. ANSWER:- D 
+ 
+At most, the number of distinct virtual addresses 
+translated without any TLB miss is calculated as 
+follows:
+
+● Each TLB entry corresponds to one page.
+
+● Number of TLB entries = 128 = 27
+
+● Page size = 8 kB = 8 × 1024=213 bytes
+
+● Word size = 4 bytes
+
+● Number of words per page (page size in words) 
+= 213/22=211 (since 4 bytes = 22 bytes)
+
+● Hence, total virtual addresses translated without 
+TLB miss = number of TLB entries ×× number of 
+words per page = 27×211 = 218 = 256×210 
+ 
+In decimal form, this is 256 × 1024 = 
+262,144 virtual addresses.
+
+24. ANSWER:- 1 
+ 
+Firstly, we can consider LIFO (Last In First Out) → 
+ 
+a1 to a10 will result in page faults = 10-page faults, 
+ 
+After that a11 will replace a10 (last in is a10), 
+a12 replaces a11 and ...till a20 = 10-page faults will 
+occur and a20 will be at the top of the stack and 
+a9…a1 are remained as such. 
+ 
+Then a1 to a9 are already present. 
+ 
+So, 0-page faults will be there from a1 to a9. 
+ 
+a10 will replace a20, a11 will replace a10 and so on = So 
+11-page faults. 
+ 
+So, total faults will be 10+10+11 = 31. 
+ 
+Second Optimal Page Replacement Policy → 
+ 
+a1 to a10 = 10 page faults,
+
+21. ANSWER:- B 
+ 
+Let the page fault rate be ‘P’ then, average memory 
+access time 
+ 
+Average memory access time = (1− page fault rate) 
+× memory access time when no page fault + Page 
+fault rate × Memory access time when page fault. 
+ 
+X = (1 - P) M + D × P 
+ 
+X = M ∙ PM + DP 
+ 
+(X - M) = P (D - M) 
+ 
+⇒ P = (X - M) / (D - M)
+
+--- PAGE 353 ---
+a11 will replace a10 because among a1 to a10, a10 will 
+be used later, a12 will replace a11 and so on = 10 
+page faults. 
+ 
+A20 will be top of stack and a9…a1 are remained as 
+such. 
+ 
+A1 to a9 = 0 page fault. A10 will replace a1 because 
+it will not be used afterwards and so on, a10 to 
+a19 will have 10 page faults. 
+ 
+So, no page fault for a20. 
+ 
+Total = 10+ 10 +10 = 30. 
+ 
+So, the difference between LIFO - Optimal = 1 
+25. 
+ANSWER:- 384 
+ 
+Size of memory = 240 and Page size = 16 KB = 214 
+ 
+No. of pages = size of Memory / page size = 240/ 
+214 = 226 
+ 
+Size of page table = 226 * 48 / 8 bytes = 226 * 6 B = 
+384 MB 
+26. 
+ANSWER:- A 
+ 
+Given page reference sequence- 3, 8, 2, 3, 9, 1, 6, 
+3, 8, 9, 3, 6, 2, 1, 3
+
+28. 
+ANSWER:- 22 
+ 
+TLB maps a virtual address to the physical address 
+of the page. (The lower bits of page address (page 
+offset bits) are not used in TLB as they are the same 
+for virtual as well as physical addresses). Here, 
+for 8KB page size we require 13 page offset bits. 
+In TLB, we have 32 sets and so virtual address space 
+is divided into 32 using 5 set bits. (Associativity 
+doesn't affect the set bits as they just adds extra slots 
+in each set). 
+So, number of tag bits=40−5−13=22 bits.
+
+29. 
+ANSWER:- 4 
+ 
+Number of entries in page table 
+ 
+= 232 / 4KB = 220 
+ 
+Size of page table = (No. page table entries) * (Size 
+of an entry)  
+                   = 220 * 4 bytes  
+                   = 222  
+                   = 4 Megabytes 
+ 
+30. 
+ANSWER:- 36 
+ 
+Given page size = 8KB = 213 B 
+ 
+PAS = 32 bit 
+ 
+∴ No. of frames =PA/Page size = 232/ 213= 219 
+ 
+Also, it is given that each page table entry contains a 
+valid bit, a dirty bit, 3 permission bits: 
+ 
+= 5 bits reserved 
+ 
+So, one Page table entry size is 
+ 
+= 19+5 = 24 bits = 3 bytes 
+ 
+Now, Page table size = No. of entries × Entry size 
+ 
+24 × 220 = No. of entries × 3 
+ 
+No. of entries = 8 × 220 = 223 
+ 
+∴ Virtual Address size = No. of entries × Page size = 
+223 × 213 = 236 
+ 
+∴ Virtual Address Space = 36 bits
+
+No of page faults=9 
+ 
+27. 
+ANSWER:- A 
+ 
+Best fit allocates the smallest block among those 
+that are large enough for the new process. So, the 
+memory blocks are allocated in the following order: 
+ 
+357 ---> 400 
+ 
+210 ---> 250 
+ 
+468 ---> 500 
+ 
+491 ---> 600 
+ 
+So, the remaining blocks are of 300 KB and 200 KB
+
+--- PAGE 354 ---
+31. 
+ANSWER:- 10000 
+           Bus is the bottleneck
+
+Each request occupies bus for 100 ns 
+Total time = 1 ms = 106ns 
+Number of stores = 106/100 = 10000 
+ 
+32. 
+ANSWER:- 6
+
+synonyms (different virtual pages mapping to the 
+same physical page) don't map to different cache 
+sets. 
+ 
+37. 
+ANSWER:- B
+
+33. 
+ANSWER:- D 
+          Access pattern is strictly sequential over 100 pages
+
+with only 20 frames. Optimal will always evict the 
+page that is farthest in future, which in this case 
+behaves like evicting the most recently used page. 
+ 
+34. 
+ANSWER:- 7 
+          Simulate optimal: 
+          1 Fault
+
+2 Fault 
+3 Fault 
+4 Fault (replace 3) 
+2 hit 
+1 hit 
+5 Fault (replace 4) 
+3 Fault (replace 5) 
+2 hit 
+4 Fault (replace 1) 
+6 Fault (replace 3) 
+          
+          Total faults = 7 
+ 
+35. 
+ANSWER:- 122 
+          On hit: 10 + 80 = 90
+
+For LRU: total no of page faults are 9 (depicted in 
+red)
+
+On miss: 10 + 80 + 80 = 170 
+           EMAT = 0.6 × 90 + 0.4 × 170
+
+= 54 + 68 
+                  = 122 
+ 
+ 
+36. 
+ANSWER:- C 
+ 
+Explanation: 
+ The cache is 1 MB, 16-way set associative, with 64-
+
+byte blocks. 
+ Number of cache sets = (Cache size) / (Block size*
+
+OPTIMAL < FIFO < LRU option (B) is 
+correct answer.
+
+64×16 =
+220
+
+2020
+
+210 = 210 = 1024 sets.
+
+associativity) =
+
+ Virtual address = 46 bits, Physical address = 32 bits. 
+ Page size calculated as 213 bytes = 8 KB (8192 bytes). 
+ The index bits for cache set = 10 bits (since 1024
+
+sets). 
+ Out of these indexing bits, 13 bits correspond to page
+
+offset, so the remaining bits contributing to cache 
+indexing from the virtual address result in 3 bits 
+(16-13) that can cause synonyms to map to different 
+sets. 
+ So, we need 23 = 8 different page colors to ensure
+
+For FIFO: total no of page faults are 6 
+(depicted in red)
+
+For optimal: total no of page faults are 5 
+(depicted in red)
+
+The Optimal will be 5, FIFO 6 and LRU 9. so,
+
+--- PAGE 355 ---
+Both VPN and PFN: 
+Since VPN is used as an index and not stored in the 
+entry, this is incorrect. 
+ 
+So option (C) is incorrect. 
+ 
+Access Right Information: 
+Access bits (read/write/execute, valid bit, dirty bit 
+etc.) are useful but not essential for the basic 
+mapping function. 
+ 
+So option (D) is incorrect. 
+42. 
+ANSWER:- B 
+ 
+(B) it helps to reduce the size of page table needed to 
+implement the virtual address space of a process. 
+ 
+(A) False → Multilevel paging increases access time. 
+(B) True → Only required page table portions are 
+allocated. 
+(C) False → TLB works with any page table. 
+(D) False → Paging structure does not affect page 
+faults. 
+ 
+43. 
+ANSWER:- D
+
+38. 
+ANSWER:- B 
+ 
+The effective memory access time (EAT) is 
+calculated as: 
+ 
+Given:
+
+● Page fault service time S = 10ms = 10000000 ns
+
+● Memory access time ns m = 20
+
+● Page fault rate p = 
+1
+106
+
+Formula: 
+ 
+EAT = (1-p)m + pS 
+ 
+Substitute values:
+
+1
+106) × 20 +
+1
+106 × 10, 000, 000 =
+
+EAT = (1 −
+
+20 × 0.999999 + 10 = 19.99998 + 10   
+ 
+Effective access time = 30ns 
+ 
+ 
+ 39. 
+ANSWER:- A 
+ 
+The first 100 accesses cause 100 page faults. Page 
+1 …….. Page 100 causes 100 faults
+
+Now, when they are accessed in reverse order page 
+100, 99, 98, 97 are already present. So, we get a 
+total of 196 page faults.  
+ 
+40. 
+ANSWER:- A 
+ 
+Only FIFO and FIFO based algo’s suffer from 
+belady’s anomaly 
+ 
+41. 
+ANSWER:- B 
+ 
+Virtual Page Number: 
+The virtual page number (VPN) is not stored 
+inside the page table entry. Instead, the VPN is 
+used as an index to access the page table. 
+ 
+So option (A) is incorrect. 
+ 
+Page Frame Number: 
+The main purpose of a page table entry (PTE) is to 
+store the physical frame number corresponding to 
+a virtual page. 
+ 
+Thus page frame number is essential. 
+ 
+So option (B) is correct.
+
+Physical address = 36 bits 
+Virtual address = 32 bits 
+Page size = 4 KB = 212 
+PTE size = 4 bytes 
+Number of page frames = 236/212 = 224 
+Frame number = 24 bits. 
+Page number = 20 bits. 
+Virtual address split:
+
+ 
+2 bits → Level 1
+
+ 
+9 bits → Level 2
+
+ 
+9 bits → Level 3
+
+ 
+12 bits → Offset
+
+The innermost page table refers to the actual page frame. 
+Hence the innermost page table requires 24 bits in it's 
+PTE. 
+Now to index innermost page table we need 9 bits (given) 
+So number of such innermost page tables possible in 
+physical memory
+
+= 236/29 = 225
+
+Hence the second level page table requires 25 
+bits in its PTE to refer to the next page table. 
+Similarly the 3rd level page table requires 24 
+bits in its PTE to refer to the next page table. 
+Correct Answer: (D) 25, 25 and 24
+
+--- PAGE 356 ---
+44. 
+ANSWER:- B 
+ 
+Statement P: 
+In FIFO page replacement, increasing the number 
+of frames can sometimes increase the page fault 
+rate. 
+This phenomenon is called Belady’s Anomaly. 
+ 
+So, P is true. 
+ 
+Statement Q: 
+Some programs do not exhibit locality of 
+reference. 
+Yes, certain access patterns (like cyclic references 
+larger than frame size) may not show strong 
+locality. 
+ 
+So, Q is true. 
+ 
+Is Q the reason for P? 
+No. 
+ 
+Belady’s anomaly occurs due to the nature of FIFO 
+replacement (it does not consider recency or 
+optimality). 
+It is a property of the algorithm itself, not because 
+programs lack locality. 
+ 
+Hence, Q is not the reason for P. 
+ 
+45. 
+ANSWER:- A 
+ 
+Optimal replacement policy means a page which is 
+"farthest" in the future to be accessed will be 
+replaced next.
+
+46. 
+ANSWER:- C
+
+LRU: 9 page faults
+
+9-7 =2 
+ 
+48. 
+ANSWER:- A 
+1.  
+Multi-user support requires isolation:
+
+3 initial page faults for pages 1,2,3 and
+
+then for pages 7,4,5,6⟹ 7 page faults 
+occur.
+
+49. 
+ANSWER:- C 
+ 
+With more RAM:
+
+● Page fault rate decreases 
+ 
+Hence fewer page faults occur
+
+1 
+2 
+1 
+3 
+7 
+4 
+5 
+6 
+3 
+1
+
+3 
+3 
+3 
+5 
+5 
+5 
+1
+
+2 
+2 
+2 
+7 
+7 
+7 
+6 
+6 
+6
+
+1 
+1 
+1 
+1 
+1 
+4 
+4 
+4 
+3 
+3
+
+F 
+F 
+× 
+F 
+F 
+F 
+F 
+F 
+F 
+F
+
+ 
+Virtual memory ensures process isolation, 
+preventing one user/process from accessing 
+another's memory
+
+ 
+Without virtual memory, mernory isolation 
+must rely entirely on physical address 
+segmentation, which is less flexible and error-
+prone.
+
+2. Security Risks:
+
+ 
+No virtual memory = no memory protection 
+mechanisms (like page permissions or 
+protected address spaces)
+
+Other Options Analysis:
+
+ 
+Option B: Cache efficiency doesn't inherently 
+depend on the presence/absence of virtual 
+memory.
+
+ 
+Option C: Hardware support is still required 
+(e.g., for segmentation or direct memory 
+access).
+
+ 
+Option D: CPU scheduling is unrelated to 
+virtual memory
+
+● More pages can stay in memory
+
+● Fewer pages need to be swapped to disk
