@@ -1,0 +1,8 @@
+frontend/
+scripts/
+data/source/
+data/raw/
+data/processed/chapters/
+data/processed/chapters_json/
+*.md
+.git/
