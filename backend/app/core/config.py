@@ -42,8 +42,8 @@ class Settings(BaseSettings):
     catalog_path: Path = PROJECT_ROOT / "data" / "processed" / "catalog.json"
     corpus_path: Path = PROJECT_ROOT / "data" / "processed" / "pyq_corpus.json"
     chapter_embeddings_path: Path = PROJECT_ROOT / "data" / "processed" / "chapter_embeddings.json"
-    chroma_dir: Path = PROJECT_ROOT / "data" / "chroma_data"
-    chroma_collection: str = "gate_pyq_corpus"
+    vectors_path: Path = PROJECT_ROOT / "data" / "processed" / "pyq_vectors.npz"
+    vector_index_path: Path = PROJECT_ROOT / "data" / "processed" / "pyq_vector_index.json"
 
     # MVP guardrails
     max_questions_per_set: int = 25

@@ -1,12 +1,9 @@
-"""FastAPI application entrypoint with serverless-safe lifespan loading."""
+"""FastAPI application entrypoint with lightweight NumPy RAG lifespan loading."""
 
 from __future__ import annotations
 
 import logging
-import os
-import shutil
 from contextlib import asynccontextmanager
-from pathlib import Path
 from typing import AsyncIterator
 
 from fastapi import FastAPI
@@ -22,29 +19,11 @@ from app.services.practice_service import PracticeCatalog
 from app.services.session_service import SessionStore
 
 logger = logging.getLogger("uvicorn.error")
-VERCEL_CHROMA_TMP_DIR = Path("/tmp/chroma_data")
-
-
-def _resolve_writable_chroma_dir(source_dir: Path) -> Path:
-    """Return a writable ChromaDB directory, copying to /tmp/chroma_data on read-only hosts."""
-    if not source_dir.exists():
-        raise FileNotFoundError(f"ChromaDB directory not found: {source_dir}")
-
-    running_on_vercel = bool(os.getenv("VERCEL"))
-    is_writable = os.access(source_dir, os.W_OK)
-    if not running_on_vercel and is_writable:
-        return source_dir
-
-    # Copy once per warm serverless container so SQLite lock/WAL writes succeed.
-    if not (VERCEL_CHROMA_TMP_DIR / "chroma.sqlite3").exists():
-        logger.info("Copying %s to %s for writable ChromaDB access...", source_dir, VERCEL_CHROMA_TMP_DIR)
-        shutil.copytree(source_dir, VERCEL_CHROMA_TMP_DIR, dirs_exist_ok=True)
-    return VERCEL_CHROMA_TMP_DIR
 
 
 @asynccontextmanager
 async def lifespan(app: FastAPI) -> AsyncIterator[None]:
-    """Load catalog, precomputed embeddings, ChromaDB collection, and stores once at startup."""
+    """Load catalog, precomputed embeddings, NumPy vector store, and clients once at startup."""
     settings = get_settings()
 
     app.state.catalog = PracticeCatalog.from_path(settings.catalog_path)
@@ -56,11 +35,10 @@ async def lifespan(app: FastAPI) -> AsyncIterator[None]:
     )
 
     try:
-        chroma_dir = _resolve_writable_chroma_dir(settings.chroma_dir)
         app.state.retriever = HybridRetriever.from_paths(
             corpus_path=settings.corpus_path,
-            chroma_dir=chroma_dir,
-            collection_name=settings.chroma_collection,
+            vectors_path=settings.vectors_path,
+            vector_index_path=settings.vector_index_path,
             chapter_embeddings_path=settings.chapter_embeddings_path,
             semantic_top_k=settings.semantic_top_k,
             bm25_top_k=settings.bm25_top_k,

@@ -1,4 +1,4 @@
-"""Hybrid RAG retriever: ChromaDB semantic search + BM25 keyword search + RRF."""
+"""Hybrid RAG retriever: NumPy exact cosine similarity + BM25 keyword search + RRF."""
 
 from __future__ import annotations
 
@@ -9,6 +9,8 @@ import re
 from collections import Counter, defaultdict
 from pathlib import Path
 from typing import Any
+
+import numpy as np
 
 logger = logging.getLogger("uvicorn.error")
 
@@ -57,12 +59,21 @@ def _bm25_scores(query_tokens: list[str], doc_tokens_list: list[list[str]]) -> l
     return scores
 
 
+def _l2_normalize_vector(raw_vec: list[float]) -> np.ndarray:
+    """Convert a float list to an L2-normalized float32 NumPy 1D vector."""
+    vec = np.asarray(raw_vec, dtype=np.float32)
+    norm = float(np.linalg.norm(vec))
+    if norm > 0.0:
+        vec = vec / norm
+    return vec
+
+
 class InsufficientReferencesError(ValueError):
     """Raised when a topic has fewer eligible non-visual PYQ references than required."""
 
 
 class HybridRetriever:
-    """Backend-only retriever combining persisted ChromaDB and BM25 over pyq_corpus.json.
+    """Backend-only retriever combining NumPy cosine similarity and BM25 over pyq_corpus.json.
 
     IMPORTANT: Returned PYQ records are backend-only LLM grounding context and must
     NEVER be returned directly by any API endpoint.
@@ -72,19 +83,19 @@ class HybridRetriever:
         self,
         *,
         corpus: list[dict[str, Any]],
-        chroma_collection: Any,
+        vector_matrix: np.ndarray | None = None,
+        vector_index: list[dict[str, Any]] | None = None,
         chapter_embeddings: dict[str, list[float]] | None = None,
         semantic_top_k: int = 8,
         bm25_top_k: int = 8,
         max_references: int = 5,
         min_references: int = 2,
     ) -> None:
-        self._collection = chroma_collection
-        self._chapter_embeddings = chapter_embeddings or {}
         self._semantic_top_k = semantic_top_k
         self._bm25_top_k = bm25_top_k
         self._max_references = max_references
         self._min_references = min_references
+        self._chapter_embeddings = chapter_embeddings or {}
 
         self._by_id: dict[str, dict[str, Any]] = {}
         self._by_topic: dict[tuple[str, str], list[dict[str, Any]]] = defaultdict(list)
@@ -111,30 +122,56 @@ class HybridRetriever:
                 for r in records
             ]
 
+        # Precompute L2-normalized vector matrix and topic -> row indices mapping.
+        self._vector_ids: list[str] = []
+        self._topic_row_indices: dict[tuple[str, str], np.ndarray] = {}
+        if vector_matrix is not None and vector_index is not None and len(vector_index) > 0:
+            mat = np.asarray(vector_matrix, dtype=np.float32)
+            norms = np.linalg.norm(mat, axis=1, keepdims=True)
+            safe_norms = np.where(norms == 0.0, 1.0, norms)
+            self._vector_matrix: np.ndarray | None = (mat / safe_norms).astype(np.float32)
+
+            grouped_rows: dict[tuple[str, str], list[int]] = defaultdict(list)
+            for row_idx, entry in enumerate(vector_index):
+                qid = str(entry.get("id", "")).strip()
+                self._vector_ids.append(qid)
+                if qid not in self._by_id:
+                    continue
+                if bool(entry.get("has_visual_dependency", False)):
+                    continue
+                subj = str(entry.get("subject", "")).strip()
+                topic = str(entry.get("topic") or entry.get("chapter") or "").strip()
+                grouped_rows[(subj, topic)].append(row_idx)
+
+            self._topic_row_indices = {
+                key: np.asarray(rows, dtype=np.int32)
+                for key, rows in grouped_rows.items()
+            }
+        else:
+            self._vector_matrix = None
+
     @classmethod
     def from_paths(
         cls,
         *,
         corpus_path: Path,
-        chroma_dir: Path,
-        collection_name: str,
+        vectors_path: Path,
+        vector_index_path: Path,
         chapter_embeddings_path: Path,
         semantic_top_k: int = 8,
         bm25_top_k: int = 8,
         max_references: int = 5,
         min_references: int = 2,
     ) -> HybridRetriever:
-        """Load precomputed chapter embeddings, ChromaDB collection, and corpus once at startup."""
-        import chromadb
-
-        if not corpus_path.exists():
-            raise FileNotFoundError(f"Corpus file not found: {corpus_path}")
-        if not chroma_dir.exists():
-            raise FileNotFoundError(f"ChromaDB directory not found: {chroma_dir}")
-        if not chapter_embeddings_path.exists():
-            raise FileNotFoundError(
-                f"Chapter embeddings file not found: {chapter_embeddings_path}"
-            )
+        """Load corpus, precomputed chapter embeddings, and NumPy vectors once at startup."""
+        for path, label in (
+            (corpus_path, "Corpus file"),
+            (vectors_path, "NumPy vectors file"),
+            (vector_index_path, "Vector index file"),
+            (chapter_embeddings_path, "Chapter embeddings file"),
+        ):
+            if not path.exists():
+                raise FileNotFoundError(f"{label} not found: {path}")
 
         corpus = json.loads(corpus_path.read_text(encoding="utf-8"))
         if not isinstance(corpus, list):
@@ -144,13 +181,24 @@ class HybridRetriever:
         if not isinstance(chapter_embeddings, dict):
             raise ValueError(f"Expected JSON object in {chapter_embeddings_path}")
 
-        client = chromadb.PersistentClient(path=str(chroma_dir))
-        # Load existing collection directly without passing an embedding function.
-        collection = client.get_collection(name=collection_name)
+        vector_index = json.loads(vector_index_path.read_text(encoding="utf-8"))
+        if not isinstance(vector_index, list):
+            raise ValueError(f"Expected list in {vector_index_path}")
+
+        with np.load(vectors_path, allow_pickle=False) as npz:
+            embeddings = npz["embeddings"].astype(np.float32)
+            ids = [str(qid) for qid in npz["ids"].tolist()]
+
+        if embeddings.shape[0] != len(vector_index) or len(ids) != len(vector_index):
+            raise ValueError(
+                f"Vector alignment mismatch: matrix={embeddings.shape[0]}, "
+                f"ids={len(ids)}, index={len(vector_index)}"
+            )
 
         return cls(
             corpus=corpus,
-            chroma_collection=collection,
+            vector_matrix=embeddings,
+            vector_index=vector_index,
             chapter_embeddings=chapter_embeddings,
             semantic_top_k=semantic_top_k,
             bm25_top_k=bm25_top_k,
@@ -163,7 +211,7 @@ class HybridRetriever:
         return len(self._by_topic.get((subject, topic), []))
 
     def retrieve(self, subject: str, topic: str, query_hint: str = "") -> list[dict[str, Any]]:
-        """Retrieve up to max_references non-visual PYQs using semantic + BM25 RRF."""
+        """Retrieve up to max_references non-visual PYQs using cosine + BM25 RRF."""
         key = (subject, topic)
         eligible = self._by_topic.get(key, [])
         if len(eligible) < self._min_references:
@@ -176,26 +224,26 @@ class HybridRetriever:
         if query_hint.strip():
             query_text = f"{query_text} | {query_hint.strip()}"
 
-        # 1. Semantic search using precomputed chapter vector (zero runtime embedding model).
+        # 1. Exact cosine similarity via NumPy matrix dot product over filtered topic rows.
         semantic_ids: list[str] = []
-        n_results = min(self._semantic_top_k, len(eligible))
-        vector = self._chapter_embeddings.get(f"{subject}||{topic}")
-        if self._collection is not None and vector is not None and n_results > 0:
-            where_filter = {
-                "$and": [
-                    {"subject": {"$eq": subject}},
-                    {"chapter": {"$eq": topic}},
-                    {"has_visual_dependency": {"$eq": False}},
-                ]
-            }
-            res = self._collection.query(
-                query_embeddings=[vector],
-                n_results=n_results,
-                where=where_filter,
-            )
-            raw_ids = res.get("ids") or [[]]
-            semantic_ids = [str(qid) for qid in raw_ids[0] if str(qid) in self._by_id]
-        elif vector is None:
+        raw_query_vec = self._chapter_embeddings.get(f"{subject}||{topic}")
+        row_indices = self._topic_row_indices.get(key)
+        if (
+            self._vector_matrix is not None
+            and raw_query_vec is not None
+            and row_indices is not None
+            and row_indices.size > 0
+        ):
+            query_vec = _l2_normalize_vector(raw_query_vec)
+            subset_matrix = self._vector_matrix[row_indices]
+            similarities = subset_matrix @ query_vec
+            top_n = min(self._semantic_top_k, int(row_indices.size))
+            top_local = np.argsort(-similarities)[:top_n]
+            semantic_ids = [
+                self._vector_ids[int(row_indices[local_idx])]
+                for local_idx in top_local
+            ]
+        elif raw_query_vec is None:
             logger.warning(
                 "No precomputed embedding for '%s||%s'; falling back to BM25 only.",
                 subject,
@@ -224,8 +272,8 @@ class HybridRetriever:
         selected: list[dict[str, Any]] = []
         seen_hashes: set[str] = set()
         for qid in ordered_ids:
-            record = self._by_id[qid]
-            if bool(record.get("has_visual_dependency", False)):
+            record = self._by_id.get(qid)
+            if record is None or bool(record.get("has_visual_dependency", False)):
                 continue
             rec_subj = str(record.get("subject", "")).strip()
             rec_topic = str(record.get("topic") or record.get("chapter") or "").strip()

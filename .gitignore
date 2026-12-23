@@ -36,6 +36,8 @@ data/processed/chapters_json/
 !data/processed/catalog.json
 !data/processed/pyq_corpus.json
 !data/processed/chapter_embeddings.json
+!data/processed/pyq_vectors.npz
+!data/processed/pyq_vector_index.json
 
 # IDE & OS files
 .vscode/
