@@ -6,3 +6,4 @@ data/processed/chapters/
 data/processed/chapters_json/
 *.md
 .git/
+data/chroma_data/
