@@ -1,8 +1,9 @@
-frontend/
 scripts/
 data/chroma_data/
 data/raw/
 data/source/
+data/processed/chapters/
+data/processed/chapters_json/
 .venv/
 venv/
 node_modules/
