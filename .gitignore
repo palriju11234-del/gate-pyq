@@ -32,7 +32,7 @@ data/processed/chapters/
 data/processed/chapters_json/
 
 # Explicitly keep runtime RAG assets tracked for deployment
-!data/chroma_data/
+data/chroma_data/
 !data/processed/catalog.json
 !data/processed/pyq_corpus.json
 !data/processed/chapter_embeddings.json
