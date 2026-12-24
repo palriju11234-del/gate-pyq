@@ -1,9 +1,10 @@
 frontend/
 scripts/
-data/source/
-data/raw/
-data/processed/chapters/
-data/processed/chapters_json/
-*.md
-.git/
 data/chroma_data/
+data/raw/
+data/source/
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.pyc
